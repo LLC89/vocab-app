@@ -1,0 +1,2621 @@
+[
+ {
+  "w": "fluid",
+  "ipa": "/ˈfluːɪd/",
+  "pos": "n./adj.",
+  "zh": "液体；流体；流畅的；易变的",
+  "ko": "유체；액체；유동적인；유려한",
+  "kor": "yuche",
+  "mn": {
+   "r": "flu(流) + -id",
+   "d": "flu＝流动：flow 流、fluent 流利的、influence 影响（流入）。fluid 流体（液体和气体都算）；drink plenty of fluids 多喝水；situation is fluid 形势多变。",
+   "fam": [
+    "liquid 液体",
+    "fluent 流利的",
+    "flexible 灵活的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Doctors advise patients with a fever to drink plenty of fluids and get lots of rest.",
+    "src": "雅思风格",
+    "zh": "医生建议发烧的病人多喝水、多休息。",
+    "ko": "의사들은 열이 나는 환자에게 수분을 충분히 섭취하고 많이 쉬라고 권한다.",
+    "g": {
+     "doctors": "n. 医生（复数）| 의사들",
+     "advise": "v. 建议 | 권하다",
+     "patients": "n. 病人（复数）| 환자",
+     "with": "prep. 患有 | ~이 나는",
+     "fever": "n. 发烧 | 열",
+     "drink": "v. 喝 | 섭취하다",
+     "plenty": "pron. 大量（plenty of）| 충분히",
+     "fluids": "n. 液体（复数）| 수분",
+     "lots": "pron. 很多（lots of）| 많이",
+     "rest": "n. 休息 | 쉼"
+    },
+    "kg": {
+     "의사들은": "医师们 + 은",
+     "열이": "热 + 이",
+     "나는": "나다 + 는",
+     "환자에게": "患者 + 에게",
+     "수분을": "水分 + 을",
+     "충분히": "充分地",
+     "섭취하고": "섭취하다（摄取）+ 고",
+     "많이": "多",
+     "쉬라고": "쉬다 + 라고（转述命令）",
+     "권한다": "권하다（劝）现在时"
+    },
+    "gram": [
+     {
+      "t": "advise sb to do",
+      "d": "advise sb to do = 建议某人做某事；advise doing / advise that sb (should) do 也可。",
+      "ex": [
+       {
+        "en": "The doctor advised me to rest.",
+        "zh": "医生建议我休息。",
+        "ko": "의사는 나에게 쉬라고 권했다."
+       },
+       {
+        "en": "I advise you not to go.",
+        "zh": "我劝你别去。",
+        "ko": "가지 않는 게 좋겠어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The situation is still fluid.",
+    "src": "",
+    "zh": "形势仍在变化中。",
+    "ko": "상황은 여전히 유동적이다.",
+    "g": {
+     "situation": "n. 形势 | 상황",
+     "still": "adv. 仍然 | 여전히",
+     "fluid": "adj. 易变的 | 유동적인"
+    },
+    "kg": {
+     "상황은": "状况 + 은",
+     "여전히": "依然",
+     "유동적이다": "流动的 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drink plenty of fluids",
+    "zh": "多喝水",
+    "ko": "수분을 충분히 섭취하다"
+   },
+   {
+    "en": "fluid dynamics",
+    "zh": "流体力学",
+    "ko": "유체 역학"
+   }
+  ]
+ },
+ {
+  "w": "solid",
+  "ipa": "/ˈsɒlɪd/",
+  "pos": "adj./n.",
+  "zh": "固体的；坚固的；可靠的；实心的；固体",
+  "ko": "고체의；단단한；확실한；고체",
+  "kor": "gochee",
+  "mn": {
+   "r": "sol ≈ 完整、牢固",
+   "d": "solid 固体（solid, liquid, gas 三态）；solid gold 纯金；solid evidence 确凿证据；a solid foundation 坚实的基础。solidarity 团结。",
+   "fam": [
+    "firm 坚固的",
+    "liquid 液体",
+    "reliable 可靠的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Unlike Earth, the giant planets such as Jupiter have no solid surface to stand on.",
+    "src": "雅思风格",
+    "zh": "与地球不同，木星这样的巨行星没有可供站立的固体表面。",
+    "ko": "지구와 달리 목성 같은 거대 행성에는 설 수 있는 단단한 표면이 없다.",
+    "g": {
+     "unlike": "prep. 与……不同 | ~와 달리",
+     "earth": "n. 地球 | 지구",
+     "giant": "adj. 巨大的 | 거대",
+     "planets": "n. 行星（复数）| 행성",
+     "such": "adj. 如此的（such as）| ~같은",
+     "jupiter": "n. 木星 | 목성",
+     "have": "v. 有 | 있다",
+     "solid": "adj. 固体的 | 단단한",
+     "surface": "n. 表面 | 표면",
+     "stand": "v. 站立 | 서다"
+    },
+    "kg": {
+     "지구와": "地球 + 와",
+     "달리": "不同于",
+     "목성": "木星",
+     "같은": "像……的",
+     "거대": "巨大",
+     "행성에는": "行星 + 에 + 는",
+     "설": "서다 + ㄹ",
+     "수": "可能",
+     "있는": "있다 + 는",
+     "단단한": "坚硬的",
+     "표면이": "表面 + 이",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "不定式作后置定语（带介词）",
+      "d": "名词 + to do + 介词：a surface to stand on, a chair to sit on, a pen to write with。",
+      "ex": [
+       {
+        "en": "I need a chair to sit on.",
+        "zh": "我需要一把椅子坐。",
+        "ko": "앉을 의자가 필요하다."
+       },
+       {
+        "en": "She has no one to talk to.",
+        "zh": "她没人可以说话。",
+        "ko": "그녀는 이야기할 사람이 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "wa_dalli",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The police have solid evidence.",
+    "src": "",
+    "zh": "警方有确凿的证据。",
+    "ko": "경찰은 확실한 증거를 가지고 있다.",
+    "g": {
+     "police": "n. 警察 | 경찰",
+     "have": "v. 有 | 가지고 있다",
+     "solid": "adj. 确凿的 | 확실한",
+     "evidence": "n. 证据 | 증거"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "확실한": "确实的",
+     "증거를": "证据 + 를",
+     "가지고": "가지다 + 고",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "solid evidence",
+    "zh": "确凿证据",
+    "ko": "확실한 증거"
+   },
+   {
+    "en": "solid foundation",
+    "zh": "坚实基础",
+    "ko": "탄탄한 기초"
+   }
+  ]
+ },
+ {
+  "w": "synthesise",
+  "ipa": "/ˈsɪnθəsaɪz/",
+  "pos": "v.",
+  "zh": "合成；综合",
+  "ko": "합성하다；종합하다",
+  "kor": "hapseonghada",
+  "mn": {
+   "r": "syn(一起) + thes(放) + -ise",
+   "d": "syn＝一起：sympathy 同情、synonym 同义词。“放在一起”＝合成、综合。synthetic 合成的（synthetic fibres 合成纤维）；synthesis n. 合成；美式 synthesize。",
+   "fam": [
+    "combine 结合",
+    "produce 生产",
+    "synthetic 合成的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Plants use sunlight to synthesise sugars from carbon dioxide and water.",
+    "src": "雅思风格",
+    "zh": "植物利用阳光将二氧化碳和水合成糖。",
+    "ko": "식물은 햇빛을 이용해 이산화탄소와 물로부터 당을 합성한다.",
+    "g": {
+     "plants": "n. 植物（复数）| 식물",
+     "use": "v. 利用 | 이용하다",
+     "sunlight": "n. 阳光 | 햇빛",
+     "synthesise": "v. 合成 | 합성하다",
+     "sugars": "n. 糖（复数）| 당",
+     "from": "prep. 从 | ~로부터",
+     "carbon": "n. 碳 | 탄소",
+     "dioxide": "n. 二氧化物 | 이산화",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "식물은": "植物 + 은",
+     "햇빛을": "阳光 + 을",
+     "이용해": "이용하다 + 여",
+     "이산화탄소와": "二氧化碳 + 와",
+     "물로부터": "水 + 로부터",
+     "당을": "糖 + 을",
+     "합성한다": "합성하다（合成）现在时"
+    },
+    "gram": [
+     {
+      "t": "use sth to do",
+      "d": "use + 名词 + to do = 用……来做……（不定式表目的）。",
+      "ex": [
+       {
+        "en": "We use computers to process data.",
+        "zh": "我们用电脑处理数据。",
+        "ko": "우리는 컴퓨터로 데이터를 처리한다."
+       },
+       {
+        "en": "She used a knife to open the box.",
+        "zh": "她用刀打开了箱子。",
+        "ko": "그녀는 칼로 상자를 열었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The drug was synthesised in a lab.",
+    "src": "",
+    "zh": "这种药是在实验室里合成的。",
+    "ko": "그 약은 실험실에서 합성되었다.",
+    "g": {
+     "drug": "n. 药 | 약",
+     "synthesised": "v. 合成（过去分词）| 합성되었다",
+     "lab": "n. 实验室 | 실험실"
+    },
+    "kg": {
+     "그": "那个",
+     "약은": "药 + 은",
+     "실험실에서": "实验室 + 에서",
+     "합성되었다": "합성되다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "synthetic fibres",
+    "zh": "合成纤维",
+    "ko": "합성 섬유"
+   }
+  ]
+ },
+ {
+  "w": "formation",
+  "ipa": "/fɔːˈmeɪʃn/",
+  "pos": "n.",
+  "zh": "形成；构成；编队；形成物",
+  "ko": "형성；구성；대형；형성물",
+  "kor": "hyeongseong",
+  "mn": {
+   "r": "form(形成) + -ation",
+   "d": "form 形成 → formation 形成过程、形成物：rock formations 岩层；the formation of the solar system 太阳系的形成；fly in formation 编队飞行。",
+   "fam": [
+    "creation 创造",
+    "development 发展",
+    "structure 结构"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists are still debating the exact process behind the formation of the Moon.",
+    "src": "雅思风格",
+    "zh": "科学家们仍在争论月球形成的确切过程。",
+    "ko": "과학자들은 달의 형성 과정이 정확히 어떠했는지 아직도 논쟁 중이다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "still": "adv. 仍然 | 아직도",
+     "debating": "v. 争论（现在分词）| 논쟁 중이다",
+     "exact": "adj. 确切的 | 정확한",
+     "process": "n. 过程 | 과정",
+     "behind": "prep. 在……背后 | ~뒤의",
+     "formation": "n. 形成 | 형성",
+     "moon": "n. 月球 | 달"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "달의": "月 + 의",
+     "형성": "形成",
+     "과정이": "过程 + 이",
+     "정확히": "正确地",
+     "어떠했는지": "어떻다 过去 + 는지（怎样）",
+     "아직도": "至今还",
+     "논쟁": "论争",
+     "중이다": "中 + 이다"
+    },
+    "gram": [
+     {
+      "t": "behind 的引申义",
+      "d": "behind = 在……背后（原因、支持）：the reason behind …, the idea behind …",
+      "ex": [
+       {
+        "en": "What's the reason behind his decision?",
+        "zh": "他做决定背后的原因是什么？",
+        "ko": "그의 결정 뒤에 숨은 이유는 뭐야?"
+       },
+       {
+        "en": "My family is behind me.",
+        "zh": "我的家人支持我。",
+        "ko": "우리 가족은 내 편이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_whether",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The planes flew in formation.",
+    "src": "",
+    "zh": "飞机编队飞行。",
+    "ko": "비행기들이 대형을 이루어 날았다.",
+    "g": {
+     "planes": "n. 飞机（复数）| 비행기들",
+     "flew": "v. 飞（fly 过去式）| 날았다",
+     "formation": "n. 编队 | 대형"
+    },
+    "kg": {
+     "비행기들이": "飞机们 + 이",
+     "대형을": "队形 + 을",
+     "이루어": "이루다 + 어",
+     "날았다": "날다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rock formation",
+    "zh": "岩层",
+    "ko": "암석 지형"
+   },
+   {
+    "en": "in formation",
+    "zh": "编队",
+    "ko": "대형을 이루어"
+   }
+  ]
+ },
+ {
+  "w": "method",
+  "ipa": "/ˈmeθəd/",
+  "pos": "n.",
+  "zh": "方法；办法；条理",
+  "ko": "방법；방식；체계",
+  "kor": "bangbeop",
+  "mn": {
+   "r": "meta(经过) + hod(道路)",
+   "d": "希腊语 methodos“追寻的道路”：做事的“路子”＝方法。scientific method 科学方法；methodology 方法论；methodical 有条理的。",
+   "fam": [
+    "way 方法",
+    "approach 方法",
+    "technique 技巧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The scientific method requires that every experiment can be repeated by other researchers.",
+    "src": "雅思风格",
+    "zh": "科学方法要求每个实验都能被其他研究人员重复。",
+    "ko": "과학적 방법은 모든 실험이 다른 연구자들에 의해 반복될 수 있어야 한다고 요구한다.",
+    "g": {
+     "scientific": "adj. 科学的 | 과학적",
+     "method": "n. 方法 | 방법",
+     "requires": "v. 要求 | 요구하다",
+     "every": "adj. 每个 | 모든",
+     "experiment": "n. 实验 | 실험",
+     "repeated": "v. 重复（过去分词）| 반복되다",
+     "other": "adj. 其他的 | 다른",
+     "researchers": "n. 研究人员（复数）| 연구자들"
+    },
+    "kg": {
+     "과학적": "科学的",
+     "방법은": "方法 + 은",
+     "모든": "所有",
+     "실험이": "实验 + 이",
+     "다른": "其他的",
+     "연구자들에": "研究者们 + 에",
+     "의해": "依（被）",
+     "반복될": "반복되다 + ㄹ",
+     "수": "可能",
+     "있어야": "있다 + 어야",
+     "한다고": "하다 + ㄴ다고",
+     "요구한다": "요구하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "require that sb (should) do",
+      "d": "require / demand / insist that 后的从句常用（should +）动词原形（虚拟语气）。",
+      "ex": [
+       {
+        "en": "The law requires that drivers wear seat belts.",
+        "zh": "法律要求司机系安全带。",
+        "ko": "법은 운전자가 안전벨트를 매도록 요구한다."
+       },
+       {
+        "en": "She insisted that he leave.",
+        "zh": "她坚持要他离开。",
+        "ko": "그녀는 그가 떠나야 한다고 주장했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoya_hada",
+     "e_uihae",
+     "dago"
+    ]
+   },
+   {
+    "en": "What is the best method of payment?",
+    "src": "",
+    "zh": "最好的付款方式是什么？",
+    "ko": "가장 좋은 결제 방법은 무엇인가요?",
+    "g": {
+     "best": "adj. 最好的 | 가장 좋은",
+     "method": "n. 方法 | 방법",
+     "payment": "n. 付款 | 결제"
+    },
+    "kg": {
+     "가장": "最",
+     "좋은": "好的",
+     "결제": "结算",
+     "방법은": "方法 + 은",
+     "무엇인가요": "무엇 + 인가요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "scientific method",
+    "zh": "科学方法",
+    "ko": "과학적 방법"
+   },
+   {
+    "en": "teaching methods",
+    "zh": "教学方法",
+    "ko": "교수법"
+   }
+  ]
+ },
+ {
+  "w": "spectrum",
+  "ipa": "/ˈspektrəm/",
+  "pos": "n.",
+  "zh": "光谱；频谱；范围；系列",
+  "ko": "스펙트럼；범위",
+  "kor": "seupekteureom",
+  "mn": {
+   "r": "spect(看) + rum",
+   "d": "spect＝看：阳光经三棱镜分出“看得见”的彩色光带＝光谱。引申：a wide spectrum of opinions 各种各样的意见；on the autism spectrum 自闭症谱系。复数 spectra。",
+   "fam": [
+    "range 范围",
+    "rainbow 彩虹",
+    "scale 等级"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Human eyes can only see a small part of the electromagnetic spectrum, which we call visible light.",
+    "src": "雅思风格",
+    "zh": "人眼只能看到电磁波谱中的一小部分，我们称之为可见光。",
+    "ko": "인간의 눈은 전자기 스펙트럼의 일부분만 볼 수 있는데, 우리는 이를 가시광선이라고 부른다.",
+    "g": {
+     "human": "adj. 人类的 | 인간의",
+     "eyes": "n. 眼睛（复数）| 눈",
+     "only": "adv. 只 | ~만",
+     "see": "v. 看见 | 보다",
+     "small": "adj. 小的 | 작은",
+     "part": "n. 部分 | 일부분",
+     "electromagnetic": "adj. 电磁的 | 전자기",
+     "spectrum": "n. 光谱 | 스펙트럼",
+     "which": "pron. 那（非限定从句）| ~는데",
+     "call": "v. 称为 | 부르다",
+     "visible": "adj. 可见的 | 가시",
+     "light": "n. 光 | 광선"
+    },
+    "kg": {
+     "인간의": "人间 + 의",
+     "눈은": "眼睛 + 은",
+     "전자기": "电磁气",
+     "스펙트럼의": "光谱 + 의",
+     "일부분만": "一部分 + 만",
+     "볼": "보다 + ㄹ",
+     "수": "可能",
+     "있는데": "있다 + 는데",
+     "우리는": "우리 + 는",
+     "이를": "이 + 를",
+     "가시광선이라고": "可视光线 + 이라고",
+     "부른다": "부르다 现在时"
+    },
+    "gram": [
+     {
+      "t": "only 的位置",
+      "d": "only 一般放在所修饰的成分前，位置不同意思不同：I only see … / Only I see …",
+      "ex": [
+       {
+        "en": "Only she knows the answer.",
+        "zh": "只有她知道答案。",
+        "ko": "그녀만 답을 안다."
+       },
+       {
+        "en": "She only eats vegetables.",
+        "zh": "她只吃蔬菜。",
+        "ko": "그녀는 채소만 먹는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neunde",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "The book covers a wide spectrum of topics.",
+    "src": "",
+    "zh": "这本书涵盖了广泛的话题。",
+    "ko": "그 책은 폭넓은 주제를 다룬다.",
+    "g": {
+     "book": "n. 书 | 책",
+     "covers": "v. 涵盖 | 다루다",
+     "wide": "adj. 宽广的 | 폭넓은",
+     "spectrum": "n. 范围 | 범위",
+     "topics": "n. 话题（复数）| 주제"
+    },
+    "kg": {
+     "그": "那个",
+     "책은": "书 + 은",
+     "폭넓은": "广泛的",
+     "주제를": "主题 + 를",
+     "다룬다": "다루다（处理）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a wide spectrum of",
+    "zh": "广泛的",
+    "ko": "폭넓은"
+   }
+  ]
+ },
+ {
+  "w": "dimension",
+  "ipa": "/daɪˈmenʃn/",
+  "pos": "n.",
+  "zh": "维度；尺寸；方面；规模",
+  "ko": "차원；치수；측면",
+  "kor": "chawon",
+  "mn": {
+   "r": "di(分开) + mens(测量) + -ion",
+   "d": "mens＝测量：measure、immense。“分开测量的方向”＝维度、尺寸。three-dimensional (3D) 三维的；a new dimension 新的层面；the dimensions of the room 房间尺寸。",
+   "fam": [
+    "size 尺寸",
+    "aspect 方面",
+    "measurement 测量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some physicists believe the universe may have more than the three dimensions we experience.",
+    "src": "雅思风格",
+    "zh": "有些物理学家认为宇宙的维度可能多于我们所感知的三维。",
+    "ko": "어떤 물리학자들은 우주에 우리가 경험하는 3차원보다 더 많은 차원이 있을지도 모른다고 믿는다.",
+    "g": {
+     "some": "adj. 一些 | 어떤",
+     "physicists": "n. 物理学家（复数）| 물리학자들",
+     "believe": "v. 认为 | 믿다",
+     "universe": "n. 宇宙 | 우주",
+     "may": "modal. 可能 | ~지도 모른다",
+     "have": "v. 有 | 있다",
+     "more": "adj. 更多的 | 더 많은",
+     "than": "conj. 比 | ~보다",
+     "three": "num. 三 | 3",
+     "dimensions": "n. 维度（复数）| 차원",
+     "experience": "v. 经历；感知 | 경험하다"
+    },
+    "kg": {
+     "어떤": "某些",
+     "물리학자들은": "物理学者们 + 은",
+     "우주에": "宇宙 + 에",
+     "우리가": "우리 + 가",
+     "경험하는": "경험하다 + 는",
+     "3차원보다": "3次元 + 보다",
+     "더": "更",
+     "많은": "많다 + 은",
+     "차원이": "次元 + 이",
+     "있을지도": "있다 + 을지도",
+     "모른다고": "모르다 + ㄴ다고",
+     "믿는다": "믿다 现在时"
+    },
+    "gram": [
+     {
+      "t": "省略关系代词的定语从句",
+      "d": "关系代词在从句中作宾语时可省略：the three dimensions (that) we experience。",
+      "ex": [
+       {
+        "en": "The book (that) I bought is great.",
+        "zh": "我买的那本书很棒。",
+        "ko": "내가 산 책은 훌륭하다."
+       },
+       {
+        "en": "The man (whom) we met was kind.",
+        "zh": "我们遇到的那个人很友善。",
+        "ko": "우리가 만난 남자는 친절했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_whether",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "This adds a new dimension to the problem.",
+    "src": "",
+    "zh": "这给问题增添了一个新的层面。",
+    "ko": "이것은 문제에 새로운 측면을 더한다.",
+    "g": {
+     "this": "pron. 这 | 이것",
+     "adds": "v. 增加 | 더하다",
+     "new": "adj. 新的 | 새로운",
+     "dimension": "n. 方面 | 측면",
+     "problem": "n. 问题 | 문제"
+    },
+    "kg": {
+     "이것은": "这个 + 은",
+     "문제에": "问题 + 에",
+     "새로운": "新的",
+     "측면을": "侧面 + 을",
+     "더한다": "더하다（加）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "three-dimensional",
+    "zh": "三维的",
+    "ko": "3차원의"
+   }
+  ]
+ },
+ {
+  "w": "frequency",
+  "ipa": "/ˈfriːkwənsi/",
+  "pos": "n.",
+  "zh": "频率；频繁；发生次数",
+  "ko": "빈도；주파수；잦음",
+  "kor": "bindo",
+  "mn": {
+   "r": "frequ(拥挤；频繁) + -ency",
+   "d": "frequent 频繁的 → frequency 频率。radio frequency 无线电频率；high-frequency words 高频词；with increasing frequency 越来越频繁地。",
+   "fam": [
+    "frequent 频繁的",
+    "rate 速率",
+    "wavelength 波长"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Extreme weather events are occurring with increasing frequency as the planet warms.",
+    "src": "雅思风格",
+    "zh": "随着地球变暖，极端天气事件发生得越来越频繁。",
+    "ko": "지구가 따뜻해지면서 극단적인 기상 현상이 점점 더 자주 발생하고 있다.",
+    "g": {
+     "extreme": "adj. 极端的 | 극단적인",
+     "weather": "n. 天气 | 기상",
+     "events": "n. 事件（复数）| 현상",
+     "occurring": "v. 发生（现在分词）| 발생하고 있다",
+     "with": "prep. 以 | ~으로",
+     "increasing": "adj. 越来越多的 | 점점 더",
+     "frequency": "n. 频率 | 빈도",
+     "planet": "n. 行星；地球 | 지구",
+     "warms": "v. 变暖 | 따뜻해지다"
+    },
+    "kg": {
+     "지구가": "地球 + 가",
+     "따뜻해지면서": "따뜻해지다 + 면서（随着）",
+     "극단적인": "极端的",
+     "기상": "气象",
+     "현상이": "现象 + 이",
+     "점점": "渐渐",
+     "더": "更",
+     "자주": "经常",
+     "발생하고": "발생하다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "with increasing + 名词",
+      "d": "with increasing frequency/speed/concern = 越来越频繁/快/关切地。",
+      "ex": [
+       {
+        "en": "Prices are rising with increasing speed.",
+        "zh": "物价上涨得越来越快。",
+        "ko": "물가가 점점 더 빠르게 오르고 있다."
+       },
+       {
+        "en": "People view the issue with increasing concern.",
+        "zh": "人们越来越关注这个问题。",
+        "ko": "사람들은 그 문제를 점점 더 우려하고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "eojida",
+     "myeonseo",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Change the radio frequency.",
+    "src": "",
+    "zh": "换一个无线电频率。",
+    "ko": "라디오 주파수를 바꿔.",
+    "g": {
+     "change": "v. 改变 | 바꾸다",
+     "radio": "n. 无线电 | 라디오",
+     "frequency": "n. 频率 | 주파수"
+    },
+    "kg": {
+     "라디오": "收音机",
+     "주파수를": "周波数 + 를",
+     "바꿔": "바꾸다 + 어"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "high-frequency words",
+    "zh": "高频词",
+    "ko": "고빈도 단어"
+   },
+   {
+    "en": "radio frequency",
+    "zh": "无线电频率",
+    "ko": "무선 주파수"
+   }
+  ]
+ },
+ {
+  "w": "signal",
+  "ipa": "/ˈsɪɡnəl/",
+  "pos": "n./v.",
+  "zh": "信号；标志；预示；发信号",
+  "ko": "신호；징후；신호를 보내다",
+  "kor": "sinho",
+  "mn": {
+   "r": "sign(标记) + -al",
+   "d": "sign 标记 → signal 信号。radio signal 无线电信号；no signal 没信号；traffic signals 交通信号灯；send a clear signal 发出明确信号。",
+   "fam": [
+    "sign 标志",
+    "indication 迹象",
+    "message 信息"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Radio signals from Mars take between four and twenty-four minutes to reach Earth.",
+    "src": "雅思风格",
+    "zh": "来自火星的无线电信号需要四到二十四分钟才能到达地球。",
+    "ko": "화성에서 오는 무선 신호가 지구에 도달하는 데는 4분에서 24분이 걸린다.",
+    "g": {
+     "radio": "n. 无线电 | 무선",
+     "signals": "n. 信号（复数）| 신호",
+     "from": "prep. 来自 | ~에서",
+     "mars": "n. 火星 | 화성",
+     "take": "v. 花费 | 걸리다",
+     "between": "prep. 在……之间 | ~에서 ~까지",
+     "four": "num. 四 | 4",
+     "twenty-four": "num. 二十四 | 24",
+     "minutes": "n. 分钟（复数）| 분",
+     "reach": "v. 到达 | 도달하다",
+     "earth": "n. 地球 | 지구"
+    },
+    "kg": {
+     "화성에서": "火星 + 에서",
+     "오는": "오다 + 는",
+     "무선": "无线",
+     "신호가": "信号 + 가",
+     "지구에": "地球 + 에",
+     "도달하는": "도달하다（到达）+ 는",
+     "데는": "데 + 는",
+     "4분에서": "4分 + 에서",
+     "24분이": "24分 + 이",
+     "걸린다": "걸리다 现在时"
+    },
+    "gram": [
+     {
+      "t": "between A and B",
+      "d": "between A and B = 在 A 和 B 之间（数量、时间、位置）；from A to B 也可表范围。",
+      "ex": [
+       {
+        "en": "The shop is open between 9 and 5.",
+        "zh": "商店九点到五点营业。",
+        "ko": "가게는 9시에서 5시 사이에 연다."
+       },
+       {
+        "en": "It costs between £10 and £20.",
+        "zh": "价格在 10 到 20 英镑之间。",
+        "ko": "가격은 10파운드에서 20파운드 사이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "There's no signal here.",
+    "src": "",
+    "zh": "这里没有信号。",
+    "ko": "여기는 신호가 안 잡힌다.",
+    "g": {
+     "signal": "n. 信号 | 신호",
+     "here": "adv. 这里 | 여기"
+    },
+    "kg": {
+     "여기는": "这里 + 는",
+     "신호가": "信号 + 가",
+     "안": "不",
+     "잡힌다": "잡히다（被接收）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "an_mot",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "send a signal",
+    "zh": "发出信号",
+    "ko": "신호를 보내다"
+   },
+   {
+    "en": "traffic signal",
+    "zh": "交通信号灯",
+    "ko": "교통 신호"
+   }
+  ]
+ },
+ {
+  "w": "antenna",
+  "ipa": "/ænˈtenə/",
+  "pos": "n.",
+  "zh": "天线；（昆虫的）触角",
+  "ko": "안테나；더듬이",
+  "kor": "antena",
+  "mn": {
+   "r": "antenna 拉丁语“帆桁”",
+   "d": "原指船帆上的横杆，后指形状相似的天线、昆虫触角。复数：天线 antennas，触角 antennae。satellite antenna 卫星天线。",
+   "fam": [
+    "aerial 天线（英式）",
+    "signal 信号",
+    "feeler 触角"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Huge antennas in the desert listen for radio signals coming from deep space.",
+    "src": "雅思风格",
+    "zh": "沙漠中巨大的天线监听着来自深空的无线电信号。",
+    "ko": "사막에 있는 거대한 안테나들은 먼 우주에서 오는 무선 신호를 수신한다.",
+    "g": {
+     "huge": "adj. 巨大的 | 거대한",
+     "antennas": "n. 天线（复数）| 안테나들",
+     "desert": "n. 沙漠 | 사막",
+     "listen": "v. 监听（listen for）| 수신하다",
+     "radio": "n. 无线电 | 무선",
+     "signals": "n. 信号（复数）| 신호",
+     "coming": "v. 来（现在分词）| 오는",
+     "from": "prep. 来自 | ~에서",
+     "deep": "adj. 深的 | 먼",
+     "space": "n. 太空 | 우주"
+    },
+    "kg": {
+     "사막에": "沙漠 + 에",
+     "있는": "있다 + 는",
+     "거대한": "巨大的",
+     "안테나들은": "天线们 + 은",
+     "먼": "멀다 + ㄴ",
+     "우주에서": "宇宙 + 에서",
+     "오는": "오다 + 는",
+     "무선": "无线",
+     "신호를": "信号 + 를",
+     "수신한다": "수신하다（接收）现在时"
+    },
+    "gram": [
+     {
+      "t": "listen to / listen for",
+      "d": "listen to = 听（某声音）；listen for = 留心听（等待某声音出现）。",
+      "ex": [
+       {
+        "en": "I like listening to music.",
+        "zh": "我喜欢听音乐。",
+        "ko": "나는 음악 듣는 것을 좋아한다."
+       },
+       {
+        "en": "She listened for the sound of his car.",
+        "zh": "她留意听着他车的声音。",
+        "ko": "그녀는 그의 차 소리가 나는지 귀를 기울였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Ants use their antennae to communicate.",
+    "src": "",
+    "zh": "蚂蚁用触角交流。",
+    "ko": "개미는 더듬이로 의사소통한다.",
+    "g": {
+     "ants": "n. 蚂蚁（复数）| 개미",
+     "use": "v. 使用 | 사용하다",
+     "their": "pron. 它们的 | 그것들의",
+     "antennae": "n. 触角（复数）| 더듬이",
+     "communicate": "v. 交流 | 의사소통하다"
+    },
+    "kg": {
+     "개미는": "蚂蚁 + 는",
+     "더듬이로": "触角 + 로",
+     "의사소통한다": "의사소통하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "satellite antenna",
+    "zh": "卫星天线",
+    "ko": "위성 안테나"
+   }
+  ]
+ },
+ {
+  "w": "circuit",
+  "ipa": "/ˈsɜːkɪt/",
+  "pos": "n.",
+  "zh": "电路；环形路线；巡回；赛车道",
+  "ko": "회로；순회；서킷",
+  "kor": "hoero",
+  "mn": {
+   "r": "circu(圆) + it(走)",
+   "d": "circ＝圆：circle 圆、circus 马戏团（圆形场地）。it＝走（exit）。“绕一圈走回来”＝电路、环线。short circuit 短路；circuit board 电路板。",
+   "fam": [
+    "circle 圆",
+    "loop 环",
+    "route 路线"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If there is a break anywhere in the circuit, the electricity stops flowing and the light goes out.",
+    "src": "雅思风格",
+    "zh": "如果电路中任何地方断开，电流就会停止，灯就会熄灭。",
+    "ko": "회로 어디라도 끊어지면 전기가 흐르지 않아 불이 꺼진다.",
+    "g": {
+     "there": "adv. 有（there is）| 있다",
+     "break": "n. 断开 | 끊어짐",
+     "anywhere": "adv. 任何地方 | 어디라도",
+     "circuit": "n. 电路 | 회로",
+     "electricity": "n. 电 | 전기",
+     "stops": "v. 停止 | 멈추다",
+     "flowing": "v. 流动（动名词）| 흐르는 것",
+     "light": "n. 灯 | 불",
+     "goes": "v. 变得（go out 熄灭）| 꺼지다"
+    },
+    "kg": {
+     "회로": "回路",
+     "어디라도": "哪里 + 라도（即使）",
+     "끊어지면": "끊어지다（断）+ 면",
+     "전기가": "电气 + 가",
+     "흐르지": "흐르다 + 지",
+     "않아": "않다 + 아",
+     "불이": "灯 + 이",
+     "꺼진다": "꺼지다（熄灭）现在时"
+    },
+    "gram": [
+     {
+      "t": "stop doing 与 stop to do",
+      "d": "stop doing = 停止正在做的事；stop to do = 停下来去做另一件事。",
+      "ex": [
+       {
+        "en": "He stopped smoking.",
+        "zh": "他戒烟了。",
+        "ko": "그는 담배를 끊었다."
+       },
+       {
+        "en": "He stopped to smoke.",
+        "zh": "他停下来抽烟。",
+        "ko": "그는 담배를 피우려고 멈췄다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "eodo",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The fire was caused by a short circuit.",
+    "src": "",
+    "zh": "火灾是由短路引起的。",
+    "ko": "화재는 합선으로 일어났다.",
+    "g": {
+     "fire": "n. 火灾 | 화재",
+     "caused": "v. 引起（过去分词）| 일어났다",
+     "short": "adj. 短的 | 짧은",
+     "circuit": "n. 电路 | 회로"
+    },
+    "kg": {
+     "화재는": "火灾 + 는",
+     "합선으로": "合线（短路）+ 으로",
+     "일어났다": "일어나다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "short circuit",
+    "zh": "短路",
+    "ko": "합선"
+   },
+   {
+    "en": "circuit board",
+    "zh": "电路板",
+    "ko": "회로 기판"
+   }
+  ]
+ },
+ {
+  "w": "refraction",
+  "ipa": "/rɪˈfrækʃn/",
+  "pos": "n.",
+  "zh": "折射",
+  "ko": "굴절",
+  "kor": "guljeol",
+  "mn": {
+   "r": "re(回) + fract(折断) + -ion",
+   "d": "fract＝折断：fracture 骨折、fraction 分数。光线“折回来”＝折射。refract v. 折射；reflection 反射（别混淆）。",
+   "fam": [
+    "reflection 反射",
+    "bend 弯曲",
+    "fracture 断裂"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A straw in a glass of water looks bent because of the refraction of light.",
+    "src": "雅思风格",
+    "zh": "水杯里的吸管看起来是弯的，这是因为光的折射。",
+    "ko": "물컵 속의 빨대는 빛의 굴절 때문에 휘어져 보인다.",
+    "g": {
+     "straw": "n. 吸管 | 빨대",
+     "glass": "n. 玻璃杯 | 컵",
+     "water": "n. 水 | 물",
+     "looks": "v. 看起来 | 보이다",
+     "bent": "adj. 弯曲的 | 휘어진",
+     "because": "adv. 因为（because of）| ~때문에",
+     "refraction": "n. 折射 | 굴절",
+     "light": "n. 光 | 빛"
+    },
+    "kg": {
+     "물컵": "水杯",
+     "속의": "里 + 의",
+     "빨대는": "吸管 + 는",
+     "빛의": "光 + 의",
+     "굴절": "屈折",
+     "때문에": "因为",
+     "휘어져": "휘어지다（弯）+ 어",
+     "보인다": "보이다 现在时"
+    },
+    "gram": [
+     {
+      "t": "look + 形容词",
+      "d": "look / seem / appear + adj. = 看起来……（look 是系动词，后接形容词不接副词）。",
+      "ex": [
+       {
+        "en": "You look tired.",
+        "zh": "你看起来很累。",
+        "ko": "너 피곤해 보여."
+       },
+       {
+        "en": "The cake looks delicious.",
+        "zh": "蛋糕看起来很好吃。",
+        "ko": "케이크가 맛있어 보인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "eo_boda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Rainbows are caused by refraction.",
+    "src": "",
+    "zh": "彩虹是由折射形成的。",
+    "ko": "무지개는 굴절로 생긴다.",
+    "g": {
+     "rainbows": "n. 彩虹（复数）| 무지개",
+     "caused": "v. 引起（过去分词）| 생기다",
+     "refraction": "n. 折射 | 굴절"
+    },
+    "kg": {
+     "무지개는": "彩虹 + 는",
+     "굴절로": "屈折 + 로",
+     "생긴다": "생기다（产生）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "refraction of light",
+    "zh": "光的折射",
+    "ko": "빛의 굴절"
+   }
+  ]
+ },
+ {
+  "w": "ultraviolet",
+  "ipa": "/ˌʌltrəˈvaɪələt/",
+  "pos": "adj./n.",
+  "zh": "紫外线的；紫外线",
+  "ko": "자외선의；자외선",
+  "kor": "jaoeseon",
+  "mn": {
+   "r": "ultra(超过) + violet(紫色)",
+   "d": "ultra＝超越：ultrasound 超声波、ultimate 最终的。“超出紫色范围的光”＝紫外线（UV），人眼看不见。infrared 红外线。",
+   "fam": [
+    "infrared 红外线",
+    "UV 紫外线",
+    "sunscreen 防晒霜"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Too much ultraviolet radiation from the sun can damage your skin and eyes.",
+    "src": "雅思风格",
+    "zh": "过多的太阳紫外线辐射会损伤皮肤和眼睛。",
+    "ko": "태양에서 오는 과도한 자외선 복사는 피부와 눈을 손상시킬 수 있다.",
+    "g": {
+     "much": "adj. 多的（too much）| 과도한",
+     "ultraviolet": "adj. 紫外线的 | 자외선",
+     "radiation": "n. 辐射 | 복사",
+     "from": "prep. 来自 | ~에서",
+     "sun": "n. 太阳 | 태양",
+     "damage": "v. 损伤 | 손상시키다",
+     "your": "pron. 你的 | 너의",
+     "skin": "n. 皮肤 | 피부",
+     "eyes": "n. 眼睛（复数）| 눈"
+    },
+    "kg": {
+     "태양에서": "太阳 + 에서",
+     "오는": "오다 + 는",
+     "과도한": "过度的",
+     "자외선": "紫外线",
+     "복사는": "辐射 + 는",
+     "피부와": "皮肤 + 와",
+     "눈을": "眼睛 + 을",
+     "손상시킬": "손상시키다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "too much / too many",
+      "d": "too much + 不可数名词；too many + 可数复数名词（表示“过多”，带负面含义）。",
+      "ex": [
+       {
+        "en": "I drank too much coffee.",
+        "zh": "我喝了太多咖啡。",
+        "ko": "커피를 너무 많이 마셨다."
+       },
+       {
+        "en": "There are too many cars.",
+        "zh": "车太多了。",
+        "ko": "차가 너무 많다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "sikida",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Wear sunglasses to block UV light.",
+    "src": "",
+    "zh": "戴墨镜阻挡紫外线。",
+    "ko": "자외선을 막으려면 선글라스를 써라.",
+    "g": {
+     "wear": "v. 戴 | 쓰다",
+     "sunglasses": "n. 墨镜 | 선글라스",
+     "block": "v. 阻挡 | 막다",
+     "light": "n. 光 | 선"
+    },
+    "kg": {
+     "자외선을": "紫外线 + 을",
+     "막으려면": "막다 + 으려면（要想）",
+     "선글라스를": "墨镜 + 를",
+     "써라": "쓰다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ryeomyeon",
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ultraviolet rays",
+    "zh": "紫外线",
+    "ko": "자외선"
+   }
+  ]
+ },
+ {
+  "w": "radioactive",
+  "ipa": "/ˌreɪdiəʊˈæktɪv/",
+  "pos": "adj.",
+  "zh": "放射性的",
+  "ko": "방사성의",
+  "kor": "bangsaseongui",
+  "mn": {
+   "r": "radio(辐射) + active(活跃的)",
+   "d": "“会主动放出辐射的”＝放射性的。radioactive waste 核废料；radioactivity n. 放射性；radiation 辐射。",
+   "fam": [
+    "radiation 辐射",
+    "nuclear 核的",
+    "toxic 有毒的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Radioactive waste from nuclear power stations must be stored safely for thousands of years.",
+    "src": "雅思风格",
+    "zh": "核电站产生的放射性废料必须安全储存数千年。",
+    "ko": "원자력 발전소에서 나오는 방사성 폐기물은 수천 년 동안 안전하게 보관되어야 한다.",
+    "g": {
+     "radioactive": "adj. 放射性的 | 방사성",
+     "waste": "n. 废料 | 폐기물",
+     "from": "prep. 来自 | ~에서",
+     "nuclear": "adj. 核的 | 원자력",
+     "power": "n. 电力 | 발전",
+     "stations": "n. 站（复数）| 소",
+     "must": "modal. 必须 | ~해야 한다",
+     "stored": "v. 储存（过去分词）| 보관되다",
+     "safely": "adv. 安全地 | 안전하게",
+     "thousands": "n. 数千 | 수천",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "원자력": "原子力",
+     "발전소에서": "发电所 + 에서",
+     "나오는": "나오다 + 는",
+     "방사성": "放射性",
+     "폐기물은": "废弃物 + 은",
+     "수천": "数千",
+     "년": "年",
+     "동안": "期间",
+     "안전하게": "안전하다 + 게",
+     "보관되어야": "보관되다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "must be done",
+      "d": "情态动词被动：must be + 过去分词 = 必须被……（常用于规定、说明）。",
+      "ex": [
+       {
+        "en": "All forms must be completed in English.",
+        "zh": "所有表格必须用英语填写。",
+        "ko": "모든 서류는 영어로 작성되어야 한다."
+       },
+       {
+        "en": "Seat belts must be worn at all times.",
+        "zh": "必须始终系好安全带。",
+        "ko": "안전벨트는 항상 착용해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "dongan",
+     "ge",
+     "handa"
+    ]
+   },
+   {
+    "en": "This material is highly radioactive.",
+    "src": "",
+    "zh": "这种物质具有强放射性。",
+    "ko": "이 물질은 방사능이 매우 강하다.",
+    "g": {
+     "this": "pron. 这 | 이",
+     "material": "n. 物质 | 물질",
+     "highly": "adv. 高度地 | 매우",
+     "radioactive": "adj. 放射性的 | 방사능"
+    },
+    "kg": {
+     "이": "这",
+     "물질은": "物质 + 은",
+     "방사능이": "放射能 + 이",
+     "매우": "非常",
+     "강하다": "强"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "radioactive waste",
+    "zh": "放射性废料",
+    "ko": "방사성 폐기물"
+   }
+  ]
+ },
+ {
+  "w": "distinct",
+  "ipa": "/dɪˈstɪŋkt/",
+  "pos": "adj.",
+  "zh": "明显的；清楚的；截然不同的",
+  "ko": "뚜렷한；명백한；별개의",
+  "kor": "tturyeotan",
+  "mn": {
+   "r": "di(分开) + stinct(刺)",
+   "d": "“刺出来、分得开的”＝清楚的、截然不同的。distinct from 与……不同；a distinct possibility 很大的可能。distinguish v. 区分；distinctive 有特色的。",
+   "fam": [
+    "clear 清楚的",
+    "different 不同的",
+    "distinctive 独特的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Astronomers have identified two distinct types of galaxy: spiral and elliptical.",
+    "src": "雅思风格",
+    "zh": "天文学家已经确认了两种截然不同的星系：旋涡星系和椭圆星系。",
+    "ko": "천문학자들은 나선 은하와 타원 은하라는 두 가지 뚜렷이 다른 유형의 은하를 확인했다.",
+    "g": {
+     "astronomers": "n. 天文学家（复数）| 천문학자들",
+     "identified": "v. 确认（过去分词）| 확인했다",
+     "distinct": "adj. 截然不同的 | 뚜렷이 다른",
+     "types": "n. 类型（复数）| 유형",
+     "galaxy": "n. 星系 | 은하",
+     "spiral": "adj. 螺旋的 | 나선",
+     "elliptical": "adj. 椭圆的 | 타원"
+    },
+    "kg": {
+     "천문학자들은": "天文学者们 + 은",
+     "나선": "螺旋",
+     "은하와": "银河 + 와",
+     "타원": "椭圆",
+     "은하라는": "银河 + 라는",
+     "두": "两",
+     "가지": "种",
+     "뚜렷이": "明显地",
+     "다른": "不同的",
+     "유형의": "类型 + 의",
+     "은하를": "银河 + 를",
+     "확인했다": "확인하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "冒号引出列举",
+      "d": "冒号（:）可用于引出前文所说内容的具体列举或解释。",
+      "ex": [
+       {
+        "en": "You need three things: a pen, paper and time.",
+        "zh": "你需要三样东西：笔、纸和时间。",
+        "ko": "세 가지가 필요하다: 펜, 종이, 그리고 시간."
+       },
+       {
+        "en": "There is one problem: money.",
+        "zh": "有一个问题：钱。",
+        "ko": "문제가 하나 있다: 돈이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The two languages are quite distinct.",
+    "src": "",
+    "zh": "这两种语言截然不同。",
+    "ko": "두 언어는 꽤 다르다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "languages": "n. 语言（复数）| 언어",
+     "quite": "adv. 相当 | 꽤",
+     "distinct": "adj. 不同的 | 다른"
+    },
+    "kg": {
+     "두": "两",
+     "언어는": "语言 + 는",
+     "꽤": "相当",
+     "다르다": "不同"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "distinct from",
+    "zh": "与……不同",
+    "ko": "~과 다른"
+   },
+   {
+    "en": "a distinct possibility",
+    "zh": "很大的可能性",
+    "ko": "뚜렷한 가능성"
+   }
+  ]
+ },
+ {
+  "w": "discernible",
+  "ipa": "/dɪˈsɜːnəbl/",
+  "pos": "adj.",
+  "zh": "可辨别的；看得出的",
+  "ko": "식별할 수 있는；알아볼 수 있는",
+  "kor": "sikbyeol",
+  "mn": {
+   "r": "discern(辨别) + -ible(能)",
+   "d": "dis(分开) + cern(区分)：concern 关心、certain 确定的。discern 辨别出 → discernible 能辨认出的；barely discernible 几乎看不出。",
+   "fam": [
+    "visible 可见的",
+    "noticeable 显著的",
+    "perceptible 可察觉的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "On a clear night, the faint light of the Andromeda galaxy is just discernible without a telescope.",
+    "src": "雅思风格",
+    "zh": "晴朗的夜晚，不用望远镜也能勉强看出仙女座星系微弱的光。",
+    "ko": "맑은 밤에는 망원경 없이도 안드로메다 은하의 희미한 빛을 겨우 알아볼 수 있다.",
+    "g": {
+     "clear": "adj. 晴朗的 | 맑은",
+     "night": "n. 夜晚 | 밤",
+     "faint": "adj. 微弱的 | 희미한",
+     "light": "n. 光 | 빛",
+     "andromeda": "n. 仙女座 | 안드로메다",
+     "galaxy": "n. 星系 | 은하",
+     "just": "adv. 勉强 | 겨우",
+     "discernible": "adj. 可辨别的 | 알아볼 수 있는",
+     "without": "prep. 没有 | ~없이",
+     "telescope": "n. 望远镜 | 망원경"
+    },
+    "kg": {
+     "맑은": "맑다 + 은",
+     "밤에는": "夜 + 에 + 는",
+     "망원경": "望远镜",
+     "없이도": "없이 + 도",
+     "안드로메다": "仙女座",
+     "은하의": "银河 + 의",
+     "희미한": "微弱的",
+     "빛을": "光 + 을",
+     "겨우": "勉强",
+     "알아볼": "알아보다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "just 表示“勉强；刚好”",
+      "d": "just 可表示“勉强、刚刚好”：just enough 刚够；just visible 勉强可见。",
+      "ex": [
+       {
+        "en": "We just caught the train.",
+        "zh": "我们刚好赶上火车。",
+        "ko": "우리는 간신히 기차를 탔다."
+       },
+       {
+        "en": "There's just enough food.",
+        "zh": "食物刚好够。",
+        "ko": "음식이 딱 충분하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "There was no discernible difference.",
+    "src": "",
+    "zh": "看不出有什么区别。",
+    "ko": "눈에 띄는 차이가 없었다.",
+    "g": {
+     "discernible": "adj. 看得出的 | 눈에 띄는",
+     "difference": "n. 区别 | 차이"
+    },
+    "kg": {
+     "눈에": "眼 + 에",
+     "띄는": "띄다（显眼）+ 는",
+     "차이가": "差异 + 가",
+     "없었다": "없다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "barely discernible",
+    "zh": "几乎看不出的",
+    "ko": "거의 알아볼 수 없는"
+   }
+  ]
+ },
+ {
+  "w": "invisible",
+  "ipa": "/ɪnˈvɪzəbl/",
+  "pos": "adj.",
+  "zh": "看不见的；无形的；隐形的",
+  "ko": "보이지 않는；눈에 보이지 않는",
+  "kor": "boiji anneun",
+  "mn": {
+   "r": "in(不) + vis(看) + -ible(能)",
+   "d": "vis＝看：visit 拜访、vision 视力、visible 可见的。in- 否定＝看不见的。invisible to the naked eye 肉眼看不见；invisibility 隐形。",
+   "fam": [
+    "visible 可见的",
+    "hidden 隐藏的",
+    "transparent 透明的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most of the universe is made of dark matter, which is invisible to telescopes.",
+    "src": "雅思风格",
+    "zh": "宇宙的大部分是由暗物质构成的，望远镜看不见它。",
+    "ko": "우주의 대부분은 망원경으로 볼 수 없는 암흑 물질로 이루어져 있다.",
+    "g": {
+     "most": "pron. 大部分 | 대부분",
+     "universe": "n. 宇宙 | 우주",
+     "made": "v. 构成（过去分词）| 이루어진",
+     "dark": "adj. 暗的 | 암흑",
+     "matter": "n. 物质 | 물질",
+     "which": "pron. 它（非限定从句）| ~는",
+     "invisible": "adj. 看不见的 | 볼 수 없는",
+     "telescopes": "n. 望远镜（复数）| 망원경"
+    },
+    "kg": {
+     "우주의": "宇宙 + 의",
+     "대부분은": "大部分 + 은",
+     "망원경으로": "望远镜 + 으로",
+     "볼": "보다 + ㄹ",
+     "수": "可能",
+     "없는": "없다 + 는",
+     "암흑": "暗黑",
+     "물질로": "物质 + 로",
+     "이루어져": "이루어지다 + 어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "invisible / visible to",
+      "d": "be invisible/visible to + 人/工具 = 对……来说看不见/看得见。",
+      "ex": [
+       {
+        "en": "The stars are visible to the naked eye.",
+        "zh": "这些星星肉眼可见。",
+        "ko": "그 별들은 맨눈으로 보인다."
+       },
+       {
+        "en": "Bacteria are invisible to us.",
+        "zh": "细菌我们是看不见的。",
+        "ko": "세균은 우리 눈에 보이지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eo_itda",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Air is invisible.",
+    "src": "",
+    "zh": "空气是看不见的。",
+    "ko": "공기는 눈에 보이지 않는다.",
+    "g": {
+     "air": "n. 空气 | 공기",
+     "invisible": "adj. 看不见的 | 보이지 않는"
+    },
+    "kg": {
+     "공기는": "空气 + 는",
+     "눈에": "眼 + 에",
+     "보이지": "보이다 + 지",
+     "않는다": "않다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "invisible to the naked eye",
+    "zh": "肉眼看不见",
+    "ko": "맨눈에 보이지 않는"
+   }
+  ]
+ },
+ {
+  "w": "collision",
+  "ipa": "/kəˈlɪʒn/",
+  "pos": "n.",
+  "zh": "碰撞；冲突；相撞事故",
+  "ko": "충돌；충돌 사고",
+  "kor": "chungdol",
+  "mn": {
+   "r": "col(一起) + lis(撞) + -ion",
+   "d": "collide v. 相撞 → collision n. 碰撞。a head-on collision 迎头相撞；be on a collision course 势必发生冲突。",
+   "fam": [
+    "crash 撞击",
+    "impact 冲击",
+    "conflict 冲突"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many scientists believe the Moon was formed after a collision between the early Earth and another planet.",
+    "src": "雅思风格",
+    "zh": "许多科学家认为，月球是在早期地球与另一颗行星相撞之后形成的。",
+    "ko": "많은 과학자들은 달이 초기 지구와 다른 행성 간의 충돌 후에 형성되었다고 믿는다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "believe": "v. 认为 | 믿다",
+     "moon": "n. 月球 | 달",
+     "formed": "v. 形成（过去分词）| 형성되었다",
+     "after": "prep. 在……之后 | ~후에",
+     "collision": "n. 碰撞 | 충돌",
+     "between": "prep. 在……之间 | ~간의",
+     "early": "adj. 早期的 | 초기",
+     "earth": "n. 地球 | 지구",
+     "another": "adj. 另一个 | 다른",
+     "planet": "n. 行星 | 행성"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "과학자들은": "科学者们 + 은",
+     "달이": "月 + 이",
+     "초기": "初期",
+     "지구와": "地球 + 와",
+     "다른": "其他的",
+     "행성": "行星",
+     "간의": "间 + 의",
+     "충돌": "冲突",
+     "후에": "之后",
+     "형성되었다고": "형성되다 过去 + 고",
+     "믿는다": "믿다 现在时"
+    },
+    "gram": [
+     {
+      "t": "a collision between A and B",
+      "d": "collision between A and B / collision with sth = A 与 B 的碰撞 / 与……相撞。",
+      "ex": [
+       {
+        "en": "There was a collision between two trains.",
+        "zh": "两列火车相撞了。",
+        "ko": "두 열차가 충돌했다."
+       },
+       {
+        "en": "The car was in a collision with a bus.",
+        "zh": "那辆车和公交车相撞了。",
+        "ko": "그 차는 버스와 충돌했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Nobody was hurt in the collision.",
+    "src": "",
+    "zh": "这次碰撞中没有人受伤。",
+    "ko": "그 충돌 사고에서 아무도 다치지 않았다.",
+    "g": {
+     "nobody": "pron. 没有人 | 아무도",
+     "hurt": "v. 受伤（过去分词）| 다치다",
+     "collision": "n. 碰撞 | 충돌 사고"
+    },
+    "kg": {
+     "그": "那个",
+     "충돌": "冲突",
+     "사고에서": "事故 + 에서",
+     "아무도": "谁也",
+     "다치지": "다치다 + 지",
+     "않았다": "않다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "past",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "head-on collision",
+    "zh": "迎头相撞",
+    "ko": "정면충돌"
+   }
+  ]
+ },
+ {
+  "w": "squash",
+  "ipa": "/skwɒʃ/",
+  "pos": "v./n.",
+  "zh": "压扁；挤进；镇压；壁球；南瓜类",
+  "ko": "찌그러뜨리다；밀어 넣다；스쿼시；호박",
+  "kor": "jjigeureotteurida",
+  "mn": {
+   "r": "squash ≈ 拟声“噗叽”",
+   "d": "一脚踩下去“噗叽”扁了＝squash。squash into 挤进；squash 也指壁球运动和西葫芦、南瓜类蔬菜。",
+   "fam": [
+    "crush 压碎",
+    "squeeze 挤压",
+    "flatten 压平"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Ten of us squashed into the tiny lift, and the doors could barely close.",
+    "src": "雅思风格",
+    "zh": "我们十个人挤进了那部小电梯，门几乎关不上。",
+    "ko": "우리 열 명이 작은 엘리베이터에 꽉 끼어 들어가서 문이 겨우 닫혔다.",
+    "g": {
+     "squashed": "v. 挤进（过去式）| 끼어 들어갔다",
+     "into": "prep. 进入 | ~에",
+     "tiny": "adj. 极小的 | 작은",
+     "lift": "n. 电梯 | 엘리베이터",
+     "doors": "n. 门（复数）| 문",
+     "could": "modal. 能 | ~수 있었다",
+     "barely": "adv. 勉强；几乎不 | 겨우",
+     "close": "v. 关上 | 닫히다"
+    },
+    "kg": {
+     "우리": "我们",
+     "열": "十",
+     "명이": "名 + 이",
+     "작은": "작다 + 은",
+     "엘리베이터에": "电梯 + 에",
+     "꽉": "紧紧地",
+     "끼어": "끼다（挤）+ 어",
+     "들어가서": "들어가다 + 서",
+     "문이": "门 + 이",
+     "겨우": "勉强",
+     "닫혔다": "닫히다（被关）过去式"
+    },
+    "gram": [
+     {
+      "t": "barely / hardly / scarcely",
+      "d": "这些副词表“几乎不、勉强”，本身含否定意味，句中不再用 not。",
+      "ex": [
+       {
+        "en": "I can barely hear you.",
+        "zh": "我几乎听不见你说话。",
+        "ko": "네 말이 거의 안 들려."
+       },
+       {
+        "en": "She hardly ever eats meat.",
+        "zh": "她几乎不吃肉。",
+        "ko": "그녀는 고기를 거의 먹지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't squash the bread.",
+    "src": "",
+    "zh": "别把面包压扁了。",
+    "ko": "빵을 찌그러뜨리지 마.",
+    "g": {
+     "squash": "v. 压扁 | 찌그러뜨리다",
+     "bread": "n. 面包 | 빵"
+    },
+    "kg": {
+     "빵을": "面包 + 을",
+     "찌그러뜨리지": "찌그러뜨리다 + 지",
+     "마": "말다（别）"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "squash into",
+    "zh": "挤进",
+    "ko": "~에 비집고 들어가다"
+   },
+   {
+    "en": "play squash",
+    "zh": "打壁球",
+    "ko": "스쿼시를 치다"
+   }
+  ]
+ },
+ {
+  "w": "fragment",
+  "ipa": "/ˈfræɡmənt/ n. /fræɡˈment/ v.",
+  "pos": "n./v.",
+  "zh": "碎片；片段；（使）破碎",
+  "ko": "파편；조각；산산조각 나다",
+  "kor": "papyeon",
+  "mn": {
+   "r": "frag(破碎) + -ment",
+   "d": "frag/fract＝破碎：fragile 易碎的、fraction 分数。fragment 碎片；fragments of conversation 只言片语；fragmented adj. 支离破碎的。",
+   "fam": [
+    "piece 片",
+    "fraction 部分",
+    "fragile 易碎的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "When the comet broke apart, its fragments crashed into Jupiter one after another.",
+    "src": "雅思风格",
+    "zh": "彗星解体后，它的碎片一个接一个地撞向木星。",
+    "ko": "혜성이 부서지자 그 파편들이 차례로 목성에 충돌했다.",
+    "g": {
+     "when": "conj. 当……时 | ~자",
+     "comet": "n. 彗星 | 혜성",
+     "broke": "v. 破碎（break apart 解体）| 부서졌다",
+     "apart": "adv. 分开 | 흩어져",
+     "fragments": "n. 碎片（复数）| 파편들",
+     "crashed": "v. 撞击（过去式）| 충돌했다",
+     "into": "prep. 撞向 | ~에",
+     "jupiter": "n. 木星 | 목성",
+     "after": "prep. 在……之后（one after another）| 차례로",
+     "another": "pron. 另一个 | 또 하나"
+    },
+    "kg": {
+     "혜성이": "彗星 + 이",
+     "부서지자": "부서지다（碎）+ 자",
+     "그": "那个",
+     "파편들이": "破片们 + 이",
+     "차례로": "依次",
+     "목성에": "木星 + 에",
+     "충돌했다": "충돌하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "one after another",
+      "d": "one after another / one after the other = 一个接一个地。",
+      "ex": [
+       {
+        "en": "The guests arrived one after another.",
+        "zh": "客人们陆续到达。",
+        "ko": "손님들이 차례로 도착했다."
+       },
+       {
+        "en": "Problems came one after the other.",
+        "zh": "问题接踵而来。",
+        "ko": "문제가 잇따라 생겼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I only heard fragments of their conversation.",
+    "src": "",
+    "zh": "我只听到他们谈话的只言片语。",
+    "ko": "나는 그들의 대화를 단편적으로만 들었다.",
+    "g": {
+     "only": "adv. 只 | ~만",
+     "heard": "v. 听到（hear 过去式）| 들었다",
+     "fragments": "n. 片段（复数）| 단편",
+     "their": "pron. 他们的 | 그들의",
+     "conversation": "n. 谈话 | 대화"
+    },
+    "kg": {
+     "나는": "나 + 는",
+     "그들의": "그들 + 의",
+     "대화를": "对话 + 를",
+     "단편적으로만": "断片的 + 으로 + 만",
+     "들었다": "듣다 过去式（ㄷ 不规则）"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fragments of glass",
+    "zh": "玻璃碎片",
+    "ko": "유리 파편"
+   }
+  ]
+ },
+ {
+  "w": "cataclysmic",
+  "ipa": "/ˌkætəˈklɪzmɪk/",
+  "pos": "adj.",
+  "zh": "灾难性的；剧变的",
+  "ko": "대재앙의；격변의",
+  "kor": "daejaeangui",
+  "mn": {
+   "r": "cata(向下) + clysm(冲洗)",
+   "d": "希腊语 kataklysmos“大洪水”：把一切冲下去。cataclysm n. 大灾难、剧变；cataclysmic event 灾难性事件。同义 catastrophic。",
+   "fam": [
+    "catastrophic 灾难性的",
+    "disastrous 灾难性的",
+    "devastating 毁灭性的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A cataclysmic asteroid impact sixty-six million years ago is thought to have killed off the dinosaurs.",
+    "src": "雅思风格",
+    "zh": "人们认为，6600 万年前一次灾难性的小行星撞击导致了恐龙灭绝。",
+    "ko": "6,600만 년 전 대재앙적인 소행성 충돌이 공룡을 멸종시킨 것으로 여겨진다.",
+    "g": {
+     "cataclysmic": "adj. 灾难性的 | 대재앙적인",
+     "asteroid": "n. 小行星 | 소행성",
+     "impact": "n. 撞击 | 충돌",
+     "sixty-six": "num. 六十六 | 6,600",
+     "million": "num. 百万 | 만",
+     "years": "n. 年（复数）| 년",
+     "thought": "v. 认为（think 过去分词）| 여겨지다",
+     "killed": "v. 杀死（kill off 灭绝）| 멸종시켰다",
+     "dinosaurs": "n. 恐龙（复数）| 공룡"
+    },
+    "kg": {
+     "6,600만": "6600万",
+     "년": "年",
+     "전": "前",
+     "대재앙적인": "大灾殃的",
+     "소행성": "小行星",
+     "충돌이": "冲突 + 이",
+     "공룡을": "恐龙 + 을",
+     "멸종시킨": "멸종시키다 + ㄴ",
+     "것으로": "것 + 으로",
+     "여겨진다": "여겨지다（被认为）现在时"
+    },
+    "gram": [
+     {
+      "t": "be thought to have done",
+      "d": "sb/sth is thought/believed/said to have done = 据认为……已经……（不定式完成式表先于谓语发生）。",
+      "ex": [
+       {
+        "en": "He is said to have lived in Paris.",
+        "zh": "据说他在巴黎住过。",
+        "ko": "그는 파리에 살았다고 한다."
+       },
+       {
+        "en": "The painting is believed to have been stolen.",
+        "zh": "人们认为这幅画被偷了。",
+        "ko": "그 그림은 도난당한 것으로 여겨진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "sikida",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The war had cataclysmic effects.",
+    "src": "",
+    "zh": "那场战争带来了灾难性的后果。",
+    "ko": "그 전쟁은 대재앙적인 결과를 낳았다.",
+    "g": {
+     "war": "n. 战争 | 전쟁",
+     "had": "v. 产生（have 过去式）| 낳았다",
+     "cataclysmic": "adj. 灾难性的 | 대재앙적인",
+     "effects": "n. 影响（复数）| 결과"
+    },
+    "kg": {
+     "그": "那个",
+     "전쟁은": "战争 + 은",
+     "대재앙적인": "大灾殃的",
+     "결과를": "结果 + 를",
+     "낳았다": "낳다（产生）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cataclysmic event",
+    "zh": "灾难性事件",
+    "ko": "대재앙"
+   }
+  ]
+ },
+ {
+  "w": "overwhelming",
+  "ipa": "/ˌəʊvəˈwelmɪŋ/",
+  "pos": "adj.",
+  "zh": "压倒性的；势不可挡的；难以承受的",
+  "ko": "압도적인；감당하기 힘든",
+  "kor": "apdojeogin",
+  "mn": {
+   "r": "over(在上面) + whelm(淹没) + -ing",
+   "d": "“从上面完全淹没”＝压倒性的。overwhelming majority 压倒性多数；overwhelming evidence 大量确凿证据；overwhelm v. 压倒、使不知所措。",
+   "fam": [
+    "overpowering 压倒性的",
+    "huge 巨大的",
+    "crushing 压倒的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is overwhelming evidence that human activity is causing the climate to change.",
+    "src": "雅思风格",
+    "zh": "有压倒性的证据表明人类活动正在导致气候变化。",
+    "ko": "인간 활동이 기후 변화를 일으키고 있다는 압도적인 증거가 있다.",
+    "g": {
+     "there": "adv. 有（there is）| 있다",
+     "overwhelming": "adj. 压倒性的 | 압도적인",
+     "evidence": "n. 证据 | 증거",
+     "that": "conj. （同位语从句）| ~는",
+     "human": "adj. 人类的 | 인간",
+     "activity": "n. 活动 | 활동",
+     "causing": "v. 导致（现在分词）| 일으키고 있다",
+     "climate": "n. 气候 | 기후",
+     "change": "v. 变化 | 변화하다"
+    },
+    "kg": {
+     "인간": "人间",
+     "활동이": "活动 + 이",
+     "기후": "气候",
+     "변화를": "变化 + 를",
+     "일으키고": "일으키다 + 고",
+     "있다는": "있다 + 다는",
+     "압도적인": "压倒的",
+     "증거가": "证据 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "同位语从句 evidence that …",
+      "d": "evidence / fact / idea / news + that 从句，解释名词的具体内容；that 不可省略。",
+      "ex": [
+       {
+        "en": "The news that he won surprised us.",
+        "zh": "他获胜的消息让我们吃惊。",
+        "ko": "그가 이겼다는 소식은 우리를 놀라게 했다."
+       },
+       {
+        "en": "I like the idea that we work together.",
+        "zh": "我喜欢我们一起工作的想法。",
+        "ko": "우리가 함께 일한다는 생각이 마음에 든다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "daneun",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The job felt overwhelming at first.",
+    "src": "",
+    "zh": "一开始这份工作让人感到难以应付。",
+    "ko": "처음에는 그 일이 감당하기 힘들게 느껴졌다.",
+    "g": {
+     "job": "n. 工作 | 일",
+     "felt": "v. 感觉（feel 过去式）| 느껴졌다",
+     "overwhelming": "adj. 难以承受的 | 감당하기 힘든",
+     "first": "n. 开始（at first）| 처음"
+    },
+    "kg": {
+     "처음에는": "最初 + 에 + 는",
+     "그": "那个",
+     "일이": "工作 + 이",
+     "감당하기": "감당하다（承担）+ 기",
+     "힘들게": "힘들다 + 게",
+     "느껴졌다": "느껴지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_swipda",
+     "ge",
+     "past",
+     "nominal"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "overwhelming majority",
+    "zh": "压倒性多数",
+    "ko": "압도적 다수"
+   },
+   {
+    "en": "overwhelming evidence",
+    "zh": "大量确凿证据",
+    "ko": "압도적인 증거"
+   }
+  ]
+ },
+ {
+  "w": "despair",
+  "ipa": "/dɪˈspeə(r)/",
+  "pos": "n./v.",
+  "zh": "绝望；失望；绝望（于）",
+  "ko": "절망；절망하다",
+  "kor": "jeolmang",
+  "mn": {
+   "r": "de(去掉) + spair(希望)",
+   "d": "拉丁语 sperare“希望”：“失去希望”＝绝望。in despair 绝望地；despair of 对……绝望；desperate 绝望的、拼命的（同根）。",
+   "fam": [
+    "hopelessness 绝望",
+    "desperate 绝望的",
+    "hope 希望"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After weeks of searching without success, the rescue team began to give up in despair.",
+    "src": "雅思风格",
+    "zh": "搜寻了几周仍无果，救援队开始绝望地放弃。",
+    "ko": "몇 주 동안 수색했지만 성과가 없자 구조대는 절망 속에 포기하기 시작했다.",
+    "g": {
+     "after": "prep. 在……之后 | ~후",
+     "weeks": "n. 周（复数）| 주",
+     "searching": "v. 搜寻（动名词）| 수색하는 것",
+     "without": "prep. 没有 | ~없이",
+     "success": "n. 成功 | 성과",
+     "rescue": "n. 救援 | 구조",
+     "team": "n. 队 | 대",
+     "began": "v. 开始（begin 过去式）| 시작했다",
+     "give": "v. 放弃（give up）| 포기하다",
+     "despair": "n. 绝望 | 절망"
+    },
+    "kg": {
+     "몇": "几",
+     "주": "周",
+     "동안": "期间",
+     "수색했지만": "수색하다 过去 + 지만",
+     "성과가": "成果 + 가",
+     "없자": "없다 + 자",
+     "구조대는": "救助队 + 는",
+     "절망": "绝望",
+     "속에": "里 + 에",
+     "포기하기": "포기하다（放弃）+ 기",
+     "시작했다": "시작하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "give up (doing)",
+      "d": "give up + 名词/doing = 放弃；give up on sb = 对某人失去信心。",
+      "ex": [
+       {
+        "en": "Never give up your dreams.",
+        "zh": "永远不要放弃梦想。",
+        "ko": "절대 꿈을 포기하지 마."
+       },
+       {
+        "en": "He gave up smoking last year.",
+        "zh": "他去年戒了烟。",
+        "ko": "그는 작년에 담배를 끊었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_sijak",
+     "dongan",
+     "jiman",
+     "past"
+    ]
+   },
+   {
+    "en": "Don't despair; things will get better.",
+    "src": "",
+    "zh": "别绝望，情况会好起来的。",
+    "ko": "절망하지 마, 상황은 나아질 거야.",
+    "g": {
+     "don't": "aux. 不要 | ~지 마",
+     "despair": "v. 绝望 | 절망하다",
+     "things": "n. 情况（复数）| 상황",
+     "will": "modal. 将 | ~거야",
+     "better": "adj. 更好的 | 나아진"
+    },
+    "kg": {
+     "절망하지": "절망하다 + 지",
+     "마": "말다（别）",
+     "상황은": "状况 + 은",
+     "나아질": "나아지다（好转）+ ㄹ",
+     "거야": "것이야（将会）"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "ji_mara",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in despair",
+    "zh": "绝望地",
+    "ko": "절망하여"
+   },
+   {
+    "en": "despair of",
+    "zh": "对……绝望",
+    "ko": "~에 절망하다"
+   }
+  ]
+ },
+ {
+  "w": "desperate",
+  "ipa": "/ˈdespərət/",
+  "pos": "adj.",
+  "zh": "绝望的；不顾一切的；极度渴望的；危急的",
+  "ko": "절망적인；필사적인；절실한",
+  "kor": "pilsajeogin",
+  "mn": {
+   "r": "de(去掉) + sper(希望) + -ate",
+   "d": "与 despair 同根。desperate 绝望到“不顾一切”：be desperate for/to do 极度渴望；a desperate attempt 孤注一掷的尝试；desperately adv. 拼命地。",
+   "fam": [
+    "despair 绝望",
+    "urgent 紧急的",
+    "eager 渴望的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After three days without food, the lost climbers were desperate for help.",
+    "src": "雅思风格",
+    "zh": "三天没吃东西后，迷路的登山者急切地等待救援。",
+    "ko": "사흘 동안 음식 없이 지낸 길 잃은 등산객들은 도움이 절실했다.",
+    "g": {
+     "after": "prep. 在……之后 | ~후",
+     "three": "num. 三 | 사흘",
+     "days": "n. 天（复数）| 일",
+     "without": "prep. 没有 | ~없이",
+     "food": "n. 食物 | 음식",
+     "lost": "adj. 迷路的 | 길 잃은",
+     "climbers": "n. 登山者（复数）| 등산객들",
+     "were": "v. 是（过去式）| ~였다",
+     "desperate": "adj. 极度渴望的 | 절실한",
+     "help": "n. 帮助 | 도움"
+    },
+    "kg": {
+     "사흘": "三天",
+     "동안": "期间",
+     "음식": "饮食",
+     "없이": "没有",
+     "지낸": "지내다 + ㄴ",
+     "길": "路",
+     "잃은": "잃다 + 은",
+     "등산객들은": "登山客们 + 은",
+     "도움이": "帮助 + 이",
+     "절실했다": "절실하다（迫切）过去式"
+    },
+    "gram": [
+     {
+      "t": "be desperate for / to do",
+      "d": "be desperate for + 名词 / to do = 极度渴望（得到/做）……",
+      "ex": [
+       {
+        "en": "I'm desperate for a cup of coffee.",
+        "zh": "我太想喝杯咖啡了。",
+        "ko": "커피 한 잔이 너무 마시고 싶다."
+       },
+       {
+        "en": "She was desperate to win.",
+        "zh": "她渴望获胜。",
+        "ko": "그녀는 이기려고 필사적이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They made a desperate attempt to escape.",
+    "src": "",
+    "zh": "他们孤注一掷地试图逃跑。",
+    "ko": "그들은 필사적으로 탈출을 시도했다.",
+    "g": {
+     "made": "v. 做出（make 过去式）| 했다",
+     "desperate": "adj. 不顾一切的 | 필사적인",
+     "attempt": "n. 尝试 | 시도",
+     "escape": "v. 逃跑 | 탈출하다"
+    },
+    "kg": {
+     "그들은": "그들 + 은",
+     "필사적으로": "必死的 + 으로",
+     "탈출을": "脱出 + 을",
+     "시도했다": "시도하다（试图）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be desperate for",
+    "zh": "极度渴望",
+    "ko": "~이 절실하다"
+   },
+   {
+    "en": "desperate attempt",
+    "zh": "孤注一掷的尝试",
+    "ko": "필사적인 시도"
+   }
+  ]
+ },
+ {
+  "w": "hopeless",
+  "ipa": "/ˈhəʊpləs/",
+  "pos": "adj.",
+  "zh": "没有希望的；绝望的；无能的；极差的",
+  "ko": "희망 없는；절망적인；형편없는",
+  "kor": "huimang eomneun",
+  "mn": {
+   "r": "hope(希望) + -less(没有)",
+   "d": "-less＝没有：careless 粗心的、useless 无用的。hopeless 没希望的；口语 I'm hopeless at maths 我数学糟透了。反义 hopeful。",
+   "fam": [
+    "desperate 绝望的",
+    "useless 无用的",
+    "hopeful 有希望的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The situation seemed hopeless, but the engineers found a way to bring the astronauts home safely.",
+    "src": "雅思风格",
+    "zh": "形势看似毫无希望，但工程师们找到了让宇航员安全返回的办法。",
+    "ko": "상황은 절망적으로 보였지만 엔지니어들은 우주 비행사들을 안전하게 귀환시킬 방법을 찾아냈다.",
+    "g": {
+     "situation": "n. 形势 | 상황",
+     "seemed": "v. 似乎（过去式）| 보였다",
+     "hopeless": "adj. 没有希望的 | 절망적인",
+     "engineers": "n. 工程师（复数）| 엔지니어들",
+     "found": "v. 找到（find 过去式）| 찾아냈다",
+     "way": "n. 方法 | 방법",
+     "bring": "v. 带 | 귀환시키다",
+     "astronauts": "n. 宇航员（复数）| 우주 비행사들",
+     "home": "adv. 回家 | 귀환",
+     "safely": "adv. 安全地 | 안전하게"
+    },
+    "kg": {
+     "상황은": "状况 + 은",
+     "절망적으로": "绝望的 + 으로",
+     "보였지만": "보이다 过去 + 지만",
+     "엔지니어들은": "工程师们 + 은",
+     "우주": "宇宙",
+     "비행사들을": "飞行士们 + 을",
+     "안전하게": "안전하다 + 게",
+     "귀환시킬": "귀환시키다（使归还）+ ㄹ",
+     "방법을": "方法 + 을",
+     "찾아냈다": "찾아내다 过去式"
+    },
+    "gram": [
+     {
+      "t": "seem + 形容词",
+      "d": "seem 作系动词：seem + adj. / seem to be + n./adj. = 似乎、看来。",
+      "ex": [
+       {
+        "en": "He seems happy today.",
+        "zh": "他今天看起来很开心。",
+        "ko": "그는 오늘 행복해 보인다."
+       },
+       {
+        "en": "It seems to be a good idea.",
+        "zh": "这似乎是个好主意。",
+        "ko": "좋은 생각인 것 같다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "ge",
+     "sikida",
+     "past"
+    ]
+   },
+   {
+    "en": "I'm hopeless at cooking.",
+    "src": "",
+    "zh": "我做饭糟透了。",
+    "ko": "나는 요리를 정말 못한다.",
+    "g": {
+     "hopeless": "adj. 极差的 | 형편없는",
+     "cooking": "n. 做饭 | 요리"
+    },
+    "kg": {
+     "나는": "나 + 는",
+     "요리를": "料理 + 를",
+     "정말": "真的",
+     "못한다": "못하다（不会）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be hopeless at",
+    "zh": "在……方面很差",
+    "ko": "~을 정말 못하다"
+   },
+   {
+    "en": "a hopeless case",
+    "zh": "无可救药的人或事",
+    "ko": "구제 불능"
+   }
+  ]
+ }
+]
