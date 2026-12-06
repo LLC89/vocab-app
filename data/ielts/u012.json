@@ -1,0 +1,2832 @@
+[
+ {
+  "w": "ripen",
+  "ipa": "/ˈraɪpən/",
+  "pos": "v.",
+  "zh": "（使）成熟",
+  "ko": "익다；숙성하다",
+  "kor": "ikda",
+  "mn": {
+   "r": "ripe(成熟的) + -en(使)",
+   "d": "-en 使……：widen 加宽、darken 变暗。ripe 成熟的 → ripen 变熟。unripe 未成熟的。",
+   "fam": [
+    "ripe 成熟的",
+    "mature 成熟",
+    "unripe 未熟的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Bananas are often picked while still green and allowed to ripen during transport to other countries.",
+    "src": "雅思风格",
+    "zh": "香蕉通常在还是绿色时就被采摘，在运往其他国家的途中自然成熟。",
+    "ko": "바나나는 흔히 아직 초록색일 때 수확되어 다른 나라로 운송되는 동안 익는다.",
+    "g": {
+     "bananas": "n. 香蕉（复数）| 바나나",
+     "often": "adv. 常常 | 흔히",
+     "picked": "v. 采摘（过去分词）| 수확된",
+     "still": "adv. 仍然 | 아직",
+     "green": "adj. 绿色的 | 초록색의",
+     "allowed": "v. 允许（过去分词）| 허용된",
+     "ripen": "v. 成熟 | 익다",
+     "during": "prep. 在……期间 | ~동안",
+     "transport": "n. 运输 | 운송",
+     "other": "adj. 其他的 | 다른",
+     "countries": "n. 国家（复数）| 나라"
+    },
+    "kg": {
+     "바나나는": "바나나 + 는",
+     "흔히": "常常",
+     "아직": "还",
+     "초록색일": "초록색 + 이다 将来定语形",
+     "때": "时候",
+     "수확되어": "수확되다 连接形",
+     "다른": "其他",
+     "나라로": "나라 + 로",
+     "운송되는": "운송되다 定语形",
+     "동안": "期间",
+     "익는다": "익다（熟）现在时"
+    },
+    "gram": [
+     {
+      "t": "while + 形容词/分词（省略主语和 be）",
+      "d": "while still green = while they are still green；从句主语与主句相同时可省略。",
+      "ex": [
+       {
+        "en": "While in Paris, she studied art.",
+        "zh": "在巴黎期间她学了艺术。",
+        "ko": "파리에 있는 동안 그녀는 미술을 공부했다."
+       },
+       {
+        "en": "Don't talk while eating.",
+        "zh": "吃东西时别说话。",
+        "ko": "먹으면서 말하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "dongan",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "The tomatoes are ripening in the sun.",
+    "src": "",
+    "zh": "番茄正在阳光下成熟。",
+    "ko": "토마토가 햇볕 아래에서 익어 가고 있다.",
+    "g": {
+     "tomatoes": "n. 番茄（复数）| 토마토",
+     "ripening": "v. 成熟（现在分词）| 익어 가는",
+     "sun": "n. 太阳 | 햇볕"
+    },
+    "kg": {
+     "토마토가": "토마토 + 가",
+     "햇볕": "阳光",
+     "아래에서": "아래 + 에서",
+     "익어": "익다 连接形",
+     "가고": "가다 + 고，-어 가다 渐进",
+     "있다": "-고 있다"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "eo_oda_gada",
+     "p_subj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ripe fruit",
+    "zh": "成熟的水果",
+    "ko": "잘 익은 과일"
+   }
+  ]
+ },
+ {
+  "w": "fruit",
+  "ipa": "/fruːt/",
+  "pos": "n./v.",
+  "zh": "水果；果实；成果；结果实",
+  "ko": "과일；열매；성과",
+  "kor": "gwail",
+  "mn": {
+   "r": "谐音“福如特”",
+   "d": "水果一般不可数（eat more fruit），指种类时可数（tropical fruits）。比喻成果：the fruits of our labour 劳动成果；bear fruit 结果、取得成效。",
+   "fam": [
+    "fruitful 富有成效的",
+    "vegetable 蔬菜",
+    "crop 庄稼"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Years of careful research finally bore fruit when the team developed a vaccine for the disease.",
+    "src": "雅思风格",
+    "zh": "多年的细致研究终于有了成果，团队研制出了这种疾病的疫苗。",
+    "ko": "수년간의 꼼꼼한 연구는 그 팀이 질병 백신을 개발하면서 마침내 결실을 맺었다.",
+    "g": {
+     "years": "n. 年（复数）| 수년",
+     "careful": "adj. 仔细的 | 꼼꼼한",
+     "research": "n. 研究 | 연구",
+     "finally": "adv. 终于 | 마침내",
+     "bore": "v. 结出（bear 过去式）| 맺었다",
+     "fruit": "n. 果实；成果 | 결실",
+     "team": "n. 团队 | 팀",
+     "developed": "v. 研制（过去式）| 개발했다",
+     "vaccine": "n. 疫苗 | 백신",
+     "disease": "n. 疾病 | 질병"
+    },
+    "kg": {
+     "수년간의": "数年间 + 의",
+     "꼼꼼한": "꼼꼼하다（细致）定语形",
+     "연구는": "연구 + 는",
+     "그": "那个",
+     "팀이": "팀 + 이",
+     "질병": "疾病",
+     "백신을": "백신 + 을",
+     "개발하면서": "개발하다 + -면서",
+     "마침내": "终于",
+     "결실을": "결실（结果）+ 을",
+     "맺었다": "맺다（结）过去式"
+    },
+    "gram": [
+     {
+      "t": "bear fruit 取得成果",
+      "d": "比喻努力“开花结果”；bear 过去式 bore，过去分词 borne。",
+      "ex": [
+       {
+        "en": "Our efforts will bear fruit.",
+        "zh": "我们的努力会有回报。",
+        "ko": "우리의 노력은 결실을 맺을 것이다."
+       },
+       {
+        "en": "The plan never bore fruit.",
+        "zh": "那个计划始终没成功。",
+        "ko": "그 계획은 결코 성과를 내지 못했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeonseo",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Try to eat more fresh fruit.",
+    "src": "",
+    "zh": "尽量多吃新鲜水果。",
+    "ko": "신선한 과일을 더 많이 먹도록 해라.",
+    "g": {
+     "try": "v. 尽量 | 노력하다",
+     "eat": "v. 吃 | 먹다",
+     "more": "adj. 更多的 | 더 많은",
+     "fresh": "adj. 新鲜的 | 신선한",
+     "fruit": "n. 水果 | 과일"
+    },
+    "kg": {
+     "신선한": "신선하다 定语形",
+     "과일을": "과일 + 을",
+     "더": "更",
+     "많이": "多",
+     "먹도록": "먹다 + -도록",
+     "해라": "하다 命令形，-도록 하다“务必……”"
+    },
+    "gram": [],
+    "kgr": [
+     "doro",
+     "ga_ra",
+     "rel_pres",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bear fruit",
+    "zh": "取得成果",
+    "ko": "결실을 맺다"
+   },
+   {
+    "en": "tropical fruits",
+    "zh": "热带水果",
+    "ko": "열대 과일"
+   }
+  ]
+ },
+ {
+  "w": "wither",
+  "ipa": "/ˈwɪðə(r)/",
+  "pos": "v.",
+  "zh": "枯萎；凋谢；衰弱",
+  "ko": "시들다；쇠퇴하다",
+  "kor": "sideulda",
+  "mn": {
+   "r": "与 weather（天气）形近",
+   "d": "天气（weather）太干，花就 wither 枯萎。wither away 逐渐消失；withering look 令人难堪的眼神。",
+   "fam": [
+    "wilt 枯萎",
+    "fade 褪色",
+    "decline 衰退"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Without enough rain, crops wither in the fields and farmers can lose their entire income for the year.",
+    "src": "雅思风格",
+    "zh": "没有足够的雨水，庄稼在田里枯萎，农民可能失去全年收入。",
+    "ko": "비가 충분하지 않으면 작물이 밭에서 시들어 농부들은 그해 수입을 모두 잃을 수 있다.",
+    "g": {
+     "without": "prep. 没有 | ~없이",
+     "enough": "adj. 足够的 | 충분한",
+     "rain": "n. 雨 | 비",
+     "crops": "n. 庄稼（复数）| 작물",
+     "wither": "v. 枯萎 | 시들다",
+     "fields": "n. 田地（复数）| 밭",
+     "farmers": "n. 农民（复数）| 농부",
+     "lose": "v. 失去 | 잃다",
+     "entire": "adj. 全部的 | 전체의",
+     "income": "n. 收入 | 수입",
+     "year": "n. 年 | 해"
+    },
+    "kg": {
+     "비가": "비 + 가",
+     "충분하지": "충분하다 + 지",
+     "않으면": "않다 + -으면",
+     "작물이": "작물 + 이",
+     "밭에서": "밭 + 에서",
+     "시들어": "시들다 连接形",
+     "농부들은": "농부 + 들 + 은",
+     "그해": "那一年",
+     "수입을": "수입 + 을",
+     "모두": "全部",
+     "잃을": "잃다 将来定语形",
+     "수": "-ㄹ 수",
+     "있다": "可能"
+    },
+    "gram": [
+     {
+      "t": "enough 的位置",
+      "d": "enough + 名词（enough rain）；形容词/副词 + enough（warm enough）。",
+      "ex": [
+       {
+        "en": "We have enough time.",
+        "zh": "我们时间够。",
+        "ko": "우리는 시간이 충분하다."
+       },
+       {
+        "en": "Is the room big enough?",
+        "zh": "房间够大吗？",
+        "ko": "방이 충분히 커?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ji_anta",
+     "myeon",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "The flowers withered in the heat.",
+    "src": "",
+    "zh": "花在高温下枯萎了。",
+    "ko": "꽃이 더위에 시들었다.",
+    "g": {
+     "flowers": "n. 花（复数）| 꽃",
+     "withered": "v. 枯萎（过去式）| 시들었다",
+     "heat": "n. 高温 | 더위"
+    },
+    "kg": {
+     "꽃이": "꽃 + 이",
+     "더위에": "더위（炎热）+ 에",
+     "시들었다": "시들다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "wither away",
+    "zh": "逐渐消失",
+    "ko": "시들어 없어지다"
+   }
+  ]
+ },
+ {
+  "w": "decompose",
+  "ipa": "/ˌdiːkəmˈpəʊz/",
+  "pos": "v.",
+  "zh": "分解；腐烂",
+  "ko": "분해되다；부패하다",
+  "kor": "bunhaedoeda",
+  "mn": {
+   "r": "de(反) + compose(组成)",
+   "d": "compose 组成 → decompose 拆开组成＝分解。名词 decomposition。plastic takes hundreds of years to decompose 塑料要几百年才能分解（环保话题）。",
+   "fam": [
+    "compose 组成",
+    "rot 腐烂",
+    "decay 腐朽"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A plastic bottle can take up to 450 years to decompose, whereas a paper bag breaks down in weeks.",
+    "src": "雅思风格",
+    "zh": "一个塑料瓶可能需要长达 450 年才能分解，而纸袋几周就能分解。",
+    "ko": "플라스틱 병은 분해되는 데 최대 450년이 걸릴 수 있는 반면 종이봉투는 몇 주 만에 분해된다.",
+    "g": {
+     "plastic": "adj. 塑料的 | 플라스틱",
+     "bottle": "n. 瓶子 | 병",
+     "take": "v. 花费 | 걸리다",
+     "years": "n. 年（复数）| 년",
+     "decompose": "v. 分解 | 분해되다",
+     "whereas": "conj. 然而 | ~인 반면",
+     "paper": "n. 纸 | 종이",
+     "bag": "n. 袋子 | 봉투",
+     "breaks": "v. 分解（break down，三单）| 분해되다",
+     "weeks": "n. 周（复数）| 주"
+    },
+    "kg": {
+     "플라스틱": "塑料",
+     "병은": "병 + 은",
+     "분해되는": "분해되다 定语形",
+     "데": "-는 데",
+     "최대": "最多",
+     "450년이": "450年 + 이",
+     "걸릴": "걸리다 将来定语形",
+     "수": "-ㄹ 수",
+     "있는": "있다 定语形",
+     "반면": "反面，-는 반면“而”",
+     "종이봉투는": "종이봉투 + 는",
+     "몇": "几",
+     "주": "周",
+     "만에": "……之内",
+     "분해된다": "분해되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "whereas 表对比",
+      "d": "whereas 连接两个对比的事实，比 while 更书面，图表/议论文对比常用。",
+      "ex": [
+       {
+        "en": "Men prefer sports, whereas women prefer music.",
+        "zh": "男性偏爱运动，而女性偏爱音乐。",
+        "ko": "남성은 운동을 선호하는 반면 여성은 음악을 선호한다."
+       },
+       {
+        "en": "Some people save, whereas others spend.",
+        "zh": "有人存钱，有人花钱。",
+        "ko": "어떤 사람은 저축하는 반면 다른 사람은 소비한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_de_space",
+     "banmyeon",
+     "doeda"
+    ]
+   },
+   {
+    "en": "Dead leaves decompose and enrich the soil.",
+    "src": "",
+    "zh": "枯叶分解后使土壤变肥沃。",
+    "ko": "낙엽은 분해되어 토양을 비옥하게 한다.",
+    "g": {
+     "dead": "adj. 死的 | 죽은",
+     "leaves": "n. 叶子（复数）| 잎",
+     "decompose": "v. 分解 | 분해되다",
+     "enrich": "v. 使丰富 | 비옥하게 하다",
+     "soil": "n. 土壤 | 토양"
+    },
+    "kg": {
+     "낙엽은": "낙엽 + 은",
+     "분해되어": "분해되다 连接形",
+     "토양을": "토양 + 을",
+     "비옥하게": "비옥하다 + 게",
+     "한다": "하다，-게 하다 使"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "decompose naturally",
+    "zh": "自然分解",
+    "ko": "자연 분해되다"
+   }
+  ]
+ },
+ {
+  "w": "rot",
+  "ipa": "/rɒt/",
+  "pos": "v./n.",
+  "zh": "腐烂；腐朽；腐败",
+  "ko": "썩다；부패",
+  "kor": "sseokda",
+  "mn": {
+   "r": "谐音“烂透”",
+   "d": "rot 腐烂 → rotten 烂掉的（rotten apple 烂苹果，也比喻害群之马）。tooth rot 蛀牙。",
+   "fam": [
+    "rotten 腐烂的",
+    "decay 腐朽",
+    "decompose 分解"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sugary drinks cause teeth to rot, which is why dentists advise children to drink water instead.",
+    "src": "雅思风格",
+    "zh": "含糖饮料会导致蛀牙，所以牙医建议孩子改喝水。",
+    "ko": "단 음료는 이를 썩게 하기 때문에 치과 의사들은 아이들에게 대신 물을 마시라고 권한다.",
+    "g": {
+     "sugary": "adj. 含糖的 | 단",
+     "drinks": "n. 饮料（复数）| 음료",
+     "cause": "v. 导致 | ~하게 하다",
+     "teeth": "n. 牙齿（tooth 复数）| 이",
+     "rot": "v. 腐烂 | 썩다",
+     "dentists": "n. 牙医（复数）| 치과 의사",
+     "advise": "v. 建议 | 권하다",
+     "children": "n. 孩子们 | 아이들",
+     "drink": "v. 喝 | 마시다",
+     "water": "n. 水 | 물",
+     "instead": "adv. 代替 | 대신"
+    },
+    "kg": {
+     "단": "달다（甜）定语形",
+     "음료는": "음료 + 는",
+     "이를": "이（牙）+ 를",
+     "썩게": "썩다 + 게",
+     "하기": "하다 + 기",
+     "때문에": "因为",
+     "치과": "牙科",
+     "의사들은": "의사 + 들 + 은",
+     "아이들에게": "아이들 + 에게",
+     "대신": "代替",
+     "물을": "물 + 을",
+     "마시라고": "마시다 + -라고（命令引用）",
+     "권한다": "권하다（劝）现在时"
+    },
+    "gram": [
+     {
+      "t": "advise sb to do",
+      "d": "“建议某人做某事”；名词 advice 不可数（a piece of advice）。",
+      "ex": [
+       {
+        "en": "The doctor advised me to rest.",
+        "zh": "医生建议我休息。",
+        "ko": "의사는 나에게 쉬라고 권했다."
+       },
+       {
+        "en": "Can you give me some advice?",
+        "zh": "你能给我些建议吗？",
+        "ko": "조언 좀 해 줄래요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "ge_hada",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "The wooden fence has started to rot.",
+    "src": "",
+    "zh": "木栅栏开始腐烂了。",
+    "ko": "나무 울타리가 썩기 시작했다.",
+    "g": {
+     "wooden": "adj. 木制的 | 나무의",
+     "fence": "n. 栅栏 | 울타리",
+     "started": "v. 开始（过去分词）| 시작했다",
+     "rot": "v. 腐烂 | 썩다"
+    },
+    "kg": {
+     "나무": "木",
+     "울타리가": "울타리 + 가",
+     "썩기": "썩다 + 기",
+     "시작했다": "시작하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_sijak",
+     "past",
+     "nominal"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rotten apple",
+    "zh": "烂苹果；害群之马",
+    "ko": "썩은 사과"
+   }
+  ]
+ },
+ {
+  "w": "decay",
+  "ipa": "/dɪˈkeɪ/",
+  "pos": "v./n.",
+  "zh": "腐烂；衰败；蛀蚀",
+  "ko": "부패；쇠퇴；썩다",
+  "kor": "bupae",
+  "mn": {
+   "r": "de(向下) + cay(落)",
+   "d": "cay 来自拉丁语 cadere“落下”（同 accident 意外“落到身上”）。往下落＝衰败、腐烂。tooth decay 蛀牙；urban decay 城市衰败。",
+   "fam": [
+    "rot 腐烂",
+    "decline 衰退",
+    "deteriorate 恶化"
+   ]
+  },
+  "ex": [
+   {
+    "en": "When factories closed, many industrial towns fell into decay as young people moved away.",
+    "src": "雅思风格",
+    "zh": "工厂关闭后，年轻人纷纷离开，许多工业城镇随之衰败。",
+    "ko": "공장들이 문을 닫자 젊은이들이 떠나면서 많은 산업 도시가 쇠퇴했다.",
+    "g": {
+     "factories": "n. 工厂（复数）| 공장",
+     "closed": "v. 关闭（过去式）| 문을 닫았다",
+     "many": "adj. 许多 | 많은",
+     "industrial": "adj. 工业的 | 산업의",
+     "towns": "n. 城镇（复数）| 도시",
+     "fell": "v. 陷入（fall into 过去式）| 빠졌다",
+     "decay": "n. 衰败 | 쇠퇴",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人们 | 사람들",
+     "moved": "v. 迁移（move away 过去式）| 떠났다"
+    },
+    "kg": {
+     "공장들이": "공장 + 들 + 이",
+     "문을": "문 + 을",
+     "닫자": "닫다 + -자（一……就）",
+     "젊은이들이": "젊은이 + 들 + 이",
+     "떠나면서": "떠나다 + -면서",
+     "많은": "许多",
+     "산업": "产业",
+     "도시가": "도시 + 가",
+     "쇠퇴했다": "쇠퇴하다（衰退）过去式"
+    },
+    "gram": [
+     {
+      "t": "fall into + 状态名词",
+      "d": "“陷入……状态”：fall into decay / disuse / debt / silence。",
+      "ex": [
+       {
+        "en": "The old house fell into ruin.",
+        "zh": "老房子变成了废墟。",
+        "ko": "오래된 집은 폐허가 되었다."
+       },
+       {
+        "en": "The room fell into silence.",
+        "zh": "房间陷入沉默。",
+        "ko": "방 안이 조용해졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeonseo",
+     "ja",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Brushing twice a day prevents tooth decay.",
+    "src": "",
+    "zh": "一天刷两次牙可以预防蛀牙。",
+    "ko": "하루에 두 번 양치하면 충치를 예방할 수 있다.",
+    "g": {
+     "brushing": "v. 刷牙（动名词）| 양치하는 것",
+     "twice": "adv. 两次 | 두 번",
+     "day": "n. 天 | 하루",
+     "prevents": "v. 预防（三单）| 예방하다",
+     "tooth": "n. 牙齿 | 이",
+     "decay": "n. 蛀蚀 | 부식"
+    },
+    "kg": {
+     "하루에": "하루 + 에",
+     "두": "两",
+     "번": "次",
+     "양치하면": "양치하다（刷牙）+ -면",
+     "충치를": "충치（蛀牙）+ 를",
+     "예방할": "예방하다 将来定语形",
+     "수": "-ㄹ 수",
+     "있다": "能"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "rel_fut",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tooth decay",
+    "zh": "蛀牙",
+    "ko": "충치"
+   },
+   {
+    "en": "urban decay",
+    "zh": "城市衰败",
+    "ko": "도시 쇠퇴"
+   }
+  ]
+ },
+ {
+  "w": "stale",
+  "ipa": "/steɪl/",
+  "pos": "adj.",
+  "zh": "不新鲜的；陈腐的；乏味的",
+  "ko": "신선하지 않은；퀴퀴한；진부한",
+  "kor": "sinseonhaji aneun",
+  "mn": {
+   "r": "st(停住) + ale",
+   "d": "st- 有“停”意：stay、still。东西放着不动太久＝不新鲜。stale bread 不新鲜的面包；stale air 污浊空气；stale ideas 陈旧观点。反义 fresh。",
+   "fam": [
+    "fresh 新鲜的（反义）",
+    "old 陈旧的",
+    "musty 发霉的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Opening the windows for ten minutes each morning replaces stale air with fresh air from outside.",
+    "src": "雅思风格",
+    "zh": "每天早上开窗十分钟，可以用室外的新鲜空气替换污浊空气。",
+    "ko": "매일 아침 10분 동안 창문을 열면 퀴퀴한 공기가 밖의 신선한 공기로 바뀐다.",
+    "g": {
+     "opening": "v. 打开（动名词）| 여는 것",
+     "windows": "n. 窗户（复数）| 창문",
+     "minutes": "n. 分钟（复数）| 분",
+     "each": "adj. 每 | 매",
+     "morning": "n. 早晨 | 아침",
+     "replaces": "v. 替换（三单）| 바꾸다",
+     "stale": "adj. 污浊的 | 퀴퀴한",
+     "fresh": "adj. 新鲜的 | 신선한",
+     "outside": "n. 外面 | 밖"
+    },
+    "kg": {
+     "매일": "每天",
+     "아침": "早晨",
+     "10분": "十分钟",
+     "동안": "期间",
+     "창문을": "창문 + 을",
+     "열면": "열다 + -면",
+     "퀴퀴한": "퀴퀴하다（霉臭）定语形",
+     "공기가": "공기 + 가",
+     "밖의": "밖 + 의",
+     "신선한": "신선하다 定语形",
+     "공기로": "공기 + 로",
+     "바뀐다": "바뀌다（被换）现在时"
+    },
+    "gram": [
+     {
+      "t": "replace A with B",
+      "d": "“用 B 替换 A”；被动 A is replaced with / by B。",
+      "ex": [
+       {
+        "en": "Replace the old battery with a new one.",
+        "zh": "用新电池换掉旧的。",
+        "ko": "낡은 배터리를 새것으로 교체해라."
+       },
+       {
+        "en": "Many workers were replaced by machines.",
+        "zh": "许多工人被机器取代了。",
+        "ko": "많은 노동자들이 기계로 대체되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "myeon",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "This bread is stale.",
+    "src": "",
+    "zh": "这面包不新鲜了。",
+    "ko": "이 빵은 오래돼서 딱딱하다.",
+    "g": {
+     "bread": "n. 面包 | 빵",
+     "stale": "adj. 不新鲜的 | 신선하지 않은"
+    },
+    "kg": {
+     "이": "这",
+     "빵은": "빵 + 은",
+     "오래돼서": "오래되다 + -어서",
+     "딱딱하다": "硬"
+    },
+    "gram": [],
+    "kgr": [
+     "eoseo",
+     "doeda",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stale bread",
+    "zh": "不新鲜的面包",
+    "ko": "딱딱해진 빵"
+   },
+   {
+    "en": "stale air",
+    "zh": "污浊空气",
+    "ko": "퀴퀴한 공기"
+   }
+  ]
+ },
+ {
+  "w": "rainforest",
+  "ipa": "/ˈreɪnfɒrɪst/",
+  "pos": "n.",
+  "zh": "（热带）雨林",
+  "ko": "열대 우림",
+  "kor": "yeoldae urim",
+  "mn": {
+   "r": "rain(雨) + forest(森林)",
+   "d": "雨水充沛的森林。tropical rainforest 热带雨林；the Amazon rainforest 亚马孙雨林，被称为“地球之肺”。",
+   "fam": [
+    "jungle 丛林",
+    "forest 森林",
+    "deforestation 毁林"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Although rainforests cover less than ten percent of the Earth's surface, they contain over half of all species.",
+    "src": "雅思风格",
+    "zh": "虽然雨林覆盖不到地球表面的百分之十，却拥有一半以上的物种。",
+    "ko": "열대 우림은 지구 표면의 10퍼센트도 안 되지만 전체 생물 종의 절반 이상이 그곳에 산다.",
+    "g": {
+     "although": "conj. 虽然 | ~이지만",
+     "rainforests": "n. 雨林（复数）| 열대 우림",
+     "cover": "v. 覆盖 | 덮다",
+     "less": "adj. 更少的（less than 不到）| ~미만",
+     "percent": "n. 百分之 | 퍼센트",
+     "earth's": "n. 地球的 | 지구의",
+     "surface": "n. 表面 | 표면",
+     "contain": "v. 包含 | 포함하다",
+     "over": "prep. 超过 | ~이상",
+     "half": "n. 一半 | 절반",
+     "species": "n. 物种 | 종"
+    },
+    "kg": {
+     "열대": "热带",
+     "우림은": "우림 + 은",
+     "지구": "地球",
+     "표면의": "표면 + 의",
+     "10퍼센트도": "10% + 도",
+     "안": "不",
+     "되지만": "되다 + 지만",
+     "전체": "全体",
+     "생물": "生物",
+     "종의": "종 + 의",
+     "절반": "一半",
+     "이상이": "이상（以上）+ 이",
+     "그곳에": "그곳 + 에",
+     "산다": "살다 现在时"
+    },
+    "gram": [
+     {
+      "t": "although 引导让步从句",
+      "d": "although / though + 从句“虽然……”，主句前不能再加 but。",
+      "ex": [
+       {
+        "en": "Although it was late, we kept working.",
+        "zh": "虽然很晚了，我们还在工作。",
+        "ko": "늦었지만 우리는 계속 일했다."
+       },
+       {
+        "en": "Though small, the room is comfortable.",
+        "zh": "房间虽小但舒适。",
+        "ko": "방은 작지만 편안하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "an_mot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We must protect the rainforest.",
+    "src": "",
+    "zh": "我们必须保护雨林。",
+    "ko": "우리는 열대 우림을 보호해야 한다.",
+    "g": {
+     "must": "modal. 必须 | ~해야 한다",
+     "protect": "v. 保护 | 보호하다",
+     "rainforest": "n. 雨林 | 열대 우림"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "열대": "热带",
+     "우림을": "우림 + 을",
+     "보호해야": "보호하다 + -어야",
+     "한다": "-어야 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tropical rainforest",
+    "zh": "热带雨林",
+    "ko": "열대 우림"
+   }
+  ]
+ },
+ {
+  "w": "jungle",
+  "ipa": "/ˈdʒʌŋɡl/",
+  "pos": "n.",
+  "zh": "丛林；密林；乱七八糟的一堆",
+  "ko": "정글；밀림",
+  "kor": "jeonggeul",
+  "mn": {
+   "r": "音译“丛葛”",
+   "d": "来自印地语。the law of the jungle 弱肉强食；concrete jungle 钢筋水泥丛林（大城市）。",
+   "fam": [
+    "rainforest 雨林",
+    "wilderness 荒野",
+    "forest 森林"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some people describe big cities as concrete jungles where everyone competes and nobody has time to relax.",
+    "src": "雅思风格",
+    "zh": "有些人把大城市称作钢筋水泥丛林，每个人都在竞争，没人有时间放松。",
+    "ko": "어떤 사람들은 대도시를 모두가 경쟁하고 아무도 쉴 시간이 없는 콘크리트 정글이라고 표현한다.",
+    "g": {
+     "people": "n. 人们 | 사람들",
+     "describe": "v. 描述（describe A as B）| 표현하다",
+     "big": "adj. 大的 | 큰",
+     "cities": "n. 城市（复数）| 도시",
+     "concrete": "n. 混凝土 | 콘크리트",
+     "jungles": "n. 丛林（复数）| 정글",
+     "everyone": "pron. 每个人 | 모두",
+     "competes": "v. 竞争（三单）| 경쟁하다",
+     "nobody": "pron. 没有人 | 아무도",
+     "time": "n. 时间 | 시간",
+     "relax": "v. 放松 | 쉬다"
+    },
+    "kg": {
+     "어떤": "某些",
+     "사람들은": "사람들 + 은",
+     "대도시를": "대도시 + 를",
+     "모두가": "모두 + 가",
+     "경쟁하고": "경쟁하다 + 고",
+     "아무도": "谁也",
+     "쉴": "쉬다 将来定语形",
+     "시간이": "시간 + 이",
+     "없는": "없다 定语形",
+     "콘크리트": "混凝土",
+     "정글이라고": "정글 + 이라고（引用）",
+     "표현한다": "표현하다（表现）现在时"
+    },
+    "gram": [
+     {
+      "t": "describe A as B",
+      "d": "“把 A 描述为 B”；同类结构 regard / see / view A as B。",
+      "ex": [
+       {
+        "en": "Critics described the film as boring.",
+        "zh": "影评人说这部电影无聊。",
+        "ko": "비평가들은 그 영화를 지루하다고 평했다."
+       },
+       {
+        "en": "Many see him as a hero.",
+        "zh": "许多人把他视为英雄。",
+        "ko": "많은 사람들이 그를 영웅으로 여긴다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Tigers live deep in the jungle.",
+    "src": "",
+    "zh": "老虎生活在丛林深处。",
+    "ko": "호랑이는 정글 깊은 곳에 산다.",
+    "g": {
+     "tigers": "n. 老虎（复数）| 호랑이",
+     "live": "v. 生活 | 살다",
+     "deep": "adv. 深深地 | 깊이",
+     "jungle": "n. 丛林 | 정글"
+    },
+    "kg": {
+     "호랑이는": "호랑이 + 는",
+     "정글": "丛林",
+     "깊은": "깊다 定语形",
+     "곳에": "곳 + 에",
+     "산다": "살다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "concrete jungle",
+    "zh": "钢筋水泥丛林",
+    "ko": "콘크리트 정글"
+   },
+   {
+    "en": "law of the jungle",
+    "zh": "弱肉强食",
+    "ko": "약육강식"
+   }
+  ]
+ },
+ {
+  "w": "plantation",
+  "ipa": "/plɑːnˈteɪʃn/",
+  "pos": "n.",
+  "zh": "种植园；人工林",
+  "ko": "농장；대농원",
+  "kor": "nongjang",
+  "mn": {
+   "r": "plant(种植) + -ation",
+   "d": "大规模种植单一作物的农场：tea / coffee / rubber plantation 茶园、咖啡园、橡胶园。历史上常与殖民和奴隶劳动相关。",
+   "fam": [
+    "plant 种植",
+    "farm 农场",
+    "estate 庄园"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Large areas of rainforest in Southeast Asia have been cleared to make way for palm oil plantations.",
+    "src": "雅思风格",
+    "zh": "东南亚大片雨林被砍伐，为棕榈油种植园让路。",
+    "ko": "동남아시아의 넓은 열대 우림이 팜유 농장을 만들기 위해 개간되었다.",
+    "g": {
+     "large": "adj. 大的 | 넓은",
+     "areas": "n. 区域（复数）| 지역",
+     "rainforest": "n. 雨林 | 열대 우림",
+     "southeast": "n. 东南 | 동남",
+     "asia": "n. 亚洲 | 아시아",
+     "cleared": "v. 清除（过去分词）| 개간된",
+     "make": "v. 制造（make way for 为……让路）| 만들다",
+     "way": "n. 道路 | 길",
+     "palm": "n. 棕榈 | 야자",
+     "oil": "n. 油 | 기름",
+     "plantations": "n. 种植园（复数）| 농장"
+    },
+    "kg": {
+     "동남아시아의": "东南亚 + 의",
+     "넓은": "宽的",
+     "열대": "热带",
+     "우림이": "우림 + 이",
+     "팜유": "棕榈油",
+     "농장을": "농장 + 을",
+     "만들기": "만들다 + 기",
+     "위해": "为了",
+     "개간되었다": "개간되다（被开垦）过去式"
+    },
+    "gram": [
+     {
+      "t": "make way for",
+      "d": "“为……让路、腾出地方”：Old houses were knocked down to make way for a new road。",
+      "ex": [
+       {
+        "en": "Please make way for the ambulance.",
+        "zh": "请给救护车让路。",
+        "ko": "구급차에 길을 비켜 주세요."
+       },
+       {
+        "en": "The forest was cut down to make way for farms.",
+        "zh": "森林被砍掉给农场腾地。",
+        "ko": "농장을 만들기 위해 숲이 베어졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "My grandfather worked on a tea plantation.",
+    "src": "",
+    "zh": "我爷爷曾在茶园工作。",
+    "ko": "할아버지는 차 농장에서 일하셨다.",
+    "g": {
+     "grandfather": "n. 祖父 | 할아버지",
+     "worked": "v. 工作（过去式）| 일했다",
+     "tea": "n. 茶 | 차",
+     "plantation": "n. 种植园 | 농장"
+    },
+    "kg": {
+     "할아버지는": "할아버지 + 는",
+     "차": "茶",
+     "농장에서": "농장 + 에서",
+     "일하셨다": "일하다 + 시（敬语）+ 었다"
+    },
+    "gram": [],
+    "kgr": [
+     "si",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tea plantation",
+    "zh": "茶园",
+    "ko": "차 농장"
+   },
+   {
+    "en": "rubber plantation",
+    "zh": "橡胶园",
+    "ko": "고무 농장"
+   }
+  ]
+ },
+ {
+  "w": "field",
+  "ipa": "/fiːld/",
+  "pos": "n.",
+  "zh": "田地；场地；领域；（电、磁）场",
+  "ko": "들판；밭；분야",
+  "kor": "deulpan",
+  "mn": {
+   "r": "谐音“费尔德”",
+   "d": "一片开阔地：rice field 稻田、football field 足球场；比喻“领域”：in the field of medicine 在医学领域；field trip 实地考察。",
+   "fam": [
+    "area 领域",
+    "meadow 草地",
+    "domain 领域"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She is a leading expert in the field of renewable energy and often advises the government.",
+    "src": "雅思风格",
+    "zh": "她是可再生能源领域的顶尖专家，经常为政府提供建议。",
+    "ko": "그녀는 재생 에너지 분야의 일류 전문가로 종종 정부에 자문을 한다.",
+    "g": {
+     "leading": "adj. 顶尖的 | 일류의",
+     "expert": "n. 专家 | 전문가",
+     "field": "n. 领域 | 분야",
+     "renewable": "adj. 可再生的 | 재생 가능한",
+     "energy": "n. 能源 | 에너지",
+     "often": "adv. 经常 | 종종",
+     "advises": "v. 建议（三单）| 자문하다",
+     "government": "n. 政府 | 정부"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "재생": "再生",
+     "에너지": "能源",
+     "분야의": "분야（领域）+ 의",
+     "일류": "一流",
+     "전문가로": "전문가 + 로（作为）",
+     "종종": "经常",
+     "정부에": "정부 + 에",
+     "자문을": "자문（咨询）+ 을",
+     "한다": "하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "in the field of",
+      "d": "“在……领域”，写作常用：in the field of science / education / medicine。",
+      "ex": [
+       {
+        "en": "He works in the field of education.",
+        "zh": "他在教育领域工作。",
+        "ko": "그는 교육 분야에서 일한다."
+       },
+       {
+        "en": "There have been advances in the field of AI.",
+        "zh": "人工智能领域取得了进展。",
+        "ko": "인공지능 분야에서 발전이 있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Cows were grazing in the field.",
+    "src": "",
+    "zh": "牛在田野里吃草。",
+    "ko": "소들이 들판에서 풀을 뜯고 있었다.",
+    "g": {
+     "cows": "n. 奶牛（复数）| 소",
+     "grazing": "v. 吃草（现在分词）| 풀을 뜯는",
+     "field": "n. 田野 | 들판"
+    },
+    "kg": {
+     "소들이": "소 + 들 + 이",
+     "들판에서": "들판 + 에서",
+     "풀을": "풀 + 을",
+     "뜯고": "뜯다（啃）+ 고",
+     "있었다": "-고 있었다"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in the field of",
+    "zh": "在……领域",
+    "ko": "~분야에서"
+   },
+   {
+    "en": "field trip",
+    "zh": "实地考察",
+    "ko": "현장 학습"
+   }
+  ]
+ },
+ {
+  "w": "terrace",
+  "ipa": "/ˈterəs/",
+  "pos": "n.",
+  "zh": "梯田；露台；排屋",
+  "ko": "계단식 밭；테라스",
+  "kor": "gyedansik bat",
+  "mn": {
+   "r": "terr(土地) + -ace",
+   "d": "terr＝土地：territory 领土、terrain 地形。一层层的平台土地＝梯田；房屋外的平台＝露台；英式 terrace house 联排房屋。",
+   "fam": [
+    "territory 领土",
+    "terrain 地形",
+    "balcony 阳台"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Farmers in mountainous regions build terraces on steep slopes to prevent soil erosion and grow rice.",
+    "src": "雅思风格",
+    "zh": "山区农民在陡坡上修建梯田，以防止水土流失并种植水稻。",
+    "ko": "산간 지역의 농부들은 토양 침식을 막고 벼를 재배하기 위해 가파른 비탈에 계단식 논을 만든다.",
+    "g": {
+     "farmers": "n. 农民（复数）| 농부",
+     "mountainous": "adj. 多山的 | 산이 많은",
+     "regions": "n. 地区（复数）| 지역",
+     "build": "v. 修建 | 만들다",
+     "terraces": "n. 梯田（复数）| 계단식 논",
+     "steep": "adj. 陡峭的 | 가파른",
+     "slopes": "n. 斜坡（复数）| 비탈",
+     "prevent": "v. 防止 | 막다",
+     "soil": "n. 土壤 | 토양",
+     "erosion": "n. 侵蚀 | 침식",
+     "grow": "v. 种植 | 재배하다",
+     "rice": "n. 水稻 | 벼"
+    },
+    "kg": {
+     "산간": "山间",
+     "지역의": "지역 + 의",
+     "농부들은": "농부 + 들 + 은",
+     "토양": "土壤",
+     "침식을": "침식 + 을",
+     "막고": "막다 + 고",
+     "벼를": "벼 + 를",
+     "재배하기": "재배하다 + 기",
+     "위해": "为了",
+     "가파른": "가파르다（陡）定语形",
+     "비탈에": "비탈 + 에",
+     "계단식": "阶梯式",
+     "논을": "논（水田）+ 을",
+     "만든다": "만들다 现在时"
+    },
+    "gram": [
+     {
+      "t": "不定式并列表多个目的",
+      "d": "to prevent ... and (to) grow ...：一个 to 带两个动词，第二个 to 可省略。",
+      "ex": [
+       {
+        "en": "I came here to learn and make friends.",
+        "zh": "我来这里学习和交朋友。",
+        "ko": "나는 배우고 친구를 사귀러 여기 왔다."
+       },
+       {
+        "en": "She saves money to travel and buy a car.",
+        "zh": "她存钱去旅行和买车。",
+        "ko": "그녀는 여행하고 차를 사기 위해 돈을 모은다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "go",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "We had breakfast on the terrace.",
+    "src": "",
+    "zh": "我们在露台上吃早餐。",
+    "ko": "우리는 테라스에서 아침을 먹었다.",
+    "g": {
+     "breakfast": "n. 早餐 | 아침",
+     "terrace": "n. 露台 | 테라스"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "테라스에서": "테라스 + 에서",
+     "아침을": "아침 + 을",
+     "먹었다": "먹다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rice terraces",
+    "zh": "水稻梯田",
+    "ko": "계단식 논"
+   },
+   {
+    "en": "terrace house",
+    "zh": "联排房屋",
+    "ko": "연립 주택"
+   }
+  ]
+ },
+ {
+  "w": "timber",
+  "ipa": "/ˈtɪmbə(r)/",
+  "pos": "n.",
+  "zh": "木材；木料",
+  "ko": "목재；재목",
+  "kor": "mokjae",
+  "mn": {
+   "r": "谐音“填补”",
+   "d": "盖房子用木料“填补”框架＝timber。英式 timber，美式多用 lumber。timber industry 木材业；伐木人喊 \"Timber!\" 提醒树要倒了。",
+   "fam": [
+    "wood 木头",
+    "lumber 木材（美）",
+    "log 原木"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Illegal logging for timber is one of the main causes of forest loss in many tropical countries.",
+    "src": "雅思风格",
+    "zh": "为获取木材而进行的非法采伐是许多热带国家森林消失的主要原因之一。",
+    "ko": "목재를 얻기 위한 불법 벌목은 많은 열대 국가에서 산림 손실의 주요 원인 중 하나이다.",
+    "g": {
+     "illegal": "adj. 非法的 | 불법의",
+     "logging": "n. 伐木 | 벌목",
+     "timber": "n. 木材 | 목재",
+     "main": "adj. 主要的 | 주요한",
+     "causes": "n. 原因（复数）| 원인",
+     "forest": "n. 森林 | 산림",
+     "loss": "n. 损失 | 손실",
+     "many": "adj. 许多 | 많은",
+     "tropical": "adj. 热带的 | 열대의",
+     "countries": "n. 国家（复数）| 국가"
+    },
+    "kg": {
+     "목재를": "목재 + 를",
+     "얻기": "얻다 + 기",
+     "위한": "위하다 定语形，-기 위한“为了……的”",
+     "불법": "非法",
+     "벌목은": "벌목（伐木）+ 은",
+     "많은": "许多",
+     "열대": "热带",
+     "국가에서": "국가 + 에서",
+     "산림": "山林",
+     "손실의": "손실 + 의",
+     "주요": "主要",
+     "원인": "原因",
+     "중": "之中",
+     "하나이다": "하나 + 이다"
+    },
+    "gram": [
+     {
+      "t": "one of the main causes of",
+      "d": "“……的主要原因之一”，写作分析原因的高频句型。",
+      "ex": [
+       {
+        "en": "Smoking is one of the main causes of cancer.",
+        "zh": "吸烟是癌症的主要原因之一。",
+        "ko": "흡연은 암의 주요 원인 중 하나이다."
+       },
+       {
+        "en": "Traffic is a major cause of air pollution.",
+        "zh": "交通是空气污染的主要原因。",
+        "ko": "교통은 대기 오염의 주요 원인이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "rel_pres",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The house is built of timber.",
+    "src": "",
+    "zh": "这房子是木结构的。",
+    "ko": "그 집은 목재로 지어졌다.",
+    "g": {
+     "house": "n. 房子 | 집",
+     "built": "v. 建造（过去分词）| 지어진",
+     "timber": "n. 木材 | 목재"
+    },
+    "kg": {
+     "그": "那个",
+     "집은": "집 + 은",
+     "목재로": "목재 + 로",
+     "지어졌다": "짓다 + -어지다 过去式（ㅅ不规则）"
+    },
+    "gram": [],
+    "kgr": [
+     "eojida",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "timber industry",
+    "zh": "木材业",
+    "ko": "목재 산업"
+   }
+  ]
+ },
+ {
+  "w": "charcoal",
+  "ipa": "/ˈtʃɑːkəʊl/",
+  "pos": "n.",
+  "zh": "木炭；炭笔；炭灰色",
+  "ko": "숯；목탄",
+  "kor": "sut",
+  "mn": {
+   "r": "char(烧焦) + coal(煤)",
+   "d": "char 烧焦。把木头烧焦得到的“煤”＝木炭。charcoal grill 炭烤；charcoal drawing 炭笔画；charcoal grey 炭灰色。",
+   "fam": [
+    "coal 煤",
+    "char 烧焦",
+    "carbon 碳"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In many rural areas, families still cook on charcoal stoves, which can cause serious indoor air pollution.",
+    "src": "雅思风格",
+    "zh": "在许多农村地区，家庭仍用炭炉做饭，这可能造成严重的室内空气污染。",
+    "ko": "많은 농촌 지역에서 가정들은 여전히 숯 난로로 요리하는데, 이는 심각한 실내 공기 오염을 일으킬 수 있다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "rural": "adj. 农村的 | 농촌의",
+     "areas": "n. 地区（复数）| 지역",
+     "families": "n. 家庭（复数）| 가정",
+     "still": "adv. 仍然 | 여전히",
+     "cook": "v. 做饭 | 요리하다",
+     "charcoal": "n. 木炭 | 숯",
+     "stoves": "n. 炉子（复数）| 난로",
+     "cause": "v. 造成 | 일으키다",
+     "serious": "adj. 严重的 | 심각한",
+     "indoor": "adj. 室内的 | 실내의",
+     "air": "n. 空气 | 공기",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "많은": "许多",
+     "농촌": "农村",
+     "지역에서": "지역 + 에서",
+     "가정들은": "가정 + 들 + 은",
+     "여전히": "仍然",
+     "숯": "木炭",
+     "난로로": "난로（炉子）+ 로",
+     "요리하는데": "요리하다 + -는데",
+     "이는": "这",
+     "심각한": "심각하다 定语形",
+     "실내": "室内",
+     "공기": "空气",
+     "오염을": "오염 + 을",
+     "일으킬": "일으키다 将来定语形",
+     "수": "-ㄹ 수",
+     "있다": "可能"
+    },
+    "gram": [
+     {
+      "t": "cook on / in / with",
+      "d": "cook on a stove（在炉子上）、cook in a pan（用锅）、cook with oil（用油）。介词随工具变化。",
+      "ex": [
+       {
+        "en": "I cook with olive oil.",
+        "zh": "我用橄榄油做饭。",
+        "ko": "나는 올리브유로 요리한다."
+       },
+       {
+        "en": "Cook the rice in a pot.",
+        "zh": "用锅煮米饭。",
+        "ko": "냄비에 밥을 지어라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neunde",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "We grilled the meat over charcoal.",
+    "src": "",
+    "zh": "我们用炭火烤肉。",
+    "ko": "우리는 숯불에 고기를 구웠다.",
+    "g": {
+     "grilled": "v. 烤（过去式）| 구웠다",
+     "meat": "n. 肉 | 고기",
+     "over": "prep. 在……上方 | ~위에서",
+     "charcoal": "n. 木炭 | 숯"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "숯불에": "숯불（炭火）+ 에",
+     "고기를": "고기 + 를",
+     "구웠다": "굽다（烤）过去式，ㅂ不规则"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "charcoal grill",
+    "zh": "炭烤",
+    "ko": "숯불구이"
+   }
+  ]
+ },
+ {
+  "w": "log",
+  "ipa": "/lɒɡ/",
+  "pos": "n./v.",
+  "zh": "原木；日志；记录；登录",
+  "ko": "통나무；기록；로그인하다",
+  "kor": "tongnamu",
+  "mn": {
+   "r": "谐音“摞个”",
+   "d": "一根根木头“摞个”堆＝原木。船上用木块测速并记录 → 航海日志 → 记录；log in / log on 登录，log out 退出。",
+   "fam": [
+    "logging 伐木",
+    "record 记录",
+    "timber 木材"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Workers must log their hours in an online system so that the company can calculate their pay.",
+    "src": "雅思风格",
+    "zh": "员工必须在线上系统记录工时，以便公司计算工资。",
+    "ko": "직원들은 회사가 급여를 계산할 수 있도록 온라인 시스템에 근무 시간을 기록해야 한다.",
+    "g": {
+     "workers": "n. 员工（复数）| 직원",
+     "must": "modal. 必须 | ~해야 한다",
+     "log": "v. 记录 | 기록하다",
+     "hours": "n. 小时（复数）| 시간",
+     "online": "adj. 在线的 | 온라인",
+     "system": "n. 系统 | 시스템",
+     "company": "n. 公司 | 회사",
+     "calculate": "v. 计算 | 계산하다",
+     "pay": "n. 工资 | 급여"
+    },
+    "kg": {
+     "직원들은": "직원 + 들 + 은",
+     "회사가": "회사 + 가",
+     "급여를": "급여 + 를",
+     "계산할": "계산하다 将来定语形",
+     "수": "-ㄹ 수",
+     "있도록": "있다 + -도록",
+     "온라인": "在线",
+     "시스템에": "시스템 + 에",
+     "근무": "工作",
+     "시간을": "시간 + 을",
+     "기록해야": "기록하다 + -어야",
+     "한다": "-어야 한다"
+    },
+    "gram": [
+     {
+      "t": "must 与 have to",
+      "d": "must 多表示说话人认为必须；have to 多表示外部规定。否定 mustn't（禁止）≠ don't have to（不必）。",
+      "ex": [
+       {
+        "en": "You mustn't smoke here.",
+        "zh": "这里禁止吸烟。",
+        "ko": "여기서 담배를 피우면 안 된다."
+       },
+       {
+        "en": "You don't have to come.",
+        "zh": "你不必来。",
+        "ko": "너는 올 필요 없어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoya_hada",
+     "doro",
+     "handa"
+    ]
+   },
+   {
+    "en": "We sat on a log by the fire.",
+    "src": "",
+    "zh": "我们坐在火边的一根木头上。",
+    "ko": "우리는 모닥불 옆 통나무에 앉았다.",
+    "g": {
+     "sat": "v. 坐（sit 过去式）| 앉았다",
+     "log": "n. 原木 | 통나무",
+     "fire": "n. 火 | 불"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "모닥불": "篝火",
+     "옆": "旁边",
+     "통나무에": "통나무 + 에",
+     "앉았다": "앉다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "log in",
+    "zh": "登录",
+    "ko": "로그인하다"
+   },
+   {
+    "en": "log cabin",
+    "zh": "小木屋",
+    "ko": "통나무집"
+   }
+  ]
+ },
+ {
+  "w": "logo",
+  "ipa": "/ˈləʊɡəʊ/",
+  "pos": "n.",
+  "zh": "标志；徽标；商标",
+  "ko": "로고；상징",
+  "kor": "rogo",
+  "mn": {
+   "r": "log(o)(词) + 图形",
+   "d": "来自 logotype，logo 原指“文字”（logic、-logy 同源）。company logo 公司标志。韩语直接借用 로고。",
+   "fam": [
+    "brand 品牌",
+    "symbol 符号",
+    "trademark 商标"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A simple, memorable logo can help a small business stand out in a crowded market.",
+    "src": "雅思风格",
+    "zh": "一个简洁好记的标志可以帮助小企业在拥挤的市场中脱颖而出。",
+    "ko": "단순하고 기억하기 쉬운 로고는 작은 기업이 붐비는 시장에서 눈에 띄도록 도울 수 있다.",
+    "g": {
+     "simple": "adj. 简单的 | 단순한",
+     "memorable": "adj. 难忘的 | 기억하기 쉬운",
+     "logo": "n. 标志 | 로고",
+     "help": "v. 帮助 | 돕다",
+     "small": "adj. 小的 | 작은",
+     "business": "n. 企业 | 기업",
+     "stand": "v. 突出（stand out）| 눈에 띄다",
+     "crowded": "adj. 拥挤的 | 붐비는",
+     "market": "n. 市场 | 시장"
+    },
+    "kg": {
+     "단순하고": "단순하다 + 고",
+     "기억하기": "기억하다 + 기",
+     "쉬운": "쉽다 定语形",
+     "로고는": "로고 + 는",
+     "작은": "小的",
+     "기업이": "기업 + 이",
+     "붐비는": "붐비다（拥挤）定语形",
+     "시장에서": "시장 + 에서",
+     "눈에": "눈 + 에",
+     "띄도록": "띄다（显眼）+ -도록",
+     "도울": "돕다 将来定语形",
+     "수": "-ㄹ 수",
+     "있다": "能"
+    },
+    "gram": [
+     {
+      "t": "stand out 脱颖而出",
+      "d": "“突出、引人注目”；stand out from the crowd 与众不同。",
+      "ex": [
+       {
+        "en": "Her red dress stood out.",
+        "zh": "她的红裙子很显眼。",
+        "ko": "그녀의 빨간 원피스가 눈에 띄었다."
+       },
+       {
+        "en": "Good grades help you stand out.",
+        "zh": "好成绩让你脱颖而出。",
+        "ko": "좋은 성적은 너를 돋보이게 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "gi_swipda",
+     "go",
+     "doro"
+    ]
+   },
+   {
+    "en": "The logo is printed on every product.",
+    "src": "",
+    "zh": "每件产品上都印有标志。",
+    "ko": "모든 제품에 로고가 인쇄되어 있다.",
+    "g": {
+     "logo": "n. 标志 | 로고",
+     "printed": "v. 印刷（过去分词）| 인쇄된",
+     "every": "adj. 每个 | 모든",
+     "product": "n. 产品 | 제품"
+    },
+    "kg": {
+     "모든": "所有",
+     "제품에": "제품 + 에",
+     "로고가": "로고 + 가",
+     "인쇄되어": "인쇄되다 连接形",
+     "있다": "-어 있다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_subj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "company logo",
+    "zh": "公司标志",
+    "ko": "회사 로고"
+   }
+  ]
+ },
+ {
+  "w": "forestry",
+  "ipa": "/ˈfɒrɪstri/",
+  "pos": "n.",
+  "zh": "林业；林学",
+  "ko": "임업；산림학",
+  "kor": "imeop",
+  "mn": {
+   "r": "forest + -ry(行业)",
+   "d": "-ry 表示行业、总称：poetry 诗歌、jewellery 珠宝。森林相关的行业＝林业。sustainable forestry 可持续林业。",
+   "fam": [
+    "forest 森林",
+    "agriculture 农业",
+    "timber 木材"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sustainable forestry means planting new trees to replace those that are cut down for timber.",
+    "src": "雅思风格",
+    "zh": "可持续林业意味着种植新树来替代那些为获取木材而砍伐的树。",
+    "ko": "지속 가능한 임업이란 목재를 얻기 위해 베어 낸 나무를 대신할 새 나무를 심는 것을 의미한다.",
+    "g": {
+     "sustainable": "adj. 可持续的 | 지속 가능한",
+     "forestry": "n. 林业 | 임업",
+     "means": "v. 意味着（三单）| 의미하다",
+     "planting": "v. 种植（动名词）| 심는 것",
+     "new": "adj. 新的 | 새",
+     "trees": "n. 树（复数）| 나무",
+     "replace": "v. 替代 | 대신하다",
+     "those": "pron. 那些 | 그것들",
+     "down": "adv. 向下（cut down 砍倒）| 아래로",
+     "timber": "n. 木材 | 목재"
+    },
+    "kg": {
+     "지속": "持续",
+     "가능한": "가능하다 定语形",
+     "임업이란": "임업 + 이란（所谓……）",
+     "목재를": "목재 + 를",
+     "얻기": "얻다 + 기",
+     "위해": "为了",
+     "베어": "베다（砍）连接形",
+     "낸": "내다 过去定语形，-어 내다",
+     "나무를": "나무 + 를",
+     "대신할": "대신하다 将来定语形",
+     "새": "新",
+     "심는": "심다 定语形",
+     "것을": "것 + 을",
+     "의미한다": "의미하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "mean doing 与 mean to do",
+      "d": "mean doing = 意味着……；mean to do = 打算做……。",
+      "ex": [
+       {
+        "en": "Success means working hard.",
+        "zh": "成功意味着努力工作。",
+        "ko": "성공은 열심히 일하는 것을 의미한다."
+       },
+       {
+        "en": "I didn't mean to hurt you.",
+        "zh": "我不是故意伤害你。",
+        "ko": "너에게 상처 주려던 건 아니었어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eo_naeda",
+     "neun_geot",
+     "handa"
+    ]
+   },
+   {
+    "en": "He studied forestry in Canada.",
+    "src": "",
+    "zh": "他在加拿大学林学。",
+    "ko": "그는 캐나다에서 산림학을 공부했다.",
+    "g": {
+     "studied": "v. 学习（过去式）| 공부했다",
+     "forestry": "n. 林学 | 산림학",
+     "canada": "n. 加拿大 | 캐나다"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "캐나다에서": "加拿大 + 에서",
+     "산림학을": "산림학 + 을",
+     "공부했다": "공부하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sustainable forestry",
+    "zh": "可持续林业",
+    "ko": "지속 가능한 임업"
+   }
+  ]
+ },
+ {
+  "w": "branch",
+  "ipa": "/brɑːntʃ/",
+  "pos": "n./v.",
+  "zh": "树枝；分支；分店；分岔",
+  "ko": "나뭇가지；지점；분파",
+  "kor": "namutgaji",
+  "mn": {
+   "r": "谐音“不烂吃”",
+   "d": "树干分出去的枝 → 公司的分店 branch office、学科分支 a branch of science。branch out 拓展业务。",
+   "fam": [
+    "bough 大树枝",
+    "twig 细枝",
+    "division 部门"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The bank plans to close dozens of local branches as more customers manage their money online.",
+    "src": "雅思风格",
+    "zh": "由于越来越多客户在线理财，这家银行计划关闭几十家地方分行。",
+    "ko": "더 많은 고객이 온라인으로 돈을 관리하면서 그 은행은 수십 개의 지점을 폐쇄할 계획이다.",
+    "g": {
+     "bank": "n. 银行 | 은행",
+     "plans": "v. 计划（三单）| 계획하다",
+     "close": "v. 关闭 | 폐쇄하다",
+     "dozens": "n. 几十 | 수십",
+     "local": "adj. 地方的 | 지역의",
+     "branches": "n. 分行（复数）| 지점",
+     "more": "adj. 更多的 | 더 많은",
+     "customers": "n. 客户（复数）| 고객",
+     "manage": "v. 管理 | 관리하다",
+     "money": "n. 钱 | 돈",
+     "online": "adv. 在线 | 온라인으로"
+    },
+    "kg": {
+     "더": "更",
+     "많은": "多的",
+     "고객이": "고객 + 이",
+     "온라인으로": "온라인 + 으로",
+     "돈을": "돈 + 을",
+     "관리하면서": "관리하다 + -면서",
+     "그": "那个",
+     "은행은": "은행 + 은",
+     "수십": "数十",
+     "개의": "개 + 의",
+     "지점을": "지점（分店）+ 을",
+     "폐쇄할": "폐쇄하다 将来定语形",
+     "계획이다": "계획 + 이다，-ㄹ 계획이다“打算”"
+    },
+    "gram": [
+     {
+      "t": "dozens of / scores of",
+      "d": "dozen＝12。dozens of“几十个、许多”；a dozen eggs 一打鸡蛋（不加 of）。",
+      "ex": [
+       {
+        "en": "I've told you dozens of times!",
+        "zh": "我跟你说过几十遍了！",
+        "ko": "내가 수십 번 말했잖아!"
+       },
+       {
+        "en": "Buy a dozen eggs.",
+        "zh": "买一打鸡蛋。",
+        "ko": "달걀 열두 개를 사라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeonseo",
+     "rel_fut",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A bird is sitting on the branch.",
+    "src": "",
+    "zh": "一只鸟停在树枝上。",
+    "ko": "새 한 마리가 나뭇가지에 앉아 있다.",
+    "g": {
+     "bird": "n. 鸟 | 새",
+     "sitting": "v. 坐（现在分词）| 앉아 있는",
+     "branch": "n. 树枝 | 나뭇가지"
+    },
+    "kg": {
+     "새": "鸟",
+     "한": "一",
+     "마리가": "마리（只）+ 가",
+     "나뭇가지에": "나뭇가지 + 에",
+     "앉아": "앉다 连接形",
+     "있다": "-아 있다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_subj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "branch office",
+    "zh": "分支机构",
+    "ko": "지점"
+   },
+   {
+    "en": "branch out",
+    "zh": "拓展",
+    "ko": "사업을 확장하다"
+   }
+  ]
+ },
+ {
+  "w": "trunk",
+  "ipa": "/trʌŋk/",
+  "pos": "n.",
+  "zh": "树干；躯干；象鼻；（美）汽车后备箱；大箱子",
+  "ko": "줄기；몸통；코끼리 코；트렁크",
+  "kor": "jjulgi",
+  "mn": {
+   "r": "谐音“传口”",
+   "d": "树干、躯干都是主体“干道”。象鼻 elephant's trunk；美式 trunk 汽车后备箱（英式 boot）；swimming trunks 男式泳裤。",
+   "fam": [
+    "branch 树枝",
+    "torso 躯干",
+    "boot 后备箱（英）"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists can estimate the age of a tree by counting the rings inside its trunk.",
+    "src": "雅思风格",
+    "zh": "科学家可以通过数树干里的年轮来估算树龄。",
+    "ko": "과학자들은 나무줄기 안의 나이테를 세어 나무의 나이를 추정할 수 있다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자",
+     "estimate": "v. 估算 | 추정하다",
+     "age": "n. 年龄 | 나이",
+     "tree": "n. 树 | 나무",
+     "counting": "v. 数（动名词）| 세는 것",
+     "rings": "n. 年轮（复数）| 나이테",
+     "inside": "prep. 在……里面 | ~안의",
+     "trunk": "n. 树干 | 줄기"
+    },
+    "kg": {
+     "과학자들은": "과학자 + 들 + 은",
+     "나무줄기": "树干",
+     "안의": "안 + 의",
+     "나이테를": "나이테（年轮）+ 를",
+     "세어": "세다（数）连接形",
+     "나무의": "나무 + 의",
+     "나이를": "나이 + 를",
+     "추정할": "추정하다 将来定语形",
+     "수": "-ㄹ 수",
+     "있다": "能"
+    },
+    "gram": [
+     {
+      "t": "by doing 表方法（复习）",
+      "d": "by + 动名词“通过……方式”；韩语用 -아/어서 或 -(으)ㅁ으로써。",
+      "ex": [
+       {
+        "en": "You can save money by cooking at home.",
+        "zh": "在家做饭能省钱。",
+        "ko": "집에서 요리해서 돈을 아낄 수 있다."
+       },
+       {
+        "en": "He improved by practising daily.",
+        "zh": "他通过每天练习进步了。",
+        "ko": "그는 매일 연습해서 실력이 늘었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "rel_fut",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Put the bags in the trunk.",
+    "src": "",
+    "zh": "把包放进后备箱。",
+    "ko": "가방을 트렁크에 넣어라.",
+    "g": {
+     "bags": "n. 包（复数）| 가방",
+     "trunk": "n. 后备箱 | 트렁크"
+    },
+    "kg": {
+     "가방을": "가방 + 을",
+     "트렁크에": "트렁크 + 에",
+     "넣어라": "넣다 命令形"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tree trunk",
+    "zh": "树干",
+    "ko": "나무줄기"
+   },
+   {
+    "en": "elephant's trunk",
+    "zh": "象鼻",
+    "ko": "코끼리 코"
+   }
+  ]
+ },
+ {
+  "w": "bough",
+  "ipa": "/baʊ/",
+  "pos": "n.",
+  "zh": "大树枝；主枝",
+  "ko": "큰 가지",
+  "kor": "keun gaji",
+  "mn": {
+   "r": "读音同 bow（鞠躬）",
+   "d": "读 /baʊ/，gh 不发音（同 plough）。bough 是从树干直接长出的粗大树枝，比 branch 更大更文学化。",
+   "fam": [
+    "branch 树枝",
+    "twig 细枝",
+    "trunk 树干"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After the heavy snow, several boughs broke off the old oak tree and blocked the path.",
+    "src": "雅思风格",
+    "zh": "大雪过后，老橡树上断下几根大树枝，挡住了小路。",
+    "ko": "폭설이 내린 뒤 늙은 참나무에서 큰 가지 몇 개가 부러져 길을 막았다.",
+    "g": {
+     "after": "prep. 在……之后 | ~후에",
+     "heavy": "adj. 大的 | 많은",
+     "snow": "n. 雪 | 눈",
+     "several": "adj. 几个 | 몇 개의",
+     "boughs": "n. 大树枝（复数）| 큰 가지",
+     "broke": "v. 折断（break off 过去式）| 부러졌다",
+     "old": "adj. 老的 | 늙은",
+     "oak": "n. 橡树 | 참나무",
+     "tree": "n. 树 | 나무",
+     "blocked": "v. 堵住（过去式）| 막았다",
+     "path": "n. 小路 | 길"
+    },
+    "kg": {
+     "폭설이": "폭설（暴雪）+ 이",
+     "내린": "내리다 过去定语形",
+     "뒤": "之后",
+     "늙은": "늙다（老）定语形",
+     "참나무에서": "참나무 + 에서",
+     "큰": "大的",
+     "가지": "树枝",
+     "몇": "几",
+     "개가": "개 + 가",
+     "부러져": "부러지다 连接形",
+     "길을": "길 + 을",
+     "막았다": "막다 过去式"
+    },
+    "gram": [
+     {
+      "t": "break off",
+      "d": "“折断、断开”；也表示突然中断：break off a conversation / relationship。",
+      "ex": [
+       {
+        "en": "The handle broke off.",
+        "zh": "把手断了。",
+        "ko": "손잡이가 떨어져 나갔다."
+       },
+       {
+        "en": "They broke off their engagement.",
+        "zh": "他们解除了婚约。",
+        "ko": "그들은 약혼을 파기했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Apples hung from the boughs.",
+    "src": "",
+    "zh": "苹果挂在大树枝上。",
+    "ko": "사과가 큰 가지에 매달려 있었다.",
+    "g": {
+     "apples": "n. 苹果（复数）| 사과",
+     "hung": "v. 悬挂（hang 过去式）| 매달려 있었다",
+     "boughs": "n. 大树枝（复数）| 큰 가지"
+    },
+    "kg": {
+     "사과가": "사과 + 가",
+     "큰": "大的",
+     "가지에": "가지 + 에",
+     "매달려": "매달리다（悬挂）连接形",
+     "있었다": "-어 있었다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a bough of",
+    "zh": "一根……的大树枝",
+    "ko": "~의 큰 가지"
+   }
+  ]
+ },
+ {
+  "w": "root",
+  "ipa": "/ruːt/",
+  "pos": "n./v.",
+  "zh": "根；根源；（复数）根基；扎根",
+  "ko": "뿌리；근원；뿌리내리다",
+  "kor": "ppuri",
+  "mn": {
+   "r": "谐音“入土”",
+   "d": "“入土”的部分＝根。比喻根源：the root cause 根本原因；put down roots 扎根定居；square root 平方根。",
+   "fam": [
+    "rooted 根深蒂固的",
+    "origin 起源",
+    "source 来源"
+   ]
+  },
+  "ex": [
+   {
+    "en": "To solve the problem of crime, we must address its root causes, such as poverty and lack of education.",
+    "src": "雅思风格",
+    "zh": "要解决犯罪问题，我们必须解决其根源，比如贫困和缺乏教育。",
+    "ko": "범죄 문제를 해결하려면 빈곤과 교육 부족 같은 근본 원인을 다뤄야 한다.",
+    "g": {
+     "solve": "v. 解决 | 해결하다",
+     "problem": "n. 问题 | 문제",
+     "crime": "n. 犯罪 | 범죄",
+     "must": "modal. 必须 | ~해야 한다",
+     "address": "v. 处理 | 다루다",
+     "root": "n. 根源（root cause 根本原因）| 근본",
+     "causes": "n. 原因（复数）| 원인",
+     "such": "adj. 例如 | ~같은",
+     "poverty": "n. 贫困 | 빈곤",
+     "lack": "n. 缺乏 | 부족",
+     "education": "n. 教育 | 교육"
+    },
+    "kg": {
+     "범죄": "犯罪",
+     "문제를": "문제 + 를",
+     "해결하려면": "해결하다 + -려면",
+     "빈곤과": "빈곤 + 과",
+     "교육": "教育",
+     "부족": "不足",
+     "같은": "像……的",
+     "근본": "根本",
+     "원인을": "원인 + 을",
+     "다뤄야": "다루다 + -어야",
+     "한다": "-어야 한다"
+    },
+    "gram": [
+     {
+      "t": "address 作动词“处理”",
+      "d": "address a problem / an issue = deal with / tackle，写作高级替换词。",
+      "ex": [
+       {
+        "en": "The government must address unemployment.",
+        "zh": "政府必须解决失业问题。",
+        "ko": "정부는 실업 문제를 해결해야 한다."
+       },
+       {
+        "en": "We need to tackle climate change.",
+        "zh": "我们需要应对气候变化。",
+        "ko": "우리는 기후 변화에 대처해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ryeomyeon",
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Water the plant until the roots are wet.",
+    "src": "",
+    "zh": "给植物浇水直到根部湿透。",
+    "ko": "뿌리가 젖을 때까지 식물에 물을 줘라.",
+    "g": {
+     "water": "v. 浇水 | 물을 주다",
+     "plant": "n. 植物 | 식물",
+     "until": "conj. 直到 | ~할 때까지",
+     "roots": "n. 根（复数）| 뿌리",
+     "wet": "adj. 湿的 | 젖은"
+    },
+    "kg": {
+     "뿌리가": "뿌리 + 가",
+     "젖을": "젖다 将来定语形",
+     "때까지": "때 + 까지",
+     "식물에": "식물 + 에",
+     "물을": "물 + 을",
+     "줘라": "주다 命令形"
+    },
+    "gram": [],
+    "kgr": [
+     "rel_fut",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "root cause",
+    "zh": "根本原因",
+    "ko": "근본 원인"
+   },
+   {
+    "en": "put down roots",
+    "zh": "扎根定居",
+    "ko": "뿌리를 내리다"
+   }
+  ]
+ },
+ {
+  "w": "hay",
+  "ipa": "/heɪ/",
+  "pos": "n.",
+  "zh": "干草",
+  "ko": "건초",
+  "kor": "geoncho",
+  "mn": {
+   "r": "谐音“嘿”",
+   "d": "割下晒干的草，喂牲畜。hay fever 花粉症（干草季节发作）；谚语 Make hay while the sun shines 趁热打铁。",
+   "fam": [
+    "straw 稻草",
+    "grass 草",
+    "hay fever 花粉症"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Farmers cut and dry grass in summer to make hay, which they feed to cattle during the winter.",
+    "src": "雅思风格",
+    "zh": "农民夏天割草晒干做成干草，冬天用来喂牛。",
+    "ko": "농부들은 여름에 풀을 베고 말려 건초를 만들고, 겨울 동안 그것을 소에게 먹인다.",
+    "g": {
+     "farmers": "n. 农民（复数）| 농부",
+     "cut": "v. 割 | 베다",
+     "dry": "v. 晒干 | 말리다",
+     "grass": "n. 草 | 풀",
+     "summer": "n. 夏天 | 여름",
+     "make": "v. 制作 | 만들다",
+     "hay": "n. 干草 | 건초",
+     "feed": "v. 喂（feed A to B）| 먹이다",
+     "cattle": "n. 牛 | 소",
+     "during": "prep. 在……期间 | ~동안",
+     "winter": "n. 冬天 | 겨울"
+    },
+    "kg": {
+     "농부들은": "농부 + 들 + 은",
+     "여름에": "여름 + 에",
+     "풀을": "풀 + 을",
+     "베고": "베다 + 고",
+     "말려": "말리다（晒干）连接形",
+     "건초를": "건초 + 를",
+     "만들고": "만들다 + 고",
+     "겨울": "冬天",
+     "동안": "期间",
+     "그것을": "그것 + 을",
+     "소에게": "소 + 에게",
+     "먹인다": "먹이다（喂）现在时"
+    },
+    "gram": [
+     {
+      "t": "feed A to B / feed B on A",
+      "d": "“用 A 喂 B”两种说法：feed hay to cattle = feed cattle on hay。",
+      "ex": [
+       {
+        "en": "She fed bread to the ducks.",
+        "zh": "她用面包喂鸭子。",
+        "ko": "그녀는 오리에게 빵을 먹였다."
+       },
+       {
+        "en": "They feed the pigs on corn.",
+        "zh": "他们用玉米喂猪。",
+        "ko": "그들은 돼지에게 옥수수를 먹인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I get hay fever every spring.",
+    "src": "",
+    "zh": "我每年春天都会花粉过敏。",
+    "ko": "나는 봄마다 꽃가루 알레르기가 생긴다.",
+    "g": {
+     "hay": "n. 干草（hay fever 花粉症）| 건초",
+     "fever": "n. 热病 | 열",
+     "every": "adj. 每 | 매",
+     "spring": "n. 春天 | 봄"
+    },
+    "kg": {
+     "나는": "나 + 는",
+     "봄마다": "봄 + 마다",
+     "꽃가루": "花粉",
+     "알레르기가": "알레르기 + 가",
+     "생긴다": "생기다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "mada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hay fever",
+    "zh": "花粉症",
+    "ko": "꽃가루 알레르기"
+   },
+   {
+    "en": "make hay while the sun shines",
+    "zh": "趁热打铁",
+    "ko": "쇠뿔도 단김에 빼라"
+   }
+  ]
+ },
+ {
+  "w": "straw",
+  "ipa": "/strɔː/",
+  "pos": "n.",
+  "zh": "稻草；麦秆；吸管",
+  "ko": "짚；빨대",
+  "kor": "jip",
+  "mn": {
+   "r": "谐音“死桌”",
+   "d": "谷物收割后剩的茎秆＝稻草；空心像管子 → 吸管。the last straw 压垮骆驼的最后一根稻草；straw hat 草帽。",
+   "fam": [
+    "hay 干草",
+    "stalk 茎",
+    "reed 芦苇"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many cafés have replaced plastic straws with paper ones to reduce waste in the oceans.",
+    "src": "雅思风格",
+    "zh": "许多咖啡馆已用纸吸管代替塑料吸管，以减少海洋垃圾。",
+    "ko": "많은 카페가 바다 쓰레기를 줄이기 위해 플라스틱 빨대를 종이 빨대로 바꿨다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "cafés": "n. 咖啡馆（复数）| 카페",
+     "replaced": "v. 替换（过去分词）| 바꿨다",
+     "plastic": "adj. 塑料的 | 플라스틱",
+     "straws": "n. 吸管（复数）| 빨대",
+     "paper": "n. 纸 | 종이",
+     "ones": "pron. 那些（代替 straws）| 것",
+     "reduce": "v. 减少 | 줄이다",
+     "waste": "n. 垃圾 | 쓰레기",
+     "oceans": "n. 海洋（复数）| 바다"
+    },
+    "kg": {
+     "많은": "许多",
+     "카페가": "카페 + 가",
+     "바다": "海",
+     "쓰레기를": "쓰레기 + 를",
+     "줄이기": "줄이다 + 기",
+     "위해": "为了",
+     "플라스틱": "塑料",
+     "빨대를": "빨대 + 를",
+     "종이": "纸",
+     "빨대로": "빨대 + 로",
+     "바꿨다": "바꾸다 过去式"
+    },
+    "gram": [
+     {
+      "t": "one / ones 代替名词",
+      "d": "避免重复可数名词：paper ones = paper straws；单数用 one。",
+      "ex": [
+       {
+        "en": "I don't like this shirt; show me another one.",
+        "zh": "我不喜欢这件衬衫，给我看另一件。",
+        "ko": "이 셔츠는 마음에 안 들어요. 다른 걸 보여 주세요."
+       },
+       {
+        "en": "These apples are better than the green ones.",
+        "zh": "这些苹果比青的好。",
+        "ko": "이 사과들이 초록색 사과보다 낫다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "That was the last straw.",
+    "src": "",
+    "zh": "那是压垮骆驼的最后一根稻草。",
+    "ko": "그게 결정타였다.",
+    "g": {
+     "last": "adj. 最后的 | 마지막",
+     "straw": "n. 稻草 | 지푸라기"
+    },
+    "kg": {
+     "그게": "那个（그것이）",
+     "결정타였다": "결정타（致命一击）+ 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the last straw",
+    "zh": "最后一根稻草",
+    "ko": "결정타"
+   },
+   {
+    "en": "straw hat",
+    "zh": "草帽",
+    "ko": "밀짚모자"
+   }
+  ]
+ },
+ {
+  "w": "reed",
+  "ipa": "/riːd/",
+  "pos": "n.",
+  "zh": "芦苇；簧片",
+  "ko": "갈대；리드",
+  "kor": "galdae",
+  "mn": {
+   "r": "读音同 read",
+   "d": "水边长的芦苇。乐器簧片也叫 reed（单簧管、萨克斯）。reed bed 芦苇荡，可自然净化水。",
+   "fam": [
+    "grass 草",
+    "straw 秸秆",
+    "wetland 湿地"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Reed beds act as natural filters, removing pollutants from water before it flows into the river.",
+    "src": "雅思风格",
+    "zh": "芦苇荡起着天然过滤器的作用，在水流入河之前除去污染物。",
+    "ko": "갈대밭은 자연 정화 장치 역할을 하여 물이 강으로 흘러가기 전에 오염 물질을 제거한다.",
+    "g": {
+     "reed": "n. 芦苇 | 갈대",
+     "beds": "n. 苗床；（一片）| 밭",
+     "act": "v. 起作用（act as）| 역할을 하다",
+     "natural": "adj. 天然的 | 자연의",
+     "filters": "n. 过滤器（复数）| 정화 장치",
+     "removing": "v. 除去（现在分词）| 제거하는",
+     "pollutants": "n. 污染物（复数）| 오염 물질",
+     "water": "n. 水 | 물",
+     "before": "conj. 在……之前 | ~전에",
+     "flows": "v. 流（三单）| 흐르다",
+     "river": "n. 河 | 강"
+    },
+    "kg": {
+     "갈대밭은": "갈대밭（芦苇地）+ 은",
+     "자연": "自然",
+     "정화": "净化",
+     "장치": "装置",
+     "역할을": "역할 + 을",
+     "하여": "하다 + -여",
+     "물이": "물 + 이",
+     "강으로": "강 + 으로",
+     "흘러가기": "흘러가다 + 기",
+     "전에": "之前",
+     "오염": "污染",
+     "물질을": "물질 + 을",
+     "제거한다": "제거하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "act as / serve as",
+      "d": "“充当、起……作用”：act as a guide / serve as a warning。",
+      "ex": [
+       {
+        "en": "Trees act as a barrier against wind.",
+        "zh": "树木起到防风屏障作用。",
+        "ko": "나무는 바람을 막는 방벽 역할을 한다."
+       },
+       {
+        "en": "This room serves as an office.",
+        "zh": "这个房间用作办公室。",
+        "ko": "이 방은 사무실로 쓰인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Ducks were hiding among the reeds.",
+    "src": "",
+    "zh": "鸭子躲在芦苇丛中。",
+    "ko": "오리들이 갈대 사이에 숨어 있었다.",
+    "g": {
+     "ducks": "n. 鸭子（复数）| 오리",
+     "hiding": "v. 躲藏（现在分词）| 숨어 있는",
+     "among": "prep. 在……之中 | ~사이에",
+     "reeds": "n. 芦苇（复数）| 갈대"
+    },
+    "kg": {
+     "오리들이": "오리 + 들 + 이",
+     "갈대": "芦苇",
+     "사이에": "사이 + 에",
+     "숨어": "숨다（藏）连接形",
+     "있었다": "-어 있었다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reed bed",
+    "zh": "芦苇荡",
+    "ko": "갈대밭"
+   }
+  ]
+ },
+ {
+  "w": "thorn",
+  "ipa": "/θɔːn/",
+  "pos": "n.",
+  "zh": "刺；荆棘",
+  "ko": "가시",
+  "kor": "gasi",
+  "mn": {
+   "r": "谐音“扎恩”",
+   "d": "被刺“扎”了一下＝thorn。a thorn in sb's side 眼中钉、肉中刺；thorny problem 棘手的问题。",
+   "fam": [
+    "thorny 多刺的；棘手的",
+    "spine 刺",
+    "rose 玫瑰"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Immigration remains a thorny issue that divides public opinion in many European countries.",
+    "src": "雅思风格",
+    "zh": "移民问题仍是一个棘手的议题，在许多欧洲国家引发舆论分歧。",
+    "ko": "이민은 많은 유럽 국가에서 여론을 분열시키는 까다로운 문제로 남아 있다.",
+    "g": {
+     "immigration": "n. 移民 | 이민",
+     "remains": "v. 仍是（三单）| 남아 있다",
+     "thorny": "adj. 棘手的 | 까다로운",
+     "issue": "n. 议题 | 문제",
+     "divides": "v. 使分裂（三单）| 분열시키다",
+     "public": "adj. 公众的 | 대중의",
+     "opinion": "n. 意见 | 여론",
+     "many": "adj. 许多 | 많은",
+     "european": "adj. 欧洲的 | 유럽의",
+     "countries": "n. 国家（复数）| 국가"
+    },
+    "kg": {
+     "이민은": "이민 + 은",
+     "많은": "许多",
+     "유럽": "欧洲",
+     "국가에서": "국가 + 에서",
+     "여론을": "여론（舆论）+ 을",
+     "분열시키는": "분열시키다 定语形",
+     "까다로운": "까다롭다（棘手）定语形",
+     "문제로": "문제 + 로",
+     "남아": "남다 连接形",
+     "있다": "-아 있다"
+    },
+    "gram": [
+     {
+      "t": "remain + 名词/形容词",
+      "d": "remain 作系动词“仍然是”：remain a problem / remain calm / remain unchanged。",
+      "ex": [
+       {
+        "en": "Please remain seated.",
+        "zh": "请保持就座。",
+        "ko": "자리에 앉아 계세요."
+       },
+       {
+        "en": "Prices remained stable.",
+        "zh": "价格保持稳定。",
+        "ko": "가격은 안정적으로 유지되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "sikida",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Be careful of the thorns on the roses.",
+    "src": "",
+    "zh": "小心玫瑰上的刺。",
+    "ko": "장미 가시를 조심해.",
+    "g": {
+     "careful": "adj. 小心的 | 조심하는",
+     "thorns": "n. 刺（复数）| 가시",
+     "roses": "n. 玫瑰（复数）| 장미"
+    },
+    "kg": {
+     "장미": "玫瑰",
+     "가시를": "가시 + 를",
+     "조심해": "조심하다 半语命令"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a thorn in one's side",
+    "zh": "眼中钉",
+    "ko": "눈엣가시"
+   },
+   {
+    "en": "thorny issue",
+    "zh": "棘手问题",
+    "ko": "까다로운 문제"
+   }
+  ]
+ },
+ {
+  "w": "weed",
+  "ipa": "/wiːd/",
+  "pos": "n./v.",
+  "zh": "杂草；除草；淘汰",
+  "ko": "잡초；잡초를 뽑다；제거하다",
+  "kor": "japcho",
+  "mn": {
+   "r": "谐音“喂的”",
+   "d": "没人“喂”却自己疯长的草＝杂草。weed out 剔除（不合格的人或物）；weedkiller 除草剂。",
+   "fam": [
+    "grass 草",
+    "weed out 淘汰",
+    "herbicide 除草剂"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The first round of interviews is designed to weed out candidates who lack the basic skills.",
+    "src": "雅思风格",
+    "zh": "第一轮面试旨在淘汰缺乏基本技能的候选人。",
+    "ko": "첫 번째 면접은 기본 능력이 부족한 지원자를 걸러 내기 위한 것이다.",
+    "g": {
+     "first": "adj. 第一的 | 첫 번째",
+     "round": "n. 轮 | 회",
+     "interviews": "n. 面试（复数）| 면접",
+     "designed": "v. 设计（be designed to 旨在）| 고안된",
+     "weed": "v. 淘汰（weed out）| 걸러 내다",
+     "candidates": "n. 候选人（复数）| 지원자",
+     "lack": "v. 缺乏 | 부족하다",
+     "basic": "adj. 基本的 | 기본적인",
+     "skills": "n. 技能（复数）| 능력"
+    },
+    "kg": {
+     "첫": "第一",
+     "번째": "第……次",
+     "면접은": "면접 + 은",
+     "기본": "基本",
+     "능력이": "능력 + 이",
+     "부족한": "부족하다 定语形",
+     "지원자를": "지원자 + 를",
+     "걸러": "거르다（过滤）连接形",
+     "내기": "내다 + 기",
+     "위한": "위하다 定语形",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "be designed to do",
+      "d": "“旨在、目的是……”：The program is designed to help beginners。",
+      "ex": [
+       {
+        "en": "This course is designed for beginners.",
+        "zh": "本课程专为初学者设计。",
+        "ko": "이 과정은 초보자를 위해 만들어졌다."
+       },
+       {
+        "en": "The law is designed to protect workers.",
+        "zh": "这项法律旨在保护工人。",
+        "ko": "그 법은 노동자를 보호하기 위한 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "neun_geot",
+     "rel_pres",
+     "nominal"
+    ]
+   },
+   {
+    "en": "I spent the afternoon weeding the garden.",
+    "src": "",
+    "zh": "我花了一下午给花园除草。",
+    "ko": "나는 오후 내내 정원의 잡초를 뽑았다.",
+    "g": {
+     "spent": "v. 度过（spend 过去式）| 보냈다",
+     "afternoon": "n. 下午 | 오후",
+     "weeding": "v. 除草（动名词）| 잡초를 뽑는 것",
+     "garden": "n. 花园 | 정원"
+    },
+    "kg": {
+     "나는": "나 + 는",
+     "오후": "下午",
+     "내내": "始终",
+     "정원의": "정원 + 의",
+     "잡초를": "잡초 + 를",
+     "뽑았다": "뽑다（拔）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "weed out",
+    "zh": "剔除；淘汰",
+    "ko": "걸러 내다"
+   },
+   {
+    "en": "pull weeds",
+    "zh": "拔草",
+    "ko": "잡초를 뽑다"
+   }
+  ]
+ }
+]
