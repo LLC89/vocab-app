@@ -1,0 +1,2294 @@
+[
+ {
+  "w": "vowel",
+  "ipa": "/ˈvaʊəl/",
+  "pos": "n.",
+  "zh": "元音；元音字母",
+  "ko": "모음",
+  "kor": "moeum",
+  "mn": {
+   "r": "拉丁语 vocalis“发声的”",
+   "d": "voc＝声音（voice、vocal）。a、e、i、o、u 是 vowel letters；long/short vowel 长/短元音。",
+   "fam": [
+    "consonant 辅音",
+    "sound 音",
+    "syllable 音节"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Every syllable in English contains at least one vowel sound.",
+    "src": "雅思风格",
+    "zh": "英语的每个音节至少包含一个元音。",
+    "ko": "영어의 모든 음절에는 적어도 하나의 모음 소리가 들어 있다.",
+    "g": {
+     "every": "det. 每个 | 모든",
+     "syllable": "n. 音节 | 음절",
+     "english": "n. 英语 | 영어",
+     "contains": "v. 包含 | 들어 있다",
+     "least": "adv. 至少（at least）| 적어도",
+     "one": "num. 一 | 하나",
+     "vowel": "n. 元音 | 모음",
+     "sound": "n. 声音 | 소리"
+    },
+    "kg": {
+     "영어의": "英语 + 의",
+     "모든": "所有",
+     "음절에는": "音节 + 에 + 는",
+     "적어도": "至少",
+     "하나의": "一个 + 의",
+     "모음": "母音",
+     "소리가": "声音 + 가",
+     "들어": "들다 + 어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "every + 单数名词",
+      "d": "every/each + 单数名词，谓语用单数。",
+      "ex": [
+       {
+        "en": "Every student has a book.",
+        "zh": "每个学生都有一本书。",
+        "ko": "모든 학생은 책이 있다."
+       },
+       {
+        "en": "Each room is clean.",
+        "zh": "每个房间都很干净。",
+        "ko": "방마다 깨끗하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "eodo",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Korean has many vowels.",
+    "src": "",
+    "zh": "韩语有很多元音。",
+    "ko": "한국어에는 모음이 많다.",
+    "g": {
+     "korean": "n. 韩语 | 한국어",
+     "many": "adj. 许多 | 많다",
+     "vowels": "n. 元音（复数）| 모음"
+    },
+    "kg": {
+     "한국어에는": "韩国语 + 에 + 는",
+     "모음이": "母音 + 이",
+     "많다": "多"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "long vowel",
+    "zh": "长元音",
+    "ko": "장모음"
+   }
+  ]
+ },
+ {
+  "w": "consonant",
+  "ipa": "/ˈkɒnsənənt/",
+  "pos": "n./adj.",
+  "zh": "辅音；辅音字母；一致的",
+  "ko": "자음；일치하는",
+  "kor": "jaeum",
+  "mn": {
+   "r": "con(一起) + son(声音) + -ant",
+   "d": "“跟元音一起才能发出声的音”＝辅音。sound/son＝声音（sonic 声音的）。be consonant with 与……一致（正式）。",
+   "fam": [
+    "vowel 元音",
+    "letter 字母",
+    "sound 音"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Korean consonants such as ㄱ and ㄴ were designed to show the shape of the mouth.",
+    "src": "雅思风格",
+    "zh": "ㄱ、ㄴ 等韩文辅音被设计成表现口腔的形状。",
+    "ko": "ㄱ과 ㄴ 같은 한글 자음은 입의 모양을 본떠 만들어졌다.",
+    "g": {
+     "korean": "adj. 韩国的 | 한글",
+     "consonants": "n. 辅音（复数）| 자음",
+     "such": "adj. 像（such as）| 같은",
+     "designed": "v. 设计（过去分词）| 만들어졌다",
+     "show": "v. 表现 | 본뜨다",
+     "shape": "n. 形状 | 모양",
+     "mouth": "n. 嘴 | 입"
+    },
+    "kg": {
+     "ㄱ과": "ㄱ + 과",
+     "ㄴ": "ㄴ",
+     "같은": "像……的",
+     "한글": "韩文",
+     "자음은": "子音 + 은",
+     "입의": "嘴 + 의",
+     "모양을": "模样 + 을",
+     "본떠": "본뜨다 + 어",
+     "만들어졌다": "만들다 被动 过去式"
+    },
+    "gram": [
+     {
+      "t": "be designed to do",
+      "d": "be designed to do = 旨在、被设计用来做……",
+      "ex": [
+       {
+        "en": "The app is designed to help students.",
+        "zh": "这款应用旨在帮助学生。",
+        "ko": "이 앱은 학생들을 돕기 위해 만들어졌다."
+       },
+       {
+        "en": "Seats are designed to be comfortable.",
+        "zh": "座椅设计得很舒适。",
+        "ko": "좌석은 편안하도록 설계되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"B\" is a consonant.",
+    "src": "",
+    "zh": "“B”是辅音字母。",
+    "ko": "\"B\"는 자음이다.",
+    "g": {
+     "b": "n. 字母 B | B",
+     "consonant": "n. 辅音 | 자음"
+    },
+    "kg": {
+     "B는": "B + 는",
+     "자음이다": "子音 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "consonant cluster",
+    "zh": "辅音连缀",
+    "ko": "자음군"
+   }
+  ]
+ },
+ {
+  "w": "alphabet",
+  "ipa": "/ˈælfəbet/",
+  "pos": "n.",
+  "zh": "字母表；全部字母",
+  "ko": "알파벳；자모；문자 체계",
+  "kor": "alpabet",
+  "mn": {
+   "r": "alpha + beta",
+   "d": "希腊字母头两个 α（alpha）β（beta）→ 字母表。alphabetical adj. 按字母顺序的；the Korean alphabet (Hangeul) 韩文字母。",
+   "fam": [
+    "letters 字母",
+    "script 文字",
+    "character 字"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Korean alphabet is often praised as one of the most logical writing systems in the world.",
+    "src": "雅思风格",
+    "zh": "韩文字母常被誉为世界上最合乎逻辑的文字系统之一。",
+    "ko": "한글은 세계에서 가장 논리적인 문자 체계 중 하나로 자주 칭송받는다.",
+    "g": {
+     "korean": "adj. 韩国的 | 한",
+     "alphabet": "n. 字母表 | 글",
+     "often": "adv. 常常 | 자주",
+     "praised": "v. 称赞（过去分词）| 칭송받다",
+     "one": "pron. 之一 | 하나",
+     "most": "adv. 最 | 가장",
+     "logical": "adj. 合逻辑的 | 논리적인",
+     "writing": "n. 文字 | 문자",
+     "systems": "n. 系统（复数）| 체계",
+     "world": "n. 世界 | 세계"
+    },
+    "kg": {
+     "한글은": "韩文 + 은",
+     "세계에서": "世界 + 에서",
+     "가장": "最",
+     "논리적인": "论理的",
+     "문자": "文字",
+     "체계": "体系",
+     "중": "中",
+     "하나로": "一个 + 로",
+     "자주": "常常",
+     "칭송받는다": "称颂 + 받는다"
+    },
+    "gram": [
+     {
+      "t": "one of the + 最高级 + 复数",
+      "d": "one of the most + adj. + 复数名词 = 最……的……之一。",
+      "ex": [
+       {
+        "en": "She is one of the best players.",
+        "zh": "她是最好的选手之一。",
+        "ko": "그녀는 최고의 선수 중 한 명이다."
+       },
+       {
+        "en": "It's one of the oldest cities.",
+        "zh": "它是最古老的城市之一。",
+        "ko": "그곳은 가장 오래된 도시 중 하나다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The English alphabet has 26 letters.",
+    "src": "",
+    "zh": "英语字母表有 26 个字母。",
+    "ko": "영어 알파벳은 26자이다.",
+    "g": {
+     "english": "adj. 英语的 | 영어",
+     "alphabet": "n. 字母表 | 알파벳",
+     "26": "num. 二十六 | 26",
+     "letters": "n. 字母（复数）| 자"
+    },
+    "kg": {
+     "영어": "英语",
+     "알파벳은": "字母表 + 은",
+     "26자이다": "二十六字 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "alphabetical order",
+    "zh": "字母顺序",
+    "ko": "알파벳순"
+   }
+  ]
+ },
+ {
+  "w": "logogram",
+  "ipa": "/ˈlɒɡəɡræm/",
+  "pos": "n.",
+  "zh": "语标；表意符号；词符",
+  "ko": "표어 문자；어표 문자",
+  "kor": "pyoeo munja",
+  "mn": {
+   "r": "logo(词) + gram(写)",
+   "d": "一个符号代表一个词或语素：汉字、&（and）、$（dollar）都是 logograms。对比 alphabet 表音。",
+   "fam": [
+    "character 汉字",
+    "pictograph 象形字",
+    "symbol 符号"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Chinese characters are logograms, so each one represents a word or part of a word rather than a sound.",
+    "src": "雅思风格",
+    "zh": "汉字是语标文字，所以每个字代表一个词或词的一部分，而不是一个音。",
+    "ko": "한자는 표어 문자이므로 각 글자는 소리가 아니라 단어나 단어의 일부를 나타낸다.",
+    "g": {
+     "chinese": "adj. 中国的 | 한",
+     "characters": "n. 文字（复数）| 자",
+     "logograms": "n. 语标（复数）| 표어 문자",
+     "each": "det. 每个 | 각",
+     "one": "pron. 一个 | 글자",
+     "represents": "v. 代表 | 나타내다",
+     "word": "n. 词 | 단어",
+     "part": "n. 部分 | 일부",
+     "rather": "adv. 而不是（rather than）| ~가 아니라",
+     "sound": "n. 音 | 소리"
+    },
+    "kg": {
+     "한자는": "汉字 + 는",
+     "표어": "表语",
+     "문자이므로": "文字 + 이므로",
+     "각": "各",
+     "글자는": "字 + 는",
+     "소리가": "声音 + 가",
+     "아니라": "不是而是",
+     "단어나": "单词 + 나",
+     "단어의": "单词 + 의",
+     "일부를": "一部分 + 를",
+     "나타낸다": "나타내다 现在时"
+    },
+    "gram": [
+     {
+      "t": "A rather than B",
+      "d": "A rather than B = 是 A 而不是 B（A、B 形式对等）。",
+      "ex": [
+       {
+        "en": "I prefer tea rather than coffee.",
+        "zh": "我更喜欢茶而不是咖啡。",
+        "ko": "나는 커피보다 차를 더 좋아한다."
+       },
+       {
+        "en": "Walk rather than drive.",
+        "zh": "步行而不要开车。",
+        "ko": "운전하지 말고 걸어라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "nikka",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"&\" is a logogram for \"and\".",
+    "src": "",
+    "zh": "“&”是代表“and”的符号。",
+    "ko": "\"&\"는 \"and\"를 나타내는 어표 문자다.",
+    "g": {
+     "logogram": "n. 语标 | 어표 문자",
+     "and": "conj. 和 | and"
+    },
+    "kg": {
+     "&는": "& + 는",
+     "and를": "and + 를",
+     "나타내는": "나타내다 + 는",
+     "어표": "语表",
+     "문자다": "文字 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Chinese logograms",
+    "zh": "汉字语标",
+    "ko": "한자 표어 문자"
+   }
+  ]
+ },
+ {
+  "w": "vocabulary",
+  "ipa": "/vəˈkæbjələri/",
+  "pos": "n.",
+  "zh": "词汇；词汇量；词汇表",
+  "ko": "어휘；단어；어휘력",
+  "kor": "eohwi",
+  "mn": {
+   "r": "拉丁语 vocabulum“名称”",
+   "d": "voc＝叫、声音（vocal、advocate）。build/expand your vocabulary 扩大词汇量；a wide range of vocabulary 词汇丰富（雅思评分“Lexical Resource”）。",
+   "fam": [
+    "lexicon 词汇",
+    "words 单词",
+    "terminology 术语"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Reading widely is one of the best ways to expand your vocabulary.",
+    "src": "雅思风格",
+    "zh": "广泛阅读是扩大词汇量的最佳方法之一。",
+    "ko": "폭넓게 읽는 것은 어휘력을 늘리는 가장 좋은 방법 중 하나이다.",
+    "g": {
+     "reading": "v. 阅读（动名词）| 읽는 것",
+     "widely": "adv. 广泛地 | 폭넓게",
+     "one": "pron. 之一 | 하나",
+     "best": "adj. 最好的 | 가장 좋은",
+     "ways": "n. 方法（复数）| 방법",
+     "expand": "v. 扩大 | 늘리다",
+     "your": "pron. 你的 | 너의",
+     "vocabulary": "n. 词汇量 | 어휘력"
+    },
+    "kg": {
+     "폭넓게": "广泛地",
+     "읽는": "읽다 + 는",
+     "것은": "것 + 은",
+     "어휘력을": "语汇力 + 을",
+     "늘리는": "늘리다 + 는",
+     "가장": "最",
+     "좋은": "好的",
+     "방법": "方法",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "the best way to do",
+      "d": "the best way to do sth / of doing sth = 做某事的最好方法。",
+      "ex": [
+       {
+        "en": "The best way to learn is to practise.",
+        "zh": "最好的学习方法是练习。",
+        "ko": "가장 좋은 학습 방법은 연습이다."
+       },
+       {
+        "en": "What's the best way to get there?",
+        "zh": "去那里最好怎么走？",
+        "ko": "거기에 가는 가장 좋은 방법이 뭐야?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "This app helps build vocabulary.",
+    "src": "",
+    "zh": "这个应用帮助积累词汇。",
+    "ko": "이 앱은 어휘력을 키우는 데 도움이 된다.",
+    "g": {
+     "app": "n. 应用 | 앱",
+     "helps": "v. 帮助 | 도움이 되다",
+     "build": "v. 积累 | 키우다",
+     "vocabulary": "n. 词汇 | 어휘력"
+    },
+    "kg": {
+     "이": "这",
+     "앱은": "应用 + 은",
+     "어휘력을": "语汇力 + 을",
+     "키우는": "키우다 + 는",
+     "데": "在……方面",
+     "도움이": "帮助 + 이",
+     "된다": "되다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "expand your vocabulary",
+    "zh": "扩大词汇量",
+    "ko": "어휘력을 늘리다"
+   }
+  ]
+ },
+ {
+  "w": "dictionary",
+  "ipa": "/ˈdɪkʃənri/",
+  "pos": "n.",
+  "zh": "词典；字典",
+  "ko": "사전",
+  "kor": "sajeon",
+  "mn": {
+   "r": "拉丁语 dictio“词语；说”",
+   "d": "dict＝说（predict 预言、dictate 口述）。look sth up in a dictionary 查词典；bilingual dictionary 双语词典；online dictionary 在线词典。",
+   "fam": [
+    "glossary 术语表",
+    "lexicon 词典",
+    "thesaurus 同义词词典"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If you don't know a word, try to guess its meaning before looking it up in a dictionary.",
+    "src": "雅思风格",
+    "zh": "如果你不认识一个词，先试着猜它的意思，再去查词典。",
+    "ko": "모르는 단어가 있으면 사전에서 찾아보기 전에 그 뜻을 추측해 보아라.",
+    "g": {
+     "know": "v. 认识 | 알다",
+     "word": "n. 单词 | 단어",
+     "try": "v. 试图 | ~어 보다",
+     "guess": "v. 猜 | 추측하다",
+     "its": "pron. 它的 | 그",
+     "meaning": "n. 意思 | 뜻",
+     "before": "prep. 在……之前 | ~기 전에",
+     "looking": "v. 查（动名词，look up）| 찾아보다",
+     "dictionary": "n. 词典 | 사전"
+    },
+    "kg": {
+     "모르는": "모르다 + 는",
+     "단어가": "单词 + 가",
+     "있으면": "있다 + 으면",
+     "사전에서": "辞典 + 에서",
+     "찾아보기": "찾아보다 + 기",
+     "전에": "前 + 에",
+     "그": "那个",
+     "뜻을": "意思 + 을",
+     "추측해": "推测 + 해",
+     "보아라": "보다 命令"
+    },
+    "gram": [
+     {
+      "t": "look sth up",
+      "d": "look up a word = look a word up；代词必须放中间：look it up。",
+      "ex": [
+       {
+        "en": "Look it up online.",
+        "zh": "上网查一下。",
+        "ko": "인터넷에서 찾아봐."
+       },
+       {
+        "en": "I looked up the address.",
+        "zh": "我查了地址。",
+        "ko": "주소를 찾아봤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "eo_boda",
+     "myeon",
+     "ga_ra"
+    ]
+   },
+   {
+    "en": "Can I borrow your dictionary?",
+    "src": "",
+    "zh": "我能借你的词典吗？",
+    "ko": "사전 좀 빌려도 될까?",
+    "g": {
+     "borrow": "v. 借 | 빌리다",
+     "your": "pron. 你的 | 너의",
+     "dictionary": "n. 词典 | 사전"
+    },
+    "kg": {
+     "사전": "辞典",
+     "좀": "一下",
+     "빌려도": "빌리다 + 어도",
+     "될까": "되다 + ㄹ까"
+    },
+    "gram": [],
+    "kgr": [
+     "kka",
+     "eodo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "look up in a dictionary",
+    "zh": "查词典",
+    "ko": "사전에서 찾다"
+   }
+  ]
+ },
+ {
+  "w": "idiom",
+  "ipa": "/ˈɪdiəm/",
+  "pos": "n.",
+  "zh": "习语；成语；惯用语；风格",
+  "ko": "관용구；숙어；관용어",
+  "kor": "gwanyonggu",
+  "mn": {
+   "r": "希腊语 idioma“特有的表达”",
+   "d": "idio＝个人的、特有的（idiot 原指“普通个人”）。idiomatic adj. 地道的。It's raining cats and dogs. 就是 idiom。雅思口语用对 idiom 加分，用错减分。",
+   "fam": [
+    "expression 表达",
+    "phrase 短语",
+    "saying 谚语"
+   ]
+  },
+  "ex": [
+   {
+    "en": "\"Break the ice\" is an idiom that means to make people feel more relaxed.",
+    "src": "雅思风格",
+    "zh": "“break the ice”是一个习语，意思是让人们感觉更放松。",
+    "ko": "\"Break the ice\"는 사람들을 더 편안하게 만든다는 뜻의 관용구이다.",
+    "g": {
+     "break": "v. 打破 | break",
+     "ice": "n. 冰 | ice",
+     "idiom": "n. 习语 | 관용구",
+     "means": "v. 意思是 | 뜻",
+     "make": "v. 使 | 만들다",
+     "people": "n. 人们 | 사람들",
+     "feel": "v. 感觉 | 느끼다",
+     "more": "adv. 更 | 더",
+     "relaxed": "adj. 放松的 | 편안한"
+    },
+    "kg": {
+     "Break": "break",
+     "the": "the",
+     "ice는": "ice + 는",
+     "사람들을": "人们 + 을",
+     "더": "更",
+     "편안하게": "便安（舒服）地",
+     "만든다는": "만들다 + 는다는",
+     "뜻의": "意思 + 의",
+     "관용구이다": "惯用句 + 이다"
+    },
+    "gram": [
+     {
+      "t": "make sb feel + adj.",
+      "d": "make sb feel + adj. = 让某人感到……（使役 make + 原形）。",
+      "ex": [
+       {
+        "en": "Music makes me feel happy.",
+        "zh": "音乐让我开心。",
+        "ko": "음악은 나를 행복하게 한다."
+       },
+       {
+        "en": "Don't make him feel bad.",
+        "zh": "别让他难受。",
+        "ko": "그를 기분 나쁘게 하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "daneun",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Learn idioms in context.",
+    "src": "",
+    "zh": "在语境中学习习语。",
+    "ko": "관용구는 문맥 속에서 배워라.",
+    "g": {
+     "learn": "v. 学习 | 배우다",
+     "idioms": "n. 习语（复数）| 관용구",
+     "context": "n. 语境 | 문맥"
+    },
+    "kg": {
+     "관용구는": "惯用句 + 는",
+     "문맥": "文脉",
+     "속에서": "里 + 에서",
+     "배워라": "배우다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_topic",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "idiomatic expression",
+    "zh": "地道的表达",
+    "ko": "관용적 표현"
+   }
+  ]
+ },
+ {
+  "w": "phrase",
+  "ipa": "/freɪz/",
+  "pos": "n./v.",
+  "zh": "短语；词组；措辞；用……措辞",
+  "ko": "구；구절；표현；말로 표현하다",
+  "kor": "gujeol",
+  "mn": {
+   "r": "希腊语 phrasis“说话方式”",
+   "d": "phrasal verb 短语动词（give up）；a useful phrase 实用短语；to phrase it another way 换个说法；phrasebook 常用语手册。",
+   "fam": [
+    "expression 表达",
+    "idiom 习语",
+    "clause 从句"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is better to learn useful phrases than single words because you can use them directly.",
+    "src": "雅思风格",
+    "zh": "学习实用短语比学单个单词好，因为你可以直接使用它们。",
+    "ko": "유용한 구절은 바로 쓸 수 있기 때문에 단어 하나보다 배우는 게 더 낫다.",
+    "g": {
+     "better": "adj. 更好的 | 더 낫다",
+     "learn": "v. 学习 | 배우다",
+     "useful": "adj. 有用的 | 유용한",
+     "phrases": "n. 短语（复数）| 구절",
+     "than": "conj. 比 | ~보다",
+     "single": "adj. 单个的 | 하나",
+     "words": "n. 单词（复数）| 단어",
+     "because": "conj. 因为 | ~기 때문에",
+     "use": "v. 使用 | 쓰다",
+     "directly": "adv. 直接地 | 바로"
+    },
+    "kg": {
+     "유용한": "有用的",
+     "구절은": "句节 + 은",
+     "바로": "直接",
+     "쓸": "쓰다 + ㄹ",
+     "수": "可能",
+     "있기": "있다 + 기",
+     "때문에": "因为",
+     "단어": "单词",
+     "하나보다": "一个 + 보다",
+     "배우는": "배우다 + 는",
+     "게": "것이",
+     "더": "更",
+     "낫다": "好"
+    },
+    "gram": [
+     {
+      "t": "It is better to do A than (to do) B",
+      "d": "It is better to do A than B = 做 A 比做 B 好。",
+      "ex": [
+       {
+        "en": "It's better to ask than to guess.",
+        "zh": "问比猜好。",
+        "ko": "추측하는 것보다 묻는 게 낫다."
+       },
+       {
+        "en": "It's better to be early than late.",
+        "zh": "早到比迟到好。",
+        "ko": "늦는 것보다 일찍 가는 게 낫다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ttaemune",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let me phrase it differently.",
+    "src": "",
+    "zh": "让我换个说法。",
+    "ko": "다르게 표현해 볼게.",
+    "g": {
+     "let": "v. 让 | ~게 하다",
+     "phrase": "v. 措辞 | 표현하다",
+     "differently": "adv. 不同地 | 다르게"
+    },
+    "kg": {
+     "다르게": "不同地",
+     "표현해": "表现 + 해",
+     "볼게": "보다 + ㄹ게"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "phrasal verb",
+    "zh": "短语动词",
+    "ko": "구동사"
+   }
+  ]
+ },
+ {
+  "w": "clause",
+  "ipa": "/klɔːz/",
+  "pos": "n.",
+  "zh": "从句；分句；（法律文件的）条款",
+  "ko": "절；조항",
+  "kor": "jeol",
+  "mn": {
+   "r": "拉丁语 clausula“结尾；条款”",
+   "d": "claus/clos＝关闭（close、closure）：“一个封闭的句子单位”。main clause 主句；relative clause 定语从句；a clause in the contract 合同条款。",
+   "fam": [
+    "sentence 句子",
+    "phrase 短语",
+    "article 条款"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A relative clause gives extra information about a noun, as in \"the man who lives next door\".",
+    "src": "雅思风格",
+    "zh": "定语从句提供关于名词的额外信息，比如“住在隔壁的那个人”。",
+    "ko": "관계절은 \"옆집에 사는 남자\"처럼 명사에 대한 추가 정보를 준다.",
+    "g": {
+     "relative": "adj. 关系的 | 관계",
+     "clause": "n. 从句 | 절",
+     "gives": "v. 提供 | 주다",
+     "extra": "adj. 额外的 | 추가",
+     "information": "n. 信息 | 정보",
+     "noun": "n. 名词 | 명사",
+     "man": "n. 男人 | 남자",
+     "who": "pron. （关系代词）| ~는",
+     "lives": "v. 居住 | 살다",
+     "next": "adj. 隔壁的（next door）| 옆집",
+     "door": "n. 门 | 집"
+    },
+    "kg": {
+     "관계절은": "关系节 + 은",
+     "옆집에": "隔壁 + 에",
+     "사는": "살다 + 는",
+     "남자처럼": "男子 + 처럼",
+     "명사에": "名词 + 에",
+     "대한": "对于……的",
+     "추가": "追加",
+     "정보를": "情报 + 를",
+     "준다": "주다 现在时"
+    },
+    "gram": [
+     {
+      "t": "定语从句 who/which/that",
+      "d": "先行词是人用 who/that，是物用 which/that。",
+      "ex": [
+       {
+        "en": "The girl who sings is my sister.",
+        "zh": "唱歌的女孩是我妹妹。",
+        "ko": "노래하는 소녀는 내 여동생이다."
+       },
+       {
+        "en": "The book that I read was good.",
+        "zh": "我读的那本书很好。",
+        "ko": "내가 읽은 책은 좋았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "cheoreom",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Read every clause of the contract.",
+    "src": "",
+    "zh": "仔细阅读合同的每一条款。",
+    "ko": "계약서의 모든 조항을 읽어라.",
+    "g": {
+     "read": "v. 阅读 | 읽다",
+     "every": "det. 每个 | 모든",
+     "clause": "n. 条款 | 조항",
+     "contract": "n. 合同 | 계약서"
+    },
+    "kg": {
+     "계약서의": "契约书 + 의",
+     "모든": "所有",
+     "조항을": "条项 + 을",
+     "읽어라": "읽다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "relative clause",
+    "zh": "定语从句",
+    "ko": "관계절"
+   },
+   {
+    "en": "main clause",
+    "zh": "主句",
+    "ko": "주절"
+   }
+  ]
+ },
+ {
+  "w": "expression",
+  "ipa": "/ɪkˈspreʃn/",
+  "pos": "n.",
+  "zh": "表达；词语；表情；表现",
+  "ko": "표현；어구；표정",
+  "kor": "pyohyeon",
+  "mn": {
+   "r": "ex(出) + press(压) + -ion",
+   "d": "“把想法压出来”＝表达。express v. 表达；facial expression 面部表情；freedom of expression 言论自由；a common expression 常用说法。",
+   "fam": [
+    "phrase 短语",
+    "look 表情",
+    "statement 陈述"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Art is a powerful form of self-expression for many young people.",
+    "src": "雅思风格",
+    "zh": "对许多年轻人来说，艺术是一种强有力的自我表达形式。",
+    "ko": "많은 젊은이들에게 예술은 강력한 자기표현의 형태이다.",
+    "g": {
+     "art": "n. 艺术 | 예술",
+     "powerful": "adj. 强有力的 | 강력한",
+     "form": "n. 形式 | 형태",
+     "self-expression": "n. 自我表达 | 자기표현",
+     "many": "adj. 许多 | 많은",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人们 | 이들"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "젊은이들에게": "年轻人们 + 에게",
+     "예술은": "艺术 + 은",
+     "강력한": "强力的",
+     "자기표현의": "自己表现 + 의",
+     "형태이다": "形态 + 이다"
+    },
+    "gram": [
+     {
+      "t": "self- 合成词",
+      "d": "self- + n. = 自我……：self-expression、self-confidence、self-control。",
+      "ex": [
+       {
+        "en": "She lacks self-confidence.",
+        "zh": "她缺乏自信。",
+        "ko": "그녀는 자신감이 부족하다."
+       },
+       {
+        "en": "Self-control is important.",
+        "zh": "自制力很重要。",
+        "ko": "자제력은 중요하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ege"
+    ]
+   },
+   {
+    "en": "Her expression changed suddenly.",
+    "src": "",
+    "zh": "她的表情突然变了。",
+    "ko": "그녀의 표정이 갑자기 바뀌었다.",
+    "g": {
+     "her": "pron. 她的 | 그녀의",
+     "expression": "n. 表情 | 표정",
+     "changed": "v. 改变（过去式）| 바뀌었다",
+     "suddenly": "adv. 突然 | 갑자기"
+    },
+    "kg": {
+     "그녀의": "她 + 의",
+     "표정이": "表情 + 이",
+     "갑자기": "突然",
+     "바뀌었다": "바뀌다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "facial expression",
+    "zh": "面部表情",
+    "ko": "얼굴 표정"
+   },
+   {
+    "en": "freedom of expression",
+    "zh": "言论自由",
+    "ko": "표현의 자유"
+   }
+  ]
+ },
+ {
+  "w": "tense",
+  "ipa": "/tens/",
+  "pos": "n./adj./v.",
+  "zh": "（动词的）时态；紧张的；绷紧的；使紧张",
+  "ko": "시제；긴장한；팽팽한；긴장시키다",
+  "kor": "sije",
+  "mn": {
+   "r": "名词来自拉丁语 tempus“时间”；形容词来自 tendere“拉紧”",
+   "d": "两个来源同拼写：时态（past tense）/紧张的（tension n.）。present perfect tense 现在完成时；a tense atmosphere 紧张的气氛。",
+   "fam": [
+    "nervous 紧张的",
+    "stressed 有压力的",
+    "relaxed 放松的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many students make mistakes with the present perfect tense in their essays.",
+    "src": "雅思风格",
+    "zh": "许多学生在作文中用错现在完成时。",
+    "ko": "많은 학생들이 에세이에서 현재완료 시제를 틀린다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "students": "n. 学生（复数）| 학생들",
+     "make": "v. 犯（错）| 틀리다",
+     "mistakes": "n. 错误（复数）| 틀리다",
+     "present": "adj. 现在的 | 현재",
+     "perfect": "adj. 完成的 | 완료",
+     "tense": "n. 时态 | 시제",
+     "their": "pron. 他们的 | 그들의",
+     "essays": "n. 作文（复数）| 에세이"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "학생들이": "学生们 + 이",
+     "에세이에서": "作文 + 에서",
+     "현재완료": "现在完了",
+     "시제를": "时制 + 를",
+     "틀린다": "틀리다 现在时"
+    },
+    "gram": [
+     {
+      "t": "make a mistake",
+      "d": "make a mistake (with/in) = 犯错；by mistake = 错误地。",
+      "ex": [
+       {
+        "en": "Everyone makes mistakes.",
+        "zh": "人人都会犯错。",
+        "ko": "누구나 실수한다."
+       },
+       {
+        "en": "I took your bag by mistake.",
+        "zh": "我误拿了你的包。",
+        "ko": "실수로 네 가방을 가져갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I felt tense before the interview.",
+    "src": "",
+    "zh": "面试前我很紧张。",
+    "ko": "면접 전에 나는 긴장했다.",
+    "g": {
+     "felt": "v. 感到（feel 过去式）| 느꼈다",
+     "tense": "adj. 紧张的 | 긴장한",
+     "before": "prep. 在……之前 | 전에",
+     "interview": "n. 面试 | 면접"
+    },
+    "kg": {
+     "면접": "面接（面试）",
+     "전에": "前 + 에",
+     "나는": "我 + 는",
+     "긴장했다": "紧张 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "past tense",
+    "zh": "过去时",
+    "ko": "과거 시제"
+   },
+   {
+    "en": "a tense atmosphere",
+    "zh": "紧张的气氛",
+    "ko": "긴장된 분위기"
+   }
+  ]
+ },
+ {
+  "w": "prefix",
+  "ipa": "/ˈpriːfɪks/",
+  "pos": "n.",
+  "zh": "前缀；（电话号码的）前缀；称谓",
+  "ko": "접두사；국번",
+  "kor": "jeopdusa",
+  "mn": {
+   "r": "pre(前) + fix(固定)",
+   "d": "“固定在前面的”＝前缀。un-、dis-、re-、pre- 都是 prefix：happy → unhappy。对比 suffix 后缀。",
+   "fam": [
+    "suffix 后缀",
+    "affix 词缀",
+    "root 词根"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Knowing common prefixes like \"un-\" and \"re-\" can help you guess the meaning of new words.",
+    "src": "雅思风格",
+    "zh": "了解 un-、re- 这类常见前缀可以帮你猜出生词的意思。",
+    "ko": "\"un-\"이나 \"re-\" 같은 흔한 접두사를 알면 새 단어의 뜻을 추측하는 데 도움이 된다.",
+    "g": {
+     "knowing": "v. 了解（动名词）| 알면",
+     "common": "adj. 常见的 | 흔한",
+     "prefixes": "n. 前缀（复数）| 접두사",
+     "like": "prep. 像 | 같은",
+     "un-": "prefix. 不 | un-",
+     "re-": "prefix. 再 | re-",
+     "help": "v. 帮助 | 도움이 되다",
+     "guess": "v. 猜 | 추측하다",
+     "meaning": "n. 意思 | 뜻",
+     "new": "adj. 新的 | 새",
+     "words": "n. 单词（复数）| 단어"
+    },
+    "kg": {
+     "un-이나": "un- + 이나",
+     "re-": "re-",
+     "같은": "像……的",
+     "흔한": "常见的",
+     "접두사를": "接头辞 + 를",
+     "알면": "알다 + 면",
+     "새": "新",
+     "단어의": "单词 + 의",
+     "뜻을": "意思 + 을",
+     "추측하는": "推测 + 하는",
+     "데": "在……方面",
+     "도움이": "帮助 + 이",
+     "된다": "되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "否定前缀",
+      "d": "un-/in-/im-/dis- 表否定：unhappy、invisible、impossible、dislike。",
+      "ex": [
+       {
+        "en": "That's impossible!",
+        "zh": "那不可能！",
+        "ko": "그건 불가능해!"
+       },
+       {
+        "en": "I dislike crowds.",
+        "zh": "我不喜欢人群。",
+        "ko": "나는 사람 많은 곳을 싫어한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "myeon",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "\"Pre-\" is a prefix meaning \"before\".",
+    "src": "",
+    "zh": "“pre-”是表示“之前”的前缀。",
+    "ko": "\"pre-\"는 \"이전\"을 뜻하는 접두사다.",
+    "g": {
+     "pre-": "prefix. 之前 | pre-",
+     "prefix": "n. 前缀 | 접두사",
+     "meaning": "v. 意思是（现在分词）| 뜻하는",
+     "before": "prep. 之前 | 이전"
+    },
+    "kg": {
+     "pre-는": "pre- + 는",
+     "이전을": "以前 + 을",
+     "뜻하는": "뜻하다 + 는",
+     "접두사다": "接头辞 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "negative prefix",
+    "zh": "否定前缀",
+    "ko": "부정 접두사"
+   }
+  ]
+ },
+ {
+  "w": "suffix",
+  "ipa": "/ˈsʌfɪks/",
+  "pos": "n.",
+  "zh": "后缀；词尾",
+  "ko": "접미사",
+  "kor": "jeommisa",
+  "mn": {
+   "r": "suf(=sub 在下/后) + fix(固定)",
+   "d": "“固定在后面的”＝后缀。-tion、-ness、-ful、-ly：kind → kindness → kindly。后缀常改变词性。",
+   "fam": [
+    "prefix 前缀",
+    "ending 词尾",
+    "affix 词缀"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The suffix \"-ful\" turns nouns into adjectives, as in \"hope\" and \"hopeful\".",
+    "src": "雅思风格",
+    "zh": "后缀 -ful 把名词变成形容词，比如 hope 和 hopeful。",
+    "ko": "접미사 \"-ful\"은 \"hope\"와 \"hopeful\"처럼 명사를 형용사로 바꾼다.",
+    "g": {
+     "suffix": "n. 后缀 | 접미사",
+     "-ful": "suffix. 充满……的 | -ful",
+     "turns": "v. 把……变成 | 바꾸다",
+     "nouns": "n. 名词（复数）| 명사",
+     "adjectives": "n. 形容词（复数）| 형용사",
+     "hope": "n. 希望 | hope",
+     "hopeful": "adj. 有希望的 | hopeful"
+    },
+    "kg": {
+     "접미사": "接尾辞",
+     "-ful은": "-ful + 은",
+     "hope와": "hope + 와",
+     "hopeful처럼": "hopeful + 처럼",
+     "명사를": "名词 + 를",
+     "형용사로": "形容词 + 로",
+     "바꾼다": "바꾸다 现在时"
+    },
+    "gram": [
+     {
+      "t": "turn A into B",
+      "d": "turn/change/convert A into B = 把 A 变成 B。",
+      "ex": [
+       {
+        "en": "Heat turns water into steam.",
+        "zh": "热把水变成蒸汽。",
+        "ko": "열은 물을 증기로 바꾼다."
+       },
+       {
+        "en": "They turned the barn into a café.",
+        "zh": "他们把谷仓改成了咖啡馆。",
+        "ko": "그들은 헛간을 카페로 바꿨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "cheoreom",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"-ness\" is a common suffix.",
+    "src": "",
+    "zh": "“-ness”是常见后缀。",
+    "ko": "\"-ness\"는 흔한 접미사다.",
+    "g": {
+     "-ness": "suffix. 名词后缀 | -ness",
+     "common": "adj. 常见的 | 흔한",
+     "suffix": "n. 后缀 | 접미사"
+    },
+    "kg": {
+     "-ness는": "-ness + 는",
+     "흔한": "常见的",
+     "접미사다": "接尾辞 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "noun suffix",
+    "zh": "名词后缀",
+    "ko": "명사 접미사"
+   }
+  ]
+ },
+ {
+  "w": "abbreviation",
+  "ipa": "/əˌbriːviˈeɪʃn/",
+  "pos": "n.",
+  "zh": "缩写；缩略词；缩写形式",
+  "ko": "약어；약자；줄임말",
+  "kor": "yageo",
+  "mn": {
+   "r": "ab(加强) + brev(短) + -iation",
+   "d": "brev＝短（brief 简短的）。abbreviate v. 缩写；UN 是 United Nations 的 abbreviation；e.g.、etc. 都是缩写。",
+   "fam": [
+    "acronym 首字母缩写词",
+    "short form 简称",
+    "initials 首字母"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Avoid using abbreviations such as \"etc.\" in formal academic essays.",
+    "src": "雅思风格",
+    "zh": "在正式的学术作文中避免使用 etc. 之类的缩写。",
+    "ko": "격식 있는 학술 에세이에서는 \"etc.\" 같은 약어를 쓰지 마라.",
+    "g": {
+     "avoid": "v. 避免 | ~지 마라",
+     "using": "v. 使用（动名词）| 쓰다",
+     "abbreviations": "n. 缩写（复数）| 약어",
+     "such": "adj. 像（such as）| 같은",
+     "etc": "abbr. 等等 | etc",
+     "formal": "adj. 正式的 | 격식 있는",
+     "academic": "adj. 学术的 | 학술",
+     "essays": "n. 作文（复数）| 에세이"
+    },
+    "kg": {
+     "격식": "格式",
+     "있는": "있다 + 는",
+     "학술": "学术",
+     "에세이에서는": "作文 + 에서 + 는",
+     "etc.": "等等",
+     "같은": "像……的",
+     "약어를": "略语 + 를",
+     "쓰지": "쓰다 + 지",
+     "마라": "말다 命令"
+    },
+    "gram": [
+     {
+      "t": "avoid doing",
+      "d": "avoid + V-ing = 避免做……（不能接 to do）。",
+      "ex": [
+       {
+        "en": "Avoid eating late at night.",
+        "zh": "避免深夜进食。",
+        "ko": "밤늦게 먹는 것을 피해라."
+       },
+       {
+        "en": "He avoided answering.",
+        "zh": "他回避回答。",
+        "ko": "그는 대답을 피했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_mara",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "\"Dr\" is an abbreviation for \"Doctor\".",
+    "src": "",
+    "zh": "“Dr”是“Doctor”的缩写。",
+    "ko": "\"Dr\"는 \"Doctor\"의 약어다.",
+    "g": {
+     "dr": "abbr. 博士/医生 | Dr",
+     "abbreviation": "n. 缩写 | 약어",
+     "doctor": "n. 医生；博士 | Doctor"
+    },
+    "kg": {
+     "Dr는": "Dr + 는",
+     "Doctor의": "Doctor + 의",
+     "약어다": "略语 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "abbreviation for",
+    "zh": "……的缩写",
+    "ko": "~의 약어"
+   }
+  ]
+ },
+ {
+  "w": "synonym",
+  "ipa": "/ˈsɪnənɪm/",
+  "pos": "n.",
+  "zh": "同义词；近义词",
+  "ko": "동의어；유의어",
+  "kor": "donguieo",
+  "mn": {
+   "r": "syn(相同) + onym(名称)",
+   "d": "onym＝名（anonymous 匿名的、antonym 反义词）。雅思写作要用 synonyms 改写题目（paraphrase）来避免重复。",
+   "fam": [
+    "equivalent 对等词",
+    "antonym 反义词",
+    "paraphrase 改写"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Using synonyms helps you avoid repeating the same words in your writing.",
+    "src": "雅思风格",
+    "zh": "使用同义词有助于你在写作中避免重复同样的词。",
+    "ko": "동의어를 사용하면 글에서 같은 단어를 반복하는 것을 피할 수 있다.",
+    "g": {
+     "using": "v. 使用（动名词）| 사용하면",
+     "synonyms": "n. 同义词（复数）| 동의어",
+     "helps": "v. 有助于 | ~ㄹ 수 있다",
+     "avoid": "v. 避免 | 피하다",
+     "repeating": "v. 重复（动名词）| 반복하다",
+     "same": "adj. 相同的 | 같은",
+     "words": "n. 单词（复数）| 단어",
+     "writing": "n. 写作 | 글"
+    },
+    "kg": {
+     "동의어를": "同义语 + 를",
+     "사용하면": "使用 + 하면",
+     "글에서": "文章 + 에서",
+     "같은": "相同的",
+     "단어를": "单词 + 를",
+     "반복하는": "反复 + 하는",
+     "것을": "것 + 을",
+     "피할": "避 + 할",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "synonym for",
+      "d": "a synonym for X = X 的同义词（介词 for）。",
+      "ex": [
+       {
+        "en": "\"Big\" is a synonym for \"large\".",
+        "zh": "“big”是“large”的同义词。",
+        "ko": "\"big\"은 \"large\"의 동의어다."
+       },
+       {
+        "en": "Give me a synonym for \"happy\".",
+        "zh": "给我一个“happy”的同义词。",
+        "ko": "\"happy\"의 동의어를 말해 봐."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "myeon",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "\"Begin\" and \"start\" are synonyms.",
+    "src": "",
+    "zh": "“begin”和“start”是同义词。",
+    "ko": "\"begin\"과 \"start\"는 동의어다.",
+    "g": {
+     "begin": "v. 开始 | begin",
+     "start": "v. 开始 | start",
+     "synonyms": "n. 同义词（复数）| 동의어"
+    },
+    "kg": {
+     "begin과": "begin + 과",
+     "start는": "start + 는",
+     "동의어다": "同义语 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_wa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a synonym for",
+    "zh": "……的同义词",
+    "ko": "~의 동의어"
+   }
+  ]
+ },
+ {
+  "w": "antonym",
+  "ipa": "/ˈæntənɪm/",
+  "pos": "n.",
+  "zh": "反义词",
+  "ko": "반의어；반대말",
+  "kor": "banuieo",
+  "mn": {
+   "r": "ant(i)(相反) + onym(名称)",
+   "d": "anti＝反（antibiotic 抗生素、antisocial 反社会的）。hot 的 antonym 是 cold。",
+   "fam": [
+    "opposite 反义词",
+    "synonym 同义词",
+    "contrary 相反"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A good way to remember a word is to learn its antonym at the same time.",
+    "src": "雅思风格",
+    "zh": "记单词的一个好方法是同时学习它的反义词。",
+    "ko": "단어를 기억하는 좋은 방법은 반의어를 동시에 배우는 것이다.",
+    "g": {
+     "good": "adj. 好的 | 좋은",
+     "way": "n. 方法 | 방법",
+     "remember": "v. 记住 | 기억하다",
+     "word": "n. 单词 | 단어",
+     "learn": "v. 学习 | 배우다",
+     "its": "pron. 它的 | 그",
+     "antonym": "n. 反义词 | 반의어",
+     "same": "adj. 相同的 | 동",
+     "time": "n. 时间（at the same time）| 시에"
+    },
+    "kg": {
+     "단어를": "单词 + 를",
+     "기억하는": "记忆 + 하는",
+     "좋은": "好的",
+     "방법은": "方法 + 은",
+     "반의어를": "反义语 + 를",
+     "동시에": "同时 + 에",
+     "배우는": "배우다 + 는",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "at the same time",
+      "d": "at the same time = 同时；然而（转折，用于句首）。",
+      "ex": [
+       {
+        "en": "They arrived at the same time.",
+        "zh": "他们同时到达。",
+        "ko": "그들은 동시에 도착했다."
+       },
+       {
+        "en": "It's cheap. At the same time, it's slow.",
+        "zh": "它便宜，但同时也慢。",
+        "ko": "싸다. 하지만 동시에 느리다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "What is the antonym of \"ancient\"?",
+    "src": "",
+    "zh": "“ancient”的反义词是什么？",
+    "ko": "\"ancient\"의 반의어는 뭐야?",
+    "g": {
+     "antonym": "n. 反义词 | 반의어",
+     "ancient": "adj. 古代的 | ancient"
+    },
+    "kg": {
+     "ancient의": "ancient + 의",
+     "반의어는": "反义语 + 는",
+     "뭐야": "什么"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the antonym of",
+    "zh": "……的反义词",
+    "ko": "~의 반의어"
+   }
+  ]
+ },
+ {
+  "w": "noun",
+  "ipa": "/naʊn/",
+  "pos": "n.",
+  "zh": "名词",
+  "ko": "명사",
+  "kor": "myeongsa",
+  "mn": {
+   "r": "拉丁语 nomen“名字”",
+   "d": "nom/nown＝名（nominate 提名、renowned 著名的）。countable/uncountable noun 可数/不可数名词；proper noun 专有名词。",
+   "fam": [
+    "pronoun 代词",
+    "verb 动词",
+    "adjective 形容词"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In English, uncountable nouns like \"advice\" and \"information\" do not have a plural form.",
+    "src": "雅思风格",
+    "zh": "在英语中，advice、information 这样的不可数名词没有复数形式。",
+    "ko": "영어에서 \"advice\"나 \"information\" 같은 불가산 명사는 복수형이 없다.",
+    "g": {
+     "english": "n. 英语 | 영어",
+     "uncountable": "adj. 不可数的 | 불가산",
+     "nouns": "n. 名词（复数）| 명사",
+     "like": "prep. 像 | 같은",
+     "advice": "n. 建议 | advice",
+     "information": "n. 信息 | information",
+     "plural": "adj. 复数的 | 복수",
+     "form": "n. 形式 | 형"
+    },
+    "kg": {
+     "영어에서": "英语 + 에서",
+     "advice나": "advice + 나",
+     "information": "information",
+     "같은": "像……的",
+     "불가산": "不可算",
+     "명사는": "名词 + 는",
+     "복수형이": "复数形 + 이",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "不可数名词",
+      "d": "advice、information、furniture、news 不可数：a piece of advice。",
+      "ex": [
+       {
+        "en": "Can I give you a piece of advice?",
+        "zh": "我能给你一条建议吗？",
+        "ko": "조언 하나 해도 될까?"
+       },
+       {
+        "en": "The news is good.",
+        "zh": "消息是好的。",
+        "ko": "좋은 소식이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "\"Happiness\" is a noun.",
+    "src": "",
+    "zh": "“happiness”是名词。",
+    "ko": "\"happiness\"는 명사다.",
+    "g": {
+     "happiness": "n. 幸福 | happiness",
+     "noun": "n. 名词 | 명사"
+    },
+    "kg": {
+     "happiness는": "happiness + 는",
+     "명사다": "名词 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "countable noun",
+    "zh": "可数名词",
+    "ko": "가산 명사"
+   },
+   {
+    "en": "proper noun",
+    "zh": "专有名词",
+    "ko": "고유 명사"
+   }
+  ]
+ },
+ {
+  "w": "singular",
+  "ipa": "/ˈsɪŋɡjələ(r)/",
+  "pos": "adj./n.",
+  "zh": "单数的；单一的；非凡的；单数（形式）",
+  "ko": "단수의；단일의；뛰어난；단수형",
+  "kor": "dansu",
+  "mn": {
+   "r": "拉丁语 singularis“单个的”",
+   "d": "single（单个的）同源。singular noun 单数名词；singular verb 单数动词；a singular achievement 非凡的成就（正式）。",
+   "fam": [
+    "plural 复数的",
+    "single 单个的",
+    "unique 独特的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "\"Everyone\" takes a singular verb, so we say \"Everyone is here\", not \"Everyone are here\".",
+    "src": "雅思风格",
+    "zh": "“everyone”接单数动词，所以我们说“Everyone is here”而不是“Everyone are here”。",
+    "ko": "\"everyone\"은 단수 동사를 쓰므로 \"Everyone are here\"가 아니라 \"Everyone is here\"라고 한다.",
+    "g": {
+     "everyone": "pron. 每个人 | everyone",
+     "takes": "v. 接用 | 쓰다",
+     "singular": "adj. 单数的 | 단수",
+     "verb": "n. 动词 | 동사",
+     "say": "v. 说 | ~라고 하다",
+     "here": "adv. 这里 | here"
+    },
+    "kg": {
+     "everyone은": "everyone + 은",
+     "단수": "单数",
+     "동사를": "动词 + 를",
+     "쓰므로": "쓰다 + 므로",
+     "Everyone": "everyone",
+     "are": "are",
+     "here가": "here + 가",
+     "아니라": "不是而是",
+     "is": "is",
+     "here라고": "here + 라고",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "不定代词作主语",
+      "d": "everyone/somebody/nothing 作主语，谓语用单数。",
+      "ex": [
+       {
+        "en": "Somebody is at the door.",
+        "zh": "有人在门口。",
+        "ko": "누가 문 앞에 있다."
+       },
+       {
+        "en": "Nothing was changed.",
+        "zh": "什么都没变。",
+        "ko": "아무것도 바뀌지 않았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "nikka",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"Mouse\" is singular; \"mice\" is plural.",
+    "src": "",
+    "zh": "“mouse”是单数，“mice”是复数。",
+    "ko": "\"mouse\"는 단수이고 \"mice\"는 복수다.",
+    "g": {
+     "mouse": "n. 老鼠 | mouse",
+     "singular": "adj. 单数的 | 단수",
+     "mice": "n. 老鼠（复数）| mice",
+     "plural": "adj. 复数的 | 복수"
+    },
+    "kg": {
+     "mouse는": "mouse + 는",
+     "단수이고": "单数 + 이고",
+     "mice는": "mice + 는",
+     "복수다": "复数 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "singular form",
+    "zh": "单数形式",
+    "ko": "단수형"
+   }
+  ]
+ },
+ {
+  "w": "plural",
+  "ipa": "/ˈplʊərəl/",
+  "pos": "adj./n.",
+  "zh": "复数的；多元的；复数（形式）",
+  "ko": "복수의；다원적인；복수형",
+  "kor": "boksu",
+  "mn": {
+   "r": "拉丁语 plus/pluris“更多”",
+   "d": "plus（加）同源。plural form 复数形式；irregular plural 不规则复数（child → children）；pluralistic society 多元社会。",
+   "fam": [
+    "singular 单数的",
+    "multiple 多个的",
+    "diverse 多元的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some nouns have irregular plural forms, such as \"child\" and \"children\".",
+    "src": "雅思风格",
+    "zh": "有些名词有不规则的复数形式，比如 child 和 children。",
+    "ko": "어떤 명사들은 \"child\"와 \"children\"처럼 불규칙한 복수형을 가진다.",
+    "g": {
+     "some": "det. 一些 | 어떤",
+     "nouns": "n. 名词（复数）| 명사들",
+     "irregular": "adj. 不规则的 | 불규칙한",
+     "plural": "adj. 复数的 | 복수",
+     "forms": "n. 形式（复数）| 형",
+     "such": "adj. 像（such as）| ~처럼",
+     "child": "n. 孩子 | child",
+     "children": "n. 孩子们 | children"
+    },
+    "kg": {
+     "어떤": "某些",
+     "명사들은": "名词们 + 은",
+     "child와": "child + 와",
+     "children처럼": "children + 처럼",
+     "불규칙한": "不规则的",
+     "복수형을": "复数形 + 을",
+     "가진다": "가지다 现在时"
+    },
+    "gram": [
+     {
+      "t": "不规则复数",
+      "d": "man→men, foot→feet, tooth→teeth, person→people, sheep→sheep。",
+      "ex": [
+       {
+        "en": "My feet hurt.",
+        "zh": "我脚疼。",
+        "ko": "발이 아프다."
+       },
+       {
+        "en": "There are ten sheep.",
+        "zh": "有十只羊。",
+        "ko": "양이 열 마리 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "cheoreom",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "What is the plural of \"fish\"?",
+    "src": "",
+    "zh": "“fish”的复数是什么？",
+    "ko": "\"fish\"의 복수형은 뭐야?",
+    "g": {
+     "plural": "n. 复数 | 복수형",
+     "fish": "n. 鱼 | fish"
+    },
+    "kg": {
+     "fish의": "fish + 의",
+     "복수형은": "复数形 + 은",
+     "뭐야": "什么"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "irregular plural",
+    "zh": "不规则复数",
+    "ko": "불규칙 복수형"
+   }
+  ]
+ },
+ {
+  "w": "pronoun",
+  "ipa": "/ˈprəʊnaʊn/",
+  "pos": "n.",
+  "zh": "代词",
+  "ko": "대명사",
+  "kor": "daemyeongsa",
+  "mn": {
+   "r": "pro(代替) + noun(名词)",
+   "d": "“代替名词的词”＝代词：he、she、it、they、this。personal/relative pronoun 人称/关系代词。",
+   "fam": [
+    "noun 名词",
+    "reference 指代",
+    "antecedent 先行词"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Using pronouns like \"it\" and \"they\" correctly helps make your writing more coherent.",
+    "src": "雅思风格",
+    "zh": "正确使用 it、they 等代词有助于让文章更连贯。",
+    "ko": "\"it\"이나 \"they\" 같은 대명사를 바르게 쓰면 글이 더 일관성 있게 된다.",
+    "g": {
+     "using": "v. 使用（动名词）| 쓰면",
+     "pronouns": "n. 代词（复数）| 대명사",
+     "like": "prep. 像 | 같은",
+     "it": "pron. 它 | it",
+     "they": "pron. 他们 | they",
+     "correctly": "adv. 正确地 | 바르게",
+     "helps": "v. 有助于 | 되다",
+     "make": "v. 使 | 되다",
+     "your": "pron. 你的 | 너의",
+     "writing": "n. 文章 | 글",
+     "more": "adv. 更 | 더",
+     "coherent": "adj. 连贯的 | 일관성 있는"
+    },
+    "kg": {
+     "it이나": "it + 이나",
+     "they": "they",
+     "같은": "像……的",
+     "대명사를": "代名词 + 를",
+     "바르게": "正确地",
+     "쓰면": "쓰다 + 면",
+     "글이": "文章 + 이",
+     "더": "更",
+     "일관성": "一贯性",
+     "있게": "있다 + 게",
+     "된다": "되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "help (to) do",
+      "d": "help + (to) do = 有助于……（to 常省）。",
+      "ex": [
+       {
+        "en": "Exercise helps reduce stress.",
+        "zh": "运动有助于减压。",
+        "ko": "운동은 스트레스를 줄이는 데 도움이 된다."
+       },
+       {
+        "en": "This will help you sleep.",
+        "zh": "这会帮你入睡。",
+        "ko": "이것이 잠드는 데 도움이 될 거야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_doeda",
+     "myeon",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "\"She\" is a personal pronoun.",
+    "src": "",
+    "zh": "“she”是人称代词。",
+    "ko": "\"she\"는 인칭 대명사다.",
+    "g": {
+     "she": "pron. 她 | she",
+     "personal": "adj. 人称的 | 인칭",
+     "pronoun": "n. 代词 | 대명사"
+    },
+    "kg": {
+     "she는": "she + 는",
+     "인칭": "人称",
+     "대명사다": "代名词 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "personal pronoun",
+    "zh": "人称代词",
+    "ko": "인칭 대명사"
+   }
+  ]
+ },
+ {
+  "w": "verb",
+  "ipa": "/vɜːb/",
+  "pos": "n.",
+  "zh": "动词",
+  "ko": "동사",
+  "kor": "dongsa",
+  "mn": {
+   "r": "拉丁语 verbum“词”",
+   "d": "verbal adj. 口头的；动词的。regular/irregular verb 规则/不规则动词；phrasal verb 短语动词；auxiliary verb 助动词。",
+   "fam": [
+    "noun 名词",
+    "adverb 副词",
+    "action 动作"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Irregular verbs like \"go\" and \"went\" must simply be memorised.",
+    "src": "雅思风格",
+    "zh": "像 go 和 went 这样的不规则动词只能死记。",
+    "ko": "\"go\"와 \"went\" 같은 불규칙 동사는 그냥 외워야 한다.",
+    "g": {
+     "irregular": "adj. 不规则的 | 불규칙",
+     "verbs": "n. 动词（复数）| 동사",
+     "like": "prep. 像 | 같은",
+     "go": "v. 去 | go",
+     "went": "v. 去（过去式）| went",
+     "must": "modal. 必须 | ~야 한다",
+     "simply": "adv. 只是 | 그냥",
+     "memorised": "v. 记住（过去分词）| 외우다"
+    },
+    "kg": {
+     "go와": "go + 와",
+     "went": "went",
+     "같은": "像……的",
+     "불규칙": "不规则",
+     "동사는": "动词 + 는",
+     "그냥": "就那样",
+     "외워야": "외우다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "情态动词被动",
+      "d": "must/can/should + be + 过去分词 = 必须/能/应该被……",
+      "ex": [
+       {
+        "en": "Phones must be turned off.",
+        "zh": "手机必须关机。",
+        "ko": "휴대폰은 꺼야 한다."
+       },
+       {
+        "en": "It can be done today.",
+        "zh": "今天能完成。",
+        "ko": "오늘 할 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Every sentence needs a verb.",
+    "src": "",
+    "zh": "每个句子都需要一个动词。",
+    "ko": "모든 문장에는 동사가 필요하다.",
+    "g": {
+     "every": "det. 每个 | 모든",
+     "sentence": "n. 句子 | 문장",
+     "needs": "v. 需要 | 필요하다",
+     "verb": "n. 动词 | 동사"
+    },
+    "kg": {
+     "모든": "所有",
+     "문장에는": "句子 + 에 + 는",
+     "동사가": "动词 + 가",
+     "필요하다": "必要"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "irregular verb",
+    "zh": "不规则动词",
+    "ko": "불규칙 동사"
+   },
+   {
+    "en": "phrasal verb",
+    "zh": "短语动词",
+    "ko": "구동사"
+   }
+  ]
+ },
+ {
+  "w": "adjective",
+  "ipa": "/ˈædʒɪktɪv/",
+  "pos": "n.",
+  "zh": "形容词",
+  "ko": "형용사",
+  "kor": "hyeongyongsa",
+  "mn": {
+   "r": "ad(加) + ject(扔) + -ive",
+   "d": "“加在名词上的词”＝形容词。ject＝扔（project、reject）。comparative/superlative adjective 比较级/最高级形容词。",
+   "fam": [
+    "adverb 副词",
+    "noun 名词",
+    "descriptive 描述性的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Using a wider range of adjectives can make your descriptions much more vivid.",
+    "src": "雅思风格",
+    "zh": "使用更丰富的形容词能让你的描述生动得多。",
+    "ko": "더 다양한 형용사를 사용하면 묘사가 훨씬 더 생생해질 수 있다.",
+    "g": {
+     "using": "v. 使用（动名词）| 사용하면",
+     "wider": "adj. 更广的 | 더 다양한",
+     "range": "n. 范围 | 다양",
+     "adjectives": "n. 形容词（复数）| 형용사",
+     "make": "v. 使 | ~게 하다",
+     "your": "pron. 你的 | 너의",
+     "descriptions": "n. 描述（复数）| 묘사",
+     "much": "adv. 得多 | 훨씬",
+     "more": "adv. 更 | 더",
+     "vivid": "adj. 生动的 | 생생한"
+    },
+    "kg": {
+     "더": "更",
+     "다양한": "多样的",
+     "형용사를": "形容词 + 를",
+     "사용하면": "使用 + 하면",
+     "묘사가": "描写 + 가",
+     "훨씬": "得多",
+     "생생해질": "生生（生动）+ 해질",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "much + 比较级",
+      "d": "much/far/a lot + 比较级 = ……得多（very 不能修饰比较级）。",
+      "ex": [
+       {
+        "en": "This is much better.",
+        "zh": "这好多了。",
+        "ko": "이게 훨씬 낫다."
+       },
+       {
+        "en": "She is far taller than me.",
+        "zh": "她比我高得多。",
+        "ko": "그녀는 나보다 훨씬 크다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "\"Beautiful\" is an adjective.",
+    "src": "",
+    "zh": "“beautiful”是形容词。",
+    "ko": "\"beautiful\"은 형용사다.",
+    "g": {
+     "beautiful": "adj. 美丽的 | beautiful",
+     "adjective": "n. 形容词 | 형용사"
+    },
+    "kg": {
+     "beautiful은": "beautiful + 은",
+     "형용사다": "形容词 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "comparative adjective",
+    "zh": "比较级形容词",
+    "ko": "비교급 형용사"
+   }
+  ]
+ },
+ {
+  "w": "adverb",
+  "ipa": "/ˈædvɜːb/",
+  "pos": "n.",
+  "zh": "副词",
+  "ko": "부사",
+  "kor": "busa",
+  "mn": {
+   "r": "ad(加) + verb(动词)",
+   "d": "“加在动词上的词”＝副词：quickly、very、often。adverb of frequency 频度副词；linking adverb 连接副词（however、therefore）。",
+   "fam": [
+    "adjective 形容词",
+    "verb 动词",
+    "modifier 修饰语"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Adverbs such as \"however\" and \"therefore\" help to link ideas in an essay.",
+    "src": "雅思风格",
+    "zh": "however、therefore 等副词有助于在作文中连接观点。",
+    "ko": "\"however\"나 \"therefore\" 같은 부사는 에세이에서 생각을 연결하는 데 도움이 된다.",
+    "g": {
+     "adverbs": "n. 副词（复数）| 부사",
+     "such": "adj. 像（such as）| 같은",
+     "however": "adv. 然而 | however",
+     "therefore": "adv. 因此 | therefore",
+     "help": "v. 有助于 | 도움이 되다",
+     "link": "v. 连接 | 연결하다",
+     "ideas": "n. 观点（复数）| 생각",
+     "essay": "n. 作文 | 에세이"
+    },
+    "kg": {
+     "however나": "however + 나",
+     "therefore": "therefore",
+     "같은": "像……的",
+     "부사는": "副词 + 는",
+     "에세이에서": "作文 + 에서",
+     "생각을": "想法 + 을",
+     "연결하는": "连结 + 하는",
+     "데": "在……方面",
+     "도움이": "帮助 + 이",
+     "된다": "되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "频度副词位置",
+      "d": "频度副词（always、often）放在实义动词前、be 动词后。",
+      "ex": [
+       {
+        "en": "I always get up early.",
+        "zh": "我总是早起。",
+        "ko": "나는 항상 일찍 일어난다."
+       },
+       {
+        "en": "She is often late.",
+        "zh": "她经常迟到。",
+        "ko": "그녀는 자주 늦는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"Quickly\" is an adverb.",
+    "src": "",
+    "zh": "“quickly”是副词。",
+    "ko": "\"quickly\"는 부사다.",
+    "g": {
+     "quickly": "adv. 迅速地 | quickly",
+     "adverb": "n. 副词 | 부사"
+    },
+    "kg": {
+     "quickly는": "quickly + 는",
+     "부사다": "副词 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "adverb of frequency",
+    "zh": "频度副词",
+    "ko": "빈도 부사"
+   }
+  ]
+ }
+]

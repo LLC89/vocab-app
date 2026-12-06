@@ -1,0 +1,2045 @@
+[
+ {
+  "w": "preposition",
+  "ipa": "/ˌprepəˈzɪʃn/",
+  "pos": "n.",
+  "zh": "介词；前置词",
+  "ko": "전치사",
+  "kor": "jeonchisa",
+  "mn": {
+   "r": "pre(前) + posit(放) + -ion",
+   "d": "“放在名词前面的词”＝介词：in、on、at、by、with。prepositional phrase 介词短语。",
+   "fam": [
+    "conjunction 连词",
+    "particle 小品词",
+    "article 冠词"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Choosing the right preposition, such as \"in\", \"on\" or \"at\", is difficult for many learners.",
+    "src": "雅思风格",
+    "zh": "对许多学习者来说，选对介词（如 in、on、at）很难。",
+    "ko": "\"in\", \"on\", \"at\" 같은 알맞은 전치사를 고르는 것은 많은 학습자에게 어렵다.",
+    "g": {
+     "choosing": "v. 选择（动名词）| 고르는 것",
+     "right": "adj. 正确的 | 알맞은",
+     "preposition": "n. 介词 | 전치사",
+     "such": "adj. 像（such as）| 같은",
+     "in": "prep. 在……里 | in",
+     "on": "prep. 在……上 | on",
+     "at": "prep. 在 | at",
+     "difficult": "adj. 难的 | 어렵다",
+     "many": "adj. 许多 | 많은",
+     "learners": "n. 学习者（复数）| 학습자"
+    },
+    "kg": {
+     "in": "in",
+     "on": "on",
+     "at": "at",
+     "같은": "像……的",
+     "알맞은": "合适的",
+     "전치사를": "前置词 + 를",
+     "고르는": "고르다 + 는",
+     "것은": "것 + 은",
+     "많은": "많다 + 은",
+     "학습자에게": "学习者 + 에게",
+     "어렵다": "难"
+    },
+    "gram": [
+     {
+      "t": "时间介词 in/on/at",
+      "d": "at + 钟点；on + 日期/星期；in + 月/年/季节。",
+      "ex": [
+       {
+        "en": "See you at 3 o'clock on Monday.",
+        "zh": "周一三点见。",
+        "ko": "월요일 3시에 보자."
+       },
+       {
+        "en": "She was born in 2001.",
+        "zh": "她生于 2001 年。",
+        "ko": "그녀는 2001년에 태어났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "\"Under\" is a preposition.",
+    "src": "",
+    "zh": "“under”是介词。",
+    "ko": "\"under\"는 전치사다.",
+    "g": {
+     "under": "prep. 在……下 | under",
+     "preposition": "n. 介词 | 전치사"
+    },
+    "kg": {
+     "under는": "under + 는",
+     "전치사다": "前置词 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prepositional phrase",
+    "zh": "介词短语",
+    "ko": "전치사구"
+   }
+  ]
+ },
+ {
+  "w": "conjunction",
+  "ipa": "/kənˈdʒʌŋkʃn/",
+  "pos": "n.",
+  "zh": "连词；结合；（事件的）同时发生",
+  "ko": "접속사；결합；동시 발생",
+  "kor": "jeopsoksa",
+  "mn": {
+   "r": "con(一起) + junct(连接) + -ion",
+   "d": "junct＝连接（junction 交叉路口）。and、but、because 都是 conjunctions。in conjunction with 与……共同。",
+   "fam": [
+    "connective 连接词",
+    "combination 结合",
+    "preposition 介词"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The project was carried out in conjunction with several local universities.",
+    "src": "雅思风格",
+    "zh": "这个项目是与几所当地大学联合开展的。",
+    "ko": "그 프로젝트는 여러 지역 대학과 공동으로 수행되었다.",
+    "g": {
+     "project": "n. 项目 | 프로젝트",
+     "carried": "v. 开展（carry out）| 수행되었다",
+     "out": "adv. 完成（carry out）| 수행",
+     "conjunction": "n. 结合（in conjunction with）| 공동",
+     "several": "det. 几个 | 여러",
+     "local": "adj. 当地的 | 지역",
+     "universities": "n. 大学（复数）| 대학"
+    },
+    "kg": {
+     "그": "那个",
+     "프로젝트는": "项目 + 는",
+     "여러": "多个",
+     "지역": "地域",
+     "대학과": "大学 + 과",
+     "공동으로": "共同 + 으로",
+     "수행되었다": "遂行 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "carry out",
+      "d": "carry out = 执行、开展（研究、计划、实验）。",
+      "ex": [
+       {
+        "en": "Scientists carried out an experiment.",
+        "zh": "科学家们进行了一项实验。",
+        "ko": "과학자들은 실험을 수행했다."
+       },
+       {
+        "en": "The plan was carried out quickly.",
+        "zh": "计划很快得到执行。",
+        "ko": "계획은 빠르게 실행되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"Because\" is a conjunction.",
+    "src": "",
+    "zh": "“because”是连词。",
+    "ko": "\"because\"는 접속사다.",
+    "g": {
+     "because": "conj. 因为 | because",
+     "conjunction": "n. 连词 | 접속사"
+    },
+    "kg": {
+     "because는": "because + 는",
+     "접속사다": "接续词 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in conjunction with",
+    "zh": "与……共同",
+    "ko": "~와 함께"
+   }
+  ]
+ },
+ {
+  "w": "consistent",
+  "ipa": "/kənˈsɪstənt/",
+  "pos": "adj.",
+  "zh": "一致的；始终如一的；连贯的；坚持的",
+  "ko": "일관된；한결같은；일치하는",
+  "kor": "ilgwandoen",
+  "mn": {
+   "r": "con(一起) + sist(站) + -ent",
+   "d": "“站在一起不分开”＝一致的。be consistent with 与……一致；consistency n. 一致性；inconsistent adj. 不一致的。",
+   "fam": [
+    "constant 不变的",
+    "steady 稳定的",
+    "inconsistent 不一致的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The results of the new study are consistent with earlier research.",
+    "src": "雅思风格",
+    "zh": "这项新研究的结果与早期研究一致。",
+    "ko": "새 연구의 결과는 이전 연구와 일치한다.",
+    "g": {
+     "results": "n. 结果（复数）| 결과",
+     "new": "adj. 新的 | 새",
+     "study": "n. 研究 | 연구",
+     "consistent": "adj. 一致的 | 일치하는",
+     "earlier": "adj. 早先的 | 이전",
+     "research": "n. 研究 | 연구"
+    },
+    "kg": {
+     "새": "新",
+     "연구의": "研究 + 의",
+     "결과는": "结果 + 는",
+     "이전": "以前",
+     "연구와": "研究 + 와",
+     "일치한다": "一致 + 한다"
+    },
+    "gram": [
+     {
+      "t": "be consistent with",
+      "d": "be consistent with = 与……一致；be in line with 同义。",
+      "ex": [
+       {
+        "en": "His story is consistent with the facts.",
+        "zh": "他的说法与事实一致。",
+        "ko": "그의 이야기는 사실과 일치한다."
+       },
+       {
+        "en": "This is in line with our policy.",
+        "zh": "这符合我们的政策。",
+        "ko": "이는 우리 정책에 부합한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Be consistent in your study habits.",
+    "src": "",
+    "zh": "学习习惯要持之以恒。",
+    "ko": "공부 습관을 꾸준히 유지해라.",
+    "g": {
+     "consistent": "adj. 始终如一的 | 꾸준한",
+     "your": "pron. 你的 | 너의",
+     "study": "n. 学习 | 공부",
+     "habits": "n. 习惯（复数）| 습관"
+    },
+    "kg": {
+     "공부": "学习",
+     "습관을": "习惯 + 을",
+     "꾸준히": "坚持不懈地",
+     "유지해라": "维持 + 해라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be consistent with",
+    "zh": "与……一致",
+    "ko": "~와 일치하다"
+   }
+  ]
+ },
+ {
+  "w": "complicated",
+  "ipa": "/ˈkɒmplɪkeɪtɪd/",
+  "pos": "adj.",
+  "zh": "复杂的；难懂的",
+  "ko": "복잡한；까다로운",
+  "kor": "bokjaphan",
+  "mn": {
+   "r": "com(一起) + plic(折叠) + -ated",
+   "d": "plic/ply＝折叠（apply、explicit）。“折在一起”＝复杂的。complicate v. 使复杂；complication n. 并发症；复杂因素。",
+   "fam": [
+    "complex 复杂的",
+    "intricate 错综的",
+    "simple 简单的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The instructions were so complicated that nobody could assemble the furniture.",
+    "src": "雅思风格",
+    "zh": "说明书太复杂了，谁都组装不了这件家具。",
+    "ko": "설명서가 너무 복잡해서 아무도 가구를 조립할 수 없었다.",
+    "g": {
+     "instructions": "n. 说明（复数）| 설명서",
+     "complicated": "adj. 复杂的 | 복잡한",
+     "nobody": "pron. 没有人 | 아무도",
+     "could": "modal. 能 | ~ㄹ 수 있었다",
+     "assemble": "v. 组装 | 조립하다",
+     "furniture": "n. 家具 | 가구"
+    },
+    "kg": {
+     "설명서가": "说明书 + 가",
+     "너무": "太",
+     "복잡해서": "复杂 + 해서",
+     "아무도": "谁也",
+     "가구를": "家具 + 를",
+     "조립할": "组立 + 할",
+     "수": "可能",
+     "없었다": "没有 过去式"
+    },
+    "gram": [
+     {
+      "t": "so … that …",
+      "d": "so + adj./adv. + that 从句 = 如此……以至于……",
+      "ex": [
+       {
+        "en": "It was so cold that the lake froze.",
+        "zh": "天冷得湖都结冰了。",
+        "ko": "너무 추워서 호수가 얼었다."
+       },
+       {
+        "en": "He ran so fast that I couldn't catch him.",
+        "zh": "他跑得太快我追不上。",
+        "ko": "그가 너무 빨리 달려서 잡을 수 없었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoseo",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It's a complicated situation.",
+    "src": "",
+    "zh": "情况很复杂。",
+    "ko": "복잡한 상황이다.",
+    "g": {
+     "complicated": "adj. 复杂的 | 복잡한",
+     "situation": "n. 情况 | 상황"
+    },
+    "kg": {
+     "복잡한": "复杂的",
+     "상황이다": "状况 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a complicated process",
+    "zh": "复杂的过程",
+    "ko": "복잡한 과정"
+   }
+  ]
+ },
+ {
+  "w": "complex",
+  "ipa": "/ˈkɒmpleks/",
+  "pos": "adj./n.",
+  "zh": "复杂的；复合的；综合体；情结",
+  "ko": "복잡한；복합적인；단지；콤플렉스",
+  "kor": "bokhapjeogin",
+  "mn": {
+   "r": "com(一起) + plex(编织)",
+   "d": "“编在一起的”＝复杂的。complexity n. 复杂性；a sports complex 体育中心；inferiority complex 自卑情结；complex sentence 复合句。",
+   "fam": [
+    "complicated 复杂的",
+    "intricate 错综的",
+    "simple 简单的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Climate change is a complex problem with no simple solution.",
+    "src": "雅思风格",
+    "zh": "气候变化是一个复杂的问题，没有简单的解决办法。",
+    "ko": "기후 변화는 간단한 해결책이 없는 복잡한 문제이다.",
+    "g": {
+     "climate": "n. 气候 | 기후",
+     "change": "n. 变化 | 변화",
+     "complex": "adj. 复杂的 | 복잡한",
+     "problem": "n. 问题 | 문제",
+     "simple": "adj. 简单的 | 간단한",
+     "solution": "n. 解决办法 | 해결책"
+    },
+    "kg": {
+     "기후": "气候",
+     "변화는": "变化 + 는",
+     "간단한": "简单的",
+     "해결책이": "解决策 + 이",
+     "없는": "没有的",
+     "복잡한": "复杂的",
+     "문제이다": "问题 + 이다"
+    },
+    "gram": [
+     {
+      "t": "complex sentence",
+      "d": "雅思写作“语法范围”要求使用 complex sentences（含从句的复合句）。",
+      "ex": [
+       {
+        "en": "Although it rained, we went out.",
+        "zh": "虽然下雨，我们还是出去了。",
+        "ko": "비가 왔지만 우리는 나갔다."
+       },
+       {
+        "en": "The man who called is my uncle.",
+        "zh": "打电话的人是我叔叔。",
+        "ko": "전화한 사람은 우리 삼촌이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "They live in an apartment complex.",
+    "src": "",
+    "zh": "他们住在一个公寓小区里。",
+    "ko": "그들은 아파트 단지에 산다.",
+    "g": {
+     "live": "v. 居住 | 살다",
+     "apartment": "n. 公寓 | 아파트",
+     "complex": "n. 综合体 | 단지"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "아파트": "公寓",
+     "단지에": "团地（小区）+ 에",
+     "산다": "살다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sports complex",
+    "zh": "体育中心",
+    "ko": "스포츠 단지"
+   },
+   {
+    "en": "inferiority complex",
+    "zh": "自卑情结",
+    "ko": "열등감"
+   }
+  ]
+ },
+ {
+  "w": "compile",
+  "ipa": "/kəmˈpaɪl/",
+  "pos": "v.",
+  "zh": "汇编；编纂；收集整理；（程序）编译",
+  "ko": "편찬하다；수집하다；컴파일하다",
+  "kor": "pyeonchanhada",
+  "mn": {
+   "r": "com(一起) + pile(堆)",
+   "d": "“堆到一起”＝汇编。compile a list/report/dictionary 编清单/报告/词典；compilation n. 汇编；compiler 编译器。",
+   "fam": [
+    "assemble 收集",
+    "collect 收集",
+    "gather 汇集"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took the team three years to compile data from over a thousand schools.",
+    "src": "雅思风格",
+    "zh": "这个团队花了三年时间汇总了一千多所学校的数据。",
+    "ko": "그 팀은 천 개가 넘는 학교의 데이터를 수집하는 데 3년이 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "team": "n. 团队 | 팀",
+     "three": "num. 三 | 3",
+     "years": "n. 年（复数）| 년",
+     "compile": "v. 汇编 | 수집하다",
+     "data": "n. 数据 | 데이터",
+     "over": "prep. 超过 | 넘는",
+     "thousand": "num. 千 | 천",
+     "schools": "n. 学校（复数）| 학교"
+    },
+    "kg": {
+     "그": "那个",
+     "팀은": "团队 + 은",
+     "천": "千",
+     "개가": "个 + 가",
+     "넘는": "넘다 + 는",
+     "학교의": "学校 + 의",
+     "데이터를": "数据 + 를",
+     "수집하는": "收集 + 하는",
+     "데": "在……上",
+     "3년이": "三年 + 이",
+     "걸렸다": "걸리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "It takes sb time to do",
+      "d": "It takes/took sb + 时间 + to do = 某人花……时间做……",
+      "ex": [
+       {
+        "en": "It takes me 20 minutes to walk to school.",
+        "zh": "我走到学校要 20 分钟。",
+        "ko": "학교까지 걸어서 20분 걸린다."
+       },
+       {
+        "en": "It took her a week to finish.",
+        "zh": "她花了一周完成。",
+        "ko": "그녀가 끝내는 데 일주일이 걸렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Compile a list of key words.",
+    "src": "",
+    "zh": "整理一份关键词清单。",
+    "ko": "핵심 단어 목록을 만들어라.",
+    "g": {
+     "compile": "v. 整理 | 만들다",
+     "list": "n. 清单 | 목록",
+     "key": "adj. 关键的 | 핵심",
+     "words": "n. 单词（复数）| 단어"
+    },
+    "kg": {
+     "핵심": "核心",
+     "단어": "单词",
+     "목록을": "目录 + 을",
+     "만들어라": "만들다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "compile a list",
+    "zh": "编制清单",
+    "ko": "목록을 작성하다"
+   }
+  ]
+ },
+ {
+  "w": "version",
+  "ipa": "/ˈvɜːʃn/",
+  "pos": "n.",
+  "zh": "版本；说法；改编形式",
+  "ko": "버전；판；설명",
+  "kor": "beojeon",
+  "mn": {
+   "r": "拉丁语 vertere“转”",
+   "d": "vers＝转（reverse、convert）：“转换过的形式”＝版本。the latest version 最新版本；film version 电影版；his version of events 他对事件的说法。",
+   "fam": [
+    "edition 版本",
+    "account 叙述",
+    "adaptation 改编"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The film version of the novel was very different from the original book.",
+    "src": "雅思风格",
+    "zh": "这部小说的电影版与原著差别很大。",
+    "ko": "그 소설의 영화 버전은 원작과 매우 달랐다.",
+    "g": {
+     "film": "n. 电影 | 영화",
+     "version": "n. 版本 | 버전",
+     "novel": "n. 小说 | 소설",
+     "different": "adj. 不同的 | 다른",
+     "from": "prep. 与 | ~과",
+     "original": "adj. 原来的 | 원",
+     "book": "n. 书 | 작"
+    },
+    "kg": {
+     "그": "那个",
+     "소설의": "小说 + 의",
+     "영화": "电影",
+     "버전은": "版本 + 은",
+     "원작과": "原作 + 과",
+     "매우": "非常",
+     "달랐다": "다르다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be different from",
+      "d": "be different from = 与……不同；differ from 同义。",
+      "ex": [
+       {
+        "en": "My answer is different from yours.",
+        "zh": "我的答案和你的不同。",
+        "ko": "내 답은 너의 것과 다르다."
+       },
+       {
+        "en": "Life here is different from home.",
+        "zh": "这里的生活与家乡不同。",
+        "ko": "이곳의 삶은 고향과 다르다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Update to the latest version.",
+    "src": "",
+    "zh": "更新到最新版本。",
+    "ko": "최신 버전으로 업데이트해라.",
+    "g": {
+     "update": "v. 更新 | 업데이트하다",
+     "latest": "adj. 最新的 | 최신",
+     "version": "n. 版本 | 버전"
+    },
+    "kg": {
+     "최신": "最新",
+     "버전으로": "版本 + 으로",
+     "업데이트해라": "更新 + 해라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the latest version",
+    "zh": "最新版本",
+    "ko": "최신 버전"
+   }
+  ]
+ },
+ {
+  "w": "translate",
+  "ipa": "/trænsˈleɪt/",
+  "pos": "v.",
+  "zh": "翻译；转化；转变为",
+  "ko": "번역하다；통역하다；전환되다",
+  "kor": "beonyeokhada",
+  "mn": {
+   "r": "trans(跨越) + late(带)",
+   "d": "“把意思带过去”＝翻译。translate A into B 把 A 译成 B；translation n.；translator n. 译者；translate into action 化为行动。",
+   "fam": [
+    "interpret 口译",
+    "convert 转换",
+    "render 翻译"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Her novels have been translated into more than thirty languages.",
+    "src": "雅思风格",
+    "zh": "她的小说已被翻译成三十多种语言。",
+    "ko": "그녀의 소설은 30개 이상의 언어로 번역되었다.",
+    "g": {
+     "her": "pron. 她的 | 그녀의",
+     "novels": "n. 小说（复数）| 소설",
+     "translated": "v. 翻译（过去分词）| 번역되었다",
+     "more": "adj. 更多（more than）| 이상",
+     "than": "conj. 比 | 이상",
+     "thirty": "num. 三十 | 30",
+     "languages": "n. 语言（复数）| 언어"
+    },
+    "kg": {
+     "그녀의": "她 + 의",
+     "소설은": "小说 + 은",
+     "30개": "三十个",
+     "이상의": "以上 + 의",
+     "언어로": "语言 + 로",
+     "번역되었다": "翻译 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "现在完成时被动",
+      "d": "have/has been + 过去分词 = 已经被……",
+      "ex": [
+       {
+        "en": "The bridge has been repaired.",
+        "zh": "桥已修好。",
+        "ko": "다리가 수리되었다."
+       },
+       {
+        "en": "Many trees have been cut down.",
+        "zh": "许多树已被砍掉。",
+        "ko": "많은 나무가 베어졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Can you translate this sentence?",
+    "src": "",
+    "zh": "你能翻译这个句子吗？",
+    "ko": "이 문장을 번역해 줄 수 있어?",
+    "g": {
+     "translate": "v. 翻译 | 번역하다",
+     "sentence": "n. 句子 | 문장"
+    },
+    "kg": {
+     "이": "这",
+     "문장을": "句子 + 을",
+     "번역해": "翻译 + 해",
+     "줄": "주다 + ㄹ",
+     "수": "可能",
+     "있어": "있다"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "translate into",
+    "zh": "翻译成",
+    "ko": "~로 번역하다"
+   }
+  ]
+ },
+ {
+  "w": "paraphrase",
+  "ipa": "/ˈpærəfreɪz/",
+  "pos": "v./n.",
+  "zh": "改述；意译；释义；改写",
+  "ko": "바꿔 말하다；의역；다른 말로 표현하기",
+  "kor": "bakkwo malhada",
+  "mn": {
+   "r": "para(旁边) + phrase(说)",
+   "d": "“在旁边换个方式说”＝改述。雅思写作开头要 paraphrase 题目，阅读题也常用同义改写。",
+   "fam": [
+    "rephrase 重新措辞",
+    "reword 改写",
+    "quote 引用"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the introduction, you should paraphrase the question instead of copying it.",
+    "src": "雅思风格",
+    "zh": "在开头段，你应该改写题目，而不是照抄。",
+    "ko": "서론에서는 문제를 그대로 베끼지 말고 바꿔 말해야 한다.",
+    "g": {
+     "introduction": "n. 引言 | 서론",
+     "should": "modal. 应该 | ~해야 한다",
+     "paraphrase": "v. 改述 | 바꿔 말하다",
+     "question": "n. 题目 | 문제",
+     "instead": "adv. 代替（instead of）| ~말고",
+     "copying": "v. 抄写（动名词）| 베끼다"
+    },
+    "kg": {
+     "서론에서는": "序论 + 에서 + 는",
+     "문제를": "问题 + 를",
+     "그대로": "原样",
+     "베끼지": "베끼다 + 지",
+     "말고": "말다 + 고",
+     "바꿔": "바꾸다 + 어",
+     "말해야": "말하다 + 여야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "instead of doing",
+      "d": "instead of + n./V-ing = 代替、而不是……",
+      "ex": [
+       {
+        "en": "Walk instead of taking the bus.",
+        "zh": "走路而不是坐公交。",
+        "ko": "버스를 타는 대신 걸어라."
+       },
+       {
+        "en": "Use oil instead of butter.",
+        "zh": "用油代替黄油。",
+        "ko": "버터 대신 기름을 써라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ji_mara",
+     "go",
+     "handa"
+    ]
+   },
+   {
+    "en": "Can you paraphrase that?",
+    "src": "",
+    "zh": "你能换个说法吗？",
+    "ko": "그걸 다른 말로 해 줄래?",
+    "g": {
+     "paraphrase": "v. 换个说法 | 다른 말로 하다"
+    },
+    "kg": {
+     "그걸": "那个 + 을",
+     "다른": "其他的",
+     "말로": "话 + 로",
+     "해": "하다 + 여",
+     "줄래": "주다 + ㄹ래"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "lae",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "paraphrase the question",
+    "zh": "改写题目",
+    "ko": "문제를 바꿔 쓰다"
+   }
+  ]
+ },
+ {
+  "w": "interpret",
+  "ipa": "/ɪnˈtɜːprɪt/",
+  "pos": "v.",
+  "zh": "解释；理解；口译；演绎",
+  "ko": "해석하다；이해하다；통역하다",
+  "kor": "haeseokhada",
+  "mn": {
+   "r": "拉丁语 interpres“中间人；谈判者”",
+   "d": "inter(在中间) + pret(价格/交易)：中间人传话 → 口译 → 解释。interpretation n.；interpreter n. 口译员。interpret data 解读数据（小作文核心）。",
+   "fam": [
+    "explain 解释",
+    "translate 翻译",
+    "construe 理解"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Different readers may interpret the same poem in completely different ways.",
+    "src": "雅思风格",
+    "zh": "不同的读者可能会以完全不同的方式理解同一首诗。",
+    "ko": "서로 다른 독자들은 같은 시를 완전히 다른 방식으로 해석할 수 있다.",
+    "g": {
+     "different": "adj. 不同的 | 다른",
+     "readers": "n. 读者（复数）| 독자들",
+     "may": "modal. 可能 | ~ㄹ 수 있다",
+     "interpret": "v. 理解 | 해석하다",
+     "same": "adj. 相同的 | 같은",
+     "poem": "n. 诗 | 시",
+     "completely": "adv. 完全地 | 완전히",
+     "ways": "n. 方式（复数）| 방식"
+    },
+    "kg": {
+     "서로": "互相",
+     "다른": "不同的",
+     "독자들은": "读者们 + 은",
+     "같은": "相同的",
+     "시를": "诗 + 를",
+     "완전히": "完全地",
+     "방식으로": "方式 + 으로",
+     "해석할": "解释 + 할",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "interpret A as B",
+      "d": "interpret A as B = 把 A 理解为 B。",
+      "ex": [
+       {
+        "en": "His silence was interpreted as agreement.",
+        "zh": "他的沉默被理解为同意。",
+        "ko": "그의 침묵은 동의로 해석되었다."
+       },
+       {
+        "en": "Don't interpret it as rudeness.",
+        "zh": "别把它理解成无礼。",
+        "ko": "그것을 무례함으로 받아들이지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "She works as an interpreter.",
+    "src": "",
+    "zh": "她是一名口译员。",
+    "ko": "그녀는 통역사로 일한다.",
+    "g": {
+     "works": "v. 工作 | 일하다",
+     "interpreter": "n. 口译员 | 통역사"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "통역사로": "通译师 + 로",
+     "일한다": "일하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "interpret data",
+    "zh": "解读数据",
+    "ko": "데이터를 해석하다"
+   }
+  ]
+ },
+ {
+  "w": "narrate",
+  "ipa": "/nəˈreɪt/",
+  "pos": "v.",
+  "zh": "讲述；叙述；作旁白",
+  "ko": "이야기하다；서술하다；내레이션하다",
+  "kor": "seosulhada",
+  "mn": {
+   "r": "拉丁语 narrare“讲述”",
+   "d": "narrative n./adj. 叙述（的）；narrator n. 叙述者；旁白。first-person narrative 第一人称叙述。",
+   "fam": [
+    "tell 讲述",
+    "recount 叙述",
+    "describe 描述"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The documentary is narrated by a famous actor with a deep, calm voice.",
+    "src": "雅思风格",
+    "zh": "这部纪录片由一位声音低沉平静的著名演员担任旁白。",
+    "ko": "그 다큐멘터리는 깊고 차분한 목소리를 가진 유명 배우가 내레이션을 맡았다.",
+    "g": {
+     "documentary": "n. 纪录片 | 다큐멘터리",
+     "narrated": "v. 讲述（过去分词）| 내레이션을 맡았다",
+     "famous": "adj. 著名的 | 유명",
+     "actor": "n. 演员 | 배우",
+     "deep": "adj. 低沉的 | 깊은",
+     "calm": "adj. 平静的 | 차분한",
+     "voice": "n. 声音 | 목소리"
+    },
+    "kg": {
+     "그": "那个",
+     "다큐멘터리는": "纪录片 + 는",
+     "깊고": "깊다 + 고",
+     "차분한": "沉稳的",
+     "목소리를": "嗓音 + 를",
+     "가진": "가지다 + ㄴ",
+     "유명": "有名",
+     "배우가": "俳优（演员）+ 가",
+     "내레이션을": "旁白 + 을",
+     "맡았다": "맡다 过去式"
+    },
+    "gram": [
+     {
+      "t": "with 表特征",
+      "d": "n. + with + 特征 = 带有……的（a man with a beard）。",
+      "ex": [
+       {
+        "en": "A girl with long hair walked in.",
+        "zh": "一个长发女孩走了进来。",
+        "ko": "긴 머리의 소녀가 들어왔다."
+       },
+       {
+        "en": "I want a room with a view.",
+        "zh": "我想要个有景观的房间。",
+        "ko": "전망 좋은 방을 원해요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He narrated the story slowly.",
+    "src": "",
+    "zh": "他慢慢讲述了这个故事。",
+    "ko": "그는 천천히 이야기를 들려주었다.",
+    "g": {
+     "narrated": "v. 讲述（过去式）| 들려주었다",
+     "story": "n. 故事 | 이야기",
+     "slowly": "adv. 慢慢地 | 천천히"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "천천히": "慢慢地",
+     "이야기를": "故事 + 를",
+     "들려주었다": "들려주다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "narrated by",
+    "zh": "由……讲述",
+    "ko": "~이 내레이션한"
+   }
+  ]
+ },
+ {
+  "w": "illuminate",
+  "ipa": "/ɪˈluːmɪneɪt/",
+  "pos": "v.",
+  "zh": "照亮；阐明；启发",
+  "ko": "비추다；밝히다；해명하다",
+  "kor": "balkida",
+  "mn": {
+   "r": "il(使) + lumin(光) + -ate",
+   "d": "lumin/lum＝光（luminous 发光的、lumen 流明）。illuminate the room 照亮房间；illuminate a problem 阐明问题；illumination n. 照明；启发。",
+   "fam": [
+    "light 照亮",
+    "clarify 阐明",
+    "darken 使变暗"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The research helps to illuminate how the brain processes language.",
+    "src": "雅思风格",
+    "zh": "这项研究有助于阐明大脑如何处理语言。",
+    "ko": "그 연구는 뇌가 언어를 처리하는 방식을 밝히는 데 도움이 된다.",
+    "g": {
+     "research": "n. 研究 | 연구",
+     "helps": "v. 有助于 | 도움이 되다",
+     "illuminate": "v. 阐明 | 밝히다",
+     "how": "adv. 如何 | 방식",
+     "brain": "n. 大脑 | 뇌",
+     "processes": "v. 处理 | 처리하다",
+     "language": "n. 语言 | 언어"
+    },
+    "kg": {
+     "그": "那个",
+     "연구는": "研究 + 는",
+     "뇌가": "脑 + 가",
+     "언어를": "语言 + 를",
+     "처리하는": "处理 + 하는",
+     "방식을": "方式 + 을",
+     "밝히는": "밝히다 + 는",
+     "데": "在……方面",
+     "도움이": "帮助 + 이",
+     "된다": "되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "how 引导宾语从句",
+      "d": "动词 + how + 主语 + 谓语（陈述语序）。",
+      "ex": [
+       {
+        "en": "I don't know how he did it.",
+        "zh": "我不知道他是怎么做到的。",
+        "ko": "그가 어떻게 했는지 모르겠다."
+       },
+       {
+        "en": "Explain how it works.",
+        "zh": "解释它是怎么运作的。",
+        "ko": "어떻게 작동하는지 설명해라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Lanterns illuminated the street.",
+    "src": "",
+    "zh": "灯笼照亮了街道。",
+    "ko": "등불이 거리를 밝혔다.",
+    "g": {
+     "lanterns": "n. 灯笼（复数）| 등불",
+     "illuminated": "v. 照亮（过去式）| 밝혔다",
+     "street": "n. 街道 | 거리"
+    },
+    "kg": {
+     "등불이": "灯火 + 이",
+     "거리를": "街道 + 를",
+     "밝혔다": "밝히다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "illuminate a problem",
+    "zh": "阐明问题",
+    "ko": "문제를 밝히다"
+   }
+  ]
+ },
+ {
+  "w": "decipher",
+  "ipa": "/dɪˈsaɪfə(r)/",
+  "pos": "v.",
+  "zh": "破译；辨认（潦草字迹等）；解读",
+  "ko": "해독하다；판독하다",
+  "kor": "haedokhada",
+  "mn": {
+   "r": "de(解除) + cipher(密码)",
+   "d": "cipher＝密码（来自阿拉伯语“零”）。decipher a code 破译密码；decipher handwriting 辨认字迹；decipher ancient scripts 解读古文字。",
+   "fam": [
+    "decode 解码",
+    "interpret 解读",
+    "encode 编码"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scholars spent decades trying to decipher the ancient Egyptian hieroglyphs.",
+    "src": "雅思风格",
+    "zh": "学者们花了几十年试图破译古埃及象形文字。",
+    "ko": "학자들은 고대 이집트 상형 문자를 해독하려고 수십 년을 보냈다.",
+    "g": {
+     "scholars": "n. 学者（复数）| 학자들",
+     "spent": "v. 花费（spend 过去式）| 보냈다",
+     "decades": "n. 几十年（复数）| 수십 년",
+     "trying": "v. 试图（现在分词）| ~하려고",
+     "decipher": "v. 破译 | 해독하다",
+     "ancient": "adj. 古代的 | 고대",
+     "egyptian": "adj. 埃及的 | 이집트",
+     "hieroglyphs": "n. 象形文字（复数）| 상형 문자"
+    },
+    "kg": {
+     "학자들은": "学者们 + 은",
+     "고대": "古代",
+     "이집트": "埃及",
+     "상형": "象形",
+     "문자를": "文字 + 를",
+     "해독하려고": "解读 + 하려고",
+     "수십": "数十",
+     "년을": "年 + 을",
+     "보냈다": "보내다 过去式"
+    },
+    "gram": [
+     {
+      "t": "spend time (in) doing",
+      "d": "spend + 时间/钱 + (in) doing sth = 花……做某事。",
+      "ex": [
+       {
+        "en": "I spent two hours reading.",
+        "zh": "我花了两小时读书。",
+        "ko": "나는 두 시간 동안 책을 읽었다."
+       },
+       {
+        "en": "She spends a lot on clothes.",
+        "zh": "她在衣服上花很多钱。",
+        "ko": "그녀는 옷에 돈을 많이 쓴다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I can't decipher his writing.",
+    "src": "",
+    "zh": "我认不出他写的字。",
+    "ko": "그의 글씨를 판독할 수 없다.",
+    "g": {
+     "decipher": "v. 辨认 | 판독하다",
+     "his": "pron. 他的 | 그의",
+     "writing": "n. 字迹 | 글씨"
+    },
+    "kg": {
+     "그의": "他 + 의",
+     "글씨를": "字 + 를",
+     "판독할": "判读 + 할",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "decipher a code",
+    "zh": "破译密码",
+    "ko": "암호를 해독하다"
+   }
+  ]
+ },
+ {
+  "w": "eloquence",
+  "ipa": "/ˈeləkwəns/",
+  "pos": "n.",
+  "zh": "雄辩；口才；（语言的）表现力",
+  "ko": "웅변；능변；설득력",
+  "kor": "ungbyeon",
+  "mn": {
+   "r": "e(出) + loqu(说) + -ence",
+   "d": "loqu/locu＝说（colloquial 口语的、soliloquy 独白）。eloquent adj. 雄辩的、有说服力的；speak with eloquence 口若悬河。",
+   "fam": [
+    "fluency 流利",
+    "articulacy 表达力",
+    "rhetoric 修辞"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The president's eloquence persuaded many voters to support her new policy.",
+    "src": "雅思风格",
+    "zh": "总统的雄辩说服了许多选民支持她的新政策。",
+    "ko": "대통령의 뛰어난 언변은 많은 유권자들이 그녀의 새 정책을 지지하도록 설득했다.",
+    "g": {
+     "president's": "n. 总统的 | 대통령의",
+     "eloquence": "n. 雄辩 | 언변",
+     "persuaded": "v. 说服（过去式）| 설득했다",
+     "many": "adj. 许多 | 많은",
+     "voters": "n. 选民（复数）| 유권자들",
+     "support": "v. 支持 | 지지하다",
+     "her": "pron. 她的 | 그녀의",
+     "new": "adj. 新的 | 새",
+     "policy": "n. 政策 | 정책"
+    },
+    "kg": {
+     "대통령의": "大统领（总统）+ 의",
+     "뛰어난": "出色的",
+     "언변은": "言辩 + 은",
+     "많은": "많다 + 은",
+     "유권자들이": "有权者们 + 이",
+     "그녀의": "她 + 의",
+     "새": "新",
+     "정책을": "政策 + 을",
+     "지지하도록": "支持 + 하도록",
+     "설득했다": "说得 + 했다"
+    },
+    "gram": [
+     {
+      "t": "persuade sb to do",
+      "d": "persuade sb to do = 说服某人做；persuade sb into doing 同义。",
+      "ex": [
+       {
+        "en": "I persuaded him to stay.",
+        "zh": "我说服他留下。",
+        "ko": "나는 그를 남도록 설득했다."
+       },
+       {
+        "en": "She was persuaded into buying it.",
+        "zh": "她被说动买了它。",
+        "ko": "그녀는 설득당해 그것을 샀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He spoke with great eloquence.",
+    "src": "",
+    "zh": "他讲得非常有感染力。",
+    "ko": "그는 매우 유창하게 말했다.",
+    "g": {
+     "spoke": "v. 说（speak 过去式）| 말했다",
+     "great": "adj. 极大的 | 매우",
+     "eloquence": "n. 雄辩 | 유창함"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "매우": "非常",
+     "유창하게": "流畅地",
+     "말했다": "말하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "speak with eloquence",
+    "zh": "雄辩地讲",
+    "ko": "유창하게 말하다"
+   }
+  ]
+ },
+ {
+  "w": "communicate",
+  "ipa": "/kəˈmjuːnɪkeɪt/",
+  "pos": "v.",
+  "zh": "交流；沟通；传达；传染",
+  "ko": "의사소통하다；전달하다；전염시키다",
+  "kor": "uisasotonghada",
+  "mn": {
+   "r": "拉丁语 communicare“分享；使共同”",
+   "d": "commun＝共同（common、community）。communicate with sb 与某人交流；communication n.；communicative adj. 健谈的。",
+   "fam": [
+    "convey 传达",
+    "interact 互动",
+    "transmit 传递"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Technology has made it easier than ever to communicate with people on the other side of the world.",
+    "src": "雅思风格",
+    "zh": "科技让与地球另一端的人交流变得前所未有地容易。",
+    "ko": "기술 덕분에 지구 반대편 사람들과 소통하는 것이 그 어느 때보다 쉬워졌다.",
+    "g": {
+     "technology": "n. 科技 | 기술",
+     "made": "v. 使（make 过去分词）| 덕분에",
+     "easier": "adj. 更容易的 | 쉬워졌다",
+     "than": "conj. 比 | ~보다",
+     "ever": "adv. 以往任何时候 | 그 어느 때",
+     "communicate": "v. 交流 | 소통하다",
+     "people": "n. 人们 | 사람들",
+     "other": "adj. 另一个 | 반대",
+     "side": "n. 边 | 편",
+     "world": "n. 世界 | 지구"
+    },
+    "kg": {
+     "기술": "技术",
+     "덕분에": "多亏",
+     "지구": "地球",
+     "반대편": "反对边（另一边）",
+     "사람들과": "人们 + 과",
+     "소통하는": "疏通 + 하는",
+     "것이": "것 + 이",
+     "그": "那",
+     "어느": "哪个",
+     "때보다": "时候 + 보다",
+     "쉬워졌다": "쉽다 + 워지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "比较级 + than ever",
+      "d": "比较级 + than ever (before) = 比以往任何时候都……",
+      "ex": [
+       {
+        "en": "Prices are higher than ever.",
+        "zh": "价格比以往任何时候都高。",
+        "ko": "가격이 그 어느 때보다 높다."
+       },
+       {
+        "en": "She looks happier than ever.",
+        "zh": "她看起来比以往都开心。",
+        "ko": "그녀는 그 어느 때보다 행복해 보인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "deokbune",
+     "neun_geot",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We communicate by email.",
+    "src": "",
+    "zh": "我们通过电子邮件联系。",
+    "ko": "우리는 이메일로 연락한다.",
+    "g": {
+     "communicate": "v. 联系 | 연락하다",
+     "email": "n. 电子邮件 | 이메일"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "이메일로": "电子邮件 + 로",
+     "연락한다": "联络 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "communicate with",
+    "zh": "与……沟通",
+    "ko": "~와 소통하다"
+   }
+  ]
+ },
+ {
+  "w": "discussion",
+  "ipa": "/dɪˈskʌʃn/",
+  "pos": "n.",
+  "zh": "讨论；商量；论述",
+  "ko": "토론；논의；논술",
+  "kor": "nonui",
+  "mn": {
+   "r": "discuss + -ion",
+   "d": "拉丁语 discutere“打散、细查”。have a discussion about 讨论……；under discussion 在讨论中；discussion essay 讨论型作文（discuss both views）。",
+   "fam": [
+    "debate 辩论",
+    "conversation 交谈",
+    "talk 商谈"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After a long discussion, the committee finally agreed on a new plan.",
+    "src": "雅思风格",
+    "zh": "经过长时间的讨论，委员会终于就新计划达成一致。",
+    "ko": "오랜 논의 끝에 위원회는 마침내 새 계획에 합의했다.",
+    "g": {
+     "after": "prep. 在……之后 | ~끝에",
+     "long": "adj. 长的 | 오랜",
+     "discussion": "n. 讨论 | 논의",
+     "committee": "n. 委员会 | 위원회",
+     "finally": "adv. 终于 | 마침내",
+     "agreed": "v. 同意（过去式）| 합의했다",
+     "new": "adj. 新的 | 새",
+     "plan": "n. 计划 | 계획"
+    },
+    "kg": {
+     "오랜": "长久的",
+     "논의": "论议",
+     "끝에": "末尾 + 에",
+     "위원회는": "委员会 + 는",
+     "마침내": "终于",
+     "새": "新",
+     "계획에": "计划 + 에",
+     "합의했다": "合意 + 했다"
+    },
+    "gram": [
+     {
+      "t": "agree on/with/to",
+      "d": "agree on 就（事项）达成一致；agree with 同意（人/观点）；agree to 同意（提议）。",
+      "ex": [
+       {
+        "en": "We agreed on a price.",
+        "zh": "我们谈妥了价格。",
+        "ko": "우리는 가격에 합의했다."
+       },
+       {
+        "en": "I agree with you.",
+        "zh": "我同意你的看法。",
+        "ko": "네 말에 동의해."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The plan is still under discussion.",
+    "src": "",
+    "zh": "这个计划仍在讨论中。",
+    "ko": "그 계획은 아직 논의 중이다.",
+    "g": {
+     "plan": "n. 计划 | 계획",
+     "still": "adv. 仍然 | 아직",
+     "under": "prep. 在……中 | ~중",
+     "discussion": "n. 讨论 | 논의"
+    },
+    "kg": {
+     "그": "那个",
+     "계획은": "计划 + 은",
+     "아직": "还",
+     "논의": "论议",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under discussion",
+    "zh": "在讨论中",
+    "ko": "논의 중인"
+   }
+  ]
+ },
+ {
+  "w": "brainstorm",
+  "ipa": "/ˈbreɪnstɔːm/",
+  "pos": "v./n.",
+  "zh": "头脑风暴；集思广益；突发奇想",
+  "ko": "브레인스토밍하다；아이디어를 모으다",
+  "kor": "beureinseutoming",
+  "mn": {
+   "r": "brain(大脑) + storm(风暴)",
+   "d": "“大脑里刮风暴”＝集体快速想点子。brainstorm ideas 集思广益；写作前先 brainstorm 列提纲。",
+   "fam": [
+    "generate ideas 产生想法",
+    "discuss 讨论",
+    "think up 想出"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Before writing, spend five minutes brainstorming ideas and making a plan.",
+    "src": "雅思风格",
+    "zh": "动笔前，花五分钟构思想法并列个提纲。",
+    "ko": "글을 쓰기 전에 5분 동안 아이디어를 떠올리고 계획을 세워라.",
+    "g": {
+     "before": "prep. 在……之前 | ~기 전에",
+     "writing": "v. 写（动名词）| 글을 쓰다",
+     "spend": "v. 花费 | 동안",
+     "five": "num. 五 | 5",
+     "minutes": "n. 分钟（复数）| 분",
+     "brainstorming": "v. 头脑风暴（现在分词）| 떠올리다",
+     "ideas": "n. 想法（复数）| 아이디어",
+     "making": "v. 制定（现在分词）| 세우다",
+     "plan": "n. 计划 | 계획"
+    },
+    "kg": {
+     "글을": "文章 + 을",
+     "쓰기": "쓰다 + 기",
+     "전에": "前 + 에",
+     "5분": "五分钟",
+     "동안": "期间",
+     "아이디어를": "想法 + 를",
+     "떠올리고": "떠올리다 + 고",
+     "계획을": "计划 + 을",
+     "세워라": "세우다 命令"
+    },
+    "gram": [
+     {
+      "t": "spend time doing",
+      "d": "spend + 时间 + doing（不用 to do）。",
+      "ex": [
+       {
+        "en": "He spent the weekend painting.",
+        "zh": "他周末都在画画。",
+        "ko": "그는 주말 내내 그림을 그렸다."
+       },
+       {
+        "en": "Don't spend too long thinking.",
+        "zh": "别想太久。",
+        "ko": "너무 오래 생각하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "dongan",
+     "go",
+     "ga_ra"
+    ]
+   },
+   {
+    "en": "Let's brainstorm some names.",
+    "src": "",
+    "zh": "我们来集思广益想些名字吧。",
+    "ko": "이름을 몇 개 브레인스토밍해 보자.",
+    "g": {
+     "let's": "v. 让我们 | ~자",
+     "brainstorm": "v. 集思广益 | 브레인스토밍하다",
+     "some": "det. 一些 | 몇 개",
+     "names": "n. 名字（复数）| 이름"
+    },
+    "kg": {
+     "이름을": "名字 + 을",
+     "몇": "几",
+     "개": "个",
+     "브레인스토밍해": "头脑风暴 + 해",
+     "보자": "보다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "brainstorm ideas",
+    "zh": "集思广益",
+    "ko": "아이디어를 모으다"
+   }
+  ]
+ },
+ {
+  "w": "debate",
+  "ipa": "/dɪˈbeɪt/",
+  "pos": "n./v.",
+  "zh": "辩论；争论；讨论；思考",
+  "ko": "토론；논쟁；토론하다；숙고하다",
+  "kor": "toron",
+  "mn": {
+   "r": "de(加强) + bate(打)",
+   "d": "bat＝打（battle 战斗、combat 战斗）：用语言“打来打去”＝辩论。a heated debate 激烈辩论；a matter of debate 有争议的问题；debatable adj. 有争议的。",
+   "fam": [
+    "argument 争论",
+    "discussion 讨论",
+    "controversy 争议"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There has been a heated debate about whether mobile phones should be banned in schools.",
+    "src": "雅思风格",
+    "zh": "关于学校是否应该禁止手机，一直存在激烈的争论。",
+    "ko": "학교에서 휴대폰을 금지해야 하는지에 대해 뜨거운 논쟁이 있어 왔다.",
+    "g": {
+     "heated": "adj. 激烈的 | 뜨거운",
+     "debate": "n. 争论 | 논쟁",
+     "about": "prep. 关于 | ~에 대해",
+     "whether": "conj. 是否 | ~는지",
+     "mobile": "adj. 移动的 | 휴대",
+     "phones": "n. 电话（复数）| 폰",
+     "should": "modal. 应该 | ~해야 하다",
+     "banned": "v. 禁止（过去分词）| 금지하다",
+     "schools": "n. 学校（复数）| 학교"
+    },
+    "kg": {
+     "학교에서": "学校 + 에서",
+     "휴대폰을": "手机 + 을",
+     "금지해야": "禁止 + 해야",
+     "하는지에": "하다 + 는지 + 에",
+     "대해": "关于",
+     "뜨거운": "热烈的",
+     "논쟁이": "论争 + 이",
+     "있어": "있다 + 어",
+     "왔다": "오다 过去式"
+    },
+    "gram": [
+     {
+      "t": "whether 引导从句",
+      "d": "whether … (or not) = 是否……（介词后只能用 whether，不用 if）。",
+      "ex": [
+       {
+        "en": "It depends on whether it rains.",
+        "zh": "这取决于是否下雨。",
+        "ko": "비가 오는지에 달려 있다."
+       },
+       {
+        "en": "I wonder whether he will come.",
+        "zh": "我想知道他是否会来。",
+        "ko": "그가 올지 궁금하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "e_daehan",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I debated whether to go.",
+    "src": "",
+    "zh": "我犹豫要不要去。",
+    "ko": "갈지 말지 고민했다.",
+    "g": {
+     "debated": "v. 思考（过去式）| 고민했다",
+     "whether": "conj. 是否 | ~ㄹ지",
+     "go": "v. 去 | 가다"
+    },
+    "kg": {
+     "갈지": "가다 + ㄹ지",
+     "말지": "말다 + ㄹ지",
+     "고민했다": "苦闷 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether",
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a heated debate",
+    "zh": "激烈的辩论",
+    "ko": "뜨거운 논쟁"
+   }
+  ]
+ },
+ {
+  "w": "commentary",
+  "ipa": "/ˈkɒməntri/",
+  "pos": "n.",
+  "zh": "解说；评论；实况报道；注释",
+  "ko": "해설；논평；실황 중계；주석",
+  "kor": "haeseol",
+  "mn": {
+   "r": "comment(评论) + -ary",
+   "d": "comment 评论 → commentary 系统的解说。live commentary 现场解说；social commentary 社会评论；commentator n. 解说员。",
+   "fam": [
+    "analysis 分析",
+    "review 评论",
+    "narration 叙述"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Millions of fans listened to the live commentary of the final on the radio.",
+    "src": "雅思风格",
+    "zh": "数百万球迷通过广播收听了决赛的现场解说。",
+    "ko": "수백만 명의 팬들이 라디오로 결승전 실황 중계를 들었다.",
+    "g": {
+     "millions": "n. 数百万 | 수백만",
+     "fans": "n. 球迷（复数）| 팬들",
+     "listened": "v. 收听（过去式）| 들었다",
+     "live": "adj. 现场的 | 실황",
+     "commentary": "n. 解说 | 중계",
+     "final": "n. 决赛 | 결승전",
+     "radio": "n. 广播 | 라디오"
+    },
+    "kg": {
+     "수백만": "数百万",
+     "명의": "名 + 의",
+     "팬들이": "粉丝们 + 이",
+     "라디오로": "广播 + 로",
+     "결승전": "决胜战",
+     "실황": "实况",
+     "중계를": "中继（转播）+ 를",
+     "들었다": "듣다 过去式"
+    },
+    "gram": [
+     {
+      "t": "millions of",
+      "d": "millions/thousands/hundreds of + 复数 = 数百万/数千/数百……（不定数时加 s 和 of）。",
+      "ex": [
+       {
+        "en": "Thousands of people came.",
+        "zh": "成千上万的人来了。",
+        "ko": "수천 명이 왔다."
+       },
+       {
+        "en": "three million people",
+        "zh": "三百万人（确数不加 s）",
+        "ko": "삼백만 명"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The book includes a detailed commentary.",
+    "src": "",
+    "zh": "这本书附有详细注释。",
+    "ko": "그 책에는 상세한 해설이 포함되어 있다.",
+    "g": {
+     "book": "n. 书 | 책",
+     "includes": "v. 包括 | 포함되다",
+     "detailed": "adj. 详细的 | 상세한",
+     "commentary": "n. 注释 | 해설"
+    },
+    "kg": {
+     "그": "那个",
+     "책에는": "书 + 에 + 는",
+     "상세한": "详细的",
+     "해설이": "解说 + 이",
+     "포함되어": "包含 + 되어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "live commentary",
+    "zh": "现场解说",
+    "ko": "실황 중계"
+   }
+  ]
+ },
+ {
+  "w": "negotiate",
+  "ipa": "/nɪˈɡəʊʃieɪt/",
+  "pos": "v.",
+  "zh": "谈判；协商；商定；顺利通过（障碍）",
+  "ko": "협상하다；교섭하다；통과하다",
+  "kor": "hyeopsanghada",
+  "mn": {
+   "r": "neg(不) + oti(闲暇) + -ate",
+   "d": "拉丁语 negotium“不闲着＝做生意”→ 谈判。negotiate with sb 与某人谈判；negotiate a deal/salary 谈成交易/薪水；negotiation n.",
+   "fam": [
+    "bargain 讨价还价",
+    "discuss 商讨",
+    "mediate 调解"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The union is negotiating with management for better pay and working conditions.",
+    "src": "雅思风格",
+    "zh": "工会正在与管理层谈判，争取更好的薪酬和工作条件。",
+    "ko": "노조는 더 나은 임금과 근로 조건을 위해 경영진과 협상하고 있다.",
+    "g": {
+     "union": "n. 工会 | 노조",
+     "negotiating": "v. 谈判（现在分词）| 협상하고 있다",
+     "management": "n. 管理层 | 경영진",
+     "better": "adj. 更好的 | 더 나은",
+     "pay": "n. 薪酬 | 임금",
+     "working": "adj. 工作的 | 근로",
+     "conditions": "n. 条件（复数）| 조건"
+    },
+    "kg": {
+     "노조는": "劳组（工会）+ 는",
+     "더": "更",
+     "나은": "낫다 + 은",
+     "임금과": "赁金 + 과",
+     "근로": "勤劳",
+     "조건을": "条件 + 을",
+     "위해": "为了",
+     "경영진과": "经营阵 + 과",
+     "협상하고": "协商 + 하고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "negotiate with sb for/over sth",
+      "d": "negotiate with sb (for/over sth) = 与某人就……谈判。",
+      "ex": [
+       {
+        "en": "They negotiated over the price.",
+        "zh": "他们就价格进行了谈判。",
+        "ko": "그들은 가격을 두고 협상했다."
+       },
+       {
+        "en": "We negotiated a new contract.",
+        "zh": "我们谈成了新合同。",
+        "ko": "우리는 새 계약을 성사시켰다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Can we negotiate the price?",
+    "src": "",
+    "zh": "价格能商量吗？",
+    "ko": "가격 협상이 가능할까요?",
+    "g": {
+     "negotiate": "v. 商量 | 협상하다",
+     "price": "n. 价格 | 가격"
+    },
+    "kg": {
+     "가격": "价格",
+     "협상이": "协商 + 이",
+     "가능할까요": "可能 + 할까요"
+    },
+    "gram": [],
+    "kgr": [
+     "kka",
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "negotiate a deal",
+    "zh": "谈成交易",
+    "ko": "거래를 협상하다"
+   }
+  ]
+ },
+ {
+  "w": "contention",
+  "ipa": "/kənˈtenʃn/",
+  "pos": "n.",
+  "zh": "论点；主张；争论；竞争",
+  "ko": "주장；논쟁；다툼；경쟁",
+  "kor": "jujang",
+  "mn": {
+   "r": "contend(争夺；主张) + -tion",
+   "d": "con(一起) + tend(伸展)：“互相伸手争”。my contention is that 我的观点是……；a point of contention 争论点；in contention for 争夺……。",
+   "fam": [
+    "argument 论点",
+    "dispute 争论",
+    "claim 主张"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is my contention that public transport should be free for students.",
+    "src": "雅思风格",
+    "zh": "我的观点是，公共交通应对学生免费。",
+    "ko": "대중교통이 학생들에게 무료여야 한다는 것이 나의 주장이다.",
+    "g": {
+     "contention": "n. 论点 | 주장",
+     "public": "adj. 公共的 | 대중",
+     "transport": "n. 交通 | 교통",
+     "should": "modal. 应该 | ~여야 한다",
+     "free": "adj. 免费的 | 무료",
+     "students": "n. 学生（复数）| 학생들"
+    },
+    "kg": {
+     "대중교통이": "大众交通 + 이",
+     "학생들에게": "学生们 + 에게",
+     "무료여야": "无料（免费）+ 여야",
+     "한다는": "하다 + ㄴ다는",
+     "것이": "것 + 이",
+     "나의": "我 + 의",
+     "주장이다": "主张 + 이다"
+    },
+    "gram": [
+     {
+      "t": "It is my contention that …",
+      "d": "作文观点句：It is my contention/belief/view that … = 我的观点是……",
+      "ex": [
+       {
+        "en": "It is my belief that education is key.",
+        "zh": "我相信教育是关键。",
+        "ko": "교육이 핵심이라는 것이 나의 믿음이다."
+       },
+       {
+        "en": "It is my view that taxes should rise.",
+        "zh": "我认为税应该提高。",
+        "ko": "세금을 올려야 한다는 것이 내 견해다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "neun_geot",
+     "daneun",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Money was a point of contention.",
+    "src": "",
+    "zh": "钱是一个争论点。",
+    "ko": "돈이 다툼의 원인이었다.",
+    "g": {
+     "money": "n. 钱 | 돈",
+     "point": "n. 点 | 원인",
+     "contention": "n. 争论 | 다툼"
+    },
+    "kg": {
+     "돈이": "钱 + 이",
+     "다툼의": "争执 + 의",
+     "원인이었다": "原因 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a point of contention",
+    "zh": "争论点",
+    "ko": "논쟁점"
+   }
+  ]
+ }
+]
