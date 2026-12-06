@@ -62,6 +62,9 @@ h2{font-size:15px;color:var(--sub);margin:18px 4px 8px;font-weight:600}
 .gram summary{cursor:pointer;font-weight:600}
 .gram summary::before{content:"语法 ";font-size:12px;color:var(--mid);border:1px solid var(--mid);border-radius:6px;padding:0 5px;margin-right:6px}
 .gram p{margin:6px 0;font-size:15px}
+.kgram{background:var(--ko-soft)}
+.kgram summary::before{content:"韩语语法 ";color:var(--ko);border-color:var(--ko)}
+.kgram .gx{border-left-color:var(--ko)}
 .gram .gx{border-left:3px solid var(--mid);padding-left:10px;margin:8px 0;font-size:15px}
 .phr{font-size:15px;margin:4px 0}
 .answer{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);

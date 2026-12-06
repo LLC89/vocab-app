@@ -29,8 +29,9 @@ const today = () => new Date().toLocaleDateString('sv');
 function logInc(k) { const t = today(); S.log[t] = S.log[t] || { n: 0, r: 0 }; S.log[t][k]++; }
 
 /* ========== 数据 ========== */
-let IDX = null; let DATA = {};
+let IDX = null; let DATA = {}; let KGR = {};
 async function loadIndex() {
+  if (!Object.keys(KGR).length) { try { KGR = await (await fetch('data/kgram.json')).json(); } catch (e) { KGR = {}; } }
   const r = await fetch(BOOK().base + 'index.json'); IDX = await r.json(); DATA = {};
   IDX.byWord = {}; IDX.order = [];
   for (const d of IDX.days) for (const w of d.words) { IDX.order.push(w); }
@@ -180,6 +181,12 @@ function exBlock(e, i, stem, hideTrans) {
   for (const g of e.gram || []) {
     h += `<details class="gram"><summary>${esc(g.t)}</summary><p>${esc(g.d)}</p>`;
     for (const gx of g.ex || []) h += `<div class="gx">${esc(gx.en)} ${sayBtn(gx.en, 'en')}<div class="zh">${esc(gx.zh)}</div><div class="ko-line" style="font-size:15px">${esc(gx.ko)} ${sayBtn(gx.ko, 'ko')}</div></div>`;
+    h += `</details>`;
+  }
+  for (const id of e.kgr || []) {
+    const k = KGR[id]; if (!k) continue;
+    h += `<details class="gram kgram"><summary>${esc(k.t)}</summary><p>${esc(k.d)}</p>`;
+    for (const kx of k.ex || []) h += `<div class="gx"><span class="ko-line" style="font-size:15px">${esc(kx.ko)}</span> ${sayBtn(kx.ko, 'ko')} ${sayBtn(kx.ko, 'ko', '🐢')}<div class="zh">${esc(kx.zh)}</div></div>`;
     h += `</details>`;
   }
   return h + `</div></div>`;

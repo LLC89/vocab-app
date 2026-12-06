@@ -1,0 +1,2862 @@
+[
+ {
+  "w": "shower",
+  "ipa": "/ˈʃaʊə(r)/",
+  "pos": "n./v.",
+  "zh": "阵雨；淋浴；（礼物等）大量给予",
+  "ko": "소나기；샤워",
+  "kor": "sonagi",
+  "mn": {
+   "r": "show(展示) + er？谐音“沙沃”",
+   "d": "“沙沙”下一阵就停的雨＝阵雨；从头上洒下来的水＝淋浴。shower sb. with gifts 送很多礼物。",
+   "fam": [
+    "rain 雨",
+    "downpour 暴雨",
+    "bath 泡澡"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The forecast predicts scattered showers in the morning, followed by sunny spells in the afternoon.",
+    "src": "雅思风格",
+    "zh": "天气预报说上午有零星阵雨，下午转晴。",
+    "ko": "일기 예보는 오전에 곳곳에 소나기가 내린 후 오후에는 맑은 날씨가 이어질 것이라고 예측한다.",
+    "g": {
+     "forecast": "n. 预报 | 예보",
+     "predicts": "v. 预测（predict 三单）| 예측하다",
+     "scattered": "adj. 零星的 | 곳곳의",
+     "showers": "n. 阵雨（复数）| 소나기",
+     "morning": "n. 上午 | 오전",
+     "followed": "v. 跟随（followed by 接着是）| 뒤이어",
+     "sunny": "adj. 晴朗的 | 맑은",
+     "spells": "n. 一段时间（复数）| 한동안",
+     "afternoon": "n. 下午 | 오후"
+    },
+    "kg": {
+     "일기": "天气",
+     "예보는": "예보（预报）+ 는",
+     "오전에": "오전（上午）+ 에",
+     "곳곳에": "到处",
+     "소나기가": "소나기（阵雨）+ 가",
+     "내린": "내리다（下）过去定语形",
+     "후": "之后",
+     "오후에는": "오후 + 에 + 는",
+     "맑은": "맑다（晴）定语形",
+     "날씨가": "날씨 + 가",
+     "이어질": "이어지다（持续）将来定语形",
+     "것이라고": "것이다 + 라고（引用）",
+     "예측한다": "예측하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "A, followed by B",
+      "d": "“A，接着是 B”：followed by 引出时间上随后的事，图表题描述先后变化很好用。",
+      "ex": [
+       {
+        "en": "Sales rose in May, followed by a sharp fall in June.",
+        "zh": "五月销量上升，六月随即大跌。",
+        "ko": "5월에 판매가 증가한 후 6월에 급락했다."
+       },
+       {
+        "en": "Dinner was served, followed by dessert.",
+        "zh": "先上晚餐，接着上甜点。",
+        "ko": "저녁 식사 후에 디저트가 나왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "n_hue",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "I usually take a shower before bed.",
+    "src": "",
+    "zh": "我通常睡前洗个澡。",
+    "ko": "나는 보통 자기 전에 샤워를 한다.",
+    "g": {
+     "usually": "adv. 通常 | 보통",
+     "take": "v. 进行（take a shower 洗淋浴）| 하다",
+     "shower": "n. 淋浴 | 샤워",
+     "before": "prep. 在……之前 | ~전에",
+     "bed": "n. 床；睡觉 | 잠자리"
+    },
+    "kg": {
+     "나는": "나 + 는",
+     "보통": "通常",
+     "자기": "자다（睡）+ 기",
+     "전에": "-기 전에",
+     "샤워를": "샤워（淋浴）+ 를",
+     "한다": "하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_jeone",
+     "handa",
+     "nominal"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take a shower",
+    "zh": "洗淋浴",
+    "ko": "샤워하다"
+   },
+   {
+    "en": "scattered showers",
+    "zh": "零星阵雨",
+    "ko": "곳에 따라 소나기"
+   }
+  ]
+ },
+ {
+  "w": "Celsius",
+  "ipa": "/ˈselsiəs/",
+  "pos": "adj./n.",
+  "zh": "摄氏的；摄氏温标",
+  "ko": "섭씨",
+  "kor": "seopssi",
+  "mn": {
+   "r": "瑞典天文学家 Celsius",
+   "d": "以发明者 Anders Celsius 命名，符号 °C。韩语 섭씨 来自 Celsius 的汉字音译“摄氏”。华氏 Fahrenheit 是 °F。",
+   "fam": [
+    "Fahrenheit 华氏",
+    "temperature 温度",
+    "degree 度"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Global average temperatures have risen by about 1.1 degrees Celsius since pre-industrial times.",
+    "src": "雅思风格",
+    "zh": "自工业化前以来，全球平均气温已上升约 1.1 摄氏度。",
+    "ko": "산업화 이전 시대 이후 지구 평균 기온은 섭씨 약 1.1도 상승했다.",
+    "g": {
+     "global": "adj. 全球的 | 지구의",
+     "average": "adj. 平均的 | 평균의",
+     "temperatures": "n. 气温（复数）| 기온",
+     "risen": "v. 上升（rise 过去分词）| 상승했다",
+     "about": "adv. 大约 | 약",
+     "degrees": "n. 度（复数）| 도",
+     "celsius": "adj. 摄氏的 | 섭씨의",
+     "since": "prep. 自……以来 | ~이후",
+     "pre-industrial": "adj. 工业化前的 | 산업화 이전의",
+     "times": "n. 时代（复数）| 시대"
+    },
+    "kg": {
+     "산업화": "工业化",
+     "이전": "以前",
+     "시대": "时代",
+     "이후": "以后",
+     "지구": "地球",
+     "평균": "平均",
+     "기온은": "기온 + 은",
+     "섭씨": "摄氏",
+     "약": "大约",
+     "1.1도": "1.1 度",
+     "상승했다": "상승하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "rise by 与 rise to",
+      "d": "rise by + 变化量（上升了多少）；rise to + 结果值（上升到多少）。图表题极易混淆。",
+      "ex": [
+       {
+        "en": "Prices rose by 10%.",
+        "zh": "价格上涨了 10%。",
+        "ko": "가격이 10% 올랐다."
+       },
+       {
+        "en": "Prices rose to $50.",
+        "zh": "价格涨到了 50 美元。",
+        "ko": "가격이 50달러까지 올랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It's 25 degrees Celsius today.",
+    "src": "",
+    "zh": "今天 25 摄氏度。",
+    "ko": "오늘은 섭씨 25도이다.",
+    "g": {
+     "degrees": "n. 度（复数）| 도",
+     "celsius": "adj. 摄氏的 | 섭씨",
+     "today": "adv. 今天 | 오늘"
+    },
+    "kg": {
+     "오늘은": "오늘 + 은",
+     "섭씨": "摄氏",
+     "25도이다": "25 度 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "degrees Celsius",
+    "zh": "摄氏度",
+    "ko": "섭씨 ~도"
+   }
+  ]
+ },
+ {
+  "w": "temperature",
+  "ipa": "/ˈtemprətʃə(r)/",
+  "pos": "n.",
+  "zh": "温度；气温；体温；发烧",
+  "ko": "온도；기온；체온",
+  "kor": "ondo",
+  "mn": {
+   "r": "temper(调和) + -ature",
+   "d": "temper 表示“调和、适度”（temperate 温和的）。冷热调和的程度＝温度。have a temperature 发烧。",
+   "fam": [
+    "temperate 温和的",
+    "temper 脾气",
+    "thermometer 温度计"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sea surface temperatures have a direct impact on the strength of tropical storms.",
+    "src": "雅思风格",
+    "zh": "海面温度对热带风暴的强度有直接影响。",
+    "ko": "해수면 온도는 열대성 폭풍의 강도에 직접적인 영향을 미친다.",
+    "g": {
+     "sea": "n. 海 | 바다",
+     "surface": "n. 表面 | 표면",
+     "temperatures": "n. 温度（复数）| 온도",
+     "direct": "adj. 直接的 | 직접적인",
+     "impact": "n. 影响 | 영향",
+     "strength": "n. 强度 | 강도",
+     "tropical": "adj. 热带的 | 열대의",
+     "storms": "n. 风暴（复数）| 폭풍"
+    },
+    "kg": {
+     "해수면": "海面",
+     "온도는": "온도（温度）+ 는",
+     "열대성": "热带性",
+     "폭풍의": "폭풍 + 의",
+     "강도에": "강도（强度）+ 에",
+     "직접적인": "직접적（直接）+ 인",
+     "영향을": "영향 + 을",
+     "미친다": "미치다（波及）现在时，영향을 미치다“产生影响”"
+    },
+    "gram": [
+     {
+      "t": "have an impact on ...",
+      "d": "“对……有影响”，可加形容词：have a direct / huge / negative impact on。韩语 ~에 영향을 미치다。",
+      "ex": [
+       {
+        "en": "Music has a big impact on my mood.",
+        "zh": "音乐对我的心情影响很大。",
+        "ko": "음악은 내 기분에 큰 영향을 미친다."
+       },
+       {
+        "en": "The law had a negative impact on small shops.",
+        "zh": "这项法律对小商店产生了负面影响。",
+        "ko": "그 법은 작은 가게들에 부정적인 영향을 주었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The nurse took my temperature.",
+    "src": "",
+    "zh": "护士给我量了体温。",
+    "ko": "간호사가 내 체온을 쟀다.",
+    "g": {
+     "nurse": "n. 护士 | 간호사",
+     "took": "v. 量（take 过去式）| 쟀다",
+     "temperature": "n. 体温 | 체온"
+    },
+    "kg": {
+     "간호사가": "간호사（护士）+ 가",
+     "내": "我的",
+     "체온을": "체온（体温）+ 을",
+     "쟀다": "재다（测量）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take sb.'s temperature",
+    "zh": "量体温",
+    "ko": "체온을 재다"
+   },
+   {
+    "en": "have a temperature",
+    "zh": "发烧",
+    "ko": "열이 나다"
+   }
+  ]
+ },
+ {
+  "w": "forecast",
+  "ipa": "/ˈfɔːkɑːst/",
+  "pos": "n./v.",
+  "zh": "预报；预测",
+  "ko": "예보；예측하다",
+  "kor": "yebo",
+  "mn": {
+   "r": "fore(预先) + cast(投掷)",
+   "d": "提前把判断“扔”出去——预测。fore 表示“前”：foresee 预见、forehead 前额。过去式可以是 forecast 或 forecasted。",
+   "fam": [
+    "foresee 预见",
+    "predict 预测",
+    "weather forecast 天气预报"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Economists forecast that unemployment will fall slightly over the next two years.",
+    "src": "雅思风格",
+    "zh": "经济学家预测未来两年失业率将略有下降。",
+    "ko": "경제학자들은 향후 2년 동안 실업률이 약간 떨어질 것이라고 예측한다.",
+    "g": {
+     "economists": "n. 经济学家（复数）| 경제학자",
+     "forecast": "v. 预测 | 예측하다",
+     "unemployment": "n. 失业（率）| 실업",
+     "fall": "v. 下降 | 떨어지다",
+     "slightly": "adv. 略微 | 약간",
+     "over": "prep. 在……期间 | ~동안",
+     "next": "adj. 接下来的 | 다음의",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "경제학자들은": "경제학자 + 들 + 은",
+     "향후": "今后",
+     "2년": "两年",
+     "동안": "期间",
+     "실업률이": "실업률（失业率）+ 이",
+     "약간": "稍微",
+     "떨어질": "떨어지다 将来定语形",
+     "것이라고": "것이다 + 라고",
+     "예측한다": "예측하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "will + 动词原形 表预测",
+      "d": "雅思图表题描述未来预测数据时用 will / is expected to / is predicted to。",
+      "ex": [
+       {
+        "en": "The population will reach 10 million by 2050.",
+        "zh": "到 2050 年人口将达到 1000 万。",
+        "ko": "2050년까지 인구가 천만 명에 이를 것이다."
+       },
+       {
+        "en": "Sales are predicted to double.",
+        "zh": "销量预计将翻番。",
+        "ko": "판매량이 두 배가 될 것으로 예상된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "dongan",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "The weather forecast says it will snow.",
+    "src": "",
+    "zh": "天气预报说会下雪。",
+    "ko": "일기 예보에서 눈이 온다고 했다.",
+    "g": {
+     "weather": "n. 天气 | 날씨",
+     "forecast": "n. 预报 | 예보",
+     "says": "v. 说（say 三单）| 말하다",
+     "snow": "v. 下雪 | 눈이 오다"
+    },
+    "kg": {
+     "일기": "天气",
+     "예보에서": "예보 + 에서",
+     "눈이": "눈 + 이",
+     "온다고": "오다 + -ㄴ다고（引用）",
+     "했다": "하다 过去式（说）"
+    },
+    "gram": [],
+    "kgr": [
+     "dago",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "weather forecast",
+    "zh": "天气预报",
+    "ko": "일기 예보"
+   },
+   {
+    "en": "sales forecast",
+    "zh": "销售预测",
+    "ko": "판매 예측"
+   }
+  ]
+ },
+ {
+  "w": "peak",
+  "ipa": "/piːk/",
+  "pos": "n./v./adj.",
+  "zh": "山峰；顶点，高峰；达到顶峰；高峰的",
+  "ko": "정상；최고점；절정에 이르다",
+  "kor": "jeongsang",
+  "mn": {
+   "r": "谐音“匹克”",
+   "d": "山尖儿＝peak。图表题必考：reach a peak / peak at 达到峰值；peak hours 高峰时段。注意和 peek（偷看）同音。",
+   "fam": [
+    "summit 山顶",
+    "top 顶部",
+    "peak season 旺季"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The number of tourists peaked at 2 million in 2019 before dropping sharply during the pandemic.",
+    "src": "雅思风格",
+    "zh": "游客数量在 2019 年达到 200 万的峰值，随后在疫情期间急剧下降。",
+    "ko": "관광객 수는 2019년에 200만 명으로 정점을 찍은 후 팬데믹 기간 동안 급격히 감소했다.",
+    "g": {
+     "number": "n. 数量 | 수",
+     "tourists": "n. 游客（复数）| 관광객",
+     "peaked": "v. 达到峰值（peak 过去式）| 정점을 찍었다",
+     "million": "num. 百万 | 백만",
+     "before": "prep. 在……之前 | ~전에",
+     "dropping": "v. 下降（drop 动名词）| 감소하는 것",
+     "sharply": "adv. 急剧地 | 급격히",
+     "during": "prep. 在……期间 | ~동안",
+     "pandemic": "n. 大流行病 | 팬데믹"
+    },
+    "kg": {
+     "관광객": "游客",
+     "수는": "수 + 는",
+     "2019년에": "2019 年 + 에",
+     "200만": "两百万",
+     "명으로": "명 + 으로",
+     "정점을": "정점（顶点）+ 을",
+     "찍은": "찍다（打、达到）过去定语形",
+     "후": "之后",
+     "팬데믹": "大流行",
+     "기간": "期间",
+     "동안": "期间",
+     "급격히": "急剧地",
+     "감소했다": "감소하다（减少）过去式"
+    },
+    "gram": [
+     {
+      "t": "peak at + 数值",
+      "d": "图表题：peak at + 数值 / reach a peak of + 数值，表示“达到最高点”。对应最低点：hit a low of / bottom out at。",
+      "ex": [
+       {
+        "en": "Unemployment peaked at 12% in 2010.",
+        "zh": "失业率在 2010 年达到 12% 的峰值。",
+        "ko": "실업률은 2010년에 12%로 최고치를 기록했다."
+       },
+       {
+        "en": "Prices hit a low of $5 in March.",
+        "zh": "价格在三月跌至 5 美元的低点。",
+        "ko": "가격은 3월에 5달러로 최저치를 기록했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "dongan",
+     "past",
+     "rel_past"
+    ]
+   },
+   {
+    "en": "Trains are crowded during peak hours.",
+    "src": "",
+    "zh": "高峰时段火车很拥挤。",
+    "ko": "출퇴근 시간에는 기차가 붐빈다.",
+    "g": {
+     "trains": "n. 火车（复数）| 기차",
+     "crowded": "adj. 拥挤的 | 붐비는",
+     "during": "prep. 在……期间 | ~동안",
+     "peak": "adj. 高峰的 | 최고의",
+     "hours": "n. 时段（复数）| 시간"
+    },
+    "kg": {
+     "출퇴근": "上下班",
+     "시간에는": "시간 + 에 + 는",
+     "기차가": "기차 + 가",
+     "붐빈다": "붐비다（拥挤）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "peak at",
+    "zh": "在……达到顶峰",
+    "ko": "~로 정점에 이르다"
+   },
+   {
+    "en": "peak hours",
+    "zh": "高峰时段",
+    "ko": "혼잡 시간대"
+   },
+   {
+    "en": "mountain peak",
+    "zh": "山峰",
+    "ko": "산봉우리"
+   }
+  ]
+ },
+ {
+  "w": "mount",
+  "ipa": "/maʊnt/",
+  "pos": "v./n.",
+  "zh": "登上；骑上；（逐渐）增加；组织（活动）；山（用于山名 Mount）",
+  "ko": "오르다；증가하다；~산",
+  "kor": "oreuda",
+  "mn": {
+   "r": "mount ≈ mountain",
+   "d": "山名前的 Mount 缩写 Mt.（Mount Everest）。动词：登上、骑上（mount a horse）；数量“堆高”＝增加（costs are mounting）；“搭起”一个活动＝组织（mount a campaign）。",
+   "fam": [
+    "mountain 山",
+    "amount 数量",
+    "surmount 克服"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Pressure is mounting on the government to take stronger action against air pollution.",
+    "src": "雅思风格",
+    "zh": "要求政府采取更有力措施治理空气污染的压力越来越大。",
+    "ko": "정부가 대기 오염에 대해 더 강력한 조치를 취해야 한다는 압박이 커지고 있다.",
+    "g": {
+     "pressure": "n. 压力 | 압박",
+     "mounting": "v. 增加（mount 现在分词）| 커지는",
+     "government": "n. 政府 | 정부",
+     "take": "v. 采取 | 취하다",
+     "stronger": "adj. 更强的 | 더 강력한",
+     "action": "n. 行动；措施 | 조치",
+     "against": "prep. 针对 | ~에 대해",
+     "air": "n. 空气 | 대기",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "정부가": "정부 + 가",
+     "대기": "大气",
+     "오염에": "오염 + 에",
+     "대해": "대하다 连接形，-에 대해“关于、针对”",
+     "더": "更",
+     "강력한": "강력하다（强力）定语形",
+     "조치를": "조치（措施）+ 를",
+     "취해야": "취하다（采取）+ -해야",
+     "한다는": "하다 + -ㄴ다는（引用定语）",
+     "압박이": "압박（压力）+ 이",
+     "커지고": "커지다（变大）+ 고",
+     "있다": "-고 있다"
+    },
+    "gram": [
+     {
+      "t": "pressure on sb. to do",
+      "d": "pressure on sb. to do sth.“要求某人做某事的压力”；put pressure on sb. 给某人施压。",
+      "ex": [
+       {
+        "en": "There is pressure on students to get high grades.",
+        "zh": "学生面临取得高分的压力。",
+        "ko": "학생들은 좋은 성적을 받아야 한다는 압박을 받는다."
+       },
+       {
+        "en": "Parents should not put too much pressure on kids.",
+        "zh": "父母不应给孩子太大压力。",
+        "ko": "부모는 아이들에게 너무 많은 압박을 주면 안 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "go_itda",
+     "e_daehan",
+     "daneun"
+    ]
+   },
+   {
+    "en": "We climbed Mount Halla in Jeju.",
+    "src": "",
+    "zh": "我们在济州岛爬了汉拿山。",
+    "ko": "우리는 제주도에서 한라산을 올랐다.",
+    "g": {
+     "climbed": "v. 攀登（climb 过去式）| 올랐다",
+     "mount": "n. 山（用于山名）| ~산",
+     "halla": "n. 汉拿（山名）| 한라",
+     "jeju": "n. 济州 | 제주"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "제주도에서": "제주도（济州岛）+ 에서",
+     "한라산을": "한라산（汉拿山）+ 을",
+     "올랐다": "오르다（登）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mounting pressure",
+    "zh": "日益增加的压力",
+    "ko": "커지는 압박"
+   },
+   {
+    "en": "mount a campaign",
+    "zh": "发起运动",
+    "ko": "캠페인을 벌이다"
+   }
+  ]
+ },
+ {
+  "w": "mountain",
+  "ipa": "/ˈmaʊntən/",
+  "pos": "n.",
+  "zh": "山；山岳；大量（a mountain of）",
+  "ko": "산；산더미",
+  "kor": "san",
+  "mn": {
+   "r": "mount(山) + -ain",
+   "d": "比 hill 高大的山。a mountain of work 一大堆工作；make a mountain out of a molehill 小题大做（把鼹鼠丘说成大山）。",
+   "fam": [
+    "mount 山；登上",
+    "mountainous 多山的",
+    "hill 小山"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Mountain communities are particularly vulnerable to landslides caused by heavy rain.",
+    "src": "雅思风格",
+    "zh": "山区社区特别容易遭受暴雨引发的山体滑坡。",
+    "ko": "산간 마을은 폭우로 인한 산사태에 특히 취약하다.",
+    "g": {
+     "mountain": "n. 山 | 산",
+     "communities": "n. 社区（复数）| 마을, 공동체",
+     "particularly": "adv. 特别 | 특히",
+     "vulnerable": "adj. 易受伤害的 | 취약한",
+     "landslides": "n. 山体滑坡（复数）| 산사태",
+     "caused": "v. 引起（cause 过去分词）| 야기된",
+     "heavy": "adj. 大的 | 많은",
+     "rain": "n. 雨 | 비"
+    },
+    "kg": {
+     "산간": "山间",
+     "마을은": "마을 + 은",
+     "폭우로": "폭우 + 로",
+     "인한": "인하다 定语形，-로 인한“由…引起的”",
+     "산사태에": "산사태（山体滑坡）+ 에",
+     "특히": "特别",
+     "취약하다": "脆弱"
+    },
+    "gram": [
+     {
+      "t": "be vulnerable to 易受……伤害",
+      "d": "be vulnerable / prone / susceptible to + 名词，表示“容易受到……”，写作高频。",
+      "ex": [
+       {
+        "en": "Old people are vulnerable to the flu.",
+        "zh": "老年人容易得流感。",
+        "ko": "노인들은 독감에 취약하다."
+       },
+       {
+        "en": "This area is prone to flooding.",
+        "zh": "这个地区容易发洪水。",
+        "ko": "이 지역은 홍수가 나기 쉽다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ro_inhae",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I have a mountain of laundry to do.",
+    "src": "",
+    "zh": "我有一大堆衣服要洗。",
+    "ko": "빨래가 산더미처럼 쌓여 있다.",
+    "g": {
+     "mountain": "n. 大量（a mountain of）| 산더미",
+     "laundry": "n. 要洗的衣服 | 빨래"
+    },
+    "kg": {
+     "빨래가": "빨래（要洗的衣服）+ 가",
+     "산더미처럼": "산더미 + 처럼",
+     "쌓여": "쌓이다（被堆）连接形",
+     "있다": "-어 있다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "cheoreom",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a mountain of",
+    "zh": "一大堆",
+    "ko": "산더미 같은"
+   },
+   {
+    "en": "mountain range",
+    "zh": "山脉",
+    "ko": "산맥"
+   }
+  ]
+ },
+ {
+  "w": "range",
+  "ipa": "/reɪndʒ/",
+  "pos": "n./v.",
+  "zh": "范围；一系列；山脉；（在……范围内）变化",
+  "ko": "범위；다양함；산맥；(범위가) 이르다",
+  "kor": "beomwi",
+  "mn": {
+   "r": "谐音“润基”",
+   "d": "一排排连起来的山＝山脉；由此引申为“一系列、范围”。range from A to B 从 A 到 B 不等；a wide range of 各种各样的。",
+   "fam": [
+    "arrange 安排",
+    "mountain range 山脉",
+    "variety 多样"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The museum offers a wide range of activities for visitors of all ages.",
+    "src": "雅思风格",
+    "zh": "博物馆为各个年龄段的游客提供各种各样的活动。",
+    "ko": "그 박물관은 모든 연령대의 방문객을 위해 다양한 활동을 제공한다.",
+    "g": {
+     "museum": "n. 博物馆 | 박물관",
+     "offers": "v. 提供（offer 三单）| 제공하다",
+     "wide": "adj. 广泛的 | 넓은",
+     "range": "n. 范围；一系列 | 범위",
+     "activities": "n. 活动（复数）| 활동",
+     "visitors": "n. 游客（复数）| 방문객",
+     "ages": "n. 年龄（复数）| 연령"
+    },
+    "kg": {
+     "그": "那个",
+     "박물관은": "박물관 + 은",
+     "모든": "所有",
+     "연령대의": "연령대（年龄段）+ 의",
+     "방문객을": "방문객 + 을",
+     "위해": "为了",
+     "다양한": "다양하다（多样）定语形",
+     "활동을": "활동 + 을",
+     "제공한다": "제공하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "a wide range of / range from A to B",
+      "d": "a wide range of + 复数名词“各种各样的”；range from A to B“从 A 到 B 不等”。",
+      "ex": [
+       {
+        "en": "Prices range from $5 to $50.",
+        "zh": "价格从 5 到 50 美元不等。",
+        "ko": "가격은 5달러에서 50달러까지 다양하다."
+       },
+       {
+        "en": "The shop sells a wide range of books.",
+        "zh": "这家店卖各种各样的书。",
+        "ko": "그 가게는 다양한 책을 판다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The Alps are a famous mountain range.",
+    "src": "",
+    "zh": "阿尔卑斯山是一座著名的山脉。",
+    "ko": "알프스는 유명한 산맥이다.",
+    "g": {
+     "alps": "n. 阿尔卑斯山 | 알프스",
+     "famous": "adj. 著名的 | 유명한",
+     "mountain": "n. 山 | 산",
+     "range": "n. 山脉 | 산맥"
+    },
+    "kg": {
+     "알프스는": "알프스 + 는",
+     "유명한": "유명하다 定语形",
+     "산맥이다": "산맥（山脉）+ 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a wide range of",
+    "zh": "各种各样的",
+    "ko": "다양한"
+   },
+   {
+    "en": "range from A to B",
+    "zh": "从 A 到 B 不等",
+    "ko": "A에서 B까지 다양하다"
+   },
+   {
+    "en": "price range",
+    "zh": "价格范围",
+    "ko": "가격대"
+   }
+  ]
+ },
+ {
+  "w": "ridge",
+  "ipa": "/rɪdʒ/",
+  "pos": "n.",
+  "zh": "山脊；屋脊；隆起",
+  "ko": "산등성이；능선",
+  "kor": "neungseon",
+  "mn": {
+   "r": "谐音“瑞吉”",
+   "d": "山顶连成的一条长长的“脊背”＝山脊。和 bridge（桥）只差一个 b，桥也像一道拱起的脊。",
+   "fam": [
+    "bridge 桥",
+    "range 山脉",
+    "peak 山峰"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Hikers followed the narrow ridge for several hours, enjoying spectacular views on both sides.",
+    "src": "雅思风格",
+    "zh": "徒步者沿着狭窄的山脊走了几个小时，欣赏两侧壮观的风景。",
+    "ko": "등산객들은 양쪽의 장관을 즐기며 몇 시간 동안 좁은 능선을 따라 걸었다.",
+    "g": {
+     "hikers": "n. 徒步者（复数）| 등산객",
+     "followed": "v. 沿着走（follow 过去式）| 따라갔다",
+     "narrow": "adj. 狭窄的 | 좁은",
+     "ridge": "n. 山脊 | 능선",
+     "several": "adj. 几个 | 몇",
+     "hours": "n. 小时（复数）| 시간",
+     "enjoying": "v. 欣赏（enjoy 现在分词）| 즐기며",
+     "spectacular": "adj. 壮观的 | 장관의",
+     "views": "n. 景色（复数）| 경치",
+     "sides": "n. 边（复数）| 쪽"
+    },
+    "kg": {
+     "등산객들은": "등산객 + 들 + 은",
+     "양쪽의": "양쪽（两边）+ 의",
+     "장관을": "장관（壮观）+ 을",
+     "즐기며": "즐기다（享受）+ -며（一边）",
+     "몇": "几",
+     "시간": "小时",
+     "동안": "期间",
+     "좁은": "좁다（窄）定语形",
+     "능선을": "능선（山脊线）+ 을",
+     "따라": "沿着",
+     "걸었다": "걷다 过去式"
+    },
+    "gram": [
+     {
+      "t": "现在分词表伴随 , enjoying ...",
+      "d": "句子后接逗号 + 现在分词，表示同时进行的伴随动作，主语与主句一致。",
+      "ex": [
+       {
+        "en": "She walked home, singing a song.",
+        "zh": "她唱着歌走回家。",
+        "ko": "그녀는 노래를 부르며 집으로 걸어갔다."
+       },
+       {
+        "en": "He sat by the window, reading a book.",
+        "zh": "他坐在窗边看书。",
+        "ko": "그는 창가에 앉아 책을 읽었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "myeo",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "We had lunch on the ridge.",
+    "src": "",
+    "zh": "我们在山脊上吃了午饭。",
+    "ko": "우리는 능선에서 점심을 먹었다.",
+    "g": {
+     "lunch": "n. 午饭 | 점심",
+     "ridge": "n. 山脊 | 능선"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "능선에서": "능선 + 에서",
+     "점심을": "점심（午饭）+ 을",
+     "먹었다": "먹다（吃）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mountain ridge",
+    "zh": "山脊",
+    "ko": "산등성이"
+   }
+  ]
+ },
+ {
+  "w": "slope",
+  "ipa": "/sləʊp/",
+  "pos": "n./v.",
+  "zh": "斜坡；坡度；倾斜",
+  "ko": "경사；비탈",
+  "kor": "gyeongsa",
+  "mn": {
+   "r": "谐音“死楼坡”",
+   "d": "滑雪的坡道＝ski slope。动词：倾斜（The garden slopes down to the river）。slippery slope 滑坡效应（一步错步步错）。",
+   "fam": [
+    "slant 倾斜",
+    "steep 陡峭的",
+    "hillside 山坡"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Tea plantations are often found on steep slopes where rainwater drains away quickly.",
+    "src": "雅思风格",
+    "zh": "茶园常见于雨水排走很快的陡坡上。",
+    "ko": "차 농장은 빗물이 빨리 빠지는 가파른 비탈에서 흔히 볼 수 있다.",
+    "g": {
+     "tea": "n. 茶 | 차",
+     "plantations": "n. 种植园（复数）| 농장",
+     "often": "adv. 经常 | 흔히",
+     "found": "v. 发现（被动）| 발견되는",
+     "steep": "adj. 陡峭的 | 가파른",
+     "slopes": "n. 斜坡（复数）| 비탈",
+     "rainwater": "n. 雨水 | 빗물",
+     "drains": "v. 排走（drain 三单）| 빠지다",
+     "away": "adv. 离开 | 멀리",
+     "quickly": "adv. 迅速地 | 빨리"
+    },
+    "kg": {
+     "차": "茶",
+     "농장은": "농장（农场）+ 은",
+     "빗물이": "빗물（雨水）+ 이",
+     "빨리": "快",
+     "빠지는": "빠지다 定语形",
+     "가파른": "가파르다 定语形",
+     "비탈에서": "비탈（斜坡）+ 에서",
+     "흔히": "常常",
+     "볼": "보다 将来定语形",
+     "수": "-ㄹ 수 있다",
+     "있다": "能"
+    },
+    "gram": [
+     {
+      "t": "be found + 地点 表示“分布于”",
+      "d": "be found in / on ... 常用来描述动植物或事物的分布，相当于 exist / live。",
+      "ex": [
+       {
+        "en": "Pandas are found only in China.",
+        "zh": "大熊猫只分布在中国。",
+        "ko": "판다는 중국에서만 발견된다."
+       },
+       {
+        "en": "This word is found in old texts.",
+        "zh": "这个词见于古籍。",
+        "ko": "이 단어는 옛 문헌에서 발견된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "The kids slid down the snowy slope.",
+    "src": "",
+    "zh": "孩子们从雪坡上滑了下来。",
+    "ko": "아이들은 눈 덮인 비탈을 미끄러져 내려왔다.",
+    "g": {
+     "kids": "n. 孩子们 | 아이들",
+     "slid": "v. 滑（slide 过去式）| 미끄러졌다",
+     "snowy": "adj. 积雪的 | 눈 덮인",
+     "slope": "n. 斜坡 | 비탈"
+    },
+    "kg": {
+     "아이들은": "아이들 + 은",
+     "눈": "雪",
+     "덮인": "덮이다（被覆盖）定语形",
+     "비탈을": "비탈 + 을",
+     "미끄러져": "미끄러지다（滑）连接形",
+     "내려왔다": "내려오다（下来）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ski slope",
+    "zh": "滑雪坡道",
+    "ko": "스키 슬로프"
+   },
+   {
+    "en": "a slippery slope",
+    "zh": "滑坡效应",
+    "ko": "위험한 내리막길"
+   }
+  ]
+ },
+ {
+  "w": "valley",
+  "ipa": "/ˈvæli/",
+  "pos": "n.",
+  "zh": "山谷；流域",
+  "ko": "계곡；골짜기",
+  "kor": "gyegok",
+  "mn": {
+   "r": "val(谷) → valley",
+   "d": "两山之间的低地＝山谷。Silicon Valley 硅谷。avalanche 雪崩（冲进山谷）。",
+   "fam": [
+    "avalanche 雪崩",
+    "Silicon Valley 硅谷",
+    "canyon 峡谷"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most of the population lives in the fertile river valley, where farming has been practised for centuries.",
+    "src": "雅思风格",
+    "zh": "大部分人口居住在肥沃的河谷里，那里几个世纪以来一直有人耕作。",
+    "ko": "인구 대부분은 수 세기 동안 농사가 이루어져 온 비옥한 강 계곡에 산다.",
+    "g": {
+     "most": "n. 大部分 | 대부분",
+     "population": "n. 人口 | 인구",
+     "lives": "v. 居住（live 三单）| 살다",
+     "fertile": "adj. 肥沃的 | 비옥한",
+     "river": "n. 河 | 강",
+     "valley": "n. 山谷 | 계곡",
+     "farming": "n. 农业 | 농사",
+     "practised": "v. 从事（practise 过去分词）| 행해진",
+     "centuries": "n. 世纪（复数）| 세기"
+    },
+    "kg": {
+     "인구": "人口",
+     "대부분은": "대부분 + 은",
+     "수": "数",
+     "세기": "世纪",
+     "동안": "期间",
+     "농사가": "농사 + 가",
+     "이루어져": "이루어지다（进行）连接形",
+     "온": "오다 过去定语形，-어 온“一直…来的”",
+     "비옥한": "비옥하다 定语形",
+     "강": "河",
+     "계곡에": "계곡 + 에",
+     "산다": "살다 现在时"
+    },
+    "gram": [
+     {
+      "t": "现在完成时被动 has been practised",
+      "d": "has / have been + 过去分词，表示“一直被……”，常与 for / since 连用。",
+      "ex": [
+       {
+        "en": "This tradition has been kept for 500 years.",
+        "zh": "这一传统保持了 500 年。",
+        "ko": "이 전통은 500년 동안 지켜져 왔다."
+       },
+       {
+        "en": "The road has been closed since Monday.",
+        "zh": "这条路自周一起封闭。",
+        "ko": "그 길은 월요일부터 폐쇄되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "There is a small village in the valley.",
+    "src": "",
+    "zh": "山谷里有一个小村庄。",
+    "ko": "계곡에 작은 마을이 있다.",
+    "g": {
+     "small": "adj. 小的 | 작은",
+     "village": "n. 村庄 | 마을",
+     "valley": "n. 山谷 | 계곡"
+    },
+    "kg": {
+     "계곡에": "계곡 + 에",
+     "작은": "작다 定语形",
+     "마을이": "마을 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "rel_pres",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "river valley",
+    "zh": "河谷",
+    "ko": "강 계곡"
+   },
+   {
+    "en": "Silicon Valley",
+    "zh": "硅谷",
+    "ko": "실리콘 밸리"
+   }
+  ]
+ },
+ {
+  "w": "hillside",
+  "ipa": "/ˈhɪlsaɪd/",
+  "pos": "n.",
+  "zh": "山坡；山腰",
+  "ko": "산비탈；언덕배기",
+  "kor": "sanbital",
+  "mn": {
+   "r": "hill(小山) + side(边)",
+   "d": "小山的侧面＝山坡。同类：countryside 乡村、seaside 海边、roadside 路边。",
+   "fam": [
+    "hill 小山",
+    "slope 斜坡",
+    "countryside 乡村"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Terraces were cut into the hillside so that rice could be grown on otherwise unusable land.",
+    "src": "雅思风格",
+    "zh": "人们在山坡上开凿梯田，以便在原本无法利用的土地上种植水稻。",
+    "ko": "산비탈에 계단식 논을 만들어 원래는 쓸 수 없던 땅에서 벼를 재배할 수 있게 했다.",
+    "g": {
+     "terraces": "n. 梯田（复数）| 계단식 논",
+     "cut": "v. 开凿（过去分词）| 깎은",
+     "hillside": "n. 山坡 | 산비탈",
+     "rice": "n. 水稻 | 벼",
+     "grown": "v. 种植（grow 过去分词）| 재배된",
+     "otherwise": "adv. 否则；在其他情况下 | 원래는",
+     "unusable": "adj. 不能用的 | 쓸 수 없는",
+     "land": "n. 土地 | 땅"
+    },
+    "kg": {
+     "산비탈에": "산비탈 + 에",
+     "계단식": "阶梯式",
+     "논을": "논（水田）+ 을",
+     "만들어": "만들다 连接形",
+     "원래는": "원래（原本）+ 는",
+     "쓸": "쓰다（用）将来定语形",
+     "수": "-ㄹ 수",
+     "없던": "없다 + -던（过去回忆）",
+     "땅에서": "땅 + 에서",
+     "벼를": "벼（稻）+ 를",
+     "재배할": "재배하다 将来定语形",
+     "있게": "있다 + 게",
+     "했다": "하다 过去式，-게 하다“使…”"
+    },
+    "gram": [
+     {
+      "t": "so that 引导目的从句",
+      "d": "so that + 主语 + can / could ...，表示“为了、以便”。",
+      "ex": [
+       {
+        "en": "Speak louder so that everyone can hear.",
+        "zh": "大声点说，好让大家都能听见。",
+        "ko": "모두가 들을 수 있도록 더 크게 말해라."
+       },
+       {
+        "en": "She saved money so that she could travel.",
+        "zh": "她攒钱以便去旅行。",
+        "ko": "그녀는 여행을 가려고 돈을 모았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ge_hada",
+     "deon",
+     "past"
+    ]
+   },
+   {
+    "en": "Sheep were eating grass on the hillside.",
+    "src": "",
+    "zh": "羊在山坡上吃草。",
+    "ko": "양들이 산비탈에서 풀을 먹고 있었다.",
+    "g": {
+     "sheep": "n. 羊 | 양",
+     "eating": "v. 吃（eat 现在分词）| 먹는",
+     "grass": "n. 草 | 풀",
+     "hillside": "n. 山坡 | 산비탈"
+    },
+    "kg": {
+     "양들이": "양（羊）+ 들 + 이",
+     "산비탈에서": "산비탈 + 에서",
+     "풀을": "풀（草）+ 을",
+     "먹고": "먹다 + 고",
+     "있었다": "-고 있었다 过去进行"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on the hillside",
+    "zh": "在山坡上",
+    "ko": "산비탈에서"
+   }
+  ]
+ },
+ {
+  "w": "overlook",
+  "ipa": "/ˌəʊvəˈlʊk/",
+  "pos": "v.",
+  "zh": "俯瞰；眺望；忽视，忽略；宽恕",
+  "ko": "내려다보다；간과하다",
+  "kor": "naeryeodaboda",
+  "mn": {
+   "r": "over(在上方) + look(看)",
+   "d": "从上方看过去＝俯瞰（a room overlooking the sea 海景房）；眼光从上面“越过去”没看到＝忽视。别和 look over（检查）混淆。",
+   "fam": [
+    "ignore 忽视",
+    "neglect 疏忽",
+    "look over 检查"
+   ]
+  },
+  "ex": [
+   {
+    "en": "One important factor that is often overlooked is the effect of noise on students' concentration.",
+    "src": "雅思风格",
+    "zh": "一个经常被忽视的重要因素是噪音对学生注意力的影响。",
+    "ko": "흔히 간과되는 중요한 요인 중 하나는 소음이 학생들의 집중력에 미치는 영향이다.",
+    "g": {
+     "important": "adj. 重要的 | 중요한",
+     "factor": "n. 因素 | 요인",
+     "often": "adv. 经常 | 흔히",
+     "overlooked": "v. 忽视（overlook 过去分词）| 간과되는",
+     "effect": "n. 影响 | 영향",
+     "noise": "n. 噪音 | 소음",
+     "students'": "n. 学生们的 | 학생들의",
+     "concentration": "n. 注意力 | 집중력"
+    },
+    "kg": {
+     "흔히": "常常",
+     "간과되는": "간과되다（被忽视）定语形",
+     "중요한": "중요하다 定语形",
+     "요인": "因素",
+     "중": "中",
+     "하나는": "하나 + 는",
+     "소음이": "소음（噪音）+ 이",
+     "학생들의": "학생들 + 의",
+     "집중력에": "집중력（注意力）+ 에",
+     "미치는": "미치다（影响到）定语形",
+     "영향이다": "영향 + 이다"
+    },
+    "gram": [
+     {
+      "t": "定语从句 that is often overlooked",
+      "d": "that 引导的定语从句里用被动语态，“经常被忽视的”。写作中引出别人没注意到的观点很有力。",
+      "ex": [
+       {
+        "en": "A problem that is often ignored is loneliness.",
+        "zh": "一个常被忽视的问题是孤独。",
+        "ko": "흔히 무시되는 문제는 외로움이다."
+       },
+       {
+        "en": "This is a point that is rarely discussed.",
+        "zh": "这是一个很少被讨论的观点。",
+        "ko": "이것은 거의 논의되지 않는 점이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Our hotel room overlooks the sea.",
+    "src": "",
+    "zh": "我们的酒店房间俯瞰大海。",
+    "ko": "우리 호텔 방에서는 바다가 내려다보인다.",
+    "g": {
+     "hotel": "n. 酒店 | 호텔",
+     "room": "n. 房间 | 방",
+     "overlooks": "v. 俯瞰（overlook 三单）| 내려다보다",
+     "sea": "n. 海 | 바다"
+    },
+    "kg": {
+     "우리": "我们",
+     "호텔": "酒店",
+     "방에서는": "방 + 에서 + 는",
+     "바다가": "바다 + 가",
+     "내려다보인다": "내려다보이다（被俯瞰到）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "daga",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "overlook the sea",
+    "zh": "俯瞰大海",
+    "ko": "바다를 내려다보다"
+   },
+   {
+    "en": "overlook a mistake",
+    "zh": "忽略/原谅一个错误",
+    "ko": "실수를 눈감아 주다"
+   }
+  ]
+ },
+ {
+  "w": "southern",
+  "ipa": "/ˈsʌðən/",
+  "pos": "adj.",
+  "zh": "南方的；南部的",
+  "ko": "남쪽의；남부의",
+  "kor": "namjjogui",
+  "mn": {
+   "r": "south(南) + -ern",
+   "d": "方位形容词：northern 北方的、southern 南方的、eastern 东方的、western 西方的。注意 southern 读 /ˈsʌðən/，ou 读 /ʌ/。",
+   "fam": [
+    "northern 北方的",
+    "eastern 东方的",
+    "western 西方的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Southern Europe has experienced record-breaking heatwaves in recent summers.",
+    "src": "雅思风格",
+    "zh": "近几年夏天，南欧经历了破纪录的热浪。",
+    "ko": "남유럽은 최근 여름마다 기록적인 폭염을 겪었다.",
+    "g": {
+     "southern": "adj. 南部的 | 남부의",
+     "europe": "n. 欧洲 | 유럽",
+     "experienced": "v. 经历（experience 过去分词）| 겪었다",
+     "record-breaking": "adj. 破纪录的 | 기록적인",
+     "heatwaves": "n. 热浪（复数）| 폭염",
+     "recent": "adj. 最近的 | 최근의",
+     "summers": "n. 夏天（复数）| 여름"
+    },
+    "kg": {
+     "남유럽은": "남유럽（南欧）+ 은",
+     "최근": "最近",
+     "여름마다": "여름 + 마다（每）",
+     "기록적인": "기록적（破纪录）+ 인",
+     "폭염을": "폭염（酷暑）+ 을",
+     "겪었다": "겪다 过去式"
+    },
+    "gram": [
+     {
+      "t": "复合形容词 record-breaking",
+      "d": "“名词 + 现在分词”构成复合形容词：record-breaking 破纪录的、heart-warming 暖心的、eye-catching 吸引眼球的。",
+      "ex": [
+       {
+        "en": "It was a heart-warming story.",
+        "zh": "那是一个暖心的故事。",
+        "ko": "그것은 마음이 따뜻해지는 이야기였다."
+       },
+       {
+        "en": "She wore an eye-catching dress.",
+        "zh": "她穿了一条吸睛的裙子。",
+        "ko": "그녀는 눈길을 끄는 드레스를 입었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "mada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Busan is in the southern part of Korea.",
+    "src": "",
+    "zh": "釜山在韩国南部。",
+    "ko": "부산은 한국의 남부에 있다.",
+    "g": {
+     "busan": "n. 釜山 | 부산",
+     "southern": "adj. 南部的 | 남부의",
+     "part": "n. 部分 | 부분",
+     "korea": "n. 韩国 | 한국"
+    },
+    "kg": {
+     "부산은": "부산 + 은",
+     "한국의": "한국 + 의",
+     "남부에": "남부（南部）+ 에",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Southern Hemisphere",
+    "zh": "南半球",
+    "ko": "남반구"
+   },
+   {
+    "en": "southern Europe",
+    "zh": "南欧",
+    "ko": "남유럽"
+   }
+  ]
+ },
+ {
+  "w": "southwest",
+  "ipa": "/ˌsaʊθˈwest/",
+  "pos": "n./adj./adv.",
+  "zh": "西南；西南的；向西南",
+  "ko": "남서；남서쪽의",
+  "kor": "namseo",
+  "mn": {
+   "r": "south(南) + west(西)",
+   "d": "英语方位先说南北再说东西：southwest 西南、northeast 东北（和中文顺序相反！）。韩语也是 남서（南西）。",
+   "fam": [
+    "northeast 东北",
+    "northwest 西北",
+    "southeast 东南"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new airport will be built about twenty kilometres southwest of the city centre.",
+    "src": "雅思风格",
+    "zh": "新机场将建在市中心西南约 20 公里处。",
+    "ko": "새 공항은 도심에서 남서쪽으로 약 20킬로미터 떨어진 곳에 지어질 것이다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "airport": "n. 机场 | 공항",
+     "built": "v. 建造（build 过去分词）| 지어진",
+     "about": "adv. 大约 | 약",
+     "twenty": "num. 二十 | 스물",
+     "kilometres": "n. 公里（复数）| 킬로미터",
+     "southwest": "adv. 在西南方 | 남서쪽에",
+     "city": "n. 城市 | 도시",
+     "centre": "n. 中心 | 중심"
+    },
+    "kg": {
+     "새": "新",
+     "공항은": "공항 + 은",
+     "도심에서": "도심（市中心）+ 에서",
+     "남서쪽으로": "남서쪽（西南方）+ 으로",
+     "약": "大约",
+     "20킬로미터": "20 公里",
+     "떨어진": "떨어지다（相距）定语形",
+     "곳에": "곳 + 에",
+     "지어질": "지어지다（被建）将来定语形",
+     "것이다": "것이다（将会）"
+    },
+    "gram": [
+     {
+      "t": "距离 + 方位 + of + 地点",
+      "d": "地图题描述位置：20 km southwest of the city / two miles north of the river。",
+      "ex": [
+       {
+        "en": "The farm is 5 km north of the village.",
+        "zh": "农场在村庄以北 5 公里。",
+        "ko": "농장은 마을에서 북쪽으로 5킬로미터 떨어져 있다."
+       },
+       {
+        "en": "The school lies just east of the park.",
+        "zh": "学校就在公园东边。",
+        "ko": "학교는 공원 바로 동쪽에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "The wind is blowing from the southwest.",
+    "src": "",
+    "zh": "风从西南方向吹来。",
+    "ko": "바람이 남서쪽에서 불고 있다.",
+    "g": {
+     "wind": "n. 风 | 바람",
+     "blowing": "v. 吹（blow 现在分词）| 부는",
+     "southwest": "n. 西南 | 남서쪽"
+    },
+    "kg": {
+     "바람이": "바람 + 이",
+     "남서쪽에서": "남서쪽 + 에서（从）",
+     "불고": "불다 + 고",
+     "있다": "-고 있다"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "southwest of",
+    "zh": "在……的西南",
+    "ko": "~의 남서쪽에"
+   }
+  ]
+ },
+ {
+  "w": "northeast",
+  "ipa": "/ˌnɔːθˈiːst/",
+  "pos": "n./adj./adv.",
+  "zh": "东北；东北的；向东北",
+  "ko": "북동；북동쪽의",
+  "kor": "bukdong",
+  "mn": {
+   "r": "north(北) + east(东)",
+   "d": "中文说“东北”，英语说 north-east（北东）。韩语也是 북동。地图题常用：in the northeast of the town。",
+   "fam": [
+    "southwest 西南",
+    "northwest 西北",
+    "eastern 东方的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Industrial development was concentrated in the northeast of the country during the 1950s.",
+    "src": "雅思风格",
+    "zh": "20 世纪 50 年代，工业发展集中在该国东北部。",
+    "ko": "1950년대에 산업 개발은 그 나라의 북동부에 집중되었다.",
+    "g": {
+     "industrial": "adj. 工业的 | 산업의",
+     "development": "n. 发展 | 개발",
+     "concentrated": "v. 集中（concentrate 过去分词）| 집중된",
+     "northeast": "n. 东北 | 북동부",
+     "country": "n. 国家 | 나라",
+     "during": "prep. 在……期间 | ~동안"
+    },
+    "kg": {
+     "1950년대에": "1950 年代 + 에",
+     "산업": "产业",
+     "개발은": "개발（开发）+ 은",
+     "그": "那个",
+     "나라의": "나라 + 의",
+     "북동부에": "북동부（东北部）+ 에",
+     "집중되었다": "집중되다（被集中）过去式"
+    },
+    "gram": [
+     {
+      "t": "in the northeast of 与 to the northeast of",
+      "d": "in the northeast of A：在 A 内部的东北部；to the northeast of A：在 A 外部的东北方向。地图题常考。",
+      "ex": [
+       {
+        "en": "The factory is in the north of the town.",
+        "zh": "工厂在镇子北部。",
+        "ko": "공장은 마을 북쪽에 있다."
+       },
+       {
+        "en": "The lake lies to the north of the town.",
+        "zh": "湖在镇子北边（镇外）。",
+        "ko": "호수는 마을 북쪽 바깥에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We drove northeast towards the mountains.",
+    "src": "",
+    "zh": "我们朝东北方向的山区开去。",
+    "ko": "우리는 산을 향해 북동쪽으로 운전했다.",
+    "g": {
+     "drove": "v. 开车（drive 过去式）| 운전했다",
+     "northeast": "adv. 向东北 | 북동쪽으로",
+     "towards": "prep. 朝向 | ~을 향해",
+     "mountains": "n. 山（复数）| 산"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "산을": "산 + 을",
+     "향해": "향하다（朝向）连接形",
+     "북동쪽으로": "북동쪽 + 으로",
+     "운전했다": "운전하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in the northeast of",
+    "zh": "在……的东北部",
+    "ko": "~의 북동부에"
+   }
+  ]
+ },
+ {
+  "w": "northwest",
+  "ipa": "/ˌnɔːθˈwest/",
+  "pos": "n./adj./adv.",
+  "zh": "西北；西北的；向西北",
+  "ko": "북서；북서쪽의",
+  "kor": "bukseo",
+  "mn": {
+   "r": "north(北) + west(西)",
+   "d": "中文“西北”＝英语 north-west。四个方向组合：northeast 东北、northwest 西北、southeast 东南、southwest 西南。",
+   "fam": [
+    "northeast 东北",
+    "southwest 西南",
+    "western 西方的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Strong northwest winds brought freezing temperatures and heavy snow to the region.",
+    "src": "雅思风格",
+    "zh": "强劲的西北风给该地区带来了冰冻的气温和大雪。",
+    "ko": "강한 북서풍이 그 지역에 영하의 기온과 폭설을 몰고 왔다.",
+    "g": {
+     "strong": "adj. 强劲的 | 강한",
+     "northwest": "adj. 西北的 | 북서의",
+     "winds": "n. 风（复数）| 바람",
+     "brought": "v. 带来（bring 过去式）| 가져왔다",
+     "freezing": "adj. 冰冻的 | 영하의",
+     "temperatures": "n. 气温（复数）| 기온",
+     "heavy": "adj. 大量的 | 많은",
+     "snow": "n. 雪 | 눈",
+     "region": "n. 地区 | 지역"
+    },
+    "kg": {
+     "강한": "강하다 定语形",
+     "북서풍이": "북서풍（西北风）+ 이",
+     "그": "那个",
+     "지역에": "지역 + 에",
+     "영하의": "영하（零下）+ 의",
+     "기온과": "기온 + 과",
+     "폭설을": "폭설（暴雪）+ 을",
+     "몰고": "몰다 + 고",
+     "왔다": "오다 过去式，몰고 오다“带来”"
+    },
+    "gram": [
+     {
+      "t": "bring A to B（复习）",
+      "d": "bring sth. to somewhere：天气、变化给某地带来……。",
+      "ex": [
+       {
+        "en": "The storm brought chaos to the city.",
+        "zh": "暴风雨给城市带来了混乱。",
+        "ko": "폭풍이 도시에 혼란을 가져왔다."
+       },
+       {
+        "en": "Spring brings flowers to the park.",
+        "zh": "春天给公园带来了鲜花。",
+        "ko": "봄은 공원에 꽃을 가져온다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Seattle is in the northwest of the USA.",
+    "src": "",
+    "zh": "西雅图位于美国西北部。",
+    "ko": "시애틀은 미국 북서부에 있다.",
+    "g": {
+     "seattle": "n. 西雅图 | 시애틀",
+     "northwest": "n. 西北 | 북서부",
+     "usa": "n. 美国 | 미국"
+    },
+    "kg": {
+     "시애틀은": "시애틀 + 은",
+     "미국": "美国",
+     "북서부에": "북서부 + 에",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "northwest wind",
+    "zh": "西北风",
+    "ko": "북서풍"
+   }
+  ]
+ },
+ {
+  "w": "eastern",
+  "ipa": "/ˈiːstən/",
+  "pos": "adj.",
+  "zh": "东方的；东部的；东方国家的",
+  "ko": "동쪽의；동양의",
+  "kor": "dongjjogui",
+  "mn": {
+   "r": "east(东) + -ern",
+   "d": "Eastern 也可指“东方（亚洲）的”：Eastern culture 东方文化 vs Western culture 西方文化。",
+   "fam": [
+    "western 西方的",
+    "oriental 东方的",
+    "east 东"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Eastern and Western attitudes towards family responsibilities can differ considerably.",
+    "src": "雅思风格",
+    "zh": "东方和西方对家庭责任的态度可能有很大差异。",
+    "ko": "가족의 책임에 대한 동양과 서양의 태도는 상당히 다를 수 있다.",
+    "g": {
+     "eastern": "adj. 东方的 | 동양의",
+     "western": "adj. 西方的 | 서양의",
+     "attitudes": "n. 态度（复数）| 태도",
+     "towards": "prep. 对于 | ~에 대한",
+     "family": "n. 家庭 | 가족",
+     "responsibilities": "n. 责任（复数）| 책임",
+     "differ": "v. 不同 | 다르다",
+     "considerably": "adv. 相当大地 | 상당히"
+    },
+    "kg": {
+     "가족의": "가족 + 의",
+     "책임에": "책임（责任）+ 에",
+     "대한": "대하다 定语形，-에 대한“关于…的”",
+     "동양과": "동양（东洋）+ 과",
+     "서양의": "서양（西洋）+ 의",
+     "태도는": "태도（态度）+ 는",
+     "상당히": "相当",
+     "다를": "다르다 将来定语形",
+     "수": "-ㄹ 수 있다",
+     "있다": "可能"
+    },
+    "gram": [
+     {
+      "t": "attitude towards / to sth.",
+      "d": "attitude 后接 towards / to + 名词，“对……的态度”。",
+      "ex": [
+       {
+        "en": "His attitude towards work is very positive.",
+        "zh": "他对工作的态度很积极。",
+        "ko": "그의 일에 대한 태도는 매우 긍정적이다."
+       },
+       {
+        "en": "Attitudes to marriage are changing.",
+        "zh": "人们对婚姻的态度正在改变。",
+        "ko": "결혼에 대한 태도가 변하고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "e_daehan",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "The sun rises in the eastern sky.",
+    "src": "",
+    "zh": "太阳从东方的天空升起。",
+    "ko": "해는 동쪽 하늘에서 떠오른다.",
+    "g": {
+     "sun": "n. 太阳 | 해",
+     "rises": "v. 升起（rise 三单）| 떠오르다",
+     "eastern": "adj. 东方的 | 동쪽의",
+     "sky": "n. 天空 | 하늘"
+    },
+    "kg": {
+     "해는": "해 + 는",
+     "동쪽": "东边",
+     "하늘에서": "하늘（天空）+ 에서",
+     "떠오른다": "떠오르다（升起）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Eastern Europe",
+    "zh": "东欧",
+    "ko": "동유럽"
+   },
+   {
+    "en": "Eastern culture",
+    "zh": "东方文化",
+    "ko": "동양 문화"
+   }
+  ]
+ },
+ {
+  "w": "oriental",
+  "ipa": "/ˌɔːriˈentl/",
+  "pos": "adj.",
+  "zh": "东方的；东方人的",
+  "ko": "동양의",
+  "kor": "dongyangui",
+  "mn": {
+   "r": "ori(升起) + -ent + -al",
+   "d": "ori 是“升起”：origin 起源（开始升起）。太阳“升起”的方向＝东方。orient 东方；动词 orient 使适应、定方向（orientation 新生入学指导）。用于人时现常被认为不礼貌，多用于物品：oriental rugs 东方地毯。",
+   "fam": [
+    "orient 东方；定方向",
+    "orientation 方向；入门指导",
+    "origin 起源"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The museum houses a large collection of oriental art, including Chinese porcelain and Japanese prints.",
+    "src": "雅思风格",
+    "zh": "博物馆收藏了大量东方艺术品，包括中国瓷器和日本版画。",
+    "ko": "그 박물관에는 중국 도자기와 일본 판화를 포함한 동양 미술품이 많이 소장되어 있다.",
+    "g": {
+     "museum": "n. 博物馆 | 박물관",
+     "houses": "v. 收藏；容纳（house 三单）| 소장하다",
+     "large": "adj. 大的 | 많은",
+     "collection": "n. 收藏品 | 소장품",
+     "oriental": "adj. 东方的 | 동양의",
+     "art": "n. 艺术 | 미술",
+     "including": "prep. 包括 | ~을 포함한",
+     "chinese": "adj. 中国的 | 중국의",
+     "porcelain": "n. 瓷器 | 도자기",
+     "japanese": "adj. 日本的 | 일본의",
+     "prints": "n. 版画（复数）| 판화"
+    },
+    "kg": {
+     "그": "那个",
+     "박물관에는": "박물관 + 에 + 는",
+     "중국": "中国",
+     "도자기와": "도자기（瓷器）+ 와",
+     "일본": "日本",
+     "판화를": "판화（版画）+ 를",
+     "포함한": "포함하다 定语形",
+     "동양": "东洋",
+     "미술품이": "미술품（艺术品）+ 이",
+     "많이": "多",
+     "소장되어": "소장되다（被收藏）连接形",
+     "있다": "-어 있다"
+    },
+    "gram": [
+     {
+      "t": "house 作动词“收藏；容纳”",
+      "d": "house 作动词表示“给……提供场所、收藏”，描述建筑功能很地道。",
+      "ex": [
+       {
+        "en": "The building houses three restaurants.",
+        "zh": "这栋楼里有三家餐厅。",
+        "ko": "그 건물에는 식당이 세 개 있다."
+       },
+       {
+        "en": "The library houses rare books.",
+        "zh": "图书馆收藏有珍本书。",
+        "ko": "그 도서관은 희귀 도서를 소장하고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She bought an oriental rug for her living room.",
+    "src": "",
+    "zh": "她给客厅买了一块东方地毯。",
+    "ko": "그녀는 거실에 깔 동양풍 양탄자를 샀다.",
+    "g": {
+     "bought": "v. 买（buy 过去式）| 샀다",
+     "oriental": "adj. 东方的 | 동양풍의",
+     "rug": "n. 小地毯 | 양탄자",
+     "living": "adj. 起居的（living room 客厅）| 거실의",
+     "room": "n. 房间 | 방"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "거실에": "거실（客厅）+ 에",
+     "깔": "깔다（铺）将来定语形",
+     "동양풍": "东洋风",
+     "양탄자를": "양탄자（地毯）+ 를",
+     "샀다": "사다（买）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "oriental art",
+    "zh": "东方艺术",
+    "ko": "동양 미술"
+   },
+   {
+    "en": "orientation",
+    "zh": "新生指导；方向",
+    "ko": "오리엔테이션"
+   }
+  ]
+ },
+ {
+  "w": "inevitable",
+  "ipa": "/ɪnˈevɪtəbl/",
+  "pos": "adj.",
+  "zh": "不可避免的；必然发生的",
+  "ko": "불가피한；필연적인",
+  "kor": "bulgapihan",
+  "mn": {
+   "r": "in(不) + evit(避免) + -able",
+   "d": "evit 来自拉丁语 evitare“避开”。in-evit-able＝避不开的。It is inevitable that ... 写作常用。",
+   "fam": [
+    "inevitably 不可避免地",
+    "unavoidable 不可避免的",
+    "avoid 避免"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some experts believe that job losses are inevitable as artificial intelligence becomes more advanced.",
+    "src": "雅思风格",
+    "zh": "一些专家认为，随着人工智能变得越来越先进，失业是不可避免的。",
+    "ko": "일부 전문가들은 인공지능이 더 발전함에 따라 일자리 감소가 불가피하다고 생각한다.",
+    "g": {
+     "experts": "n. 专家（复数）| 전문가",
+     "believe": "v. 认为 | 생각하다",
+     "job": "n. 工作 | 일자리",
+     "losses": "n. 损失（复数）| 감소, 손실",
+     "inevitable": "adj. 不可避免的 | 불가피한",
+     "artificial": "adj. 人工的 | 인공의",
+     "intelligence": "n. 智能 | 지능",
+     "becomes": "v. 变得（become 三单）| ~이 되다",
+     "advanced": "adj. 先进的 | 발전한"
+    },
+    "kg": {
+     "일부": "一部分",
+     "전문가들은": "전문가 + 들 + 은",
+     "인공지능이": "인공지능（人工智能）+ 이",
+     "더": "更",
+     "발전함에": "발전하다（发展）+ -ㅁ（名词化）+ 에",
+     "따라": "따르다 连接形，-에 따라“随着”",
+     "일자리": "工作岗位",
+     "감소가": "감소 + 가",
+     "불가피하다고": "불가피하다（不可避免）+ 고（引用）",
+     "생각한다": "생각하다（认为）现在时"
+    },
+    "gram": [
+     {
+      "t": "It is inevitable that ...",
+      "d": "形式主语 it + be + 形容词 + that 从句，写作中表达判断：It is inevitable / clear / likely that ...",
+      "ex": [
+       {
+        "en": "It is inevitable that prices will rise.",
+        "zh": "价格上涨是不可避免的。",
+        "ko": "가격이 오르는 것은 불가피하다."
+       },
+       {
+        "en": "It is clear that we need more teachers.",
+        "zh": "显然我们需要更多老师。",
+        "ko": "우리에게 더 많은 교사가 필요한 것은 분명하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttara",
+     "dago",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Getting older is inevitable.",
+    "src": "",
+    "zh": "变老是不可避免的。",
+    "ko": "나이가 드는 것은 피할 수 없다.",
+    "g": {
+     "getting": "v. 变得（get 动名词）| ~해지는 것",
+     "older": "adj. 更老的 | 더 나이 든",
+     "inevitable": "adj. 不可避免的 | 불가피한"
+    },
+    "kg": {
+     "나이가": "나이（年龄）+ 가",
+     "드는": "들다（增长）定语形，나이가 들다“上年纪”",
+     "것은": "것 + 은",
+     "피할": "피하다（避免）将来定语形",
+     "수": "-ㄹ 수",
+     "없다": "-ㄹ 수 없다“不能”"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "rel_pres",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the inevitable result",
+    "zh": "必然的结果",
+    "ko": "필연적인 결과"
+   }
+  ]
+ },
+ {
+  "w": "irreversible",
+  "ipa": "/ˌɪrɪˈvɜːsəbl/",
+  "pos": "adj.",
+  "zh": "不可逆转的；无法挽回的",
+  "ko": "되돌릴 수 없는；불가역적인",
+  "kor": "doedollil su eomneun",
+  "mn": {
+   "r": "ir(不) + re(回) + vers(转) + -ible",
+   "d": "vers 是“转”：reverse 反转、version 版本。转不回来的＝不可逆的。前缀 in- 遇到 r 变成 ir-：irregular、irrelevant。",
+   "fam": [
+    "reverse 逆转",
+    "reversible 可逆的",
+    "irregular 不规则的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists warn that some damage to the ocean's ecosystems may already be irreversible.",
+    "src": "雅思风格",
+    "zh": "科学家警告说，海洋生态系统受到的某些损害可能已经无法逆转。",
+    "ko": "과학자들은 해양 생태계가 입은 일부 피해가 이미 되돌릴 수 없는 상태일 수도 있다고 경고한다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자",
+     "warn": "v. 警告 | 경고하다",
+     "damage": "n. 损害 | 피해",
+     "ocean's": "n. 海洋的 | 바다의",
+     "ecosystems": "n. 生态系统（复数）| 생태계",
+     "already": "adv. 已经 | 이미",
+     "irreversible": "adj. 不可逆的 | 되돌릴 수 없는"
+    },
+    "kg": {
+     "과학자들은": "과학자 + 들 + 은",
+     "해양": "海洋",
+     "생태계가": "생태계 + 가",
+     "입은": "입다（遭受）过去定语形",
+     "일부": "一部分",
+     "피해가": "피해（损害）+ 가",
+     "이미": "已经",
+     "되돌릴": "되돌리다（恢复）将来定语形",
+     "수": "-ㄹ 수",
+     "없는": "없다 定语形",
+     "상태일": "상태（状态）+ 일（이다 将来定语形）",
+     "수도": "-ㄹ 수도 있다 也可能",
+     "있다고": "있다 + 고（引用）",
+     "경고한다": "경고하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "may + already + be",
+      "d": "may / might 表推测，加 already 表示“可能已经……”。",
+      "ex": [
+       {
+        "en": "They may already know the news.",
+        "zh": "他们可能已经知道这个消息了。",
+        "ko": "그들은 이미 그 소식을 알고 있을지도 모른다."
+       },
+       {
+        "en": "It might already be too late.",
+        "zh": "可能已经太晚了。",
+        "ko": "이미 너무 늦었을지도 모른다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "sudo_itda",
+     "dago",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "This decision is irreversible, so think carefully.",
+    "src": "",
+    "zh": "这个决定无法更改，所以要仔细考虑。",
+    "ko": "이 결정은 되돌릴 수 없으니 신중하게 생각해라.",
+    "g": {
+     "decision": "n. 决定 | 결정",
+     "irreversible": "adj. 不可逆的 | 되돌릴 수 없는",
+     "think": "v. 考虑 | 생각하다",
+     "carefully": "adv. 仔细地 | 신중하게"
+    },
+    "kg": {
+     "이": "这",
+     "결정은": "결정 + 은",
+     "되돌릴": "되돌리다 将来定语形",
+     "수": "-ㄹ 수",
+     "없으니": "없다 + -으니（因为）",
+     "신중하게": "신중하다（慎重）+ 게",
+     "생각해라": "생각하다 命令形"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "nikka",
+     "ge",
+     "ga_ra"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "irreversible damage",
+    "zh": "不可逆转的损害",
+    "ko": "돌이킬 수 없는 피해"
+   }
+  ]
+ },
+ {
+  "w": "irregularly",
+  "ipa": "/ɪˈreɡjələli/",
+  "pos": "adv.",
+  "zh": "不规则地；不定期地",
+  "ko": "불규칙하게",
+  "kor": "bulgyuchikage",
+  "mn": {
+   "r": "ir(不) + regular(规则的) + -ly",
+   "d": "regular 有规律的 → irregular 不规律的 → irregularly 不规律地。irregular verbs 不规则动词。",
+   "fam": [
+    "regular 规则的",
+    "irregular 不规则的",
+    "regularly 定期地"
+   ]
+  },
+  "ex": [
+   {
+    "en": "People who eat irregularly or skip breakfast are more likely to develop digestive problems.",
+    "src": "雅思风格",
+    "zh": "饮食不规律或不吃早餐的人更容易出现消化问题。",
+    "ko": "불규칙하게 먹거나 아침을 거르는 사람들은 소화 문제가 생길 가능성이 더 높다.",
+    "g": {
+     "people": "n. 人们 | 사람들",
+     "eat": "v. 吃 | 먹다",
+     "irregularly": "adv. 不规律地 | 불규칙하게",
+     "skip": "v. 跳过；不吃（饭）| 거르다",
+     "breakfast": "n. 早餐 | 아침",
+     "likely": "adj. 可能的（be likely to）| ~할 가능성이 있는",
+     "develop": "v. 患上；发展 | 생기다",
+     "digestive": "adj. 消化的 | 소화의",
+     "problems": "n. 问题（复数）| 문제"
+    },
+    "kg": {
+     "불규칙하게": "불규칙하다（不规则）+ 게",
+     "먹거나": "먹다 + -거나（或者）",
+     "아침을": "아침（早饭）+ 을",
+     "거르는": "거르다（不吃、跳过）定语形",
+     "사람들은": "사람들 + 은",
+     "소화": "消化",
+     "문제가": "문제 + 가",
+     "생길": "생기다 将来定语形",
+     "가능성이": "가능성（可能性）+ 이",
+     "더": "更",
+     "높다": "高"
+    },
+    "gram": [
+     {
+      "t": "be more likely to do",
+      "d": "be likely to do“可能做”；be more / less likely to do 用于比较可能性，写作中显得严谨。",
+      "ex": [
+       {
+        "en": "Young drivers are more likely to have accidents.",
+        "zh": "年轻司机更容易出事故。",
+        "ko": "젊은 운전자들은 사고를 낼 가능성이 더 높다."
+       },
+       {
+        "en": "It is likely to rain tomorrow.",
+        "zh": "明天可能会下雨。",
+        "ko": "내일은 비가 올 것 같다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geona",
+     "ge",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "The buses here run irregularly.",
+    "src": "",
+    "zh": "这里的公交车不定时。",
+    "ko": "이곳 버스는 불규칙하게 운행된다.",
+    "g": {
+     "buses": "n. 公交车（复数）| 버스",
+     "run": "v. 运行 | 운행하다",
+     "irregularly": "adv. 不规律地 | 불규칙하게"
+    },
+    "kg": {
+     "이곳": "这里",
+     "버스는": "버스 + 는",
+     "불규칙하게": "不规律地",
+     "운행된다": "운행되다（被运行）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "eat irregularly",
+    "zh": "饮食不规律",
+    "ko": "불규칙하게 먹다"
+   }
+  ]
+ },
+ {
+  "w": "inappropriate",
+  "ipa": "/ˌɪnəˈprəʊpriət/",
+  "pos": "adj.",
+  "zh": "不恰当的；不合适的",
+  "ko": "부적절한",
+  "kor": "bujeokjeolhan",
+  "mn": {
+   "r": "in(不) + appropriate(恰当的)",
+   "d": "appropriate 恰当的（ap 加强 + propri 自己的：适合自己的）。in- 表否定。写作中评价行为：inappropriate behaviour 不当行为。",
+   "fam": [
+    "appropriate 恰当的",
+    "proper 合适的",
+    "unsuitable 不适合的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many parents worry that children may be exposed to inappropriate content online.",
+    "src": "雅思风格",
+    "zh": "许多家长担心孩子可能会在网上接触到不适当的内容。",
+    "ko": "많은 부모들은 아이들이 온라인에서 부적절한 콘텐츠에 노출될까 봐 걱정한다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "parents": "n. 父母（复数）| 부모",
+     "worry": "v. 担心 | 걱정하다",
+     "children": "n. 孩子们 | 아이들",
+     "exposed": "adj. 暴露的（be exposed to）| 노출된",
+     "inappropriate": "adj. 不恰当的 | 부적절한",
+     "content": "n. 内容 | 콘텐츠",
+     "online": "adv. 在网上 | 온라인에서"
+    },
+    "kg": {
+     "많은": "许多",
+     "부모들은": "부모 + 들 + 은",
+     "아이들이": "아이들 + 이",
+     "온라인에서": "온라인 + 에서",
+     "부적절한": "부적절하다（不恰当）定语形",
+     "콘텐츠에": "콘텐츠（内容）+ 에",
+     "노출될까": "노출되다 + -ㄹ까（担心会不会…）",
+     "봐": "보다 连接形，-ㄹ까 봐“生怕…”",
+     "걱정한다": "걱정하다（担心）现在时"
+    },
+    "gram": [
+     {
+      "t": "worry that ... / worry about ...",
+      "d": "worry that + 从句 / worry about + 名词，“担心……”。韩语 -ㄹ까 봐 걱정하다 表“生怕……”。",
+      "ex": [
+       {
+        "en": "I worry that I will fail.",
+        "zh": "我担心会失败。",
+        "ko": "나는 실패할까 봐 걱정된다."
+       },
+       {
+        "en": "Don't worry about the cost.",
+        "zh": "别担心费用。",
+        "ko": "비용은 걱정하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "kkabwa",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Jeans are inappropriate for the interview.",
+    "src": "",
+    "zh": "穿牛仔裤去面试不合适。",
+    "ko": "청바지는 면접에 적절하지 않다.",
+    "g": {
+     "jeans": "n. 牛仔裤 | 청바지",
+     "inappropriate": "adj. 不合适的 | 부적절한",
+     "interview": "n. 面试 | 면접"
+    },
+    "kg": {
+     "청바지는": "청바지（牛仔裤）+ 는",
+     "면접에": "면접（面试）+ 에",
+     "적절하지": "적절하다（适当）+ 지",
+     "않다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "inappropriate behaviour",
+    "zh": "不当行为",
+    "ko": "부적절한 행동"
+   }
+  ]
+ },
+ {
+  "w": "abnormal",
+  "ipa": "/æbˈnɔːml/",
+  "pos": "adj.",
+  "zh": "反常的；不正常的；异常的",
+  "ko": "비정상적인；이상한",
+  "kor": "bijeongsangjeogin",
+  "mn": {
+   "r": "ab(离开) + normal(正常)",
+   "d": "ab- 表示“离开”：abroad 在国外、absent 缺席。离开了正常＝反常的。abnormal weather 异常天气。",
+   "fam": [
+    "normal 正常的",
+    "unusual 不寻常的",
+    "absent 缺席的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Abnormal weather patterns, such as unusually warm winters, are affecting animal migration.",
+    "src": "雅思风格",
+    "zh": "异常的天气模式，比如异常温暖的冬天，正在影响动物迁徙。",
+    "ko": "유난히 따뜻한 겨울과 같은 비정상적인 기상 패턴이 동물의 이동에 영향을 미치고 있다.",
+    "g": {
+     "abnormal": "adj. 异常的 | 비정상적인",
+     "weather": "n. 天气 | 기상",
+     "patterns": "n. 模式（复数）| 패턴",
+     "such": "adj. 例如（such as）| ~같은",
+     "unusually": "adv. 异常地 | 유난히",
+     "warm": "adj. 温暖的 | 따뜻한",
+     "winters": "n. 冬天（复数）| 겨울",
+     "affecting": "v. 影响（affect 现在分词）| 영향을 미치는",
+     "animal": "n. 动物 | 동물",
+     "migration": "n. 迁徙 | 이동"
+    },
+    "kg": {
+     "유난히": "格外",
+     "따뜻한": "따뜻하다 定语形",
+     "겨울과": "겨울 + 과",
+     "같은": "像…的",
+     "비정상적인": "비정상적（不正常）+ 인",
+     "기상": "气象",
+     "패턴이": "패턴 + 이",
+     "동물의": "동물 + 의",
+     "이동에": "이동（移动）+ 에",
+     "영향을": "영향 + 을",
+     "미치고": "미치다 + 고",
+     "있다": "-고 있다"
+    },
+    "gram": [
+     {
+      "t": "affect 与 effect",
+      "d": "affect 是动词（影响）；effect 通常是名词（影响、效果），have an effect on = affect。",
+      "ex": [
+       {
+        "en": "Noise affects my sleep.",
+        "zh": "噪音影响我的睡眠。",
+        "ko": "소음은 내 수면에 영향을 준다."
+       },
+       {
+        "en": "Noise has a bad effect on my sleep.",
+        "zh": "噪音对我的睡眠有坏影响。",
+        "ko": "소음은 내 수면에 나쁜 영향을 미친다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "rel_pres",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The doctor found nothing abnormal in my test results.",
+    "src": "",
+    "zh": "医生在我的检查结果中没发现任何异常。",
+    "ko": "의사는 내 검사 결과에서 이상한 점을 발견하지 못했다.",
+    "g": {
+     "doctor": "n. 医生 | 의사",
+     "found": "v. 发现（find 过去式）| 발견했다",
+     "nothing": "pron. 没有东西 | 아무것도",
+     "abnormal": "adj. 异常的 | 이상한",
+     "test": "n. 检查 | 검사",
+     "results": "n. 结果（复数）| 결과"
+    },
+    "kg": {
+     "의사는": "의사 + 는",
+     "내": "我的",
+     "검사": "检查",
+     "결과에서": "결과 + 에서",
+     "이상한": "이상하다（异常）定语形",
+     "점을": "점（点）+ 을",
+     "발견하지": "발견하다 + 지",
+     "못했다": "못하다 过去式，-지 못하다“没能…”"
+    },
+    "gram": [
+     {
+      "t": "nothing + 形容词",
+      "d": "形容词修饰 nothing / something / anything 时要放在后面：nothing abnormal、something new。",
+      "ex": [
+       {
+        "en": "I want to try something new.",
+        "zh": "我想尝试些新东西。",
+        "ko": "나는 새로운 것을 해 보고 싶다."
+       },
+       {
+        "en": "Is there anything interesting on TV?",
+        "zh": "电视上有什么有趣的吗？",
+        "ko": "TV에 재미있는 거 있어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "abnormal behaviour",
+    "zh": "反常行为",
+    "ko": "이상 행동"
+   },
+   {
+    "en": "abnormal weather",
+    "zh": "异常天气",
+    "ko": "이상 기후"
+   }
+  ]
+ },
+ {
+  "w": "sediment",
+  "ipa": "/ˈsedɪmənt/",
+  "pos": "n.",
+  "zh": "沉积物；沉淀物",
+  "ko": "퇴적물；침전물",
+  "kor": "toejeongmul",
+  "mn": {
+   "r": "sed(坐) + -iment",
+   "d": "sed/sid 表示“坐”：sedentary 久坐的、reside 居住。“坐”到底下的东西＝沉积物。",
+   "fam": [
+    "sedentary 久坐的",
+    "silt 淤泥",
+    "deposit 沉积"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Over millions of years, layers of sediment were compressed to form sedimentary rock.",
+    "src": "雅思风格",
+    "zh": "数百万年间，层层沉积物被压实，形成了沉积岩。",
+    "ko": "수백만 년에 걸쳐 퇴적물 층이 압축되어 퇴적암이 형성되었다.",
+    "g": {
+     "millions": "n. 数百万 | 수백만",
+     "years": "n. 年（复数）| 년",
+     "layers": "n. 层（复数）| 층",
+     "sediment": "n. 沉积物 | 퇴적물",
+     "compressed": "v. 压缩（compress 过去分词）| 압축된",
+     "form": "v. 形成 | 형성하다",
+     "sedimentary": "adj. 沉积的 | 퇴적의",
+     "rock": "n. 岩石 | 암석"
+    },
+    "kg": {
+     "수백만": "数百万",
+     "년에": "년 + 에",
+     "걸쳐": "历经",
+     "퇴적물": "沉积物",
+     "층이": "층（层）+ 이",
+     "압축되어": "압축되다（被压缩）连接形",
+     "퇴적암이": "퇴적암（沉积岩）+ 이",
+     "형성되었다": "형성되다（被形成）过去式"
+    },
+    "gram": [
+     {
+      "t": "被动 + 不定式表结果",
+      "d": "were compressed to form ... 中 to form 表示被压实后产生的结果，常用于描述自然过程（雅思流程图题）。",
+      "ex": [
+       {
+        "en": "The grapes are crushed to make juice.",
+        "zh": "葡萄被压碎制成果汁。",
+        "ko": "포도를 으깨서 주스를 만든다."
+       },
+       {
+        "en": "The clay is heated to produce bricks.",
+        "zh": "黏土被加热制成砖。",
+        "ko": "점토를 가열해 벽돌을 만든다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_geolchyeo",
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "There is some sediment at the bottom of the bottle.",
+    "src": "",
+    "zh": "瓶底有一些沉淀物。",
+    "ko": "병 바닥에 침전물이 조금 있다.",
+    "g": {
+     "sediment": "n. 沉淀物 | 침전물",
+     "bottom": "n. 底部 | 바닥",
+     "bottle": "n. 瓶子 | 병"
+    },
+    "kg": {
+     "병": "瓶",
+     "바닥에": "바닥（底）+ 에",
+     "침전물이": "침전물（沉淀物）+ 이",
+     "조금": "一点",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sedimentary rock",
+    "zh": "沉积岩",
+    "ko": "퇴적암"
+   }
+  ]
+ },
+ {
+  "w": "silt",
+  "ipa": "/sɪlt/",
+  "pos": "n./v.",
+  "zh": "淤泥；泥沙；（使）淤塞",
+  "ko": "토사；침니",
+  "kor": "tosa",
+  "mn": {
+   "r": "谐音“稀了它”",
+   "d": "河水把泥沙“稀”释带走，到下游沉下来成了淤泥——silt。silt up 淤塞。比 sand 细，比 clay 粗。",
+   "fam": [
+    "sediment 沉积物",
+    "mud 泥",
+    "clay 黏土"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Every year, the river floods and deposits rich silt across the surrounding farmland.",
+    "src": "雅思风格",
+    "zh": "每年河水泛滥，都会在周围的农田上留下肥沃的淤泥。",
+    "ko": "매년 강이 범람하면서 주변 농경지에 비옥한 토사를 쌓아 놓는다.",
+    "g": {
+     "every": "adj. 每 | 매",
+     "year": "n. 年 | 해",
+     "river": "n. 河 | 강",
+     "floods": "v. 泛滥（flood 三单）| 범람하다",
+     "deposits": "v. 沉积（deposit 三单）| 쌓다",
+     "rich": "adj. 肥沃的 | 비옥한",
+     "silt": "n. 淤泥 | 토사",
+     "across": "prep. 遍及 | ~전역에",
+     "surrounding": "adj. 周围的 | 주변의",
+     "farmland": "n. 农田 | 농경지"
+    },
+    "kg": {
+     "매년": "每年",
+     "강이": "강 + 이",
+     "범람하면서": "범람하다（泛滥）+ -면서",
+     "주변": "周边",
+     "농경지에": "농경지（农田）+ 에",
+     "비옥한": "비옥하다 定语形",
+     "토사를": "토사（泥沙）+ 를",
+     "쌓아": "쌓다 连接形",
+     "놓는다": "놓다 现在时，-아 놓다“放下、留下”"
+    },
+    "gram": [
+     {
+      "t": "deposit 的多种意思",
+      "d": "deposit 动词：沉积（河流沉积泥沙）、存钱（deposit money）；名词：定金、押金、沉积物。",
+      "ex": [
+       {
+        "en": "I deposited $100 in my account.",
+        "zh": "我往账户里存了 100 美元。",
+        "ko": "나는 계좌에 100달러를 입금했다."
+       },
+       {
+        "en": "You need to pay a deposit for the flat.",
+        "zh": "租公寓需要付押金。",
+        "ko": "아파트를 빌리려면 보증금을 내야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_nota",
+     "myeonseo",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The harbour silted up over time.",
+    "src": "",
+    "zh": "随着时间推移，港口淤塞了。",
+    "ko": "시간이 지나면서 항구에 토사가 쌓였다.",
+    "g": {
+     "harbour": "n. 港口 | 항구",
+     "silted": "v. 淤塞（silt up，过去式）| 막혔다",
+     "time": "n. 时间 | 시간"
+    },
+    "kg": {
+     "시간이": "시간 + 이",
+     "지나면서": "지나다（过去）+ -면서",
+     "항구에": "항구（港口）+ 에",
+     "토사가": "토사 + 가",
+     "쌓였다": "쌓이다（堆积）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "myeonseo",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "silt up",
+    "zh": "淤塞",
+    "ko": "토사로 막히다"
+   }
+  ]
+ },
+ {
+  "w": "muddy",
+  "ipa": "/ˈmʌdi/",
+  "pos": "adj./v.",
+  "zh": "泥泞的；浑浊的；使混乱",
+  "ko": "진흙투성이의；흐린",
+  "kor": "jinheuktuseongiui",
+  "mn": {
+   "r": "mud(泥) + -dy",
+   "d": "辅音结尾短元音词加 y 要双写：mud → muddy、sun → sunny、fog → foggy。比喻 muddy the waters 把水搅浑、混淆视听。",
+   "fam": [
+    "mud 泥",
+    "dirty 脏的",
+    "clear 清澈的（反义）"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Politicians sometimes muddy the waters by introducing irrelevant issues into a debate.",
+    "src": "雅思风格",
+    "zh": "政客们有时会在辩论中引入不相关的问题来混淆视听。",
+    "ko": "정치인들은 때때로 토론에 관련 없는 문제를 끌어들여 논점을 흐린다.",
+    "g": {
+     "politicians": "n. 政客（复数）| 정치인",
+     "sometimes": "adv. 有时 | 때때로",
+     "muddy": "v. 搅浑 | 흐리다",
+     "waters": "n. 水（复数，muddy the waters 混淆视听）| 물",
+     "introducing": "v. 引入（introduce 动名词）| 끌어들이는 것",
+     "irrelevant": "adj. 无关的 | 관련 없는",
+     "issues": "n. 问题（复数）| 문제",
+     "debate": "n. 辩论 | 토론"
+    },
+    "kg": {
+     "정치인들은": "정치인（政治家）+ 들 + 은",
+     "때때로": "有时",
+     "토론에": "토론 + 에",
+     "관련": "关联",
+     "없는": "없다 定语形",
+     "문제를": "문제 + 를",
+     "끌어들여": "끌어들이다（拉进来）连接形",
+     "논점을": "논점（论点）+ 을",
+     "흐린다": "흐리다（搅浑）现在时"
+    },
+    "gram": [
+     {
+      "t": "by doing 方式（复习）",
+      "d": "by + 动名词说明“通过什么方式”达到效果。",
+      "ex": [
+       {
+        "en": "He passed the test by studying every night.",
+        "zh": "他通过每晚学习通过了考试。",
+        "ko": "그는 매일 밤 공부해서 시험에 합격했다."
+       },
+       {
+        "en": "You can save energy by turning off lights.",
+        "zh": "关灯可以节约能源。",
+        "ko": "불을 끄면 에너지를 절약할 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Take off your muddy boots at the door.",
+    "src": "",
+    "zh": "在门口把你的泥靴脱掉。",
+    "ko": "문 앞에서 진흙 묻은 부츠를 벗어라.",
+    "g": {
+     "take": "v. 脱（take off）| 벗다",
+     "muddy": "adj. 沾满泥的 | 진흙 묻은",
+     "boots": "n. 靴子（复数）| 부츠",
+     "door": "n. 门 | 문"
+    },
+    "kg": {
+     "문": "门",
+     "앞에서": "앞（前面）+ 에서",
+     "진흙": "泥",
+     "묻은": "묻다（沾上）过去定语形",
+     "부츠를": "부츠（靴子）+ 를",
+     "벗어라": "벗다（脱）命令形"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "rel_past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "muddy water",
+    "zh": "浑水",
+    "ko": "흙탕물"
+   },
+   {
+    "en": "muddy the waters",
+    "zh": "混淆视听",
+    "ko": "논점을 흐리다"
+   }
+  ]
+ }
+]

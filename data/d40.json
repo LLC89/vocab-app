@@ -93,6 +93,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ge_hada",
+     "e_daehan",
+     "dongan",
+     "jiman"
     ]
    },
    {
@@ -136,6 +142,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
     ]
    }
   ],
@@ -228,6 +238,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ge_doeda",
+     "eojida",
+     "neun_geot",
+     "ji_whether"
     ]
    },
    {
@@ -271,6 +287,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "handa",
+     "rel_pres"
     ]
    }
   ],
@@ -354,6 +374,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "neun_geot",
+     "neunde",
+     "rel_pres"
     ]
    },
    {
@@ -395,6 +421,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
     ]
    }
   ],
@@ -492,6 +522,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ge_hada",
+     "eo_beorida",
+     "go",
+     "doeda"
     ]
    },
    {
@@ -535,6 +571,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "handa",
+     "rel_past"
     ]
    }
   ],
@@ -606,6 +646,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ge_doeda",
+     "ji_mara",
+     "go"
     ]
    },
    {
@@ -632,7 +678,11 @@
      "반응을": "반응（反应）+ 을（宾格助词）",
      "불러왔다": "불러오다（招来，引起）过去式"
     },
-    "gram": []
+    "gram": [],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
    }
   ],
   "phr": [
@@ -722,6 +772,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoya_hada",
+     "eo_itda",
+     "go"
     ]
    },
    {
@@ -766,6 +822,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
     ]
    }
   ],
@@ -842,6 +902,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eo_itda",
+     "jung",
+     "rel_pres",
+     "rel_fut"
     ]
    },
    {
@@ -883,6 +949,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "e_daehan",
+     "rel_pres",
+     "p_topic"
     ]
    }
   ],
@@ -978,6 +1050,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "dongan",
+     "jiman",
+     "ge"
     ]
    },
    {
@@ -1020,6 +1098,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "rel_pres",
+     "rel_fut"
     ]
    }
   ],
@@ -1079,6 +1162,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_e"
     ]
    },
    {
@@ -1119,6 +1206,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_geot",
+     "rel_pres",
+     "nominal"
     ]
    }
   ],
@@ -1188,6 +1280,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "doro",
+     "handa",
+     "p_topic"
     ]
    },
    {
@@ -1229,6 +1326,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
     ]
    }
   ],
@@ -1295,6 +1396,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_geot",
+     "eoseo",
+     "handa",
+     "rel_pres"
     ]
    },
    {
@@ -1320,7 +1427,11 @@
      "알약을": "알약（药片）+ 을（宾格助词）",
      "먹는다": "먹다（吃）现在时陈述形"
     },
-    "gram": []
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
    }
   ],
   "phr": [
@@ -1391,6 +1502,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "e_daehan",
+     "doeda",
+     "handa",
+     "rel_pres"
     ]
    },
    {
@@ -1429,6 +1546,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
     ]
    }
   ],
@@ -1506,6 +1628,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_naseo",
+     "daneun",
+     "past",
+     "rel_pres"
     ]
    },
    {
@@ -1550,6 +1678,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "e_ttara",
+     "handa",
+     "rel_pres"
     ]
    }
   ],
@@ -1639,6 +1772,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ge_doeda",
+     "eojida",
+     "daneun",
+     "handa"
     ]
    },
    {
@@ -1681,6 +1820,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
     ]
    }
   ],
@@ -1782,6 +1925,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ji_anta",
+     "eo_naeda",
+     "jiman",
+     "go"
     ]
    },
    {
@@ -1823,6 +1972,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
     ]
    }
   ],
@@ -1896,6 +2049,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoseo",
+     "rel_pres",
+     "rel_fut"
     ]
    },
    {
@@ -1935,6 +2094,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "eo_juda",
+     "nikka",
+     "dago"
     ]
    }
   ],
@@ -2007,6 +2172,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "dongan",
+     "deon",
+     "dago"
     ]
    },
    {
@@ -2046,6 +2217,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
     ]
    }
   ],
@@ -2122,6 +2297,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "neunde",
+     "doeda",
+     "rel_pres"
     ]
    },
    {
@@ -2164,6 +2345,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
     ]
    }
   ],
@@ -2234,6 +2419,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eo_beorida",
+     "dongan",
+     "past",
+     "rel_pres"
     ]
    },
    {
@@ -2276,6 +2467,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "myeon",
+     "past",
+     "rel_fut"
     ]
    }
   ],
@@ -2349,6 +2545,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "myeon",
+     "dago",
+     "gess",
+     "past"
     ]
    },
    {
@@ -2388,6 +2590,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
     ]
    }
   ],
@@ -2471,6 +2677,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "sudo_itda",
+     "rel_pres",
+     "rel_fut"
     ]
    },
    {
@@ -2510,6 +2721,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_obj"
     ]
    }
   ],
@@ -2598,6 +2813,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "giwihae",
+     "go_itda",
+     "e_daehan",
+     "ryeogo"
     ]
    },
    {
@@ -2639,6 +2860,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ji_anta",
+     "myeo",
+     "handa",
+     "p_topic"
     ]
    }
   ],
@@ -2700,6 +2927,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "myeo",
+     "handa",
+     "p_topic"
     ]
    },
    {
@@ -2740,6 +2972,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "rel_past"
     ]
    }
   ],
@@ -2823,6 +3060,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "nikka",
+     "ge"
     ]
    },
    {
@@ -2864,6 +3107,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eo_itda",
+     "rel_pres",
+     "p_topic"
     ]
    }
   ],
@@ -2929,6 +3177,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
     ]
    },
    {
@@ -2968,6 +3221,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "jiman",
+     "past",
+     "p_topic"
     ]
    }
   ],
@@ -3046,6 +3304,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "geot_ida",
+     "dago",
+     "doeda",
+     "past"
     ]
    },
    {
@@ -3088,6 +3352,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eo_juda",
+     "eoseo",
+     "p_obj"
     ]
    }
   ],
@@ -3171,6 +3440,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "rel_past",
+     "p_topic"
     ]
    },
    {
@@ -3211,6 +3485,9 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "p_topic"
     ]
    }
   ],
@@ -3294,6 +3571,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "e_uihae",
+     "gyeonghyang",
+     "myeo",
+     "doeda"
     ]
    },
    {
@@ -3336,6 +3619,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eo_juda",
+     "daneun",
+     "past",
+     "rel_pres"
     ]
    }
   ],
@@ -3413,6 +3702,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_geot",
+     "eodo",
+     "dago",
+     "doeda"
     ]
    },
    {
@@ -3440,7 +3735,13 @@
      "수도": "수（可能）+ 도（也），-ㄹ 수도 있다 表示“也可能”",
      "있다": "있다（有）"
     },
-    "gram": []
+    "gram": [],
+    "kgr": [
+     "sudo_itda",
+     "eoya_hada",
+     "rel_past",
+     "rel_fut"
+    ]
    }
   ],
   "phr": [
@@ -3503,6 +3804,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "jiman",
+     "hamnida",
+     "p_topic",
+     "p_subj"
     ]
    },
    {
@@ -3542,6 +3849,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "rel_fut",
+     "p_topic"
     ]
    }
   ],
@@ -3629,6 +3941,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "rel_past"
     ]
    },
    {
@@ -3674,6 +3991,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "handa",
+     "rel_pres"
     ]
    }
   ],
@@ -3742,6 +4063,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "giwihae",
+     "go_itda",
+     "e_daehan",
+     "rel_pres"
     ]
    },
    {
@@ -3787,6 +4114,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "ge",
+     "rel_fut",
+     "p_topic"
     ]
    }
   ],
@@ -3862,6 +4195,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "banmyeon",
+     "doeda",
+     "handa",
+     "rel_pres"
     ]
    },
    {
@@ -3901,6 +4240,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ryeomyeon",
+     "p_subj",
+     "p_e"
     ]
    }
   ],
@@ -3993,6 +4337,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "go_itda",
+     "e_daehan",
+     "neun_geot"
     ]
    },
    {
@@ -4038,6 +4388,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "rel_past",
+     "rel_fut"
     ]
    }
   ],
@@ -4106,6 +4460,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "jiman",
+     "rel_fut",
+     "p_topic"
     ]
    },
    {
@@ -4147,6 +4506,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "rel_pres"
     ]
    }
   ],
@@ -4232,6 +4596,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ttae",
+     "go",
+     "doro"
     ]
    },
    {
@@ -4269,6 +4639,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_e"
     ]
    }
   ],
@@ -4349,6 +4723,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "ryeomyeon",
+     "jiman",
+     "eodo"
     ]
    },
    {
@@ -4388,6 +4768,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eo_juda",
+     "p_obj",
+     "p_ege"
     ]
    }
   ],
@@ -4457,6 +4842,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "n_hue",
+     "eoseo",
+     "past",
+     "p_topic"
     ]
    },
    {
@@ -4487,7 +4878,13 @@
      "남아": "남다（留下）的连接形 -아",
      "있었다": "있다（有）过去式；-아/어 있다 表示状态持续"
     },
-    "gram": []
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "eoseo",
+     "go",
+     "doeda"
+    ]
    }
   ],
   "phr": [
@@ -4560,6 +4957,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "e_daehan",
+     "neun_geot",
+     "go",
+     "handa"
     ]
    },
    {
@@ -4598,6 +5001,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
     ]
    }
   ],
@@ -4683,6 +5091,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ge_doeda",
+     "cheoreom",
+     "past",
+     "rel_pres"
     ]
    },
    {
@@ -4723,6 +5137,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
     ]
    }
   ],
@@ -4793,6 +5211,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ji_anta",
+     "neun_geot",
+     "go",
+     "handa"
     ]
    },
    {
@@ -4834,6 +5258,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "handa",
+     "rel_pres"
     ]
    }
   ],
@@ -4920,6 +5348,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "dongan",
+     "go",
+     "neunde"
     ]
    },
    {
@@ -4961,6 +5395,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "ryeogo",
+     "go",
+     "past",
+     "p_topic"
     ]
    }
   ],
@@ -5032,6 +5472,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "daneun",
+     "past",
+     "rel_pres"
     ]
    },
    {
@@ -5075,6 +5520,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoseoneun_andoeda",
+     "ttae",
+     "handa",
+     "past"
     ]
    }
   ],
@@ -5161,6 +5612,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "jiman",
+     "eodo",
+     "rel_fut"
     ]
    },
    {
@@ -5202,6 +5659,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_geot",
+     "rel_pres",
+     "nominal"
     ]
    }
   ],
@@ -5280,6 +5742,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "neun_geot",
+     "rel_pres",
+     "nominal"
     ]
    },
    {
@@ -5322,6 +5789,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "gi_jeone",
+     "eo_boda",
+     "ge"
     ]
    }
   ],
@@ -5409,6 +5882,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "su_itda",
+     "eo_boda",
+     "neun_geot",
+     "myeon"
     ]
    },
    {
@@ -5448,6 +5927,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
     ]
    }
   ],
@@ -5568,6 +6052,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "geot_ida",
+     "ge_hada",
+     "jiman",
+     "neunde"
     ]
    },
    {
@@ -5609,6 +6099,10 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
     ]
    }
   ],
@@ -5690,6 +6184,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "e_daehan",
+     "dago",
+     "handa",
+     "rel_pres"
     ]
    },
    {
@@ -5734,6 +6234,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "rel_past"
     ]
    }
   ],
@@ -5818,6 +6323,12 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "surok",
+     "neun_geot",
+     "handa",
+     "rel_pres"
     ]
    },
    {
@@ -5856,6 +6367,11 @@
        }
       ]
      }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
     ]
    }
   ],
