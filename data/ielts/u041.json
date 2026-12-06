@@ -1,0 +1,2765 @@
+[
+ {
+  "w": "filter",
+  "ipa": "/ˈfɪltə(r)/",
+  "pos": "n./v.",
+  "zh": "过滤器；滤网；滤镜；过滤；筛选；渗透",
+  "ko": "필터；여과기；거르다；여과하다；새어 들다",
+  "kor": "georeuda",
+  "mn": {
+   "r": "中世纪拉丁语 filtrum“毛毡”",
+   "d": "古人用毛毡过滤液体。water filter 净水器；filter out 滤除；filter through 渗透、逐渐传开；photo filter 照片滤镜。",
+   "fam": [
+    "strain 过滤",
+    "screen 筛选",
+    "purify 净化"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The software filters out spam emails before they reach your inbox.",
+    "src": "雅思风格",
+    "zh": "这个软件会在垃圾邮件进入收件箱前将其过滤掉。",
+    "ko": "그 소프트웨어는 스팸 메일이 받은 편지함에 도착하기 전에 걸러 낸다.",
+    "g": {
+     "software": "n. 软件 | 소프트웨어",
+     "filters": "v. 过滤（filter out）| 걸러 내다",
+     "spam": "n. 垃圾邮件 | 스팸",
+     "emails": "n. 邮件（复数）| 메일",
+     "before": "conj. 在……之前 | ~전에",
+     "reach": "v. 到达 | 도착하다",
+     "your": "pron. 你的 | 당신의",
+     "inbox": "n. 收件箱 | 받은 편지함"
+    },
+    "kg": {
+     "그": "那个",
+     "소프트웨어는": "软件 + 는",
+     "스팸": "垃圾",
+     "메일이": "邮件 + 이",
+     "받은": "받다 + 은",
+     "편지함에": "信箱 + 에",
+     "도착하기": "到着 + 하기",
+     "전에": "前 + 에",
+     "걸러": "거르다 + 어",
+     "낸다": "내다 现在时"
+    },
+    "gram": [
+     {
+      "t": "filter out / filter through",
+      "d": "filter out = 滤除；filter through/in = （光、消息）渗透进来。",
+      "ex": [
+       {
+        "en": "Sunlight filtered through the trees.",
+        "zh": "阳光透过树林洒下。",
+        "ko": "햇빛이 나무 사이로 스며들었다."
+       },
+       {
+        "en": "News filtered out slowly.",
+        "zh": "消息慢慢传开了。",
+        "ko": "소식이 서서히 퍼졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Change the filter every month.",
+    "src": "",
+    "zh": "每月换一次滤网。",
+    "ko": "필터를 매달 교체해라.",
+    "g": {
+     "change": "v. 更换 | 교체하다",
+     "filter": "n. 滤网 | 필터",
+     "every": "det. 每 | 매",
+     "month": "n. 月 | 달"
+    },
+    "kg": {
+     "필터를": "滤网 + 를",
+     "매달": "每月",
+     "교체해라": "交替（更换）+ 해라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "filter out",
+    "zh": "滤除",
+    "ko": "걸러 내다"
+   },
+   {
+    "en": "water filter",
+    "zh": "净水器",
+    "ko": "정수 필터"
+   }
+  ]
+ },
+ {
+  "w": "distil",
+  "ipa": "/dɪˈstɪl/",
+  "pos": "v.",
+  "zh": "蒸馏；提炼；浓缩（要点）",
+  "ko": "증류하다；추출하다；요약하다",
+  "kor": "jeungnyuhada",
+  "mn": {
+   "r": "di(下) + stil(滴)",
+   "d": "拉丁语 destillare“往下滴”：加热后一滴滴收集＝蒸馏；引申为“提炼精华”。美式 distill；distilled water 蒸馏水；distillery n. 酿酒厂。distil A into/from B。",
+   "fam": [
+    "purify 提纯",
+    "extract 提取",
+    "condense 浓缩"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The book distils years of research into a few simple rules.",
+    "src": "雅思风格",
+    "zh": "这本书把多年的研究提炼成几条简单的规则。",
+    "ko": "그 책은 수년간의 연구를 몇 가지 간단한 규칙으로 요약한다.",
+    "g": {
+     "book": "n. 书 | 책",
+     "distils": "v. 提炼 | 요약하다",
+     "years": "n. 年（复数）| 수년간",
+     "research": "n. 研究 | 연구",
+     "into": "prep. 成为 | ~으로",
+     "few": "det. 几个（a few）| 몇 가지",
+     "simple": "adj. 简单的 | 간단한",
+     "rules": "n. 规则（复数）| 규칙"
+    },
+    "kg": {
+     "그": "那个",
+     "책은": "书 + 은",
+     "수년간의": "数年间 + 의",
+     "연구를": "研究 + 를",
+     "몇": "几",
+     "가지": "种",
+     "간단한": "简单的",
+     "규칙으로": "规则 + 으로",
+     "요약한다": "要约 + 한다"
+    },
+    "gram": [
+     {
+      "t": "a few / few",
+      "d": "a few = 几个（肯定）；few = 几乎没有（否定）。",
+      "ex": [
+       {
+        "en": "I have a few friends here.",
+        "zh": "我在这儿有几个朋友。",
+        "ko": "여기에 친구가 몇 명 있다."
+       },
+       {
+        "en": "Few people came.",
+        "zh": "几乎没人来。",
+        "ko": "온 사람이 거의 없었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Whisky is distilled from grain.",
+    "src": "",
+    "zh": "威士忌是用谷物蒸馏的。",
+    "ko": "위스키는 곡물로 증류된다.",
+    "g": {
+     "whisky": "n. 威士忌 | 위스키",
+     "distilled": "v. 蒸馏（过去分词）| 증류된다",
+     "from": "prep. 从 | ~로",
+     "grain": "n. 谷物 | 곡물"
+    },
+    "kg": {
+     "위스키는": "威士忌 + 는",
+     "곡물로": "谷物 + 로",
+     "증류된다": "蒸馏 + 된다"
+    },
+    "gram": [],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "distilled water",
+    "zh": "蒸馏水",
+    "ko": "증류수"
+   }
+  ]
+ },
+ {
+  "w": "mode",
+  "ipa": "/məʊd/",
+  "pos": "n.",
+  "zh": "方式；模式；状态；风格",
+  "ko": "방식；모드；상태；양식",
+  "kor": "bangsik",
+  "mn": {
+   "r": "拉丁语 modus“方式；尺度”",
+   "d": "model（模型）、modern（现代的）同源。mode of transport 交通方式；flight mode 飞行模式；in work mode 处于工作状态。",
+   "fam": [
+    "method 方法",
+    "manner 方式",
+    "setting 设置"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Cycling is the cheapest and healthiest mode of transport in the city.",
+    "src": "雅思风格",
+    "zh": "骑自行车是城市里最便宜、最健康的出行方式。",
+    "ko": "자전거는 도시에서 가장 저렴하고 건강한 교통수단이다.",
+    "g": {
+     "cycling": "n. 骑自行车 | 자전거",
+     "cheapest": "adj. 最便宜的 | 가장 저렴한",
+     "healthiest": "adj. 最健康的 | 건강한",
+     "mode": "n. 方式 | 수단",
+     "transport": "n. 交通 | 교통",
+     "city": "n. 城市 | 도시"
+    },
+    "kg": {
+     "자전거는": "自转车 + 는",
+     "도시에서": "都市 + 에서",
+     "가장": "最",
+     "저렴하고": "低廉 + 하고",
+     "건강한": "健康的",
+     "교통수단이다": "交通手段 + 이다"
+    },
+    "gram": [
+     {
+      "t": "mode/means of transport",
+      "d": "mode/means of transport = 交通方式（means 单复同形）。",
+      "ex": [
+       {
+        "en": "The train is a popular means of transport.",
+        "zh": "火车是流行的交通工具。",
+        "ko": "기차는 인기 있는 교통수단이다."
+       },
+       {
+        "en": "What mode of payment do you prefer?",
+        "zh": "你喜欢哪种付款方式？",
+        "ko": "어떤 결제 방식을 선호하세요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Switch your phone to silent mode.",
+    "src": "",
+    "zh": "把手机调成静音模式。",
+    "ko": "휴대폰을 무음 모드로 바꿔라.",
+    "g": {
+     "switch": "v. 切换 | 바꾸다",
+     "your": "pron. 你的 | 당신의",
+     "phone": "n. 手机 | 휴대폰",
+     "silent": "adj. 静音的 | 무음",
+     "mode": "n. 模式 | 모드"
+    },
+    "kg": {
+     "휴대폰을": "手机 + 을",
+     "무음": "无音",
+     "모드로": "模式 + 로",
+     "바꿔라": "바꾸다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mode of transport",
+    "zh": "交通方式",
+    "ko": "교통수단"
+   }
+  ]
+ },
+ {
+  "w": "prototype",
+  "ipa": "/ˈprəʊtətaɪp/",
+  "pos": "n.",
+  "zh": "原型；样机；雏形；典型",
+  "ko": "원형；시제품；시험 모델",
+  "kor": "sijepum",
+  "mn": {
+   "r": "proto(最初的) + type(型)",
+   "d": "“最初的模型”＝原型、样机。proto＝最初（protein 蛋白质原意“首要物质”）。build a prototype 制作样机；the prototype of 的原型。",
+   "fam": [
+    "model 模型",
+    "sample 样品",
+    "pilot 试点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Engineers tested the prototype for six months before it went into production.",
+    "src": "雅思风格",
+    "zh": "投产之前，工程师们对样机测试了六个月。",
+    "ko": "엔지니어들은 생산에 들어가기 전에 6개월 동안 시제품을 시험했다.",
+    "g": {
+     "engineers": "n. 工程师（复数）| 엔지니어들",
+     "tested": "v. 测试（过去式）| 시험했다",
+     "prototype": "n. 样机 | 시제품",
+     "six": "num. 六 | 6",
+     "months": "n. 月（复数）| 개월",
+     "before": "conj. 在……之前 | ~전에",
+     "went": "v. 进入（go 过去式）| 들어가다",
+     "production": "n. 生产 | 생산"
+    },
+    "kg": {
+     "엔지니어들은": "工程师们 + 은",
+     "생산에": "生产 + 에",
+     "들어가기": "들어가다 + 기",
+     "전에": "前 + 에",
+     "6개월": "六个月",
+     "동안": "期间",
+     "시제품을": "试制品 + 을",
+     "시험했다": "试验 + 했다"
+    },
+    "gram": [
+     {
+      "t": "go into production",
+      "d": "go into production/operation = 投产/投入运营。",
+      "ex": [
+       {
+        "en": "The new model goes into production next year.",
+        "zh": "新车型明年投产。",
+        "ko": "신모델은 내년에 생산에 들어간다."
+       },
+       {
+        "en": "The plant went into operation in 2020.",
+        "zh": "这家工厂 2020 年投入运营。",
+        "ko": "그 공장은 2020년에 가동을 시작했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "dongan",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "This is only a prototype.",
+    "src": "",
+    "zh": "这只是个样机。",
+    "ko": "이건 시험 모델일 뿐이다.",
+    "g": {
+     "only": "adv. 只是 | ~뿐",
+     "prototype": "n. 样机 | 시험 모델"
+    },
+    "kg": {
+     "이건": "这个 + 는",
+     "시험": "试验",
+     "모델일": "模型 + 일",
+     "뿐이다": "而已"
+    },
+    "gram": [],
+    "kgr": [
+     "ppun",
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "build a prototype",
+    "zh": "制作样机",
+    "ko": "시제품을 만들다"
+   }
+  ]
+ },
+ {
+  "w": "framework",
+  "ipa": "/ˈfreɪmwɜːk/",
+  "pos": "n.",
+  "zh": "框架；结构；体系；准则",
+  "ko": "틀；뼈대；구조；체계",
+  "kor": "teul",
+  "mn": {
+   "r": "frame(框) + work(结构)",
+   "d": "“框架结构”＝框架、体系。legal framework 法律框架；within the framework of 在……框架内；theoretical framework 理论框架。",
+   "fam": [
+    "structure 结构",
+    "system 体系",
+    "outline 框架"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The agreement provides a framework for future cooperation between the two countries.",
+    "src": "雅思风格",
+    "zh": "该协议为两国未来的合作提供了框架。",
+    "ko": "그 협정은 두 나라 간의 향후 협력을 위한 틀을 제공한다.",
+    "g": {
+     "agreement": "n. 协议 | 협정",
+     "provides": "v. 提供 | 제공하다",
+     "framework": "n. 框架 | 틀",
+     "future": "adj. 未来的 | 향후",
+     "cooperation": "n. 合作 | 협력",
+     "between": "prep. 在……之间 | ~간의",
+     "two": "num. 二 | 두",
+     "countries": "n. 国家（复数）| 나라"
+    },
+    "kg": {
+     "그": "那个",
+     "협정은": "协定 + 은",
+     "두": "两",
+     "나라": "国家",
+     "간의": "间 + 의",
+     "향후": "向后（今后）",
+     "협력을": "协力 + 을",
+     "위한": "为了……的",
+     "틀을": "框架 + 을",
+     "제공한다": "제공하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "provide sth for sb / provide sb with sth",
+      "d": "provide sth for sb = provide sb with sth = 为某人提供某物。",
+      "ex": [
+       {
+        "en": "The school provides lunch for students.",
+        "zh": "学校为学生提供午餐。",
+        "ko": "학교는 학생들에게 점심을 제공한다."
+       },
+       {
+        "en": "They provided us with maps.",
+        "zh": "他们给我们提供了地图。",
+        "ko": "그들은 우리에게 지도를 제공했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The house has a steel framework.",
+    "src": "",
+    "zh": "这栋房子是钢结构框架。",
+    "ko": "그 집은 철골 구조로 되어 있다.",
+    "g": {
+     "house": "n. 房子 | 집",
+     "steel": "n. 钢 | 철골",
+     "framework": "n. 框架 | 구조"
+    },
+    "kg": {
+     "그": "那个",
+     "집은": "家 + 은",
+     "철골": "铁骨（钢架）",
+     "구조로": "构造 + 로",
+     "되어": "되다 + 어",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "legal framework",
+    "zh": "法律框架",
+    "ko": "법적 틀"
+   }
+  ]
+ },
+ {
+  "w": "aspect",
+  "ipa": "/ˈæspekt/",
+  "pos": "n.",
+  "zh": "方面；层面；外观；朝向",
+  "ko": "측면；양상；모습；방향",
+  "kor": "cheungmyeon",
+  "mn": {
+   "r": "a(向) + spect(看)",
+   "d": "“看过去的那一面”＝方面。every aspect of life 生活的方方面面；the most important aspect 最重要的方面；a south-facing aspect 朝南。",
+   "fam": [
+    "side 方面",
+    "feature 特征",
+    "dimension 维度"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Technology has changed almost every aspect of our daily lives.",
+    "src": "雅思风格",
+    "zh": "科技几乎改变了我们日常生活的方方面面。",
+    "ko": "기술은 우리 일상생활의 거의 모든 측면을 바꾸어 놓았다.",
+    "g": {
+     "technology": "n. 科技 | 기술",
+     "changed": "v. 改变（过去分词）| 바꾸어 놓았다",
+     "almost": "adv. 几乎 | 거의",
+     "every": "det. 每个 | 모든",
+     "aspect": "n. 方面 | 측면",
+     "our": "pron. 我们的 | 우리",
+     "daily": "adj. 日常的 | 일상",
+     "lives": "n. 生活（复数）| 생활"
+    },
+    "kg": {
+     "기술은": "技术 + 은",
+     "우리": "我们",
+     "일상생활의": "日常生活 + 의",
+     "거의": "几乎",
+     "모든": "所有",
+     "측면을": "侧面 + 을",
+     "바꾸어": "바꾸다 + 어",
+     "놓았다": "놓다 过去式"
+    },
+    "gram": [
+     {
+      "t": "every aspect of",
+      "d": "every aspect of + 名词 = ……的方方面面；in all aspects = 在所有方面。",
+      "ex": [
+       {
+        "en": "She controls every aspect of the business.",
+        "zh": "她掌控业务的方方面面。",
+        "ko": "그녀는 사업의 모든 면을 관리한다."
+       },
+       {
+        "en": "It is better in all aspects.",
+        "zh": "它在各方面都更好。",
+        "ko": "그것은 모든 면에서 더 낫다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_nota",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Consider every aspect of the problem.",
+    "src": "",
+    "zh": "考虑问题的各个方面。",
+    "ko": "문제의 모든 측면을 고려해라.",
+    "g": {
+     "consider": "v. 考虑 | 고려하다",
+     "every": "det. 每个 | 모든",
+     "aspect": "n. 方面 | 측면",
+     "problem": "n. 问题 | 문제"
+    },
+    "kg": {
+     "문제의": "问题 + 의",
+     "모든": "所有",
+     "측면을": "侧面 + 을",
+     "고려해라": "考虑 + 해라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "every aspect of",
+    "zh": "……的方方面面",
+    "ko": "~의 모든 측면"
+   }
+  ]
+ },
+ {
+  "w": "phase",
+  "ipa": "/feɪz/",
+  "pos": "n./v.",
+  "zh": "阶段；时期；（月相）相位；分阶段实施",
+  "ko": "단계；시기；국면；단계적으로 하다",
+  "kor": "dangye",
+  "mn": {
+   "r": "希腊语 phasis“出现”",
+   "d": "原指月亮的“相”（新月、满月）→ 阶段。the first phase of 第一阶段；go through a phase 经历一个（暂时的）阶段；phase in/out 逐步引入/淘汰。",
+   "fam": [
+    "stage 阶段",
+    "period 时期",
+    "step 步骤"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government plans to phase out petrol cars by 2035.",
+    "src": "雅思风格",
+    "zh": "政府计划到 2035 年逐步淘汰汽油车。",
+    "ko": "정부는 2035년까지 휘발유 차를 단계적으로 없앨 계획이다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "plans": "v. 计划 | 계획이다",
+     "phase": "v. 分阶段（phase out 逐步淘汰）| 단계적으로 없애다",
+     "petrol": "n. 汽油 | 휘발유",
+     "cars": "n. 汽车（复数）| 차",
+     "2035": "num. 2035 年 | 2035년"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "2035년까지": "2035 年 + 까지",
+     "휘발유": "挥发油（汽油）",
+     "차를": "车 + 를",
+     "단계적으로": "阶段的 + 으로",
+     "없앨": "없애다 + ㄹ",
+     "계획이다": "计划 + 이다"
+    },
+    "gram": [
+     {
+      "t": "phase in / phase out",
+      "d": "phase in = 逐步引入；phase out = 逐步淘汰。",
+      "ex": [
+       {
+        "en": "New rules will be phased in.",
+        "zh": "新规定将逐步推行。",
+        "ko": "새 규정이 단계적으로 도입될 것이다."
+       },
+       {
+        "en": "Plastic bags are being phased out.",
+        "zh": "塑料袋正被逐步淘汰。",
+        "ko": "비닐봉지가 단계적으로 퇴출되고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "It's just a phase.",
+    "src": "",
+    "zh": "这只是一时的。",
+    "ko": "그냥 한때야.",
+    "g": {
+     "just": "adv. 只是 | 그냥",
+     "phase": "n. 阶段 | 한때"
+    },
+    "kg": {
+     "그냥": "只是",
+     "한때야": "一时 + 야"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "phase out",
+    "zh": "逐步淘汰",
+    "ko": "단계적으로 폐지하다"
+   },
+   {
+    "en": "first phase",
+    "zh": "第一阶段",
+    "ko": "1단계"
+   }
+  ]
+ },
+ {
+  "w": "operate",
+  "ipa": "/ˈɒpəreɪt/",
+  "pos": "v.",
+  "zh": "操作；运转；经营；起作用；动手术",
+  "ko": "작동하다；운영하다；조작하다；수술하다",
+  "kor": "jakdonghada",
+  "mn": {
+   "r": "拉丁语 operari“工作”",
+   "d": "opera（歌剧，原意“作品”）同源。operate a machine 操作机器；operate on sb 给某人做手术；operation n. 手术；运营；operator n. 操作员。",
+   "fam": [
+    "run 运营",
+    "work 运转",
+    "function 运作"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The company operates in over forty countries and employs 10,000 people.",
+    "src": "雅思风格",
+    "zh": "这家公司在四十多个国家经营，雇用一万人。",
+    "ko": "그 회사는 40개국 이상에서 운영되며 만 명을 고용하고 있다.",
+    "g": {
+     "company": "n. 公司 | 회사",
+     "operates": "v. 经营 | 운영되다",
+     "over": "prep. 超过 | 이상",
+     "forty": "num. 四十 | 40",
+     "countries": "n. 国家（复数）| 개국",
+     "employs": "v. 雇用 | 고용하다",
+     "10,000": "num. 一万 | 만",
+     "people": "n. 人 | 명"
+    },
+    "kg": {
+     "그": "那个",
+     "회사는": "公司 + 는",
+     "40개국": "四十个国家",
+     "이상에서": "以上 + 에서",
+     "운영되며": "运营 + 되며",
+     "만": "万",
+     "명을": "名 + 을",
+     "고용하고": "雇用 + 하고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "operate on sb",
+      "d": "operate on sb (for sth) = （因……）给某人动手术。",
+      "ex": [
+       {
+        "en": "Doctors operated on him for six hours.",
+        "zh": "医生给他做了六小时手术。",
+        "ko": "의사들은 그를 6시간 동안 수술했다."
+       },
+       {
+        "en": "She needs an operation.",
+        "zh": "她需要动手术。",
+        "ko": "그녀는 수술이 필요하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "myeo",
+     "doeda",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Can you operate this machine?",
+    "src": "",
+    "zh": "你会操作这台机器吗？",
+    "ko": "이 기계를 조작할 수 있어?",
+    "g": {
+     "operate": "v. 操作 | 조작하다",
+     "machine": "n. 机器 | 기계"
+    },
+    "kg": {
+     "이": "这",
+     "기계를": "机械 + 를",
+     "조작할": "操作 + 할",
+     "수": "可能",
+     "있어": "있다"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "operate a machine",
+    "zh": "操作机器",
+    "ko": "기계를 조작하다"
+   }
+  ]
+ },
+ {
+  "w": "facilitate",
+  "ipa": "/fəˈsɪlɪteɪt/",
+  "pos": "v.",
+  "zh": "促进；使便利；推动",
+  "ko": "촉진하다；용이하게 하다；돕다",
+  "kor": "chokjinhada",
+  "mn": {
+   "r": "facile(容易的) + -itate",
+   "d": "与 facility 同源：“使变容易”＝促进、便利。facilitate learning 促进学习；facilitator n. 协调人、引导者。正式用语，主语多为物。",
+   "fam": [
+    "help 帮助",
+    "enable 使能够",
+    "hinder 阻碍"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Good public transport facilitates economic growth by connecting people to jobs.",
+    "src": "雅思风格",
+    "zh": "良好的公共交通把人们和工作联系起来，从而促进经济增长。",
+    "ko": "좋은 대중교통은 사람들을 일자리와 연결해 경제 성장을 촉진한다.",
+    "g": {
+     "good": "adj. 良好的 | 좋은",
+     "public": "adj. 公共的 | 대중",
+     "transport": "n. 交通 | 교통",
+     "facilitates": "v. 促进 | 촉진하다",
+     "economic": "adj. 经济的 | 경제",
+     "growth": "n. 增长 | 성장",
+     "connecting": "v. 连接（动名词）| 연결하다",
+     "people": "n. 人们 | 사람들",
+     "jobs": "n. 工作（复数）| 일자리"
+    },
+    "kg": {
+     "좋은": "좋다 + 은",
+     "대중교통은": "大众交通 + 은",
+     "사람들을": "人们 + 을",
+     "일자리와": "工作岗位 + 와",
+     "연결해": "连结 + 해",
+     "경제": "经济",
+     "성장을": "成长 + 을",
+     "촉진한다": "促进 + 한다"
+    },
+    "gram": [
+     {
+      "t": "by doing",
+      "d": "by + doing = 通过（做）……的方式。",
+      "ex": [
+       {
+        "en": "Save money by cooking at home.",
+        "zh": "在家做饭来省钱。",
+        "ko": "집에서 요리해서 돈을 아껴라."
+       },
+       {
+        "en": "He learned English by watching films.",
+        "zh": "他通过看电影学英语。",
+        "ko": "그는 영화를 보면서 영어를 배웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Technology can facilitate learning.",
+    "src": "",
+    "zh": "科技能促进学习。",
+    "ko": "기술은 학습을 돕는다.",
+    "g": {
+     "technology": "n. 科技 | 기술",
+     "facilitate": "v. 促进 | 돕다",
+     "learning": "n. 学习 | 학습"
+    },
+    "kg": {
+     "기술은": "技术 + 은",
+     "학습을": "学习 + 을",
+     "돕는다": "돕다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "facilitate learning",
+    "zh": "促进学习",
+    "ko": "학습을 촉진하다"
+   }
+  ]
+ },
+ {
+  "w": "transform",
+  "ipa": "/trænsˈfɔːm/",
+  "pos": "v.",
+  "zh": "改变；转变；使改观；变换",
+  "ko": "변형시키다；바꾸어 놓다；탈바꿈시키다",
+  "kor": "byeonhyeongsikida",
+  "mn": {
+   "r": "trans(转变) + form(形状)",
+   "d": "“改变形状”＝彻底改变。transform A into B 把 A 变成 B；transformation n. 转变；transformer n. 变压器。比 change 程度更大。",
+   "fam": [
+    "change 改变",
+    "convert 转换",
+    "alter 改动"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The old factory has been transformed into a modern art gallery.",
+    "src": "雅思风格",
+    "zh": "这座旧工厂已被改造成现代美术馆。",
+    "ko": "그 낡은 공장은 현대 미술관으로 탈바꿈했다.",
+    "g": {
+     "old": "adj. 旧的 | 낡은",
+     "factory": "n. 工厂 | 공장",
+     "transformed": "v. 改造（过去分词）| 탈바꿈했다",
+     "into": "prep. 成为 | ~으로",
+     "modern": "adj. 现代的 | 현대",
+     "art": "n. 艺术 | 미술",
+     "gallery": "n. 美术馆 | 관"
+    },
+    "kg": {
+     "그": "那个",
+     "낡은": "旧的",
+     "공장은": "工场 + 은",
+     "현대": "现代",
+     "미술관으로": "美术馆 + 으로",
+     "탈바꿈했다": "蜕变 + 했다"
+    },
+    "gram": [
+     {
+      "t": "transform/turn/convert A into B",
+      "d": "transform/turn/convert A into B = 把 A 变成 B。",
+      "ex": [
+       {
+        "en": "They turned the garage into a gym.",
+        "zh": "他们把车库改成了健身房。",
+        "ko": "그들은 차고를 체육관으로 바꿨다."
+       },
+       {
+        "en": "Convert pounds into dollars.",
+        "zh": "把英镑换成美元。",
+        "ko": "파운드를 달러로 환전해라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The internet transformed our lives.",
+    "src": "",
+    "zh": "互联网彻底改变了我们的生活。",
+    "ko": "인터넷은 우리 삶을 바꾸어 놓았다.",
+    "g": {
+     "internet": "n. 互联网 | 인터넷",
+     "transformed": "v. 改变（过去式）| 바꾸어 놓았다",
+     "our": "pron. 我们的 | 우리",
+     "lives": "n. 生活（复数）| 삶"
+    },
+    "kg": {
+     "인터넷은": "互联网 + 은",
+     "우리": "我们",
+     "삶을": "生活 + 을",
+     "바꾸어": "바꾸다 + 어",
+     "놓았다": "놓다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_nota",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "transform into",
+    "zh": "转变为",
+    "ko": "~으로 변하다"
+   }
+  ]
+ },
+ {
+  "w": "convert",
+  "ipa": "/kənˈvɜːt/",
+  "pos": "v.",
+  "zh": "转换；转变；改装；（使）皈依；兑换",
+  "ko": "전환하다；개조하다；개종하다；환전하다",
+  "kor": "jeonhwanhada",
+  "mn": {
+   "r": "con(加强) + vert(转)",
+   "d": "“彻底转过来”＝转换、改变信仰。convert A into/to B 把 A 转换成 B；convert currency 兑换货币；conversion n. 转换；convertible adj. 可转换的；n. 敞篷车。",
+   "fam": [
+    "change 改变",
+    "transform 转变",
+    "exchange 兑换"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Solar panels convert sunlight into electricity.",
+    "src": "雅思风格",
+    "zh": "太阳能电池板把阳光转换成电能。",
+    "ko": "태양광 패널은 햇빛을 전기로 전환한다.",
+    "g": {
+     "solar": "adj. 太阳的 | 태양광",
+     "panels": "n. 板（复数）| 패널",
+     "convert": "v. 转换 | 전환하다",
+     "sunlight": "n. 阳光 | 햇빛",
+     "into": "prep. 成为 | ~로",
+     "electricity": "n. 电 | 전기"
+    },
+    "kg": {
+     "태양광": "太阳光",
+     "패널은": "板 + 은",
+     "햇빛을": "阳光 + 을",
+     "전기로": "电气 + 로",
+     "전환한다": "转换 + 한다"
+    },
+    "gram": [
+     {
+      "t": "convert 名词重音",
+      "d": "convert 动词 /kənˈvɜːt/；名词 /ˈkɒnvɜːt/ = 皈依者、改变信仰的人。",
+      "ex": [
+       {
+        "en": "He is a recent convert to Buddhism.",
+        "zh": "他最近皈依了佛教。",
+        "ko": "그는 최근 불교로 개종했다."
+       },
+       {
+        "en": "I'm a convert to cycling.",
+        "zh": "我已经爱上了骑车。",
+        "ko": "나는 자전거 타기의 신봉자가 되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They converted the barn into a house.",
+    "src": "",
+    "zh": "他们把谷仓改建成了住宅。",
+    "ko": "그들은 헛간을 집으로 개조했다.",
+    "g": {
+     "converted": "v. 改建（过去式）| 개조했다",
+     "barn": "n. 谷仓 | 헛간",
+     "into": "prep. 成为 | ~으로",
+     "house": "n. 住宅 | 집"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "헛간을": "谷仓 + 을",
+     "집으로": "家 + 으로",
+     "개조했다": "改造 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "convert into",
+    "zh": "转换成",
+    "ko": "~로 전환하다"
+   }
+  ]
+ },
+ {
+  "w": "alter",
+  "ipa": "/ˈɔːltə(r)/",
+  "pos": "v.",
+  "zh": "改变；改动；修改（衣服）",
+  "ko": "바꾸다；변경하다；수선하다",
+  "kor": "byeongyeonghada",
+  "mn": {
+   "r": "拉丁语 alter“另一个”",
+   "d": "“变成另一个样子”＝改变（通常是局部）。alternative 替代的同源。alter a dress 改衣服；alter the plan 改动计划；alteration n. 改动。注意别和 altar（祭坛）混淆。",
+   "fam": [
+    "change 改变",
+    "modify 修改",
+    "adjust 调整"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Climate change could permanently alter the habitats of many animals.",
+    "src": "雅思风格",
+    "zh": "气候变化可能永久改变许多动物的栖息地。",
+    "ko": "기후 변화는 많은 동물의 서식지를 영구적으로 바꿀 수 있다.",
+    "g": {
+     "climate": "n. 气候 | 기후",
+     "change": "n. 变化 | 변화",
+     "could": "modal. 可能 | ~ㄹ 수 있다",
+     "permanently": "adv. 永久地 | 영구적으로",
+     "alter": "v. 改变 | 바꾸다",
+     "habitats": "n. 栖息地（复数）| 서식지",
+     "many": "adj. 许多 | 많은",
+     "animals": "n. 动物（复数）| 동물"
+    },
+    "kg": {
+     "기후": "气候",
+     "변화는": "变化 + 는",
+     "많은": "많다 + 은",
+     "동물의": "动物 + 의",
+     "서식지를": "栖息地 + 를",
+     "영구적으로": "永久的 + 으로",
+     "바꿀": "바꾸다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "alter vs change",
+      "d": "alter 多指部分修改（外观/形式）；change 是一般的改变，可以是彻底的。",
+      "ex": [
+       {
+        "en": "I had my jacket altered.",
+        "zh": "我把夹克拿去改了。",
+        "ko": "재킷을 수선했다."
+       },
+       {
+        "en": "She changed her mind.",
+        "zh": "她改变了主意。",
+        "ko": "그녀는 마음을 바꿨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "That doesn't alter the facts.",
+    "src": "",
+    "zh": "那改变不了事实。",
+    "ko": "그건 사실을 바꾸지 못한다.",
+    "g": {
+     "alter": "v. 改变 | 바꾸다",
+     "facts": "n. 事实（复数）| 사실"
+    },
+    "kg": {
+     "그건": "那个 + 는",
+     "사실을": "事实 + 을",
+     "바꾸지": "바꾸다 + 지",
+     "못한다": "못하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_motada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "alter the plan",
+    "zh": "改动计划",
+    "ko": "계획을 변경하다"
+   }
+  ]
+ },
+ {
+  "w": "shift",
+  "ipa": "/ʃɪft/",
+  "pos": "n./v.",
+  "zh": "转变；转移；轮班；移动；改变",
+  "ko": "변화；전환；교대 근무；옮기다；바꾸다",
+  "kor": "byeonhwa",
+  "mn": {
+   "r": "古英语 sciftan“安排”",
+   "d": "a shift in attitude 态度转变；night shift 夜班；work shifts 轮班工作；shift the blame 推卸责任；shift work 轮班制。",
+   "fam": [
+    "change 改变",
+    "move 移动",
+    "transfer 转移"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There has been a shift in public attitudes towards working from home.",
+    "src": "雅思风格",
+    "zh": "公众对居家办公的态度发生了转变。",
+    "ko": "재택근무에 대한 대중의 태도에 변화가 있었다.",
+    "g": {
+     "shift": "n. 转变 | 변화",
+     "public": "adj. 公众的 | 대중의",
+     "attitudes": "n. 态度（复数）| 태도",
+     "towards": "prep. 对于 | ~에 대한",
+     "working": "v. 工作（动名词）| 근무",
+     "from": "prep. 从 | 재택",
+     "home": "n. 家 | 재택"
+    },
+    "kg": {
+     "재택근무에": "在宅勤务 + 에",
+     "대한": "对于……的",
+     "대중의": "大众 + 의",
+     "태도에": "态度 + 에",
+     "변화가": "变化 + 가",
+     "있었다": "있다 过去式"
+    },
+    "gram": [
+     {
+      "t": "attitude towards/to",
+      "d": "attitude towards/to sb/sth = 对……的态度。",
+      "ex": [
+       {
+        "en": "His attitude towards work is great.",
+        "zh": "他的工作态度很好。",
+        "ko": "그의 업무 태도는 훌륭하다."
+       },
+       {
+        "en": "Attitudes to marriage are changing.",
+        "zh": "人们对婚姻的态度在改变。",
+        "ko": "결혼에 대한 태도가 변하고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Nurses often work night shifts.",
+    "src": "",
+    "zh": "护士经常上夜班。",
+    "ko": "간호사들은 자주 야간 근무를 한다.",
+    "g": {
+     "nurses": "n. 护士（复数）| 간호사들",
+     "often": "adv. 经常 | 자주",
+     "work": "v. 工作 | 하다",
+     "night": "n. 夜晚 | 야간",
+     "shifts": "n. 轮班（复数）| 근무"
+    },
+    "kg": {
+     "간호사들은": "看护师们 + 은",
+     "자주": "经常",
+     "야간": "夜间",
+     "근무를": "勤务 + 를",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "night shift",
+    "zh": "夜班",
+    "ko": "야간 근무"
+   },
+   {
+    "en": "shift the blame",
+    "zh": "推卸责任",
+    "ko": "책임을 전가하다"
+   }
+  ]
+ },
+ {
+  "w": "turn",
+  "ipa": "/tɜːn/",
+  "pos": "v./n.",
+  "zh": "转动；转弯；变成；翻；轮流；转折",
+  "ko": "돌다；돌리다；~이 되다；차례；전환",
+  "kor": "dolda",
+  "mn": {
+   "r": "拉丁语 tornare“用车床旋转”",
+   "d": "turn left 左转；turn into 变成；turn up 出现；turn down 拒绝；调低；It's your turn. 轮到你了；take turns 轮流；a turning point 转折点。",
+   "fam": [
+    "rotate 旋转",
+    "become 变成",
+    "spin 旋转"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The year 2008 was a turning point in my life, when I decided to study abroad.",
+    "src": "雅思风格",
+    "zh": "2008 年是我人生的转折点，那年我决定出国留学。",
+    "ko": "2008년은 내가 유학을 결심한 인생의 전환점이었다.",
+    "g": {
+     "year": "n. 年 | 년",
+     "turning": "adj. 转折的 | 전환",
+     "point": "n. 点 | 점",
+     "life": "n. 人生 | 인생",
+     "when": "adv. 那时 | ~ㄴ",
+     "decided": "v. 决定（过去式）| 결심했다",
+     "study": "v. 学习 | 유학",
+     "abroad": "adv. 在国外 | 유학"
+    },
+    "kg": {
+     "2008년은": "2008 年 + 은",
+     "내가": "我 + 가",
+     "유학을": "留学 + 을",
+     "결심한": "决心 + 한",
+     "인생의": "人生 + 의",
+     "전환점이었다": "转换点 + 이었다"
+    },
+    "gram": [
+     {
+      "t": "turn 短语动词",
+      "d": "turn up 出现/调高；turn down 拒绝/调低；turn out 结果是；turn to 求助于。",
+      "ex": [
+       {
+        "en": "He turned down the offer.",
+        "zh": "他拒绝了这个提议。",
+        "ko": "그는 그 제안을 거절했다."
+       },
+       {
+        "en": "It turned out to be true.",
+        "zh": "结果是真的。",
+        "ko": "그것은 사실로 드러났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It's your turn to cook.",
+    "src": "",
+    "zh": "轮到你做饭了。",
+    "ko": "네가 요리할 차례야.",
+    "g": {
+     "your": "pron. 你的 | 네가",
+     "turn": "n. 轮流 | 차례",
+     "cook": "v. 做饭 | 요리하다"
+    },
+    "kg": {
+     "네가": "你 + 가",
+     "요리할": "料理 + 할",
+     "차례야": "顺序 + 야"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "turning point",
+    "zh": "转折点",
+    "ko": "전환점"
+   },
+   {
+    "en": "take turns",
+    "zh": "轮流",
+    "ko": "번갈아 하다"
+   }
+  ]
+ },
+ {
+  "w": "adapt",
+  "ipa": "/əˈdæpt/",
+  "pos": "v.",
+  "zh": "适应；使适合；改编；改造",
+  "ko": "적응하다；맞추다；각색하다",
+  "kor": "jeogeunghada",
+  "mn": {
+   "r": "ad(向) + apt(适合的)",
+   "d": "“使适合”＝适应、改编。adapt to 适应；adapt a novel for film 把小说改编成电影；adaptation n. 适应；改编作品；adaptable adj. 适应力强的。注意与 adopt（采用；收养）区分。",
+   "fam": [
+    "adjust 调整",
+    "modify 修改",
+    "adopt 采用"
+   ]
+  },
+  "ex": [
+   {
+    "en": "International students often need time to adapt to a new culture and climate.",
+    "src": "雅思风格",
+    "zh": "国际学生往往需要时间适应新的文化和气候。",
+    "ko": "유학생들은 새로운 문화와 기후에 적응하는 데 흔히 시간이 필요하다.",
+    "g": {
+     "international": "adj. 国际的 | 유학",
+     "students": "n. 学生（复数）| 학생들",
+     "often": "adv. 往往 | 흔히",
+     "need": "v. 需要 | 필요하다",
+     "time": "n. 时间 | 시간",
+     "adapt": "v. 适应 | 적응하다",
+     "new": "adj. 新的 | 새로운",
+     "culture": "n. 文化 | 문화",
+     "climate": "n. 气候 | 기후"
+    },
+    "kg": {
+     "유학생들은": "留学生们 + 은",
+     "새로운": "新的",
+     "문화와": "文化 + 와",
+     "기후에": "气候 + 에",
+     "적응하는": "适应 + 하는",
+     "데": "在……方面",
+     "흔히": "常常",
+     "시간이": "时间 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "adapt vs adopt",
+      "d": "adapt (to) = 适应、改编；adopt = 采用、收养。",
+      "ex": [
+       {
+        "en": "The school adopted a new policy.",
+        "zh": "学校采用了新政策。",
+        "ko": "학교는 새 정책을 채택했다."
+       },
+       {
+        "en": "They adopted a baby girl.",
+        "zh": "他们收养了一个女婴。",
+        "ko": "그들은 여자아이를 입양했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The book was adapted for television.",
+    "src": "",
+    "zh": "这本书被改编成了电视剧。",
+    "ko": "그 책은 텔레비전 드라마로 각색되었다.",
+    "g": {
+     "book": "n. 书 | 책",
+     "adapted": "v. 改编（过去分词）| 각색되었다",
+     "television": "n. 电视 | 텔레비전"
+    },
+    "kg": {
+     "그": "那个",
+     "책은": "书 + 은",
+     "텔레비전": "电视",
+     "드라마로": "电视剧 + 로",
+     "각색되었다": "脚色（改编）+ 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "adapt to",
+    "zh": "适应",
+    "ko": "~에 적응하다"
+   }
+  ]
+ },
+ {
+  "w": "adjust",
+  "ipa": "/əˈdʒʌst/",
+  "pos": "v.",
+  "zh": "调整；调节；适应",
+  "ko": "조정하다；조절하다；적응하다",
+  "kor": "jojeonghada",
+  "mn": {
+   "r": "ad(向) + just(正确的)",
+   "d": "“使正确”＝调整。adjust to 适应（= adapt to）；adjust the volume 调节音量；adjustment n. 调整；adjustable adj. 可调的。",
+   "fam": [
+    "adapt 适应",
+    "modify 修改",
+    "regulate 调节"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took me a few weeks to adjust to the time difference after moving to London.",
+    "src": "雅思风格",
+    "zh": "搬到伦敦后，我花了几周时间才适应时差。",
+    "ko": "런던으로 이사한 후 시차에 적응하는 데 몇 주가 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "few": "det. 几个（a few）| 몇",
+     "weeks": "n. 周（复数）| 주",
+     "adjust": "v. 适应 | 적응하다",
+     "time": "n. 时间 | 시",
+     "difference": "n. 差异 | 차",
+     "after": "prep. 在……之后 | ~후",
+     "moving": "v. 搬家（动名词）| 이사하다",
+     "london": "n. 伦敦 | 런던"
+    },
+    "kg": {
+     "런던으로": "伦敦 + 으로",
+     "이사한": "移徙（搬家）+ 한",
+     "후": "后",
+     "시차에": "时差 + 에",
+     "적응하는": "适应 + 하는",
+     "데": "在……方面",
+     "몇": "几",
+     "주가": "周 + 가",
+     "걸렸다": "걸리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "adjust/adapt to + doing",
+      "d": "adjust/adapt to (doing) sth：to 是介词，后接名词或动名词。",
+      "ex": [
+       {
+        "en": "I'm adjusting to living alone.",
+        "zh": "我在适应独居生活。",
+        "ko": "혼자 사는 것에 적응하고 있다."
+       },
+       {
+        "en": "Your eyes will adjust to the dark.",
+        "zh": "你的眼睛会适应黑暗。",
+        "ko": "눈이 어둠에 적응할 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "neun_de_space",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Adjust the seat before driving.",
+    "src": "",
+    "zh": "开车前调好座椅。",
+    "ko": "운전하기 전에 좌석을 조절해라.",
+    "g": {
+     "adjust": "v. 调节 | 조절하다",
+     "seat": "n. 座椅 | 좌석",
+     "before": "prep. 在……之前 | ~전에",
+     "driving": "v. 驾驶（动名词）| 운전하다"
+    },
+    "kg": {
+     "운전하기": "运转 + 하기",
+     "전에": "前 + 에",
+     "좌석을": "座席 + 을",
+     "조절해라": "调节 + 해라"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_jeone",
+     "ga_ra",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "adjust to",
+    "zh": "适应",
+    "ko": "~에 적응하다"
+   }
+  ]
+ },
+ {
+  "w": "pinpoint",
+  "ipa": "/ˈpɪnpɔɪnt/",
+  "pos": "v./adj./n.",
+  "zh": "准确指出；精确定位；精确的；极小的点",
+  "ko": "정확히 찾아내다；정확한；아주 작은 점",
+  "kor": "jeonghwakhi chajanaeda",
+  "mn": {
+   "r": "pin(针) + point(尖)",
+   "d": "“针尖”→ 精确到针尖那么小的一点 → 准确找出、定位。pinpoint the cause 准确找出原因；with pinpoint accuracy 极其精确地。",
+   "fam": [
+    "identify 确定",
+    "locate 定位",
+    "specify 具体说明"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Doctors are still unable to pinpoint the exact cause of the disease.",
+    "src": "雅思风格",
+    "zh": "医生们仍无法准确找出这种疾病的确切原因。",
+    "ko": "의사들은 아직 그 병의 정확한 원인을 찾아내지 못하고 있다.",
+    "g": {
+     "doctors": "n. 医生（复数）| 의사들",
+     "still": "adv. 仍然 | 아직",
+     "unable": "adj. 不能的 | ~못하다",
+     "pinpoint": "v. 准确找出 | 찾아내다",
+     "exact": "adj. 确切的 | 정확한",
+     "cause": "n. 原因 | 원인",
+     "disease": "n. 疾病 | 병"
+    },
+    "kg": {
+     "의사들은": "医师们 + 은",
+     "아직": "仍然",
+     "그": "那个",
+     "병의": "病 + 의",
+     "정확한": "正确的",
+     "원인을": "原因 + 을",
+     "찾아내지": "찾아내다 + 지",
+     "못하고": "못하다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "be unable to do",
+      "d": "be unable to do = 不能做（= cannot，更正式）；反义 be able to do。",
+      "ex": [
+       {
+        "en": "He was unable to attend.",
+        "zh": "他未能出席。",
+        "ko": "그는 참석할 수 없었다."
+       },
+       {
+        "en": "Are you able to come?",
+        "zh": "你能来吗？",
+        "ko": "올 수 있어요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "ji_motada",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "GPS can pinpoint your location.",
+    "src": "",
+    "zh": "GPS 能精确定位你的位置。",
+    "ko": "GPS는 당신의 위치를 정확히 찾아낼 수 있다.",
+    "g": {
+     "gps": "n. 全球定位系统 | GPS",
+     "pinpoint": "v. 精确定位 | 정확히 찾아내다",
+     "your": "pron. 你的 | 당신의",
+     "location": "n. 位置 | 위치"
+    },
+    "kg": {
+     "GPS는": "GPS + 는",
+     "당신의": "你的",
+     "위치를": "位置 + 를",
+     "정확히": "正确地",
+     "찾아낼": "찾아내다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pinpoint the cause",
+    "zh": "找准原因",
+    "ko": "원인을 정확히 찾다"
+   }
+  ]
+ },
+ {
+  "w": "accurate",
+  "ipa": "/ˈækjərət/",
+  "pos": "adj.",
+  "zh": "准确的；精确的；正确的",
+  "ko": "정확한；정밀한",
+  "kor": "jeonghwakan",
+  "mn": {
+   "r": "ac(加强) + cur(关心) + -ate",
+   "d": "拉丁语 accurare“用心做”：用心做的＝准确的。cur＝关心（cure 治疗、curious 好奇的）。accuracy n. 准确性；inaccurate 不准确的。",
+   "fam": [
+    "precise 精确的",
+    "exact 确切的",
+    "correct 正确的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Weather forecasts are much more accurate today than they were twenty years ago.",
+    "src": "雅思风格",
+    "zh": "如今的天气预报比二十年前准确得多。",
+    "ko": "오늘날의 일기 예보는 20년 전보다 훨씬 더 정확하다.",
+    "g": {
+     "weather": "n. 天气 | 일기",
+     "forecasts": "n. 预报（复数）| 예보",
+     "much": "adv. 得多 | 훨씬",
+     "more": "adv. 更 | 더",
+     "accurate": "adj. 准确的 | 정확한",
+     "today": "adv. 如今 | 오늘날",
+     "than": "conj. 比 | ~보다",
+     "twenty": "num. 二十 | 20",
+     "years": "n. 年（复数）| 년",
+     "ago": "adv. 以前 | 전"
+    },
+    "kg": {
+     "오늘날의": "今日 + 의",
+     "일기": "日气（天气）",
+     "예보는": "预报 + 는",
+     "20년": "二十年",
+     "전보다": "前 + 보다",
+     "훨씬": "远远",
+     "더": "更",
+     "정확하다": "正确"
+    },
+    "gram": [
+     {
+      "t": "much + 比较级",
+      "d": "much/far/a lot + 比较级 = ……得多；a bit/slightly + 比较级 = 稍微……",
+      "ex": [
+       {
+        "en": "This is much better.",
+        "zh": "这个好多了。",
+        "ko": "이게 훨씬 낫다."
+       },
+       {
+        "en": "It's slightly cheaper.",
+        "zh": "它稍微便宜一点。",
+        "ko": "그게 조금 더 싸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "Is this information accurate?",
+    "src": "",
+    "zh": "这个信息准确吗？",
+    "ko": "이 정보는 정확한가요?",
+    "g": {
+     "information": "n. 信息 | 정보",
+     "accurate": "adj. 准确的 | 정확한"
+    },
+    "kg": {
+     "이": "这",
+     "정보는": "情报（信息）+ 는",
+     "정확한가요": "正确 + 한가요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "accurate information",
+    "zh": "准确的信息",
+    "ko": "정확한 정보"
+   }
+  ]
+ },
+ {
+  "w": "precise",
+  "ipa": "/prɪˈsaɪs/",
+  "pos": "adj.",
+  "zh": "精确的；准确的；明确的；一丝不苟的",
+  "ko": "정밀한；정확한；명확한；꼼꼼한",
+  "kor": "jeongmilhan",
+  "mn": {
+   "r": "pre(前) + cise(切)",
+   "d": "“提前切整齐”＝精确的。cise＝切（scissors 剪刀、decide 决定）。to be precise 确切地说；precisely adv. 精确地；正是；precision n. 精确性。",
+   "fam": [
+    "exact 确切的",
+    "accurate 准确的",
+    "vague 模糊的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The instructions were very precise, so nobody made any mistakes.",
+    "src": "雅思风格",
+    "zh": "说明非常明确，所以没人出错。",
+    "ko": "설명서가 매우 명확해서 아무도 실수하지 않았다.",
+    "g": {
+     "instructions": "n. 说明（复数）| 설명서",
+     "very": "adv. 非常 | 매우",
+     "precise": "adj. 明确的 | 명확한",
+     "nobody": "pron. 没有人 | 아무도",
+     "made": "v. 犯（make 过去式）| 하다",
+     "any": "det. 任何 | ~않다",
+     "mistakes": "n. 错误（复数）| 실수"
+    },
+    "kg": {
+     "설명서가": "说明书 + 가",
+     "매우": "非常",
+     "명확해서": "明确 + 해서",
+     "아무도": "谁也",
+     "실수하지": "失手 + 하지",
+     "않았다": "않다 过去式"
+    },
+    "gram": [
+     {
+      "t": "to be precise",
+      "d": "to be precise/exact = 确切地说（插入语）。",
+      "ex": [
+       {
+        "en": "It was 5:17, to be precise.",
+        "zh": "确切地说是 5 点 17 分。",
+        "ko": "정확히 말하면 5시 17분이었다."
+       },
+       {
+        "en": "That's precisely the point.",
+        "zh": "这正是关键所在。",
+        "ko": "바로 그게 요점이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "eoseo",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I need the precise figures.",
+    "src": "",
+    "zh": "我需要精确的数字。",
+    "ko": "정확한 수치가 필요하다.",
+    "g": {
+     "need": "v. 需要 | 필요하다",
+     "precise": "adj. 精确的 | 정확한",
+     "figures": "n. 数字（复数）| 수치"
+    },
+    "kg": {
+     "정확한": "正确的",
+     "수치가": "数值 + 가",
+     "필요하다": "必要"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "to be precise",
+    "zh": "确切地说",
+    "ko": "정확히 말하면"
+   }
+  ]
+ },
+ {
+  "w": "correct",
+  "ipa": "/kəˈrekt/",
+  "pos": "adj./v.",
+  "zh": "正确的；恰当的；改正；纠正；批改",
+  "ko": "올바른；정확한；고치다；교정하다",
+  "kor": "olbareun",
+  "mn": {
+   "r": "cor(加强) + rect(直)",
+   "d": "“使笔直”＝纠正。rect＝直（rectangle 长方形、direct 直接的）。correct answer 正确答案；correct me if I'm wrong 我若说错请纠正；correction n.。",
+   "fam": [
+    "right 正确的",
+    "accurate 准确的",
+    "wrong 错误的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Correct me if I'm wrong, but I think the deadline is next Friday.",
+    "src": "雅思风格",
+    "zh": "我要是说错了请纠正我，不过我认为截止日期是下周五。",
+    "ko": "제가 틀렸으면 고쳐 주세요. 하지만 마감일은 다음 주 금요일인 것 같아요.",
+    "g": {
+     "correct": "v. 纠正 | 고치다",
+     "wrong": "adj. 错的 | 틀린",
+     "think": "v. 认为 | ~것 같다",
+     "deadline": "n. 截止日期 | 마감일",
+     "next": "adj. 下一个 | 다음 주",
+     "friday": "n. 星期五 | 금요일"
+    },
+    "kg": {
+     "제가": "我 + 가（谦称）",
+     "틀렸으면": "틀리다 过去 + 으면",
+     "고쳐": "고치다 + 어",
+     "주세요": "주다 请求",
+     "하지만": "但是",
+     "마감일은": "截止日 + 은",
+     "다음": "下一个",
+     "주": "周",
+     "금요일인": "周五 + 인",
+     "것": "东西",
+     "같아요": "같다（好像）"
+    },
+    "gram": [
+     {
+      "t": "correct 作形容词/动词",
+      "d": "the correct answer = 正确答案；correct mistakes = 改正错误。",
+      "ex": [
+       {
+        "en": "Tick the correct box.",
+        "zh": "在正确的方框内打勾。",
+        "ko": "알맞은 칸에 표시하시오."
+       },
+       {
+        "en": "The teacher corrected my essay.",
+        "zh": "老师批改了我的作文。",
+        "ko": "선생님이 내 에세이를 교정해 주셨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_gatda",
+     "eo_juda",
+     "myeon",
+     "jiman"
+    ]
+   },
+   {
+    "en": "That is the correct answer.",
+    "src": "",
+    "zh": "那是正确答案。",
+    "ko": "그것이 정답이다.",
+    "g": {
+     "correct": "adj. 正确的 | 정",
+     "answer": "n. 答案 | 답"
+    },
+    "kg": {
+     "그것이": "那个 + 이",
+     "정답이다": "正答 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "correct answer",
+    "zh": "正确答案",
+    "ko": "정답"
+   }
+  ]
+ },
+ {
+  "w": "error",
+  "ipa": "/ˈerə(r)/",
+  "pos": "n.",
+  "zh": "错误；差错；失误；误差",
+  "ko": "오류；잘못；실수；오차",
+  "kor": "oryu",
+  "mn": {
+   "r": "拉丁语 errare“漫游；走错路”",
+   "d": "“走偏了”＝错误。make an error 犯错；human error 人为失误；in error 错误地；trial and error 反复试验；error message 错误提示。比 mistake 正式。",
+   "fam": [
+    "mistake 错误",
+    "fault 过错",
+    "accuracy 准确"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The accident was caused by human error rather than a technical problem.",
+    "src": "雅思风格",
+    "zh": "这次事故是人为失误造成的，而不是技术问题。",
+    "ko": "그 사고는 기술적 문제가 아니라 인적 오류로 인해 발생했다.",
+    "g": {
+     "accident": "n. 事故 | 사고",
+     "caused": "v. 造成（过去分词）| 발생했다",
+     "human": "adj. 人为的 | 인적",
+     "error": "n. 失误 | 오류",
+     "rather": "adv. 而不是（rather than）| ~가 아니라",
+     "than": "conj. 比 | ~보다",
+     "technical": "adj. 技术的 | 기술적",
+     "problem": "n. 问题 | 문제"
+    },
+    "kg": {
+     "그": "那个",
+     "사고는": "事故 + 는",
+     "기술적": "技术的",
+     "문제가": "问题 + 가",
+     "아니라": "不是而是",
+     "인적": "人的",
+     "오류로": "误谬 + 로",
+     "인해": "因为",
+     "발생했다": "发生 + 했다"
+    },
+    "gram": [
+     {
+      "t": "A rather than B",
+      "d": "A rather than B = 是 A 而不是 B。",
+      "ex": [
+       {
+        "en": "I'd like tea rather than coffee.",
+        "zh": "我想要茶而不是咖啡。",
+        "ko": "커피보다는 차를 마시고 싶다."
+       },
+       {
+        "en": "He walked rather than took a taxi.",
+        "zh": "他步行而没打车。",
+        "ko": "그는 택시를 타지 않고 걸었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ro_inhae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "There's an error in the code.",
+    "src": "",
+    "zh": "代码里有个错误。",
+    "ko": "코드에 오류가 있다.",
+    "g": {
+     "error": "n. 错误 | 오류",
+     "code": "n. 代码 | 코드"
+    },
+    "kg": {
+     "코드에": "代码 + 에",
+     "오류가": "误谬 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "human error",
+    "zh": "人为失误",
+    "ko": "인적 오류"
+   },
+   {
+    "en": "trial and error",
+    "zh": "反复试验",
+    "ko": "시행착오"
+   }
+  ]
+ },
+ {
+  "w": "mistake",
+  "ipa": "/mɪˈsteɪk/",
+  "pos": "n./v.",
+  "zh": "错误；过失；误会；弄错；误以为",
+  "ko": "실수；잘못；착각；오해하다；잘못 알다",
+  "kor": "silsu",
+  "mn": {
+   "r": "mis(错误) + take(拿)",
+   "d": "“拿错了”＝错误、误会。make a mistake 犯错；by mistake 错误地；mistake A for B 把 A 误认为 B；mistaken adj. 弄错的。",
+   "fam": [
+    "error 错误",
+    "slip 小错",
+    "blunder 大错"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Everyone makes mistakes when learning a language; the key is to learn from them.",
+    "src": "雅思风格",
+    "zh": "学语言时人人都会犯错，关键是从中吸取教训。",
+    "ko": "언어를 배울 때는 누구나 실수를 한다. 중요한 것은 실수에서 배우는 것이다.",
+    "g": {
+     "everyone": "pron. 每个人 | 누구나",
+     "makes": "v. 犯 | 하다",
+     "mistakes": "n. 错误（复数）| 실수",
+     "when": "conj. 当……时 | ~때",
+     "learning": "v. 学习（现在分词）| 배우다",
+     "language": "n. 语言 | 언어",
+     "key": "n. 关键 | 중요한 것",
+     "learn": "v. 学习 | 배우다",
+     "from": "prep. 从 | ~에서",
+     "them": "pron. 它们 | 실수"
+    },
+    "kg": {
+     "언어를": "语言 + 를",
+     "배울": "배우다 + ㄹ",
+     "때는": "时 + 는",
+     "누구나": "谁都",
+     "실수를": "失手 + 를",
+     "한다": "하다",
+     "중요한": "重要的",
+     "것은": "것 + 은",
+     "실수에서": "失手 + 에서",
+     "배우는": "배우다 + 는",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "mistake A for B",
+      "d": "mistake A for B = 把 A 误认为 B；by mistake = 错误地。",
+      "ex": [
+       {
+        "en": "I mistook him for his brother.",
+        "zh": "我把他错认成他哥哥了。",
+        "ko": "나는 그를 그의 형으로 착각했다."
+       },
+       {
+        "en": "I took your bag by mistake.",
+        "zh": "我错拿了你的包。",
+        "ko": "실수로 네 가방을 가져갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Sorry, my mistake.",
+    "src": "",
+    "zh": "抱歉，是我弄错了。",
+    "ko": "죄송해요, 제 실수예요.",
+    "g": {
+     "sorry": "adj. 抱歉的 | 죄송해요",
+     "mistake": "n. 错误 | 실수"
+    },
+    "kg": {
+     "죄송해요": "罪悚（抱歉）",
+     "제": "我的（谦称）",
+     "실수예요": "失手 + 예요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make a mistake",
+    "zh": "犯错",
+    "ko": "실수하다"
+   },
+   {
+    "en": "by mistake",
+    "zh": "错误地",
+    "ko": "실수로"
+   }
+  ]
+ },
+ {
+  "w": "flaw",
+  "ipa": "/flɔː/",
+  "pos": "n.",
+  "zh": "缺陷；瑕疵；缺点；（论证的）漏洞",
+  "ko": "결함；흠；결점；허점",
+  "kor": "gyeolham",
+  "mn": {
+   "r": "古诺尔斯语 flaga“石片”",
+   "d": "石头上剥落的碎片 → 裂痕、瑕疵。a flaw in the argument 论证中的漏洞；fatal flaw 致命缺陷；flawless adj. 完美无瑕的；flawed adj. 有缺陷的。",
+   "fam": [
+    "defect 缺陷",
+    "weakness 弱点",
+    "perfection 完美"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The main flaw in his argument is that it ignores the cost to taxpayers.",
+    "src": "雅思风格",
+    "zh": "他论证的主要漏洞在于忽视了纳税人承担的成本。",
+    "ko": "그의 주장의 주된 허점은 납세자의 부담을 무시한다는 것이다.",
+    "g": {
+     "main": "adj. 主要的 | 주된",
+     "flaw": "n. 漏洞 | 허점",
+     "argument": "n. 论证 | 주장",
+     "that": "conj. （表语从句）| ~는 것",
+     "ignores": "v. 忽视 | 무시하다",
+     "cost": "n. 成本 | 부담",
+     "taxpayers": "n. 纳税人（复数）| 납세자"
+    },
+    "kg": {
+     "그의": "他的",
+     "주장의": "主张 + 의",
+     "주된": "主要的",
+     "허점은": "虚点（漏洞）+ 은",
+     "납세자의": "纳税者 + 의",
+     "부담을": "负担 + 을",
+     "무시한다는": "无视 + 한다는",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "表语从句 The problem is that …",
+      "d": "The problem/flaw/point is that … = 问题/漏洞/关键在于……",
+      "ex": [
+       {
+        "en": "The problem is that we have no money.",
+        "zh": "问题是我们没钱。",
+        "ko": "문제는 우리에게 돈이 없다는 것이다."
+       },
+       {
+        "en": "The truth is that I forgot.",
+        "zh": "事实是我忘了。",
+        "ko": "사실은 내가 잊어버렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "daneun",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Everyone has flaws.",
+    "src": "",
+    "zh": "人无完人。",
+    "ko": "누구나 결점이 있다.",
+    "g": {
+     "everyone": "pron. 每个人 | 누구나",
+     "flaws": "n. 缺点（复数）| 결점"
+    },
+    "kg": {
+     "누구나": "谁都",
+     "결점이": "缺点 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fatal flaw",
+    "zh": "致命缺陷",
+    "ko": "치명적 결함"
+   }
+  ]
+ },
+ {
+  "w": "wrong",
+  "ipa": "/rɒŋ/",
+  "pos": "adj./adv./n.",
+  "zh": "错误的；不对的；有毛病的；不道德的；错；坏事",
+  "ko": "틀린；잘못된；고장 난；나쁜；잘못",
+  "kor": "teullin",
+  "mn": {
+   "r": "古诺尔斯语 rangr“弯曲的”",
+   "d": "“弯的、不直的”＝错的（反义 right 原意“直的”）。What's wrong? 怎么了？；go wrong 出错；get sth wrong 弄错；right and wrong 是非。",
+   "fam": [
+    "incorrect 不正确的",
+    "mistaken 弄错的",
+    "right 正确的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Something went wrong with the engine, so we had to stop by the road.",
+    "src": "雅思风格",
+    "zh": "发动机出了点问题，所以我们只好在路边停下。",
+    "ko": "엔진에 문제가 생겨서 우리는 길가에 멈춰야 했다.",
+    "g": {
+     "something": "pron. 某事 | 문제",
+     "went": "v. 变得（go wrong）| 생겼다",
+     "wrong": "adj. 出错的 | 문제가 생기다",
+     "engine": "n. 发动机 | 엔진",
+     "stop": "v. 停 | 멈추다",
+     "road": "n. 路 | 길가"
+    },
+    "kg": {
+     "엔진에": "发动机 + 에",
+     "문제가": "问题 + 가",
+     "생겨서": "생기다 + 어서",
+     "우리는": "我们 + 는",
+     "길가에": "路边 + 에",
+     "멈춰야": "멈추다 + 어야",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "go wrong / be wrong with",
+      "d": "go wrong = 出错；Something is wrong with … = ……出毛病了。",
+      "ex": [
+       {
+        "en": "What's wrong with you?",
+        "zh": "你怎么了？",
+        "ko": "너 왜 그래?"
+       },
+       {
+        "en": "Everything went wrong today.",
+        "zh": "今天一切都不顺。",
+        "ko": "오늘은 모든 게 엉망이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "eoseo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "You got the answer wrong.",
+    "src": "",
+    "zh": "你答错了。",
+    "ko": "답을 틀렸어.",
+    "g": {
+     "got": "v. 弄（get 过去式）| 틀렸다",
+     "answer": "n. 答案 | 답",
+     "wrong": "adj. 错的 | 틀린"
+    },
+    "kg": {
+     "답을": "答 + 을",
+     "틀렸어": "틀리다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go wrong",
+    "zh": "出错",
+    "ko": "잘못되다"
+   },
+   {
+    "en": "right and wrong",
+    "zh": "是非",
+    "ko": "옳고 그름"
+   }
+  ]
+ },
+ {
+  "w": "fault",
+  "ipa": "/fɔːlt/",
+  "pos": "n./v.",
+  "zh": "过错；责任；缺点；故障；断层；挑剔",
+  "ko": "잘못；책임；결점；고장；단층；흠잡다",
+  "kor": "jalmot",
+  "mn": {
+   "r": "拉丁语 fallere“欺骗；失败”",
+   "d": "false（假的）、fail（失败）同源。It's my fault. 是我的错；at fault 有过错；find fault with 挑剔；a fault in the system 系统故障；fault line 断层线。",
+   "fam": [
+    "blame 责备",
+    "defect 缺陷",
+    "error 错误"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It wasn't your fault that the train was late, so don't apologise.",
+    "src": "雅思风格",
+    "zh": "火车晚点不是你的错，所以别道歉。",
+    "ko": "기차가 늦은 건 네 잘못이 아니니까 사과하지 마.",
+    "g": {
+     "your": "pron. 你的 | 네",
+     "fault": "n. 过错 | 잘못",
+     "that": "conj. （主语从句）| ~것",
+     "train": "n. 火车 | 기차",
+     "late": "adj. 晚的 | 늦은",
+     "apologise": "v. 道歉 | 사과하다"
+    },
+    "kg": {
+     "기차가": "汽车（火车）+ 가",
+     "늦은": "늦다 + 은",
+     "건": "것 + 은",
+     "네": "你的",
+     "잘못이": "过错 + 이",
+     "아니니까": "不是 + 니까",
+     "사과하지": "谢过（道歉）+ 하지",
+     "마": "말다"
+    },
+    "gram": [
+     {
+      "t": "find fault with",
+      "d": "find fault with sb/sth = 挑……的毛病；be at fault = 有过错。",
+      "ex": [
+       {
+        "en": "She always finds fault with my work.",
+        "zh": "她总挑我工作的毛病。",
+        "ko": "그녀는 항상 내 일에 트집을 잡는다."
+       },
+       {
+        "en": "The driver was at fault.",
+        "zh": "司机负有责任。",
+        "ko": "운전자에게 책임이 있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_mara",
+     "nikka",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The engineer found a fault in the wiring.",
+    "src": "",
+    "zh": "工程师发现线路有故障。",
+    "ko": "기술자가 배선에서 고장을 발견했다.",
+    "g": {
+     "engineer": "n. 工程师 | 기술자",
+     "found": "v. 发现（find 过去式）| 발견했다",
+     "fault": "n. 故障 | 고장",
+     "wiring": "n. 线路 | 배선"
+    },
+    "kg": {
+     "기술자가": "技术者 + 가",
+     "배선에서": "配线 + 에서",
+     "고장을": "故障 + 을",
+     "발견했다": "발견하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "it's my fault",
+    "zh": "是我的错",
+    "ko": "내 잘못이다"
+   },
+   {
+    "en": "find fault with",
+    "zh": "挑剔",
+    "ko": "트집을 잡다"
+   }
+  ]
+ },
+ {
+  "w": "stumble",
+  "ipa": "/ˈstʌmbl/",
+  "pos": "v./n.",
+  "zh": "绊倒；踉跄；结结巴巴地说；偶然发现；绊脚",
+  "ko": "발이 걸려 넘어지다；비틀거리다；더듬거리다；우연히 발견하다",
+  "kor": "bitteulgeorida",
+  "mn": {
+   "r": "古诺尔斯语 stumra“绊倒”",
+   "d": "stumble over/on a stone 被石头绊了一下；stumble over words 说话结巴；stumble across/upon 偶然发现；stumbling block 绊脚石、障碍。",
+   "fam": [
+    "trip 绊倒",
+    "stagger 蹒跚",
+    "discover 发现"
+   ]
+  },
+  "ex": [
+   {
+    "en": "While browsing online, I stumbled across a fascinating article about Korean history.",
+    "src": "雅思风格",
+    "zh": "上网浏览时，我偶然发现了一篇关于韩国历史的精彩文章。",
+    "ko": "인터넷을 둘러보다가 한국 역사에 관한 흥미로운 기사를 우연히 발견했다.",
+    "g": {
+     "while": "conj. 在……期间 | ~다가",
+     "browsing": "v. 浏览（现在分词）| 둘러보다",
+     "online": "adv. 在网上 | 인터넷",
+     "stumbled": "v. 偶然发现（stumble across）| 우연히 발견했다",
+     "across": "prep. （stumble across）| 우연히",
+     "fascinating": "adj. 精彩的 | 흥미로운",
+     "article": "n. 文章 | 기사",
+     "about": "prep. 关于 | ~에 관한",
+     "korean": "adj. 韩国的 | 한국",
+     "history": "n. 历史 | 역사"
+    },
+    "kg": {
+     "인터넷을": "互联网 + 을",
+     "둘러보다가": "둘러보다 + 다가",
+     "한국": "韩国",
+     "역사에": "历史 + 에",
+     "관한": "关于……的",
+     "흥미로운": "兴味（有趣）的",
+     "기사를": "记事（文章）+ 를",
+     "우연히": "偶然地",
+     "발견했다": "발견하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "stumble across/upon",
+      "d": "stumble across/upon = come across = 偶然遇到、发现。",
+      "ex": [
+       {
+        "en": "I came across an old photo.",
+        "zh": "我偶然发现一张老照片。",
+        "ko": "오래된 사진을 우연히 발견했다."
+       },
+       {
+        "en": "They stumbled upon a cave.",
+        "zh": "他们偶然发现了一个山洞。",
+        "ko": "그들은 우연히 동굴을 발견했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_gwanhan",
+     "daga",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "She stumbled on the stairs.",
+    "src": "",
+    "zh": "她在楼梯上绊了一下。",
+    "ko": "그녀는 계단에서 발을 헛디뎠다.",
+    "g": {
+     "stumbled": "v. 绊倒（过去式）| 발을 헛디뎠다",
+     "stairs": "n. 楼梯 | 계단"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "계단에서": "阶段（楼梯）+ 에서",
+     "발을": "脚 + 을",
+     "헛디뎠다": "헛디디다（踩空）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stumbling block",
+    "zh": "绊脚石",
+    "ko": "걸림돌"
+   }
+  ]
+ },
+ {
+  "w": "contingency",
+  "ipa": "/kənˈtɪndʒənsi/",
+  "pos": "n.",
+  "zh": "意外事件；可能发生的事；应急；不确定性",
+  "ko": "만일의 사태；우발 사건；비상",
+  "kor": "manirui satae",
+  "mn": {
+   "r": "contingent(视情况而定的) + -cy",
+   "d": "拉丁语 contingere“碰巧发生”。contingency plan 应急计划；be prepared for every contingency 为各种意外做好准备；contingency fund 应急基金。",
+   "fam": [
+    "emergency 紧急情况",
+    "possibility 可能性",
+    "eventuality 可能发生的事"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Every company should have a contingency plan in case of a cyber attack.",
+    "src": "雅思风格",
+    "zh": "每家公司都应该制定应急计划，以防网络攻击。",
+    "ko": "모든 회사는 사이버 공격에 대비한 비상 계획을 갖추어야 한다.",
+    "g": {
+     "every": "det. 每个 | 모든",
+     "company": "n. 公司 | 회사",
+     "should": "modal. 应该 | ~해야 한다",
+     "have": "v. 有 | 갖추다",
+     "contingency": "n. 应急 | 비상",
+     "plan": "n. 计划 | 계획",
+     "case": "n. 情况（in case of 以防）| ~에 대비한",
+     "cyber": "adj. 网络的 | 사이버",
+     "attack": "n. 攻击 | 공격"
+    },
+    "kg": {
+     "모든": "所有",
+     "회사는": "公司 + 는",
+     "사이버": "网络",
+     "공격에": "攻击 + 에",
+     "대비한": "对备（防备）+ 한",
+     "비상": "非常（应急）",
+     "계획을": "计划 + 을",
+     "갖추어야": "갖추다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "in case of / in case",
+      "d": "in case of + 名词 = 万一；in case + 句子 = 以防……",
+      "ex": [
+       {
+        "en": "Take an umbrella in case it rains.",
+        "zh": "带把伞以防下雨。",
+        "ko": "비가 올지 모르니 우산을 가져가."
+       },
+       {
+        "en": "In case of emergency, call 112.",
+        "zh": "紧急情况请拨 112。",
+        "ko": "비상시에는 112에 전화하세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We must prepare for every contingency.",
+    "src": "",
+    "zh": "我们必须为每种意外做好准备。",
+    "ko": "우리는 만일의 사태에 대비해야 한다.",
+    "g": {
+     "must": "modal. 必须 | ~해야 한다",
+     "prepare": "v. 准备 | 대비하다",
+     "every": "det. 每个 | 모든",
+     "contingency": "n. 意外事件 | 만일의 사태"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "만일의": "万一 + 의",
+     "사태에": "事态 + 에",
+     "대비해야": "对备 + 해야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "contingency plan",
+    "zh": "应急计划",
+    "ko": "비상 계획"
+   }
+  ]
+ },
+ {
+  "w": "circumstance",
+  "ipa": "/ˈsɜːkəmstəns/",
+  "pos": "n.",
+  "zh": "情况；环境；境况；（经济）状况",
+  "ko": "상황；환경；사정；처지",
+  "kor": "sanghwang",
+  "mn": {
+   "r": "circum(周围) + stance(站)",
+   "d": "“站在周围的东西”＝周围环境、情况。常用复数：under/in the circumstances 在这种情况下；under no circumstances 决不；due to circumstances beyond our control 由于不可抗力。",
+   "fam": [
+    "situation 情况",
+    "condition 条件",
+    "context 背景"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Under no circumstances should you share your password with anyone.",
+    "src": "雅思风格",
+    "zh": "在任何情况下都不要与任何人分享你的密码。",
+    "ko": "어떤 경우에도 비밀번호를 누구와도 공유해서는 안 된다.",
+    "g": {
+     "under": "prep. 在……下 | ~에도",
+     "circumstances": "n. 情况（复数）| 경우",
+     "should": "modal. 应该 | ~해서는 안 된다",
+     "share": "v. 分享 | 공유하다",
+     "your": "pron. 你的 | 당신의",
+     "password": "n. 密码 | 비밀번호",
+     "anyone": "pron. 任何人 | 누구와도"
+    },
+    "kg": {
+     "어떤": "任何",
+     "경우에도": "境遇（情况）+ 에 + 도",
+     "비밀번호를": "秘密番号 + 를",
+     "누구와도": "谁 + 와 + 도",
+     "공유해서는": "共有 + 해서는",
+     "안": "不",
+     "된다": "되다"
+    },
+    "gram": [
+     {
+      "t": "否定词开头的倒装",
+      "d": "Under no circumstances / Never / Not only 开头，主谓部分倒装。",
+      "ex": [
+       {
+        "en": "Never have I seen such beauty.",
+        "zh": "我从未见过如此美景。",
+        "ko": "이렇게 아름다운 것은 본 적이 없다."
+       },
+       {
+        "en": "Not only is he smart, but he's kind.",
+        "zh": "他不仅聪明而且善良。",
+        "ko": "그는 똑똑할 뿐만 아니라 친절하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseoneun_andoeda",
+     "eodo",
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "In the circumstances, you did well.",
+    "src": "",
+    "zh": "在那种情况下，你做得很好了。",
+    "ko": "그런 상황에서 너는 잘했다.",
+    "g": {
+     "circumstances": "n. 情况（复数）| 상황",
+     "did": "v. 做（do 过去式）| 했다",
+     "well": "adv. 好 | 잘"
+    },
+    "kg": {
+     "그런": "那样的",
+     "상황에서": "状况 + 에서",
+     "너는": "你 + 는",
+     "잘했다": "잘하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under no circumstances",
+    "zh": "决不",
+    "ko": "어떤 경우에도 ~않다"
+   },
+   {
+    "en": "in the circumstances",
+    "zh": "在这种情况下",
+    "ko": "그런 상황에서"
+   }
+  ]
+ }
+]
