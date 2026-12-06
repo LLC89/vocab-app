@@ -1,0 +1,2774 @@
+[
+ {
+  "w": "pour",
+  "ipa": "/pɔː(r)/",
+  "pos": "v.",
+  "zh": "倒；灌；（雨）倾盆而下；涌入",
+  "ko": "붓다；쏟아지다",
+  "kor": "butda",
+  "mn": {
+   "r": "谐音“泼”",
+   "d": "“泼”水＝pour。It's pouring (with rain). 下倾盆大雨；pour in 大量涌入；pour money into 大量投钱。",
+   "fam": [
+    "spill 洒出",
+    "flow 流动",
+    "downpour 倾盆大雨"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Governments have poured billions of dollars into renewable energy projects over the past decade.",
+    "src": "雅思风格",
+    "zh": "过去十年里，各国政府已向可再生能源项目投入了数十亿美元。",
+    "ko": "지난 10년 동안 각국 정부는 재생 에너지 사업에 수십억 달러를 쏟아부었다.",
+    "g": {
+     "governments": "n. 政府（复数）| 정부",
+     "poured": "v. 大量投入（过去分词）| 쏟아부었다",
+     "billions": "n. 数十亿 | 수십억",
+     "dollars": "n. 美元（复数）| 달러",
+     "renewable": "adj. 可再生的 | 재생 가능한",
+     "energy": "n. 能源 | 에너지",
+     "projects": "n. 项目（复数）| 사업",
+     "past": "adj. 过去的 | 지난",
+     "decade": "n. 十年 | 10년"
+    },
+    "kg": {
+     "지난": "过去的",
+     "10년": "十年",
+     "동안": "期间",
+     "각국": "各国",
+     "정부는": "정부 + 는",
+     "재생": "再生",
+     "에너지": "能源",
+     "사업에": "사업（事业、项目）+ 에",
+     "수십억": "数十亿",
+     "달러를": "달러 + 를",
+     "쏟아부었다": "쏟아붓다（倾注）过去式，ㅅ不规则"
+    },
+    "gram": [
+     {
+      "t": "over the past + 时间段 + 现在完成时",
+      "d": "over / in the past decade 与现在完成时连用，表示从过去持续到现在的变化，图表题常用。",
+      "ex": [
+       {
+        "en": "Prices have doubled over the past year.",
+        "zh": "过去一年价格翻了一番。",
+        "ko": "지난 1년 동안 가격이 두 배가 되었다."
+       },
+       {
+        "en": "The city has grown in the last ten years.",
+        "zh": "这座城市在过去十年中发展了。",
+        "ko": "그 도시는 지난 10년간 성장했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It's pouring outside, so take an umbrella.",
+    "src": "",
+    "zh": "外面下着倾盆大雨，带把伞吧。",
+    "ko": "밖에 비가 쏟아지고 있으니 우산을 가져가.",
+    "g": {
+     "pouring": "v. 倾盆而下（pour 现在分词）| 쏟아지는",
+     "outside": "adv. 在外面 | 밖에",
+     "take": "v. 带 | 가져가다",
+     "umbrella": "n. 雨伞 | 우산"
+    },
+    "kg": {
+     "밖에": "外面",
+     "비가": "비 + 가",
+     "쏟아지고": "쏟아지다 + 고",
+     "있으니": "있다 + -으니（因为）",
+     "우산을": "우산 + 을",
+     "가져가": "가져가다（带走）半语命令"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "nikka",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pour water",
+    "zh": "倒水",
+    "ko": "물을 붓다"
+   },
+   {
+    "en": "pour in",
+    "zh": "大量涌入",
+    "ko": "쏟아져 들어오다"
+   }
+  ]
+ },
+ {
+  "w": "drain",
+  "ipa": "/dreɪn/",
+  "pos": "v./n.",
+  "zh": "排水；耗尽；下水道；消耗",
+  "ko": "배수하다；고갈시키다；배수관",
+  "kor": "baesuhada",
+  "mn": {
+   "r": "谐音“抽干”的 dr-",
+   "d": "dr- 开头常和“干、拉”有关：dry、drag。drain 排干水→耗尽精力（feel drained 精疲力竭）；brain drain 人才外流。",
+   "fam": [
+    "drainage 排水系统",
+    "brain drain 人才流失",
+    "exhaust 耗尽"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many developing countries suffer from a brain drain as skilled workers move abroad for higher salaries.",
+    "src": "雅思风格",
+    "zh": "许多发展中国家饱受人才外流之苦，因为技术工人为了更高薪水出国。",
+    "ko": "숙련된 노동자들이 더 높은 급여를 찾아 해외로 떠나면서 많은 개발도상국이 인재 유출을 겪고 있다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "developing": "adj. 发展中的 | 개발도상의",
+     "countries": "n. 国家（复数）| 국가",
+     "suffer": "v. 遭受（suffer from）| 겪다",
+     "brain": "n. 大脑；人才 | 두뇌",
+     "drain": "n. 流失 | 유출",
+     "skilled": "adj. 熟练的 | 숙련된",
+     "workers": "n. 工人（复数）| 노동자",
+     "move": "v. 迁移 | 이동하다",
+     "abroad": "adv. 到国外 | 해외로",
+     "higher": "adj. 更高的 | 더 높은",
+     "salaries": "n. 薪水（复数）| 급여"
+    },
+    "kg": {
+     "숙련된": "숙련되다（熟练）过去定语形",
+     "노동자들이": "노동자 + 들 + 이",
+     "더": "更",
+     "높은": "高的",
+     "급여를": "급여（工资）+ 를",
+     "찾아": "찾다 连接形",
+     "해외로": "해외 + 로",
+     "떠나면서": "떠나다 + -면서",
+     "많은": "许多",
+     "개발도상국이": "개발도상국（发展中国家）+ 이",
+     "인재": "人才",
+     "유출을": "유출（流出）+ 을",
+     "겪고": "겪다（经历）+ 고",
+     "있다": "-고 있다"
+    },
+    "gram": [
+     {
+      "t": "suffer from",
+      "d": "“受……之苦、患有……”，后接问题或疾病。",
+      "ex": [
+       {
+        "en": "He suffers from headaches.",
+        "zh": "他常头痛。",
+        "ko": "그는 두통에 시달린다."
+       },
+       {
+        "en": "The region suffers from water shortages.",
+        "zh": "该地区缺水严重。",
+        "ko": "그 지역은 물 부족을 겪고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "myeonseo",
+     "doeda",
+     "rel_past"
+    ]
+   },
+   {
+    "en": "Long meetings really drain my energy.",
+    "src": "",
+    "zh": "长时间的会议真的耗光我的精力。",
+    "ko": "긴 회의는 정말 내 에너지를 고갈시킨다.",
+    "g": {
+     "long": "adj. 长的 | 긴",
+     "meetings": "n. 会议（复数）| 회의",
+     "really": "adv. 真的 | 정말",
+     "drain": "v. 耗尽 | 고갈시키다",
+     "energy": "n. 精力 | 에너지"
+    },
+    "kg": {
+     "긴": "길다 定语形（ㄹ脱落）",
+     "회의는": "회의 + 는",
+     "정말": "真",
+     "내": "我的",
+     "에너지를": "에너지 + 를",
+     "고갈시킨다": "고갈시키다（使枯竭）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "sikida",
+     "handa",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "brain drain",
+    "zh": "人才外流",
+    "ko": "인재 유출"
+   },
+   {
+    "en": "feel drained",
+    "zh": "筋疲力尽",
+    "ko": "진이 빠지다"
+   }
+  ]
+ },
+ {
+  "w": "drip",
+  "ipa": "/drɪp/",
+  "pos": "v./n.",
+  "zh": "滴下；滴水；点滴（输液）",
+  "ko": "똑똑 떨어지다；물방울；링거",
+  "kor": "ttokttok tteoreojida",
+  "mn": {
+   "r": "拟声词“滴”",
+   "d": "drip 就是“滴答”声。drop 是一滴；drip 是一滴滴落下。a dripping tap 滴水的水龙头；医院的 drip 是输液。",
+   "fam": [
+    "drop 滴",
+    "leak 漏",
+    "trickle 细流"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A dripping tap can waste thousands of litres of water a year, so it should be fixed quickly.",
+    "src": "雅思风格",
+    "zh": "一个滴水的水龙头一年能浪费数千升水，所以应该尽快修好。",
+    "ko": "물이 새는 수도꼭지는 1년에 수천 리터의 물을 낭비할 수 있으므로 빨리 고쳐야 한다.",
+    "g": {
+     "dripping": "adj. 滴水的 | 물이 새는",
+     "tap": "n. 水龙头 | 수도꼭지",
+     "waste": "v. 浪费 | 낭비하다",
+     "thousands": "n. 数千 | 수천",
+     "litres": "n. 升（复数）| 리터",
+     "water": "n. 水 | 물",
+     "year": "n. 年 | 년",
+     "should": "modal. 应该 | ~해야 한다",
+     "fixed": "v. 修理（过去分词）| 고쳐진",
+     "quickly": "adv. 迅速地 | 빨리"
+    },
+    "kg": {
+     "물이": "물 + 이",
+     "새는": "새다（漏）定语形",
+     "수도꼭지는": "수도꼭지（水龙头）+ 는",
+     "1년에": "一年 + 에",
+     "수천": "数千",
+     "리터의": "리터 + 의",
+     "물을": "물 + 을",
+     "낭비할": "낭비하다 将来定语形",
+     "수": "-ㄹ 수",
+     "있으므로": "있다 + -으므로（因此）",
+     "빨리": "快",
+     "고쳐야": "고치다 + -어야",
+     "한다": "-어야 한다 必须"
+    },
+    "gram": [
+     {
+      "t": "a year / a day 表“每……”",
+      "d": "a / per + 时间单位表示频率：twice a week、100 km an hour、$50 per day。",
+      "ex": [
+       {
+        "en": "I exercise three times a week.",
+        "zh": "我一周锻炼三次。",
+        "ko": "나는 일주일에 세 번 운동한다."
+       },
+       {
+        "en": "He earns $20 an hour.",
+        "zh": "他每小时挣 20 美元。",
+        "ko": "그는 시간당 20달러를 번다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoya_hada",
+     "nikka",
+     "handa"
+    ]
+   },
+   {
+    "en": "Sweat dripped from his forehead.",
+    "src": "",
+    "zh": "汗水从他额头滴下。",
+    "ko": "그의 이마에서 땀이 뚝뚝 떨어졌다.",
+    "g": {
+     "sweat": "n. 汗水 | 땀",
+     "dripped": "v. 滴下（过去式）| 떨어졌다",
+     "forehead": "n. 额头 | 이마"
+    },
+    "kg": {
+     "그의": "他的",
+     "이마에서": "이마 + 에서",
+     "땀이": "땀 + 이",
+     "뚝뚝": "滴答滴答（拟声）",
+     "떨어졌다": "떨어지다（落下）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a dripping tap",
+    "zh": "滴水的水龙头",
+    "ko": "물이 새는 수도꼭지"
+   }
+  ]
+ },
+ {
+  "w": "drown",
+  "ipa": "/draʊn/",
+  "pos": "v.",
+  "zh": "淹死；淹没；（声音）盖过",
+  "ko": "익사하다；물에 잠기게 하다",
+  "kor": "iksahada",
+  "mn": {
+   "r": "dr(水下拉) + own",
+   "d": "“down（往下）”中间加 r——被水往下拉＝淹死。drown out 盖过（声音）；be drowning in work 被工作淹没。",
+   "fam": [
+    "drowning 溺水",
+    "sink 下沉",
+    "flood 淹没"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Every summer, a number of children drown because they swim in rivers without supervision.",
+    "src": "雅思风格",
+    "zh": "每年夏天，都有一些孩子因在无人看护的情况下在河里游泳而溺亡。",
+    "ko": "매년 여름 보호자 없이 강에서 수영하다가 익사하는 아이들이 생긴다.",
+    "g": {
+     "every": "adj. 每 | 매",
+     "summer": "n. 夏天 | 여름",
+     "number": "n. 数量（a number of 一些）| 수",
+     "children": "n. 孩子们 | 아이들",
+     "drown": "v. 淹死 | 익사하다",
+     "because": "conj. 因为 | ~때문에",
+     "swim": "v. 游泳 | 수영하다",
+     "rivers": "n. 河流（复数）| 강",
+     "without": "prep. 没有 | ~없이",
+     "supervision": "n. 看护；监督 | 보호, 감독"
+    },
+    "kg": {
+     "매년": "每年",
+     "여름": "夏天",
+     "보호자": "保护者、监护人",
+     "없이": "没有地",
+     "강에서": "강 + 에서",
+     "수영하다가": "수영하다 + -다가（……时突然）",
+     "익사하는": "익사하다（溺死）定语形",
+     "아이들이": "아이들 + 이",
+     "생긴다": "생기다（出现）现在时"
+    },
+    "gram": [
+     {
+      "t": "a number of 与 the number of",
+      "d": "a number of + 复数名词 + 复数谓语（许多……）；the number of + 复数名词 + 单数谓语（……的数量）。",
+      "ex": [
+       {
+        "en": "A number of students are absent.",
+        "zh": "好几个学生缺席。",
+        "ko": "여러 학생이 결석했다."
+       },
+       {
+        "en": "The number of students is rising.",
+        "zh": "学生人数在增加。",
+        "ko": "학생 수가 늘고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daga",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The music drowned out our conversation.",
+    "src": "",
+    "zh": "音乐声盖过了我们的谈话。",
+    "ko": "음악 소리 때문에 우리 대화가 들리지 않았다.",
+    "g": {
+     "music": "n. 音乐 | 음악",
+     "drowned": "v. 盖过（drown out 过去式）| 묻혀 버렸다",
+     "conversation": "n. 谈话 | 대화"
+    },
+    "kg": {
+     "음악": "音乐",
+     "소리": "声音",
+     "때문에": "因为",
+     "우리": "我们",
+     "대화가": "대화 + 가",
+     "들리지": "들리다（听得见）+ 지",
+     "않았다": "않다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "ttaemune",
+     "ji_anta",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drown out",
+    "zh": "盖过（声音）",
+    "ko": "소리를 묻히게 하다"
+   },
+   {
+    "en": "drowning in work",
+    "zh": "被工作淹没",
+    "ko": "일에 파묻힌"
+   }
+  ]
+ },
+ {
+  "w": "blow",
+  "ipa": "/bləʊ/",
+  "pos": "v./n.",
+  "zh": "吹；刮；打击；吹（口哨、鼻子）",
+  "ko": "불다；타격",
+  "kor": "bulda",
+  "mn": {
+   "r": "谐音“不漏”",
+   "d": "“鼓起腮不漏气”使劲吹＝blow。过去式 blew，过去分词 blown。名词“打击”：a blow to the economy 对经济的打击；blow up 爆炸。",
+   "fam": [
+    "blow up 爆炸",
+    "wind 风",
+    "strike 打击"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The closure of the factory was a major blow to the local economy, leaving hundreds without work.",
+    "src": "雅思风格",
+    "zh": "工厂关闭对当地经济是沉重打击，让数百人失业。",
+    "ko": "공장 폐쇄는 지역 경제에 큰 타격이었고 수백 명이 일자리를 잃었다.",
+    "g": {
+     "closure": "n. 关闭 | 폐쇄",
+     "factory": "n. 工厂 | 공장",
+     "major": "adj. 重大的 | 큰",
+     "blow": "n. 打击 | 타격",
+     "local": "adj. 当地的 | 지역의",
+     "economy": "n. 经济 | 경제",
+     "leaving": "v. 使处于（leave 现在分词）| 남기다",
+     "hundreds": "n. 数百 | 수백",
+     "without": "prep. 没有 | ~없이",
+     "work": "n. 工作 | 일자리"
+    },
+    "kg": {
+     "공장": "工厂",
+     "폐쇄는": "폐쇄（关闭）+ 는",
+     "지역": "地区",
+     "경제에": "경제 + 에",
+     "큰": "大的",
+     "타격이었고": "타격 + 이었다 + 고",
+     "수백": "数百",
+     "명이": "명 + 이",
+     "일자리를": "일자리 + 를",
+     "잃었다": "잃다（失去）过去式"
+    },
+    "gram": [
+     {
+      "t": "leave + 宾语 + 补语",
+      "d": "“使……处于某状态”：leave sb without work（使某人失业）、leave the door open（让门开着）。",
+      "ex": [
+       {
+        "en": "Don't leave the lights on.",
+        "zh": "别开着灯不关。",
+        "ko": "불을 켜 두지 마."
+       },
+       {
+        "en": "The news left me speechless.",
+        "zh": "这消息让我说不出话。",
+        "ko": "그 소식에 나는 할 말을 잃었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The wind blew the leaves off the trees.",
+    "src": "",
+    "zh": "风把树叶从树上吹落了。",
+    "ko": "바람이 나무에서 나뭇잎을 날려 버렸다.",
+    "g": {
+     "wind": "n. 风 | 바람",
+     "blew": "v. 吹（blow 过去式）| 불었다",
+     "leaves": "n. 叶子（leaf 复数）| 나뭇잎",
+     "trees": "n. 树（复数）| 나무"
+    },
+    "kg": {
+     "바람이": "바람 + 이",
+     "나무에서": "나무 + 에서",
+     "나뭇잎을": "나뭇잎 + 을",
+     "날려": "날리다（吹飞）连接形",
+     "버렸다": "버리다 过去式，-어 버리다 彻底"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_beorida",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a blow to",
+    "zh": "对……的打击",
+    "ko": "~에 대한 타격"
+   },
+   {
+    "en": "blow up",
+    "zh": "爆炸",
+    "ko": "폭발하다"
+   }
+  ]
+ },
+ {
+  "w": "puff",
+  "ipa": "/pʌf/",
+  "pos": "n./v.",
+  "zh": "（一）股；喷出；喘气；膨胀",
+  "ko": "훅 불기；（연기）한 모금；헐떡이다",
+  "kor": "huk bulgi",
+  "mn": {
+   "r": "拟声词“噗”",
+   "d": "“噗”一声喷出一股烟气＝puff。a puff of smoke 一股烟；be puffed / out of puff 气喘吁吁；puffy eyes 浮肿的眼睛。",
+   "fam": [
+    "blow 吹",
+    "pant 喘气",
+    "puffy 浮肿的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The old steam train set off with a loud whistle and great puffs of white smoke.",
+    "src": "雅思风格",
+    "zh": "老式蒸汽火车鸣着响亮的汽笛、喷着大股白烟出发了。",
+    "ko": "오래된 증기 기관차가 요란한 기적 소리와 함께 하얀 연기를 뿜으며 출발했다.",
+    "g": {
+     "old": "adj. 老的 | 오래된",
+     "steam": "n. 蒸汽 | 증기",
+     "train": "n. 火车 | 기차",
+     "set": "v. 出发（set off）| 출발하다",
+     "loud": "adj. 响亮的 | 요란한",
+     "whistle": "n. 汽笛 | 기적",
+     "great": "adj. 大量的 | 큰",
+     "puffs": "n. 股（复数）| 뿜어냄",
+     "white": "adj. 白色的 | 하얀",
+     "smoke": "n. 烟 | 연기"
+    },
+    "kg": {
+     "오래된": "오래되다 过去定语形",
+     "증기": "蒸汽",
+     "기관차가": "기관차（机车）+ 가",
+     "요란한": "요란하다（喧闹）定语形",
+     "기적": "汽笛",
+     "소리와": "소리 + 와",
+     "함께": "一起",
+     "하얀": "하얗다 定语形",
+     "연기를": "연기（烟）+ 를",
+     "뿜으며": "뿜다（喷）+ -으며",
+     "출발했다": "출발하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "set off / set out",
+      "d": "“出发、动身”：set off for + 目的地。set off 还可表示“引爆、引发”。",
+      "ex": [
+       {
+        "en": "We set off for London at dawn.",
+        "zh": "我们黎明时出发去伦敦。",
+        "ko": "우리는 새벽에 런던으로 출발했다."
+       },
+       {
+        "en": "The smoke set off the alarm.",
+        "zh": "烟触发了警报。",
+        "ko": "연기 때문에 경보가 울렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "doeda",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "I was out of puff after running upstairs.",
+    "src": "",
+    "zh": "跑上楼后我上气不接下气。",
+    "ko": "계단을 뛰어 올라갔더니 숨이 찼다.",
+    "g": {
+     "puff": "n. 气息（out of puff 喘不过气）| 숨",
+     "after": "prep. 在……之后 | ~후에",
+     "running": "v. 跑（run 动名词）| 뛰는 것",
+     "upstairs": "adv. 往楼上 | 위층으로"
+    },
+    "kg": {
+     "계단을": "계단（楼梯）+ 을",
+     "뛰어": "뛰다（跑）连接形",
+     "올라갔더니": "올라가다 + -았더니（结果发现）",
+     "숨이": "숨（呼吸）+ 이",
+     "찼다": "차다（满、喘）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a puff of smoke",
+    "zh": "一股烟",
+    "ko": "연기 한 줄기"
+   },
+   {
+    "en": "out of puff",
+    "zh": "气喘吁吁",
+    "ko": "숨이 찬"
+   }
+  ]
+ },
+ {
+  "w": "gush",
+  "ipa": "/ɡʌʃ/",
+  "pos": "v./n.",
+  "zh": "涌出；喷出；滔滔不绝地说",
+  "ko": "분출하다；솟구치다",
+  "kor": "bunchulhada",
+  "mn": {
+   "r": "拟声词“咕嘘”",
+   "d": "水“咕嘘”一下猛冲出来＝gush。比 flow 更猛、更突然。gush out 喷涌而出；也指说话时感情过分外露。",
+   "fam": [
+    "flow 流动",
+    "pour 倾泻",
+    "spurt 喷射"
+   ]
+  },
+  "ex": [
+   {
+    "en": "When the pipe burst, water gushed out and flooded the entire ground floor within minutes.",
+    "src": "雅思风格",
+    "zh": "水管爆裂时，水喷涌而出，几分钟内就淹没了整个一楼。",
+    "ko": "파이프가 터지자 물이 콸콸 쏟아져 나와 몇 분 만에 1층 전체가 물에 잠겼다.",
+    "g": {
+     "pipe": "n. 管道 | 파이프",
+     "burst": "v. 爆裂（过去式）| 터졌다",
+     "water": "n. 水 | 물",
+     "gushed": "v. 涌出（过去式）| 쏟아져 나왔다",
+     "flooded": "v. 淹没（过去式）| 물에 잠기게 했다",
+     "entire": "adj. 整个的 | 전체의",
+     "ground": "n. 地面（ground floor 一楼）| 지상",
+     "floor": "n. 楼层 | 층",
+     "within": "prep. 在……之内 | ~안에",
+     "minutes": "n. 分钟（复数）| 분"
+    },
+    "kg": {
+     "파이프가": "파이프 + 가",
+     "터지자": "터지다 + -자（一……就）",
+     "물이": "물 + 이",
+     "콸콸": "哗哗（拟声）",
+     "쏟아져": "쏟아지다 连接形",
+     "나와": "나오다 连接形",
+     "몇": "几",
+     "분": "分钟",
+     "만에": "만（经过）+ 에，“……之内”",
+     "1층": "一楼",
+     "전체가": "전체 + 가",
+     "물에": "물 + 에",
+     "잠겼다": "잠기다（淹没）过去式"
+    },
+    "gram": [
+     {
+      "t": "英式 ground floor 与美式 first floor",
+      "d": "英式：ground floor 一楼，first floor 二楼；美式：first floor 一楼。雅思多用英式。",
+      "ex": [
+       {
+        "en": "The café is on the ground floor.",
+        "zh": "咖啡馆在一楼。",
+        "ko": "카페는 1층에 있다."
+       },
+       {
+        "en": "My office is on the first floor.",
+        "zh": "我的办公室在二楼（英式）。",
+        "ko": "내 사무실은 2층에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ja",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Blood gushed from the wound.",
+    "src": "",
+    "zh": "血从伤口涌出。",
+    "ko": "상처에서 피가 솟구쳤다.",
+    "g": {
+     "blood": "n. 血 | 피",
+     "gushed": "v. 涌出（过去式）| 솟구쳤다",
+     "wound": "n. 伤口 | 상처"
+    },
+    "kg": {
+     "상처에서": "상처（伤口）+ 에서",
+     "피가": "피 + 가",
+     "솟구쳤다": "솟구치다（涌出）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "gush out",
+    "zh": "喷涌而出",
+    "ko": "분출하다"
+   }
+  ]
+ },
+ {
+  "w": "dense",
+  "ipa": "/dens/",
+  "pos": "adj.",
+  "zh": "密集的；浓密的；（雾）浓的；难懂的",
+  "ko": "빽빽한；짙은；밀집한",
+  "kor": "ppaekppaekan",
+  "mn": {
+   "r": "谐音“淡死”的反面",
+   "d": "浓得化不开，一点不“淡”＝dense。名词 density 密度：population density 人口密度（地理题高频）。dense fog 浓雾；dense forest 密林。",
+   "fam": [
+    "density 密度",
+    "thick 浓的",
+    "sparse 稀疏的（反义）"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Tokyo is one of the most densely populated cities in the world, with millions living in a small area.",
+    "src": "雅思风格",
+    "zh": "东京是世界上人口最稠密的城市之一，数百万人生活在一片狭小区域。",
+    "ko": "도쿄는 세계에서 인구가 가장 밀집한 도시 중 하나로, 수백만 명이 좁은 지역에 살고 있다.",
+    "g": {
+     "tokyo": "n. 东京 | 도쿄",
+     "most": "adv. 最 | 가장",
+     "densely": "adv. 密集地 | 빽빽하게",
+     "populated": "adj. 有人居住的 | 인구가 있는",
+     "cities": "n. 城市（复数）| 도시",
+     "world": "n. 世界 | 세계",
+     "millions": "n. 数百万 | 수백만",
+     "living": "v. 居住（live 现在分词）| 살고 있는",
+     "small": "adj. 小的 | 좁은",
+     "area": "n. 区域 | 지역"
+    },
+    "kg": {
+     "도쿄는": "도쿄 + 는",
+     "세계에서": "세계 + 에서",
+     "인구가": "인구 + 가",
+     "가장": "最",
+     "밀집한": "밀집하다（密集）定语形",
+     "도시": "城市",
+     "중": "之中",
+     "하나로": "하나 + 로（作为）",
+     "수백만": "数百万",
+     "명이": "명 + 이",
+     "좁은": "좁다（窄）定语形",
+     "지역에": "지역 + 에",
+     "살고": "살다 + 고",
+     "있다": "-고 있다"
+    },
+    "gram": [
+     {
+      "t": "one of the + 最高级 + 复数名词",
+      "d": "“最……的……之一”，名词必须用复数，谓语跟 one 用单数。",
+      "ex": [
+       {
+        "en": "She is one of the best students.",
+        "zh": "她是最好的学生之一。",
+        "ko": "그녀는 가장 우수한 학생 중 한 명이다."
+       },
+       {
+        "en": "It is one of the oldest buildings here.",
+        "zh": "它是这里最古老的建筑之一。",
+        "ko": "그것은 이곳에서 가장 오래된 건물 중 하나다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Dense fog delayed many flights.",
+    "src": "",
+    "zh": "浓雾使许多航班延误。",
+    "ko": "짙은 안개로 많은 항공편이 지연되었다.",
+    "g": {
+     "dense": "adj. 浓的 | 짙은",
+     "fog": "n. 雾 | 안개",
+     "delayed": "v. 使延误（过去式）| 지연시켰다",
+     "many": "adj. 许多 | 많은",
+     "flights": "n. 航班（复数）| 항공편"
+    },
+    "kg": {
+     "짙은": "짙다（浓）定语形",
+     "안개로": "안개 + 로（因为）",
+     "많은": "许多",
+     "항공편이": "항공편（航班）+ 이",
+     "지연되었다": "지연되다（被延误）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dense fog",
+    "zh": "浓雾",
+    "ko": "짙은 안개"
+   },
+   {
+    "en": "population density",
+    "zh": "人口密度",
+    "ko": "인구 밀도"
+   }
+  ]
+ },
+ {
+  "w": "intensity",
+  "ipa": "/ɪnˈtensəti/",
+  "pos": "n.",
+  "zh": "强度；强烈；剧烈",
+  "ko": "강도；세기；강렬함",
+  "kor": "gangdo",
+  "mn": {
+   "r": "intense(强烈的) + -ity",
+   "d": "in(向内) + tens(拉紧) → intense 绷得很紧＝强烈的；-ity 变名词。the intensity of the storm 风暴的强度；high-intensity exercise 高强度运动。",
+   "fam": [
+    "intense 强烈的",
+    "intensive 密集的",
+    "tension 紧张"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists predict that hurricanes will increase in intensity as ocean temperatures continue to rise.",
+    "src": "雅思风格",
+    "zh": "科学家预测，随着海洋温度持续上升，飓风的强度将会增加。",
+    "ko": "과학자들은 해수 온도가 계속 상승함에 따라 허리케인의 강도가 커질 것이라고 예측한다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자",
+     "predict": "v. 预测 | 예측하다",
+     "hurricanes": "n. 飓风（复数）| 허리케인",
+     "increase": "v. 增加 | 증가하다",
+     "intensity": "n. 强度 | 강도",
+     "ocean": "n. 海洋 | 해양",
+     "temperatures": "n. 温度（复数）| 온도",
+     "continue": "v. 继续 | 계속하다",
+     "rise": "v. 上升 | 상승하다"
+    },
+    "kg": {
+     "과학자들은": "과학자 + 들 + 은",
+     "해수": "海水",
+     "온도가": "온도 + 가",
+     "계속": "继续",
+     "상승함에": "상승하다 + -ㅁ + 에",
+     "따라": "随着",
+     "허리케인의": "허리케인 + 의",
+     "강도가": "강도（强度）+ 가",
+     "커질": "커지다（变大）将来定语形",
+     "것이라고": "것이다 + 고（引用）",
+     "예측한다": "예측하다（预测）现在时"
+    },
+    "gram": [
+     {
+      "t": "increase / grow in + 名词",
+      "d": "“在……方面增加”：increase in size / number / intensity / popularity。",
+      "ex": [
+       {
+        "en": "The town has grown in size.",
+        "zh": "小镇的规模扩大了。",
+        "ko": "그 마을은 규모가 커졌다."
+       },
+       {
+        "en": "Online shopping has increased in popularity.",
+        "zh": "网购越来越受欢迎。",
+        "ko": "온라인 쇼핑의 인기가 높아졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "e_ttara",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "Reduce the intensity of your workout if you feel dizzy.",
+    "src": "",
+    "zh": "如果你感到头晕，就降低锻炼强度。",
+    "ko": "어지러우면 운동 강도를 낮추세요.",
+    "g": {
+     "reduce": "v. 降低 | 낮추다",
+     "intensity": "n. 强度 | 강도",
+     "workout": "n. 锻炼 | 운동",
+     "feel": "v. 感到 | 느끼다",
+     "dizzy": "adj. 头晕的 | 어지러운"
+    },
+    "kg": {
+     "어지러우면": "어지럽다 + -으면（ㅂ不规则）",
+     "운동": "运动",
+     "강도를": "강도 + 를",
+     "낮추세요": "낮추다（降低）+ 세요"
+    },
+    "gram": [],
+    "kgr": [
+     "myeon",
+     "seyo",
+     "p_obj",
+     "irr_b"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "high intensity",
+    "zh": "高强度",
+    "ko": "고강도"
+   },
+   {
+    "en": "intensity of",
+    "zh": "……的强度",
+    "ko": "~의 강도"
+   }
+  ]
+ },
+ {
+  "w": "intensive",
+  "ipa": "/ɪnˈtensɪv/",
+  "pos": "adj.",
+  "zh": "集中的；密集的；精细的；加强的",
+  "ko": "집중적인；집약적인",
+  "kor": "jipjungjeogin",
+  "mn": {
+   "r": "intense + -ive",
+   "d": "区分：intense 强烈的（感觉、程度）；intensive 集中密集的（时间、劳动）。intensive course 强化课程；intensive care 重症监护；labour-intensive 劳动密集型。",
+   "fam": [
+    "intense 强烈的",
+    "intensify 加强",
+    "extensive 广泛的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After a six-week intensive course, she was able to hold basic conversations in Korean.",
+    "src": "雅思风格",
+    "zh": "经过六周的强化课程，她已经能用韩语进行基本对话了。",
+    "ko": "6주간의 집중 과정을 마친 후 그녀는 한국어로 기본적인 대화를 할 수 있게 되었다.",
+    "g": {
+     "after": "prep. 在……之后 | ~후에",
+     "six-week": "adj. 六周的 | 6주간의",
+     "intensive": "adj. 强化的 | 집중적인",
+     "course": "n. 课程 | 과정",
+     "able": "adj. 能够的（be able to）| ~할 수 있는",
+     "hold": "v. 进行 | 하다",
+     "basic": "adj. 基本的 | 기본적인",
+     "conversations": "n. 对话（复数）| 대화",
+     "korean": "n. 韩语 | 한국어"
+    },
+    "kg": {
+     "6주간의": "六周间 + 의",
+     "집중": "集中",
+     "과정을": "과정（课程）+ 을",
+     "마친": "마치다（结束）过去定语形",
+     "후": "后",
+     "그녀는": "그녀 + 는",
+     "한국어로": "한국어 + 로",
+     "기본적인": "기본적 + 인",
+     "대화를": "대화 + 를",
+     "할": "하다 将来定语形",
+     "수": "-ㄹ 수",
+     "있게": "있다 + 게",
+     "되었다": "되다 过去式，-게 되다"
+    },
+    "gram": [
+     {
+      "t": "be able to 与 can",
+      "d": "be able to 可用于各种时态（will be able to / was able to），强调经过努力“做到了”。",
+      "ex": [
+       {
+        "en": "I was able to finish on time.",
+        "zh": "我按时完成了。",
+        "ko": "나는 제시간에 끝낼 수 있었다."
+       },
+       {
+        "en": "You will be able to swim soon.",
+        "zh": "你很快就能游泳了。",
+        "ko": "너는 곧 수영할 수 있게 될 거야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ge_doeda",
+     "n_hue",
+     "past"
+    ]
+   },
+   {
+    "en": "He spent a week in intensive care.",
+    "src": "",
+    "zh": "他在重症监护室待了一周。",
+    "ko": "그는 중환자실에서 일주일을 보냈다.",
+    "g": {
+     "spent": "v. 度过（spend 过去式）| 보냈다",
+     "week": "n. 周 | 주",
+     "intensive": "adj. 加强的 | 집중적인",
+     "care": "n. 护理（intensive care 重症监护）| 치료"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "중환자실에서": "중환자실（重症病房）+ 에서",
+     "일주일을": "일주일 + 을",
+     "보냈다": "보내다（度过）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "intensive course",
+    "zh": "强化课程",
+    "ko": "집중 과정"
+   },
+   {
+    "en": "labour-intensive",
+    "zh": "劳动密集型的",
+    "ko": "노동 집약적인"
+   }
+  ]
+ },
+ {
+  "w": "emerge",
+  "ipa": "/ɪˈmɜːdʒ/",
+  "pos": "v.",
+  "zh": "出现；浮现；（事实）暴露；摆脱困境",
+  "ko": "나타나다；드러나다",
+  "kor": "natanada",
+  "mn": {
+   "r": "e(出) + merge(沉没)",
+   "d": "merge 沉入（merger 合并）。从水里“出来”＝浮现、出现。emerging markets 新兴市场；名词 emergence；emergency 紧急情况（突然冒出来的事）。",
+   "fam": [
+    "emergence 出现",
+    "emergency 紧急情况",
+    "appear 出现"
+   ]
+  },
+  "ex": [
+   {
+    "en": "New evidence has emerged suggesting that regular exercise can slow the ageing of the brain.",
+    "src": "雅思风格",
+    "zh": "新的证据表明，规律运动可以延缓大脑衰老。",
+    "ko": "규칙적인 운동이 뇌의 노화를 늦출 수 있다는 새로운 증거가 나타났다.",
+    "g": {
+     "new": "adj. 新的 | 새로운",
+     "evidence": "n. 证据 | 증거",
+     "emerged": "v. 出现（过去分词）| 나타났다",
+     "suggesting": "v. 表明（现在分词）| 시사하는",
+     "regular": "adj. 规律的 | 규칙적인",
+     "exercise": "n. 运动 | 운동",
+     "slow": "v. 减缓 | 늦추다",
+     "ageing": "n. 衰老 | 노화",
+     "brain": "n. 大脑 | 뇌"
+    },
+    "kg": {
+     "규칙적인": "규칙적 + 인",
+     "운동이": "운동 + 이",
+     "뇌의": "뇌 + 의",
+     "노화를": "노화（老化）+ 를",
+     "늦출": "늦추다（延缓）将来定语形",
+     "수": "-ㄹ 수",
+     "있다는": "있다 + -다는（引用定语）",
+     "새로운": "새롭다 定语形（ㅂ不规则）",
+     "증거가": "증거 + 가",
+     "나타났다": "나타나다 过去式"
+    },
+    "gram": [
+     {
+      "t": "名词 + 现在分词短语后置",
+      "d": "evidence ... suggesting that ...：分词短语修饰前面的名词，相当于 evidence which suggests ...",
+      "ex": [
+       {
+        "en": "There is a sign saying \"No parking\".",
+        "zh": "有块写着“禁止停车”的牌子。",
+        "ko": "\"주차 금지\"라고 쓰인 표지판이 있다."
+       },
+       {
+        "en": "I met a man selling flowers.",
+        "zh": "我遇到一个卖花的人。",
+        "ko": "꽃을 파는 남자를 만났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "daneun",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The sun emerged from behind the clouds.",
+    "src": "",
+    "zh": "太阳从云后面露了出来。",
+    "ko": "해가 구름 뒤에서 모습을 드러냈다.",
+    "g": {
+     "emerged": "v. 出现（过去式）| 나타났다",
+     "behind": "prep. 在……后面 | ~뒤에서",
+     "clouds": "n. 云（复数）| 구름"
+    },
+    "kg": {
+     "해가": "해 + 가",
+     "구름": "云",
+     "뒤에서": "뒤 + 에서",
+     "모습을": "모습（样子）+ 을",
+     "드러냈다": "드러내다（显露）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "emerging markets",
+    "zh": "新兴市场",
+    "ko": "신흥 시장"
+   },
+   {
+    "en": "emerge from",
+    "zh": "从……中出现",
+    "ko": "~에서 나타나다"
+   }
+  ]
+ },
+ {
+  "w": "flash",
+  "ipa": "/flæʃ/",
+  "pos": "n./v.",
+  "zh": "闪光；闪现；闪烁；一瞬间",
+  "ko": "섬광；번쩍이다；순간",
+  "kor": "seomgwang",
+  "mn": {
+   "r": "拟声：“夫拉什”一闪",
+   "d": "fl- 开头常与“光、飞快”相关：flame 火焰、flare 闪耀、fly。in a flash 一瞬间；flash flood 山洪暴发；flashlight 手电筒（美）。",
+   "fam": [
+    "flame 火焰",
+    "flashlight 手电筒",
+    "flash flood 山洪"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Heavy rain in the mountains can cause flash floods that sweep away roads and houses in minutes.",
+    "src": "雅思风格",
+    "zh": "山区暴雨可能引发山洪，几分钟内就能冲走道路和房屋。",
+    "ko": "산간 지역의 폭우는 몇 분 만에 도로와 집을 휩쓸어 가는 돌발 홍수를 일으킬 수 있다.",
+    "g": {
+     "heavy": "adj. 大的（雨）| 많은",
+     "rain": "n. 雨 | 비",
+     "mountains": "n. 山区 | 산",
+     "cause": "v. 引起 | 일으키다",
+     "flash": "n. 突发（flash flood 山洪）| 돌발",
+     "floods": "n. 洪水（复数）| 홍수",
+     "sweep": "v. 冲走（sweep away）| 휩쓸다",
+     "roads": "n. 道路（复数）| 도로",
+     "houses": "n. 房屋（复数）| 집",
+     "minutes": "n. 分钟（复数）| 분"
+    },
+    "kg": {
+     "산간": "山间",
+     "지역의": "지역 + 의",
+     "폭우는": "폭우（暴雨）+ 는",
+     "몇": "几",
+     "분": "分钟",
+     "만에": "……之内",
+     "도로와": "도로 + 와",
+     "집을": "집 + 을",
+     "휩쓸어": "휩쓸다（席卷）连接形",
+     "가는": "가다 定语形，-어 가다",
+     "돌발": "突发",
+     "홍수를": "홍수 + 를",
+     "일으킬": "일으키다 将来定语形",
+     "수": "-ㄹ 수",
+     "있다": "可能"
+    },
+    "gram": [
+     {
+      "t": "in + 时间段 表“在……之内/之后”",
+      "d": "in minutes / in seconds 表示很快；in two weeks 表示“两周后”。",
+      "ex": [
+       {
+        "en": "The pizza will arrive in ten minutes.",
+        "zh": "披萨十分钟后到。",
+        "ko": "피자는 10분 후에 도착할 거야."
+       },
+       {
+        "en": "He finished it in seconds.",
+        "zh": "他几秒就做完了。",
+        "ko": "그는 몇 초 만에 그것을 끝냈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eo_oda_gada",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "The holiday went by in a flash.",
+    "src": "",
+    "zh": "假期一眨眼就过去了。",
+    "ko": "휴가가 눈 깜짝할 사이에 지나갔다.",
+    "g": {
+     "holiday": "n. 假期 | 휴가",
+     "went": "v. 过去（go by 过去式）| 지나갔다",
+     "flash": "n. 一瞬间 | 순간"
+    },
+    "kg": {
+     "휴가가": "휴가 + 가",
+     "눈": "眼睛",
+     "깜짝할": "깜짝하다（眨眼）将来定语形",
+     "사이에": "사이（间隔）+ 에",
+     "지나갔다": "지나가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in a flash",
+    "zh": "一瞬间",
+    "ko": "순식간에"
+   },
+   {
+    "en": "flash flood",
+    "zh": "山洪",
+    "ko": "돌발 홍수"
+   }
+  ]
+ },
+ {
+  "w": "float",
+  "ipa": "/fləʊt/",
+  "pos": "v.",
+  "zh": "漂浮；浮动；（想法）提出",
+  "ko": "뜨다；떠다니다",
+  "kor": "tteuda",
+  "mn": {
+   "r": "fl(流动) + oat",
+   "d": "和 flow（流动）、flood 同源。在水上或空中漂＝float。反义 sink 下沉。经济上 floating exchange rate 浮动汇率。",
+   "fam": [
+    "flow 流动",
+    "sink 下沉（反义）",
+    "buoyant 有浮力的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Plastic bags float on the surface of the ocean for years, where they are often mistaken for food by turtles.",
+    "src": "雅思风格",
+    "zh": "塑料袋会在海面上漂浮好几年，常被海龟误当作食物。",
+    "ko": "비닐봉지는 수년 동안 바다 표면에 떠다니며 거북이들이 흔히 먹이로 착각한다.",
+    "g": {
+     "plastic": "adj. 塑料的 | 비닐의",
+     "bags": "n. 袋子（复数）| 봉지",
+     "float": "v. 漂浮 | 떠다니다",
+     "surface": "n. 表面 | 표면",
+     "ocean": "n. 海洋 | 바다",
+     "years": "n. 年（复数）| 년",
+     "where": "adv. 在那里 | 그곳에서",
+     "often": "adv. 经常 | 흔히",
+     "mistaken": "v. 误认（mistake ... for，过去分词）| 착각된",
+     "food": "n. 食物 | 먹이",
+     "turtles": "n. 海龟（复数）| 거북이"
+    },
+    "kg": {
+     "비닐봉지는": "비닐봉지（塑料袋）+ 는",
+     "수년": "数年",
+     "동안": "期间",
+     "바다": "海",
+     "표면에": "표면 + 에",
+     "떠다니며": "떠다니다 + -며",
+     "거북이들이": "거북이 + 들 + 이",
+     "흔히": "常常",
+     "먹이로": "먹이（饲料）+ 로",
+     "착각한다": "착각하다（错觉）现在时"
+    },
+    "gram": [
+     {
+      "t": "mistake A for B",
+      "d": "“把 A 误认为 B”；被动 A is mistaken for B。",
+      "ex": [
+       {
+        "en": "People often mistake him for his brother.",
+        "zh": "人们常把他错认成他哥哥。",
+        "ko": "사람들은 종종 그를 그의 형으로 착각한다."
+       },
+       {
+        "en": "I mistook salt for sugar.",
+        "zh": "我把盐错当成了糖。",
+        "ko": "소금을 설탕으로 착각했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "myeo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Wood floats on water.",
+    "src": "",
+    "zh": "木头能浮在水上。",
+    "ko": "나무는 물에 뜬다.",
+    "g": {
+     "wood": "n. 木头 | 나무",
+     "floats": "v. 漂浮（三单）| 뜨다",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "나무는": "나무 + 는",
+     "물에": "물 + 에",
+     "뜬다": "뜨다（浮）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "float on water",
+    "zh": "浮在水上",
+    "ko": "물에 뜨다"
+   },
+   {
+    "en": "float an idea",
+    "zh": "提出想法",
+    "ko": "아이디어를 내놓다"
+   }
+  ]
+ },
+ {
+  "w": "environment",
+  "ipa": "/ɪnˈvaɪrənmənt/",
+  "pos": "n.",
+  "zh": "环境；自然环境",
+  "ko": "환경",
+  "kor": "hwangyeong",
+  "mn": {
+   "r": "en(在) + viron(圆圈) + -ment",
+   "d": "viron＝环绕。围在你四周的一切＝环境。the environment（带 the）专指自然环境；形容词 environmental；environmentally friendly 环保的。注意拼写中间的 n：enviro-n-ment。",
+   "fam": [
+    "environmental 环境的",
+    "surroundings 周围环境",
+    "ecology 生态"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Governments should introduce stricter laws to protect the environment from industrial pollution.",
+    "src": "雅思风格",
+    "zh": "政府应该出台更严格的法律，保护环境免受工业污染。",
+    "ko": "정부는 산업 오염으로부터 환경을 보호하기 위해 더 엄격한 법을 도입해야 한다.",
+    "g": {
+     "governments": "n. 政府（复数）| 정부",
+     "should": "modal. 应该 | ~해야 한다",
+     "introduce": "v. 引入；出台 | 도입하다",
+     "stricter": "adj. 更严格的 | 더 엄격한",
+     "laws": "n. 法律（复数）| 법",
+     "protect": "v. 保护 | 보호하다",
+     "environment": "n. 环境 | 환경",
+     "industrial": "adj. 工业的 | 산업의",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "정부는": "정부 + 는",
+     "산업": "产业",
+     "오염으로부터": "오염 + 으로부터",
+     "환경을": "환경 + 을",
+     "보호하기": "보호하다 + 기",
+     "위해": "为了",
+     "더": "更",
+     "엄격한": "엄격하다（严格）定语形",
+     "법을": "법 + 을",
+     "도입해야": "도입하다 + -어야",
+     "한다": "-어야 한다"
+    },
+    "gram": [
+     {
+      "t": "写作观点句 should + 动词原形",
+      "d": "雅思议论文提出建议：Governments / Individuals should ...；更委婉可用 ought to、it is advisable to。",
+      "ex": [
+       {
+        "en": "Schools should teach cooking.",
+        "zh": "学校应该教烹饪。",
+        "ko": "학교는 요리를 가르쳐야 한다."
+       },
+       {
+        "en": "People ought to recycle more.",
+        "zh": "人们应该多回收。",
+        "ko": "사람들은 재활용을 더 해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Children need a safe learning environment.",
+    "src": "",
+    "zh": "孩子需要一个安全的学习环境。",
+    "ko": "아이들에게는 안전한 학습 환경이 필요하다.",
+    "g": {
+     "children": "n. 孩子们 | 아이들",
+     "need": "v. 需要 | 필요하다",
+     "safe": "adj. 安全的 | 안전한",
+     "learning": "n. 学习 | 학습",
+     "environment": "n. 环境 | 환경"
+    },
+    "kg": {
+     "아이들에게는": "아이들 + 에게 + 는",
+     "안전한": "안전하다 定语形",
+     "학습": "学习",
+     "환경이": "환경 + 이",
+     "필요하다": "需要"
+    },
+    "gram": [
+     {
+      "t": "韩语 N에게(는) N이/가 필요하다",
+      "d": "“某人需要……”：需要的东西用 이/가 作主语，人用 에게(는)。",
+      "ex": [
+       {
+        "en": "I need a rest.",
+        "zh": "我需要休息。",
+        "ko": "나에게는 휴식이 필요하다."
+       },
+       {
+        "en": "Plants need water.",
+        "zh": "植物需要水。",
+        "ko": "식물에게는 물이 필요하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "protect the environment",
+    "zh": "保护环境",
+    "ko": "환경을 보호하다"
+   },
+   {
+    "en": "environmentally friendly",
+    "zh": "环保的",
+    "ko": "친환경적인"
+   }
+  ]
+ },
+ {
+  "w": "surrounding",
+  "ipa": "/səˈraʊndɪŋ/",
+  "pos": "adj./n.",
+  "zh": "周围的；附近的；（复数）环境",
+  "ko": "주변의；주위 환경",
+  "kor": "jubyeonui",
+  "mn": {
+   "r": "sur(在上) + round(圆) + -ing",
+   "d": "surround 包围 → surrounding 周围的（只作前置定语）；surroundings 周围环境（总用复数）。the surrounding area 周边地区。",
+   "fam": [
+    "surround 包围",
+    "surroundings 环境",
+    "nearby 附近的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new motorway will improve access to the city but may damage the surrounding countryside.",
+    "src": "雅思风格",
+    "zh": "新高速公路将改善进城交通，但可能破坏周边的乡村。",
+    "ko": "새 고속도로는 도시 접근성을 개선하겠지만 주변 시골 지역을 훼손할 수도 있다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "motorway": "n. 高速公路 | 고속도로",
+     "improve": "v. 改善 | 개선하다",
+     "access": "n. 通道；可达性 | 접근성",
+     "city": "n. 城市 | 도시",
+     "damage": "v. 破坏 | 훼손하다",
+     "surrounding": "adj. 周围的 | 주변의",
+     "countryside": "n. 乡村 | 시골"
+    },
+    "kg": {
+     "새": "新",
+     "고속도로는": "고속도로 + 는",
+     "도시": "城市",
+     "접근성을": "접근성（可达性）+ 을",
+     "개선하겠지만": "개선하다 + 겠 + 지만",
+     "주변": "周边",
+     "시골": "乡村",
+     "지역을": "지역 + 을",
+     "훼손할": "훼손하다（毁损）将来定语形",
+     "수도": "-ㄹ 수도",
+     "있다": "-ㄹ 수도 있다 也可能"
+    },
+    "gram": [
+     {
+      "t": "will ... but may ...",
+      "d": "写作中平衡观点：先说好处 will，再用 may / might 委婉提出风险。",
+      "ex": [
+       {
+        "en": "Tourism will create jobs but may harm nature.",
+        "zh": "旅游业会创造就业，但可能破坏自然。",
+        "ko": "관광업은 일자리를 만들겠지만 자연을 해칠 수도 있다."
+       },
+       {
+        "en": "The plan will save money but might take longer.",
+        "zh": "这计划能省钱，但可能更耗时。",
+        "ko": "그 계획은 돈을 아끼겠지만 시간이 더 걸릴 수도 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "sudo_itda",
+     "jiman",
+     "gess",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "It took me a while to get used to my new surroundings.",
+    "src": "",
+    "zh": "我花了一段时间才适应新环境。",
+    "ko": "새로운 환경에 적응하는 데 시간이 좀 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "while": "n. 一段时间 | 잠시",
+     "used": "adj. 习惯的（get used to）| 익숙한",
+     "new": "adj. 新的 | 새로운",
+     "surroundings": "n. 环境 | 환경"
+    },
+    "kg": {
+     "새로운": "새롭다 定语形",
+     "환경에": "환경 + 에",
+     "적응하는": "적응하다（适应）定语形",
+     "데": "-는 데",
+     "시간이": "시간 + 이",
+     "좀": "一点",
+     "걸렸다": "걸리다（花费）过去式"
+    },
+    "gram": [
+     {
+      "t": "It takes sb + 时间 + to do",
+      "d": "“某人花多少时间做某事”；韩语 -는 데 시간이 걸리다。",
+      "ex": [
+       {
+        "en": "It takes me an hour to get to work.",
+        "zh": "我上班要花一小时。",
+        "ko": "출근하는 데 한 시간이 걸린다."
+       },
+       {
+        "en": "It took us two days to paint the room.",
+        "zh": "我们刷房间花了两天。",
+        "ko": "방을 칠하는 데 이틀이 걸렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the surrounding area",
+    "zh": "周边地区",
+    "ko": "주변 지역"
+   },
+   {
+    "en": "new surroundings",
+    "zh": "新环境",
+    "ko": "새로운 환경"
+   }
+  ]
+ },
+ {
+  "w": "condition",
+  "ipa": "/kənˈdɪʃn/",
+  "pos": "n.",
+  "zh": "条件；状况；（复数）环境；疾病",
+  "ko": "조건；상태；환경；질환",
+  "kor": "jogeon",
+  "mn": {
+   "r": "con(一起) + dit(说) + -ion",
+   "d": "dic/dit＝说：dictate、predict。大家一起“说定”的＝条件。living conditions 生活条件；weather conditions 天气状况；on condition that ... 只要……；a heart condition 心脏病。",
+   "fam": [
+    "conditional 有条件的",
+    "situation 情况",
+    "circumstance 环境"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many migrant workers still live in poor conditions, sharing small rooms with several other people.",
+    "src": "雅思风格",
+    "zh": "许多外来务工人员仍然生活条件恶劣，几个人挤在一个小房间里。",
+    "ko": "많은 이주 노동자들이 여전히 열악한 환경에서 생활하며 작은 방을 여러 사람과 함께 쓴다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "migrant": "adj. 移民的；外来的 | 이주의",
+     "workers": "n. 工人（复数）| 노동자",
+     "still": "adv. 仍然 | 여전히",
+     "live": "v. 生活 | 생활하다",
+     "poor": "adj. 差的 | 열악한",
+     "conditions": "n. 条件（复数）| 환경",
+     "sharing": "v. 共用（share 现在分词）| 함께 쓰는",
+     "small": "adj. 小的 | 작은",
+     "rooms": "n. 房间（复数）| 방",
+     "several": "adj. 几个 | 여러",
+     "other": "adj. 其他的 | 다른",
+     "people": "n. 人 | 사람"
+    },
+    "kg": {
+     "많은": "许多",
+     "이주": "移居",
+     "노동자들이": "노동자 + 들 + 이",
+     "여전히": "仍然",
+     "열악한": "열악하다（恶劣）定语形",
+     "환경에서": "환경 + 에서",
+     "생활하며": "생활하다 + -며",
+     "작은": "小的",
+     "방을": "방 + 을",
+     "여러": "好几个",
+     "사람과": "사람 + 과",
+     "함께": "一起",
+     "쓴다": "쓰다（用）现在时"
+    },
+    "gram": [
+     {
+      "t": "live in ... conditions",
+      "d": "描述生活状况：live in poor / good / crowded conditions；复数 conditions 表示“环境、状况”。",
+      "ex": [
+       {
+        "en": "The animals were kept in terrible conditions.",
+        "zh": "这些动物被关在恶劣的环境里。",
+        "ko": "그 동물들은 끔찍한 환경에서 사육되었다."
+       },
+       {
+        "en": "Working conditions have improved.",
+        "zh": "工作条件改善了。",
+        "ko": "근무 환경이 개선되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The car is old but in good condition.",
+    "src": "",
+    "zh": "这车虽旧但状况良好。",
+    "ko": "그 차는 오래됐지만 상태가 좋다.",
+    "g": {
+     "car": "n. 汽车 | 차",
+     "old": "adj. 旧的 | 오래된",
+     "good": "adj. 好的 | 좋은",
+     "condition": "n. 状况 | 상태"
+    },
+    "kg": {
+     "그": "那个",
+     "차는": "차 + 는",
+     "오래됐지만": "오래되다 过去式 + 지만",
+     "상태가": "상태 + 가",
+     "좋다": "好"
+    },
+    "gram": [],
+    "kgr": [
+     "jiman",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "living conditions",
+    "zh": "生活条件",
+    "ko": "생활 환경"
+   },
+   {
+    "en": "on condition that",
+    "zh": "只要；条件是",
+    "ko": "~라는 조건으로"
+   }
+  ]
+ },
+ {
+  "w": "situation",
+  "ipa": "/ˌsɪtʃuˈeɪʃn/",
+  "pos": "n.",
+  "zh": "情况；形势；处境；位置",
+  "ko": "상황；처지；위치",
+  "kor": "sanghwang",
+  "mn": {
+   "r": "situ(位置) + -ation",
+   "d": "situ＝位置（site 地点、situated 位于）。所处的位置→处境、情况。the current situation 目前形势；a win-win situation 双赢局面。",
+   "fam": [
+    "situated 位于",
+    "site 地点",
+    "circumstance 情况"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The housing situation in many big cities has become worse as rents rise faster than wages.",
+    "src": "雅思风格",
+    "zh": "由于租金涨得比工资快，许多大城市的住房状况变得更糟。",
+    "ko": "임대료가 임금보다 빠르게 오르면서 많은 대도시의 주거 상황이 악화되었다.",
+    "g": {
+     "housing": "n. 住房 | 주거",
+     "situation": "n. 状况 | 상황",
+     "many": "adj. 许多 | 많은",
+     "big": "adj. 大的 | 큰",
+     "cities": "n. 城市（复数）| 도시",
+     "become": "v. 变得（过去分词）| ~해졌다",
+     "worse": "adj. 更糟的 | 더 나쁜",
+     "rents": "n. 租金（复数）| 임대료",
+     "rise": "v. 上涨 | 오르다",
+     "faster": "adv. 更快 | 더 빠르게",
+     "wages": "n. 工资（复数）| 임금"
+    },
+    "kg": {
+     "임대료가": "임대료（租金）+ 가",
+     "임금보다": "임금 + 보다",
+     "빠르게": "빠르다 + 게",
+     "오르면서": "오르다 + -면서",
+     "많은": "许多",
+     "대도시의": "대도시 + 의",
+     "주거": "居住",
+     "상황이": "상황 + 이",
+     "악화되었다": "악화되다（恶化）过去式"
+    },
+    "gram": [
+     {
+      "t": "比较级 worse / faster than",
+      "d": "bad 的比较级是 worse，最高级 worst；fast 作副词，比较级 faster。",
+      "ex": [
+       {
+        "en": "Today is worse than yesterday.",
+        "zh": "今天比昨天更糟。",
+        "ko": "오늘은 어제보다 더 나쁘다."
+       },
+       {
+        "en": "She runs faster than me.",
+        "zh": "她跑得比我快。",
+        "ko": "그녀는 나보다 빨리 달린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeonseo",
+     "ge",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "What would you do in my situation?",
+    "src": "",
+    "zh": "换作你处在我的境地，你会怎么做？",
+    "ko": "내 입장이라면 너는 어떻게 하겠니?",
+    "g": {
+     "would": "modal. 会（虚拟）| ~하겠다",
+     "situation": "n. 处境 | 입장, 처지"
+    },
+    "kg": {
+     "내": "我的",
+     "입장이라면": "입장（立场）+ 이라면（如果是）",
+     "너는": "너 + 는",
+     "어떻게": "怎么",
+     "하겠니": "하다 + 겠 + 니（疑问）"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada",
+     "gess",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the current situation",
+    "zh": "目前形势",
+    "ko": "현재 상황"
+   },
+   {
+    "en": "a win-win situation",
+    "zh": "双赢局面",
+    "ko": "윈윈 상황"
+   }
+  ]
+ },
+ {
+  "w": "nature",
+  "ipa": "/ˈneɪtʃə(r)/",
+  "pos": "n.",
+  "zh": "自然；本性；性质",
+  "ko": "자연；본성；성질",
+  "kor": "jayeon",
+  "mn": {
+   "r": "nat(出生) + -ure",
+   "d": "nat＝出生：native 本地的、nation 国家。生来就有的＝本性；与生俱来的世界＝大自然。注意“大自然”不加 the：protect nature。human nature 人性；by nature 天生。",
+   "fam": [
+    "natural 自然的",
+    "native 本地的",
+    "naturally 自然地"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Spending time in nature has been shown to reduce stress and improve mental health.",
+    "src": "雅思风格",
+    "zh": "研究表明，在大自然中度过时光可以减轻压力、改善心理健康。",
+    "ko": "자연 속에서 시간을 보내는 것은 스트레스를 줄이고 정신 건강을 향상시키는 것으로 밝혀졌다.",
+    "g": {
+     "spending": "v. 度过（spend 动名词）| 보내는 것",
+     "time": "n. 时间 | 시간",
+     "nature": "n. 自然 | 자연",
+     "shown": "v. 表明（show 过去分词）| 밝혀진",
+     "reduce": "v. 减少 | 줄이다",
+     "stress": "n. 压力 | 스트레스",
+     "improve": "v. 改善 | 향상시키다",
+     "mental": "adj. 心理的 | 정신의",
+     "health": "n. 健康 | 건강"
+    },
+    "kg": {
+     "자연": "自然",
+     "속에서": "속（里面）+ 에서",
+     "시간을": "시간 + 을",
+     "보내는": "보내다 定语形",
+     "것은": "것 + 은",
+     "스트레스를": "스트레스 + 를",
+     "줄이고": "줄이다 + 고",
+     "정신": "精神",
+     "건강을": "건강 + 을",
+     "향상시키는": "향상시키다（提高）定语形",
+     "것으로": "것 + 으로",
+     "밝혀졌다": "밝히다 + -어지다（被查明）过去式"
+    },
+    "gram": [
+     {
+      "t": "has been shown to do",
+      "d": "“已被证明……”：学术写作常用被动 + 不定式，显得客观：be shown / found / proven to ...",
+      "ex": [
+       {
+        "en": "Coffee has been shown to improve focus.",
+        "zh": "咖啡已被证明能提高专注力。",
+        "ko": "커피는 집중력을 높이는 것으로 밝혀졌다."
+       },
+       {
+        "en": "The drug was found to be safe.",
+        "zh": "该药被发现是安全的。",
+        "ko": "그 약은 안전한 것으로 나타났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eojida",
+     "neun_geot",
+     "go",
+     "sikida"
+    ]
+   },
+   {
+    "en": "She is very kind by nature.",
+    "src": "",
+    "zh": "她天生很善良。",
+    "ko": "그녀는 천성적으로 아주 착하다.",
+    "g": {
+     "very": "adv. 非常 | 아주",
+     "kind": "adj. 善良的 | 착한",
+     "nature": "n. 本性（by nature 天生）| 천성"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "천성적으로": "천성적（天性的）+ 으로",
+     "아주": "非常",
+     "착하다": "善良"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "human nature",
+    "zh": "人性",
+    "ko": "인간 본성"
+   },
+   {
+    "en": "by nature",
+    "zh": "天生",
+    "ko": "천성적으로"
+   }
+  ]
+ },
+ {
+  "w": "natural",
+  "ipa": "/ˈnætʃrəl/",
+  "pos": "adj.",
+  "zh": "自然的；天然的；天生的；正常的",
+  "ko": "자연의；천연의；당연한",
+  "kor": "jayeonui",
+  "mn": {
+   "r": "nature + -al",
+   "d": "注意读音变化 /ˈneɪ-/ → /ˈnæ-/。natural resources 自然资源；natural disaster 自然灾害；It's natural to ... ……是很正常的。",
+   "fam": [
+    "nature 自然",
+    "naturally 自然地",
+    "artificial 人造的（反义）"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Countries rich in natural resources do not always enjoy faster economic growth.",
+    "src": "雅思风格",
+    "zh": "自然资源丰富的国家并不总能享有更快的经济增长。",
+    "ko": "천연자원이 풍부한 나라가 항상 더 빠른 경제 성장을 누리는 것은 아니다.",
+    "g": {
+     "countries": "n. 国家（复数）| 나라",
+     "rich": "adj. 丰富的（rich in）| 풍부한",
+     "natural": "adj. 天然的 | 천연의",
+     "resources": "n. 资源（复数）| 자원",
+     "always": "adv. 总是 | 항상",
+     "enjoy": "v. 享有 | 누리다",
+     "faster": "adj. 更快的 | 더 빠른",
+     "economic": "adj. 经济的 | 경제의",
+     "growth": "n. 增长 | 성장"
+    },
+    "kg": {
+     "천연자원이": "천연자원（天然资源）+ 이",
+     "풍부한": "풍부하다 定语形",
+     "나라가": "나라 + 가",
+     "항상": "总是",
+     "더": "更",
+     "빠른": "빠르다 定语形",
+     "경제": "经济",
+     "성장을": "성장 + 을",
+     "누리는": "누리다（享受）定语形",
+     "것은": "것 + 은",
+     "아니다": "不是，-는 것은 아니다“并不是……”"
+    },
+    "gram": [
+     {
+      "t": "部分否定 not always",
+      "d": "not always / not all / not every 表示“并非总是/并非都”，不是全部否定。韩语 -는 것은 아니다。",
+      "ex": [
+       {
+        "en": "Rich people are not always happy.",
+        "zh": "有钱人并不总是快乐。",
+        "ko": "부자가 항상 행복한 것은 아니다."
+       },
+       {
+        "en": "Not all students like maths.",
+        "zh": "并非所有学生都喜欢数学。",
+        "ko": "모든 학생이 수학을 좋아하는 것은 아니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "hamnida",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It's natural to feel nervous before an exam.",
+    "src": "",
+    "zh": "考试前紧张是很正常的。",
+    "ko": "시험 전에 긴장하는 것은 당연하다.",
+    "g": {
+     "natural": "adj. 正常的 | 당연한",
+     "feel": "v. 感到 | 느끼다",
+     "nervous": "adj. 紧张的 | 긴장한",
+     "before": "prep. 在……之前 | ~전에",
+     "exam": "n. 考试 | 시험"
+    },
+    "kg": {
+     "시험": "考试",
+     "전에": "之前",
+     "긴장하는": "긴장하다（紧张）定语形",
+     "것은": "것 + 은",
+     "당연하다": "当然、理所当然"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_geot",
+     "rel_pres",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "natural resources",
+    "zh": "自然资源",
+    "ko": "천연자원"
+   },
+   {
+    "en": "natural disaster",
+    "zh": "自然灾害",
+    "ko": "자연재해"
+   }
+  ]
+ },
+ {
+  "w": "artificial",
+  "ipa": "/ˌɑːtɪˈfɪʃl/",
+  "pos": "adj.",
+  "zh": "人造的；人工的；假的；矫揉造作的",
+  "ko": "인공의；인조의；가식적인",
+  "kor": "ingongui",
+  "mn": {
+   "r": "art(技艺) + fic(做) + -ial",
+   "d": "用技艺“做”出来的＝人工的。artificial intelligence (AI) 人工智能；artificial sweeteners 人工甜味剂；an artificial smile 假笑。反义 natural。",
+   "fam": [
+    "artificial intelligence 人工智能",
+    "synthetic 合成的",
+    "natural 天然的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some experts fear that artificial intelligence will replace many jobs that are currently done by humans.",
+    "src": "雅思风格",
+    "zh": "一些专家担心人工智能将取代许多目前由人类完成的工作。",
+    "ko": "일부 전문가들은 인공지능이 현재 인간이 하는 많은 일자리를 대체할 것을 우려한다.",
+    "g": {
+     "experts": "n. 专家（复数）| 전문가",
+     "fear": "v. 担心 | 우려하다",
+     "artificial": "adj. 人工的 | 인공의",
+     "intelligence": "n. 智能 | 지능",
+     "replace": "v. 取代 | 대체하다",
+     "many": "adj. 许多 | 많은",
+     "jobs": "n. 工作（复数）| 일자리",
+     "currently": "adv. 目前 | 현재",
+     "done": "v. 做（do 过去分词）| 행해진",
+     "humans": "n. 人类（复数）| 인간"
+    },
+    "kg": {
+     "일부": "一部分",
+     "전문가들은": "전문가 + 들 + 은",
+     "인공지능이": "인공지능 + 이",
+     "현재": "现在",
+     "인간이": "인간 + 이",
+     "하는": "하다 定语形",
+     "많은": "许多",
+     "일자리를": "일자리 + 를",
+     "대체할": "대체하다（替代）将来定语形",
+     "것을": "것 + 을",
+     "우려한다": "우려하다（忧虑）现在时"
+    },
+    "gram": [
+     {
+      "t": "定语从句中的被动 that are done by",
+      "d": "jobs that are currently done by humans：定语从句用被动语态，by 引出动作执行者。",
+      "ex": [
+       {
+        "en": "This is a song that was written by my friend.",
+        "zh": "这是我朋友写的歌。",
+        "ko": "이것은 내 친구가 쓴 노래다."
+       },
+       {
+        "en": "Houses that were built in the 1900s are expensive.",
+        "zh": "20 世纪初建的房子很贵。",
+        "ko": "1900년대에 지어진 집들은 비싸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "This drink contains no artificial colours.",
+    "src": "",
+    "zh": "这饮料不含人工色素。",
+    "ko": "이 음료에는 인공 색소가 들어 있지 않다.",
+    "g": {
+     "drink": "n. 饮料 | 음료",
+     "contains": "v. 含有（三单）| 포함하다",
+     "artificial": "adj. 人工的 | 인공의",
+     "colours": "n. 色素（复数）| 색소"
+    },
+    "kg": {
+     "이": "这",
+     "음료에는": "음료 + 에 + 는",
+     "인공": "人工",
+     "색소가": "색소（色素）+ 가",
+     "들어": "들다（含有）连接形",
+     "있지": "있다 + 지",
+     "않다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "ji_anta",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "artificial intelligence",
+    "zh": "人工智能",
+    "ko": "인공지능"
+   },
+   {
+    "en": "artificial flowers",
+    "zh": "假花",
+    "ko": "조화"
+   }
+  ]
+ },
+ {
+  "w": "synthetic",
+  "ipa": "/sɪnˈθetɪk/",
+  "pos": "adj./n.",
+  "zh": "合成的；人造的；合成物",
+  "ko": "합성의；인조의",
+  "kor": "hapseongui",
+  "mn": {
+   "r": "syn(一起) + thet(放) + -ic",
+   "d": "syn＝一起（synonym 同义词、synchronise 同步）；thes/thet＝放（thesis 论点）。放在一起化合＝合成的。synthetic fibres 合成纤维（如尼龙）；名词 synthesis 综合。",
+   "fam": [
+    "synthesis 合成；综合",
+    "artificial 人造的",
+    "synonym 同义词"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Synthetic fabrics like polyester shed tiny plastic fibres every time they are washed.",
+    "src": "雅思风格",
+    "zh": "涤纶等合成面料每次洗涤都会脱落细小的塑料纤维。",
+    "ko": "폴리에스터 같은 합성 섬유는 세탁할 때마다 미세한 플라스틱 섬유를 배출한다.",
+    "g": {
+     "synthetic": "adj. 合成的 | 합성의",
+     "fabrics": "n. 面料（复数）| 직물",
+     "like": "prep. 像 | ~같은",
+     "polyester": "n. 涤纶 | 폴리에스터",
+     "shed": "v. 脱落 | 떨어뜨리다",
+     "tiny": "adj. 微小的 | 미세한",
+     "plastic": "adj. 塑料的 | 플라스틱",
+     "fibres": "n. 纤维（复数）| 섬유",
+     "every": "adj. 每 | 매",
+     "time": "n. 次（every time 每当）| 때",
+     "washed": "v. 洗（过去分词）| 세탁된"
+    },
+    "kg": {
+     "폴리에스터": "涤纶",
+     "같은": "像……的",
+     "합성": "合成",
+     "섬유는": "섬유（纤维）+ 는",
+     "세탁할": "세탁하다 将来定语形",
+     "때마다": "때 + 마다（每当）",
+     "미세한": "미세하다（微细）定语形",
+     "플라스틱": "塑料",
+     "섬유를": "섬유 + 를",
+     "배출한다": "배출하다（排出）现在时"
+    },
+    "gram": [
+     {
+      "t": "every time 作连词",
+      "d": "every time + 从句 = whenever“每当……”；韩语 -(으)ㄹ 때마다。",
+      "ex": [
+       {
+        "en": "Every time I call, she is busy.",
+        "zh": "每次我打电话她都在忙。",
+        "ko": "내가 전화할 때마다 그녀는 바쁘다."
+       },
+       {
+        "en": "He smiles every time he sees her.",
+        "zh": "他每次见到她都笑。",
+        "ko": "그는 그녀를 볼 때마다 웃는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "mada",
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "These boots are made of synthetic leather.",
+    "src": "",
+    "zh": "这双靴子是人造革做的。",
+    "ko": "이 부츠는 합성 가죽으로 만들어졌다.",
+    "g": {
+     "boots": "n. 靴子（复数）| 부츠",
+     "made": "v. 制造（be made of）| 만들어진",
+     "synthetic": "adj. 人造的 | 합성의",
+     "leather": "n. 皮革 | 가죽"
+    },
+    "kg": {
+     "이": "这",
+     "부츠는": "부츠 + 는",
+     "합성": "合成",
+     "가죽으로": "가죽（皮革）+ 으로",
+     "만들어졌다": "만들다 + -어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "eojida",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "synthetic fibres",
+    "zh": "合成纤维",
+    "ko": "합성 섬유"
+   },
+   {
+    "en": "synthetic materials",
+    "zh": "合成材料",
+    "ko": "합성 소재"
+   }
+  ]
+ },
+ {
+  "w": "petrol",
+  "ipa": "/ˈpetrəl/",
+  "pos": "n.",
+  "zh": "汽油（英）",
+  "ko": "휘발유；가솔린",
+  "kor": "hwibaryu",
+  "mn": {
+   "r": "petr(石头) + ol(油)",
+   "d": "petr＝石头，ol/oleum＝油：从岩石里出来的油＝石油→提炼成汽油。英式 petrol，美式 gasoline / gas。petrol station 加油站。",
+   "fam": [
+    "petroleum 石油",
+    "gasoline 汽油（美）",
+    "diesel 柴油"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As petrol prices continue to climb, more drivers are switching to electric cars.",
+    "src": "雅思风格",
+    "zh": "随着汽油价格持续攀升，越来越多的司机改用电动汽车。",
+    "ko": "휘발유 가격이 계속 오르면서 더 많은 운전자들이 전기차로 바꾸고 있다.",
+    "g": {
+     "petrol": "n. 汽油 | 휘발유",
+     "prices": "n. 价格（复数）| 가격",
+     "continue": "v. 继续 | 계속하다",
+     "climb": "v. 攀升 | 오르다",
+     "more": "adj. 更多的 | 더 많은",
+     "drivers": "n. 司机（复数）| 운전자",
+     "switching": "v. 转换（switch 现在分词）| 바꾸는",
+     "electric": "adj. 电动的 | 전기의",
+     "cars": "n. 汽车（复数）| 차"
+    },
+    "kg": {
+     "휘발유": "挥发油（汽油）",
+     "가격이": "가격 + 이",
+     "계속": "继续",
+     "오르면서": "오르다 + -면서",
+     "더": "更",
+     "많은": "多的",
+     "운전자들이": "운전자 + 들 + 이",
+     "전기차로": "전기차（电动车）+ 로",
+     "바꾸고": "바꾸다（换）+ 고",
+     "있다": "-고 있다"
+    },
+    "gram": [
+     {
+      "t": "switch to / switch from A to B",
+      "d": "“改用、转向……”：switch from coffee to tea（从喝咖啡改为喝茶）。",
+      "ex": [
+       {
+        "en": "I switched to a new phone company.",
+        "zh": "我换了一家新的电话公司。",
+        "ko": "나는 새 통신사로 바꿨다."
+       },
+       {
+        "en": "She switched from law to medicine.",
+        "zh": "她从法律转学医学。",
+        "ko": "그녀는 법학에서 의학으로 전공을 바꿨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "myeonseo",
+     "p_subj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "We need to stop for petrol.",
+    "src": "",
+    "zh": "我们得停下来加油。",
+    "ko": "우리는 기름을 넣으러 멈춰야 한다.",
+    "g": {
+     "need": "v. 需要 | 필요하다",
+     "stop": "v. 停下 | 멈추다",
+     "petrol": "n. 汽油 | 휘발유"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "기름을": "기름（油）+ 을",
+     "넣으러": "넣다（放入）+ -으러（去做）",
+     "멈춰야": "멈추다 + -어야",
+     "한다": "-어야 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "petrol station",
+    "zh": "加油站",
+    "ko": "주유소"
+   },
+   {
+    "en": "petrol prices",
+    "zh": "油价",
+    "ko": "휘발유 가격"
+   }
+  ]
+ },
+ {
+  "w": "gas",
+  "ipa": "/ɡæs/",
+  "pos": "n.",
+  "zh": "气体；煤气；天然气；汽油（美）",
+  "ko": "기체；가스；휘발유",
+  "kor": "giche",
+  "mn": {
+   "r": "音译“嘎斯”",
+   "d": "中文“瓦斯”就来自 gas。natural gas 天然气；greenhouse gases 温室气体；美式 gas station 加油站。复数 gases。",
+   "fam": [
+    "gaseous 气态的",
+    "greenhouse gas 温室气体",
+    "liquid 液体"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Burning fossil fuels releases greenhouse gases, which trap heat in the atmosphere.",
+    "src": "雅思风格",
+    "zh": "燃烧化石燃料会释放温室气体，而温室气体会把热量困在大气中。",
+    "ko": "화석 연료를 태우면 온실가스가 배출되는데, 이것이 대기 중에 열을 가둔다.",
+    "g": {
+     "burning": "v. 燃烧（burn 动名词）| 태우는 것",
+     "fossil": "n. 化石 | 화석",
+     "fuels": "n. 燃料（复数）| 연료",
+     "releases": "v. 释放（三单）| 배출하다",
+     "greenhouse": "n. 温室 | 온실",
+     "gases": "n. 气体（复数）| 가스",
+     "trap": "v. 困住 | 가두다",
+     "heat": "n. 热量 | 열",
+     "atmosphere": "n. 大气 | 대기"
+    },
+    "kg": {
+     "화석": "化石",
+     "연료를": "연료 + 를",
+     "태우면": "태우다（烧）+ -면",
+     "온실가스가": "온실가스 + 가",
+     "배출되는데": "배출되다 + -는데",
+     "이것이": "이것 + 이",
+     "대기": "大气",
+     "중에": "中",
+     "열을": "열 + 을",
+     "가둔다": "가두다（关住）现在时"
+    },
+    "gram": [
+     {
+      "t": "非限制性定语从句 , which ...",
+      "d": "逗号后 which 补充说明前面的名词，不能用 that 替换。",
+      "ex": [
+       {
+        "en": "I read the book, which was boring.",
+        "zh": "我读了那本书，挺无聊的。",
+        "ko": "그 책을 읽었는데 지루했다."
+       },
+       {
+        "en": "He passed the exam, which surprised us.",
+        "zh": "他通过了考试，这让我们很惊讶。",
+        "ko": "그는 시험에 합격했고, 그것이 우리를 놀라게 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jung",
+     "myeon",
+     "neunde",
+     "handa"
+    ]
+   },
+   {
+    "en": "Turn off the gas before you leave.",
+    "src": "",
+    "zh": "走之前把煤气关掉。",
+    "ko": "나가기 전에 가스를 잠가라.",
+    "g": {
+     "turn": "v. 关（turn off）| 끄다",
+     "gas": "n. 煤气 | 가스",
+     "before": "conj. 在……之前 | ~전에",
+     "leave": "v. 离开 | 나가다"
+    },
+    "kg": {
+     "나가기": "나가다 + 기",
+     "전에": "之前",
+     "가스를": "가스 + 를",
+     "잠가라": "잠그다（关紧）命令形，으脱落"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_jeone",
+     "ga_ra",
+     "nominal",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "natural gas",
+    "zh": "天然气",
+    "ko": "천연가스"
+   },
+   {
+    "en": "greenhouse gases",
+    "zh": "温室气体",
+    "ko": "온실가스"
+   }
+  ]
+ },
+ {
+  "w": "gasoline",
+  "ipa": "/ˈɡæsəliːn/",
+  "pos": "n.",
+  "zh": "汽油（美）",
+  "ko": "휘발유；가솔린",
+  "kor": "gasollin",
+  "mn": {
+   "r": "gas + -ol(油) + -ine",
+   "d": "美式说法，口语简称 gas；英式用 petrol。韩语外来词 가솔린 就来自 gasoline。",
+   "fam": [
+    "petrol 汽油（英）",
+    "gas 汽油（美口语）",
+    "diesel 柴油"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the United States, the price of gasoline has a strong influence on how much people drive.",
+    "src": "雅思风格",
+    "zh": "在美国，汽油价格对人们开车多少有很大影响。",
+    "ko": "미국에서는 휘발유 가격이 사람들의 운전량에 큰 영향을 미친다.",
+    "g": {
+     "united": "adj. 联合的（the United States 美国）| 합중국",
+     "states": "n. 州（复数）| 주",
+     "price": "n. 价格 | 가격",
+     "gasoline": "n. 汽油 | 휘발유",
+     "strong": "adj. 强烈的 | 큰",
+     "influence": "n. 影响 | 영향",
+     "much": "adv. 多少 | 얼마나",
+     "people": "n. 人们 | 사람들",
+     "drive": "v. 开车 | 운전하다"
+    },
+    "kg": {
+     "미국에서는": "미국 + 에서 + 는",
+     "휘발유": "汽油",
+     "가격이": "가격 + 이",
+     "사람들의": "사람들 + 의",
+     "운전량에": "운전량（驾驶量）+ 에",
+     "큰": "大的",
+     "영향을": "영향 + 을",
+     "미친다": "미치다（波及）现在时"
+    },
+    "gram": [
+     {
+      "t": "have an influence / effect on",
+      "d": "“对……有影响”：have a strong / great / little influence on。",
+      "ex": [
+       {
+        "en": "Parents have a big influence on children.",
+        "zh": "父母对孩子影响很大。",
+        "ko": "부모는 아이들에게 큰 영향을 미친다."
+       },
+       {
+        "en": "The rain had little effect on sales.",
+        "zh": "雨对销量影响不大。",
+        "ko": "비는 판매에 거의 영향을 주지 않았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Gasoline is cheaper in America than in Europe.",
+    "src": "",
+    "zh": "美国的汽油比欧洲便宜。",
+    "ko": "미국은 유럽보다 휘발유가 싸다.",
+    "g": {
+     "gasoline": "n. 汽油 | 휘발유",
+     "cheaper": "adj. 更便宜的 | 더 싼",
+     "america": "n. 美国 | 미국",
+     "europe": "n. 欧洲 | 유럽"
+    },
+    "kg": {
+     "미국은": "미국 + 은",
+     "유럽보다": "유럽 + 보다",
+     "휘발유가": "휘발유 + 가",
+     "싸다": "便宜"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "gasoline engine",
+    "zh": "汽油发动机",
+    "ko": "가솔린 엔진"
+   }
+  ]
+ },
+ {
+  "w": "petroleum",
+  "ipa": "/pəˈtrəʊliəm/",
+  "pos": "n.",
+  "zh": "石油",
+  "ko": "석유",
+  "kor": "seogyu",
+  "mn": {
+   "r": "petr(石头) + oleum(油)",
+   "d": "“石头里的油”＝石油（原油 crude oil）。提炼后得到 petrol、diesel 等。petroleum industry 石油工业。",
+   "fam": [
+    "petrol 汽油",
+    "crude oil 原油",
+    "oil 油"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many everyday products, from plastic bottles to clothing, are made from petroleum.",
+    "src": "雅思风格",
+    "zh": "从塑料瓶到衣服，许多日常用品都是由石油制成的。",
+    "ko": "플라스틱 병부터 옷까지 많은 일상 제품이 석유로 만들어진다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "everyday": "adj. 日常的 | 일상의",
+     "products": "n. 产品（复数）| 제품",
+     "plastic": "adj. 塑料的 | 플라스틱",
+     "bottles": "n. 瓶子（复数）| 병",
+     "clothing": "n. 衣服 | 옷",
+     "made": "v. 制造（be made from）| 만들어진",
+     "petroleum": "n. 石油 | 석유"
+    },
+    "kg": {
+     "플라스틱": "塑料",
+     "병부터": "병 + 부터（从）",
+     "옷까지": "옷 + 까지（到）",
+     "많은": "许多",
+     "일상": "日常",
+     "제품이": "제품 + 이",
+     "석유로": "석유 + 로",
+     "만들어진다": "만들다 + -어지다 现在时"
+    },
+    "gram": [
+     {
+      "t": "be made of 与 be made from",
+      "d": "be made of：看得出原材料（a wooden table is made of wood）；be made from：原材料已改变（plastic is made from petroleum）。",
+      "ex": [
+       {
+        "en": "The table is made of wood.",
+        "zh": "桌子是木头做的。",
+        "ko": "그 탁자는 나무로 만들어졌다."
+       },
+       {
+        "en": "Wine is made from grapes.",
+        "zh": "葡萄酒是用葡萄酿的。",
+        "ko": "와인은 포도로 만든다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eojida",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The country exports large amounts of petroleum.",
+    "src": "",
+    "zh": "这个国家出口大量石油。",
+    "ko": "그 나라는 많은 양의 석유를 수출한다.",
+    "g": {
+     "country": "n. 国家 | 나라",
+     "exports": "v. 出口（三单）| 수출하다",
+     "large": "adj. 大的 | 많은",
+     "amounts": "n. 数量（复数）| 양",
+     "petroleum": "n. 石油 | 석유"
+    },
+    "kg": {
+     "그": "那个",
+     "나라는": "나라 + 는",
+     "많은": "多的",
+     "양의": "양 + 의",
+     "석유를": "석유 + 를",
+     "수출한다": "수출하다（出口）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "daneun",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "petroleum industry",
+    "zh": "石油工业",
+    "ko": "석유 산업"
+   },
+   {
+    "en": "crude oil",
+    "zh": "原油",
+    "ko": "원유"
+   }
+  ]
+ }
+]
