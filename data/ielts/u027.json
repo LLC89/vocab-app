@@ -1,0 +1,2929 @@
+[
+ {
+  "w": "bachelor",
+  "ipa": "/ˈbætʃələ(r)/",
+  "pos": "n.",
+  "zh": "学士；单身汉",
+  "ko": "학사；미혼 남성",
+  "kor": "haksa",
+  "mn": {
+   "r": "中古拉丁语 baccalarius“年轻骑士”",
+   "d": "原指尚未独立的年轻骑士/学徒 → 刚拿到第一级学位的人＝学士；也指未婚男子。Bachelor of Arts (BA) 文学学士；bachelor's degree 学士学位。",
+   "fam": [
+    "degree 学位",
+    "master 硕士",
+    "single 单身的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She earned a bachelor's degree in psychology before going on to medical school.",
+    "src": "雅思风格",
+    "zh": "她先获得了心理学学士学位，然后进入医学院学习。",
+    "ko": "그녀는 심리학 학사 학위를 받은 후 의과 대학원에 진학했다.",
+    "g": {
+     "earned": "v. 获得（过去式）| 받았다",
+     "bachelor's": "n. 学士的 | 학사",
+     "degree": "n. 学位 | 학위",
+     "psychology": "n. 心理学 | 심리학",
+     "before": "prep. 在……之前 | ~전에",
+     "going": "v. 继续（go on to 接着做）| 진학하다",
+     "medical": "adj. 医学的 | 의과",
+     "school": "n. 学院 | 대학원"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "심리학": "心理学",
+     "학사": "学士",
+     "학위를": "学位 + 를",
+     "받은": "받다 + 은",
+     "후": "后",
+     "의과": "医科",
+     "대학원에": "大学院 + 에",
+     "진학했다": "진학하다（升学）过去式"
+    },
+    "gram": [
+     {
+      "t": "go on to do",
+      "d": "go on to do = 接着做（另一件事）；go on doing = 继续做（同一件事）。",
+      "ex": [
+       {
+        "en": "After school, he went on to study law.",
+        "zh": "中学毕业后他接着学了法律。",
+        "ko": "고등학교 후 그는 이어서 법을 공부했다."
+       },
+       {
+        "en": "She went on talking.",
+        "zh": "她继续说个不停。",
+        "ko": "그녀는 계속 이야기했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He is still a bachelor.",
+    "src": "",
+    "zh": "他还是单身。",
+    "ko": "그는 아직 미혼이다.",
+    "g": {
+     "still": "adv. 仍然 | 아직",
+     "bachelor": "n. 单身汉 | 미혼 남성"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "아직": "还",
+     "미혼이다": "未婚 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bachelor's degree",
+    "zh": "学士学位",
+    "ko": "학사 학위"
+   },
+   {
+    "en": "Bachelor of Science",
+    "zh": "理学学士",
+    "ko": "이학사"
+   }
+  ]
+ },
+ {
+  "w": "master",
+  "ipa": "/ˈmɑːstə(r)/",
+  "pos": "n./v.",
+  "zh": "硕士；主人；大师；掌握，精通",
+  "ko": "석사；주인；대가；숙달하다",
+  "kor": "seoksa",
+  "mn": {
+   "r": "拉丁语 magister“主人；老师”",
+   "d": "magn/mag＝大（magnify 放大）。“大人物”＝主人、大师；学术上＝硕士。master's degree 硕士学位；master a skill 掌握技能；masterpiece 杰作。",
+   "fam": [
+    "expert 专家",
+    "learn 学会",
+    "bachelor 学士"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took him years to master the piano, but now he plays in concerts.",
+    "src": "雅思风格",
+    "zh": "他花了好几年才精通钢琴，如今他在音乐会上演奏。",
+    "ko": "그는 피아노를 마스터하는 데 몇 년이 걸렸지만 지금은 연주회에서 연주한다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "years": "n. 年（复数）| 몇 년",
+     "master": "v. 精通 | 마스터하다",
+     "piano": "n. 钢琴 | 피아노",
+     "plays": "v. 演奏 | 연주하다",
+     "concerts": "n. 音乐会（复数）| 연주회"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "피아노를": "钢琴 + 를",
+     "마스터하는": "마스터하다 + 는",
+     "데": "在……方面",
+     "몇": "几",
+     "년이": "年 + 이",
+     "걸렸지만": "걸리다 过去 + 지만",
+     "지금은": "现在 + 은",
+     "연주회에서": "演奏会 + 에서",
+     "연주한다": "연주하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "play + the + 乐器",
+      "d": "演奏乐器：play the piano/guitar（加 the）；进行球类运动：play football（不加 the）。",
+      "ex": [
+       {
+        "en": "She plays the violin.",
+        "zh": "她拉小提琴。",
+        "ko": "그녀는 바이올린을 켠다."
+       },
+       {
+        "en": "They play tennis on Sundays.",
+        "zh": "他们周日打网球。",
+        "ko": "그들은 일요일마다 테니스를 친다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "jiman",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She has a master's in finance.",
+    "src": "",
+    "zh": "她有金融学硕士学位。",
+    "ko": "그녀는 금융학 석사 학위가 있다.",
+    "g": {
+     "master's": "n. 硕士学位 | 석사 학위",
+     "finance": "n. 金融 | 금융학"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "금융학": "金融学",
+     "석사": "硕士",
+     "학위가": "学位 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "master's degree",
+    "zh": "硕士学位",
+    "ko": "석사 학위"
+   },
+   {
+    "en": "master a skill",
+    "zh": "掌握技能",
+    "ko": "기술을 익히다"
+   }
+  ]
+ },
+ {
+  "w": "doctor",
+  "ipa": "/ˈdɒktə(r)/",
+  "pos": "n.",
+  "zh": "医生；博士",
+  "ko": "의사；박사",
+  "kor": "baksa",
+  "mn": {
+   "r": "拉丁语 docere“教”",
+   "d": "doc＝教：document 文件、doctrine 学说。原意“教师、学者” → 最高学位的人＝博士；后来指医生。Doctor of Philosophy (PhD) 哲学博士；see a doctor 看病。",
+   "fam": [
+    "physician 内科医生",
+    "PhD 博士",
+    "surgeon 外科医生"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After seven years of research, she finally became a Doctor of Philosophy.",
+    "src": "雅思风格",
+    "zh": "经过七年的研究，她终于获得了哲学博士学位。",
+    "ko": "7년간의 연구 끝에 그녀는 마침내 박사 학위를 취득했다.",
+    "g": {
+     "after": "prep. 在……之后 | ~끝에",
+     "seven": "num. 七 | 7",
+     "years": "n. 年（复数）| 년",
+     "research": "n. 研究 | 연구",
+     "finally": "adv. 终于 | 마침내",
+     "became": "v. 成为（过去式）| 취득했다",
+     "doctor": "n. 博士 | 박사",
+     "philosophy": "n. 哲学 | 철학"
+    },
+    "kg": {
+     "7년간의": "七年间 + 의",
+     "연구": "研究",
+     "끝에": "末尾 + 에",
+     "그녀는": "她 + 는",
+     "마침내": "终于",
+     "박사": "博士",
+     "학위를": "学位 + 를",
+     "취득했다": "취득하다（取得）过去式"
+    },
+    "gram": [
+     {
+      "t": "finally / at last / in the end",
+      "d": "三者都表“终于、最后”；at last 带有盼了很久的感情色彩。",
+      "ex": [
+       {
+        "en": "At last, the rain stopped.",
+        "zh": "雨终于停了。",
+        "ko": "마침내 비가 그쳤다."
+       },
+       {
+        "en": "In the end, we took a taxi.",
+        "zh": "最后我们打了车。",
+        "ko": "결국 우리는 택시를 탔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "You should see a doctor.",
+    "src": "",
+    "zh": "你应该去看医生。",
+    "ko": "병원에 가 봐야 해.",
+    "g": {
+     "should": "modal. 应该 | ~해야 하다",
+     "see": "v. 看 | 가 보다",
+     "doctor": "n. 医生 | 의사"
+    },
+    "kg": {
+     "병원에": "病院 + 에",
+     "가": "가다 + 아",
+     "봐야": "보다 + 아야",
+     "해": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "see a doctor",
+    "zh": "看医生",
+    "ko": "진찰을 받다"
+   },
+   {
+    "en": "Doctor of Philosophy",
+    "zh": "哲学博士",
+    "ko": "박사 학위"
+   }
+  ]
+ },
+ {
+  "w": "fresher",
+  "ipa": "/ˈfreʃə(r)/",
+  "pos": "n.",
+  "zh": "（英）大学一年级新生",
+  "ko": "대학 신입생",
+  "kor": "sinipsaeng",
+  "mn": {
+   "r": "fresh(新的) + -er",
+   "d": "“新鲜的人”＝刚入学的大一新生（英式口语）。Freshers' Week 新生周。美式用 freshman。",
+   "fam": [
+    "freshman 大一新生",
+    "newcomer 新来者",
+    "undergraduate 本科生"
+   ]
+  },
+  "ex": [
+   {
+    "en": "During Freshers' Week, new students join clubs and make friends.",
+    "src": "雅思风格",
+    "zh": "在新生周期间，新生们加入社团并结交朋友。",
+    "ko": "신입생 주간 동안 새 학생들은 동아리에 가입하고 친구를 사귄다.",
+    "g": {
+     "during": "prep. 在……期间 | ~동안",
+     "freshers'": "n. 新生的 | 신입생",
+     "week": "n. 周 | 주간",
+     "new": "adj. 新的 | 새",
+     "students": "n. 学生（复数）| 학생들",
+     "join": "v. 加入 | 가입하다",
+     "clubs": "n. 社团（复数）| 동아리",
+     "make": "v. 结交 | 사귀다",
+     "friends": "n. 朋友（复数）| 친구"
+    },
+    "kg": {
+     "신입생": "新入生",
+     "주간": "周间",
+     "동안": "期间",
+     "새": "新",
+     "학생들은": "学生们 + 은",
+     "동아리에": "社团 + 에",
+     "가입하고": "가입하다 + 고",
+     "친구를": "朋友 + 를",
+     "사귄다": "사귀다（交往）现在时"
+    },
+    "gram": [
+     {
+      "t": "make friends (with)",
+      "d": "make friends (with sb) = （和某人）交朋友；friends 用复数。",
+      "ex": [
+       {
+        "en": "She makes friends easily.",
+        "zh": "她很容易交到朋友。",
+        "ko": "그녀는 친구를 쉽게 사귄다."
+       },
+       {
+        "en": "I made friends with my neighbour.",
+        "zh": "我和邻居成了朋友。",
+        "ko": "나는 이웃과 친구가 되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I was a nervous fresher.",
+    "src": "",
+    "zh": "我那时是个紧张的新生。",
+    "ko": "나는 긴장한 신입생이었다.",
+    "g": {
+     "nervous": "adj. 紧张的 | 긴장한",
+     "fresher": "n. 新生 | 신입생"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "긴장한": "紧张的",
+     "신입생이었다": "新入生 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Freshers' Week",
+    "zh": "新生周",
+    "ko": "신입생 주간"
+   }
+  ]
+ },
+ {
+  "w": "sophomore",
+  "ipa": "/ˈsɒfəmɔː(r)/",
+  "pos": "n.",
+  "zh": "（美）大学二年级学生；高中二年级学生",
+  "ko": "대학 2학년생；고교 2학년생",
+  "kor": "ihangnyeonsaeng",
+  "mn": {
+   "r": "soph(智慧) + mor(愚笨)",
+   "d": "sophos 智慧（philosophy 哲学）+ moros 愚笨（moron 笨蛋）。“学了一年、半聪明半傻”的人＝二年级学生，很形象。sophomore year 大二。",
+   "fam": [
+    "freshman 大一",
+    "junior 大三",
+    "senior 大四"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As a sophomore, he finally chose to major in computer science.",
+    "src": "雅思风格",
+    "zh": "大二时，他终于选择了计算机科学专业。",
+    "ko": "2학년 때 그는 마침내 컴퓨터 공학을 전공하기로 결정했다.",
+    "g": {
+     "sophomore": "n. 二年级学生 | 2학년",
+     "finally": "adv. 终于 | 마침내",
+     "chose": "v. 选择（choose 过去式）| 결정했다",
+     "major": "v. 主修 | 전공하다",
+     "computer": "n. 计算机 | 컴퓨터",
+     "science": "n. 科学 | 공학"
+    },
+    "kg": {
+     "2학년": "二学年",
+     "때": "时候",
+     "그는": "他 + 는",
+     "마침내": "终于",
+     "컴퓨터": "电脑",
+     "공학을": "工学 + 을",
+     "전공하기로": "전공하다 + 기로",
+     "결정했다": "결정하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "as 表示身份",
+      "d": "as + 名词 = 作为……；在……时期。",
+      "ex": [
+       {
+        "en": "As a child, I lived in Busan.",
+        "zh": "小时候我住在釜山。",
+        "ko": "어렸을 때 나는 부산에 살았다."
+       },
+       {
+        "en": "As your teacher, I must warn you.",
+        "zh": "作为你的老师，我必须提醒你。",
+        "ko": "선생님으로서 경고해야겠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giro_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is a sophomore in high school.",
+    "src": "",
+    "zh": "她读高二。",
+    "ko": "그녀는 고등학교 2학년이다.",
+    "g": {
+     "sophomore": "n. 二年级学生 | 2학년",
+     "high": "adj. 高的 | 고등",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "고등학교": "高等学校",
+     "2학년이다": "二学年 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sophomore year",
+    "zh": "大学二年级",
+    "ko": "2학년"
+   }
+  ]
+ },
+ {
+  "w": "junior",
+  "ipa": "/ˈdʒuːniə(r)/",
+  "pos": "adj./n.",
+  "zh": "年少的；资历浅的；（美）大三学生",
+  "ko": "손아래의；하급의；3학년생",
+  "kor": "hageubui",
+  "mn": {
+   "r": "拉丁语 juvenis“年轻的”比较级",
+   "d": "与 juvenile 少年的 同源。junior 级别低的、年少的；美式大学/高中三年级学生。junior school 小学（英）；junior staff 初级员工。反义 senior。",
+   "fam": [
+    "younger 较年轻的",
+    "subordinate 下级",
+    "senior 资深的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Junior doctors often work very long hours in hospitals.",
+    "src": "雅思风格",
+    "zh": "初级医生在医院里常常工作很长时间。",
+    "ko": "수련의들은 병원에서 종종 매우 오랜 시간 일한다.",
+    "g": {
+     "junior": "adj. 资历浅的 | 수련",
+     "doctors": "n. 医生（复数）| 의들",
+     "often": "adv. 经常 | 종종",
+     "work": "v. 工作 | 일하다",
+     "very": "adv. 非常 | 매우",
+     "long": "adj. 长的 | 오랜",
+     "hours": "n. 小时（复数）| 시간",
+     "hospitals": "n. 医院（复数）| 병원"
+    },
+    "kg": {
+     "수련의들은": "修炼医们 + 은",
+     "병원에서": "病院 + 에서",
+     "종종": "常常",
+     "매우": "非常",
+     "오랜": "长久的",
+     "시간": "时间",
+     "일한다": "일하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "be junior/senior to sb",
+      "d": "be junior/senior to sb = 比某人资历浅/深（用 to 而不是 than）。",
+      "ex": [
+       {
+        "en": "He is junior to me.",
+        "zh": "他比我资历浅。",
+        "ko": "그는 나보다 후배다."
+       },
+       {
+        "en": "She is two years senior to him.",
+        "zh": "她比他高两届。",
+        "ko": "그녀는 그보다 2년 선배다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He is a junior at Yale.",
+    "src": "",
+    "zh": "他是耶鲁的大三学生。",
+    "ko": "그는 예일대 3학년이다.",
+    "g": {
+     "junior": "n. 大三学生 | 3학년",
+     "yale": "n. 耶鲁大学 | 예일대"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "예일대": "耶鲁大",
+     "3학년이다": "三学年 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "junior school",
+    "zh": "小学（英）",
+    "ko": "초등학교"
+   },
+   {
+    "en": "junior staff",
+    "zh": "初级员工",
+    "ko": "하급 직원"
+   }
+  ]
+ },
+ {
+  "w": "senior",
+  "ipa": "/ˈsiːniə(r)/",
+  "pos": "adj./n.",
+  "zh": "年长的；资深的；高级的；（美）大四学生",
+  "ko": "연장의；선임의；상급의；4학년생",
+  "kor": "seonimui",
+  "mn": {
+   "r": "拉丁语 senex“老人”比较级",
+   "d": "sen＝老（senate 元老院）。senior 级别高、年长；美式大学/高中四年级学生。senior citizen 老年人；senior manager 高级经理。",
+   "fam": [
+    "elder 年长的",
+    "superior 上级",
+    "junior 资历浅的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She was promoted to a senior position after only three years.",
+    "src": "雅思风格",
+    "zh": "仅仅三年后，她就被提升到了高级职位。",
+    "ko": "그녀는 불과 3년 만에 고위직으로 승진했다.",
+    "g": {
+     "promoted": "v. 提升（过去分词）| 승진했다",
+     "senior": "adj. 高级的 | 고위",
+     "position": "n. 职位 | 직",
+     "after": "prep. 在……之后 | ~만에",
+     "only": "adv. 仅仅 | 불과",
+     "three": "num. 三 | 3",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "불과": "不过",
+     "3년": "三年",
+     "만에": "经过……之后",
+     "고위직으로": "高位职 + 으로",
+     "승진했다": "승진하다（升职）过去式"
+    },
+    "gram": [
+     {
+      "t": "be promoted to",
+      "d": "be promoted (to + 职位) = 被提升（为……）。",
+      "ex": [
+       {
+        "en": "He was promoted to manager.",
+        "zh": "他被提升为经理。",
+        "ko": "그는 매니저로 승진했다."
+       },
+       {
+        "en": "She hopes to be promoted soon.",
+        "zh": "她希望很快升职。",
+        "ko": "그녀는 곧 승진하기를 바란다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Senior citizens travel free.",
+    "src": "",
+    "zh": "老年人乘车免费。",
+    "ko": "노인은 무료로 탑승한다.",
+    "g": {
+     "senior": "adj. 年长的 | 노",
+     "citizens": "n. 公民（复数）| 인",
+     "travel": "v. 出行 | 탑승하다",
+     "free": "adv. 免费地 | 무료로"
+    },
+    "kg": {
+     "노인은": "老人 + 은",
+     "무료로": "无料 + 로",
+     "탑승한다": "탑승하다（乘坐）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "senior citizen",
+    "zh": "老年人",
+    "ko": "노인"
+   },
+   {
+    "en": "senior manager",
+    "zh": "高级经理",
+    "ko": "선임 관리자"
+   }
+  ]
+ },
+ {
+  "w": "alumni",
+  "ipa": "/əˈlʌmnaɪ/",
+  "pos": "n.",
+  "zh": "（复数）校友；毕业生",
+  "ko": "동문；졸업생들",
+  "kor": "dongmun",
+  "mn": {
+   "r": "拉丁语 alere“养育”",
+   "d": "alumnus 男校友（单数）→ alumni（复数）；alumna 女校友 → alumnae。alma mater 母校同源（“养育人的母亲”）。alumni association 校友会。",
+   "fam": [
+    "graduates 毕业生",
+    "former students 校友",
+    "alma mater 母校"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Famous alumni of the university include two prime ministers and a Nobel Prize winner.",
+    "src": "雅思风格",
+    "zh": "这所大学的著名校友包括两位首相和一位诺贝尔奖得主。",
+    "ko": "그 대학의 유명한 동문으로는 총리 두 명과 노벨상 수상자 한 명이 있다.",
+    "g": {
+     "famous": "adj. 著名的 | 유명한",
+     "alumni": "n. 校友（复数）| 동문",
+     "university": "n. 大学 | 대학",
+     "include": "v. 包括 | 포함하다",
+     "two": "num. 二 | 두",
+     "prime": "adj. 首要的 | 총",
+     "ministers": "n. 部长（prime minister 首相）| 리",
+     "nobel": "n. 诺贝尔 | 노벨",
+     "prize": "n. 奖 | 상",
+     "winner": "n. 获奖者 | 수상자"
+    },
+    "kg": {
+     "그": "那个",
+     "대학의": "大学 + 의",
+     "유명한": "有名的",
+     "동문으로는": "同门 + 으로 + 는",
+     "총리": "总理",
+     "두": "两",
+     "명과": "名 + 과",
+     "노벨상": "诺贝尔奖",
+     "수상자": "受赏者",
+     "한": "一",
+     "명이": "名 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "拉丁复数",
+      "d": "一些学术词保留拉丁复数：alumnus → alumni；datum → data；criterion → criteria；phenomenon → phenomena。",
+      "ex": [
+       {
+        "en": "These criteria are important.",
+        "zh": "这些标准很重要。",
+        "ko": "이 기준들은 중요하다."
+       },
+       {
+        "en": "Strange phenomena were observed.",
+        "zh": "观察到了奇怪的现象。",
+        "ko": "이상한 현상들이 관찰되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He donated money to the alumni fund.",
+    "src": "",
+    "zh": "他向校友基金捐了款。",
+    "ko": "그는 동문 기금에 돈을 기부했다.",
+    "g": {
+     "donated": "v. 捐赠（过去式）| 기부했다",
+     "money": "n. 钱 | 돈",
+     "alumni": "n. 校友 | 동문",
+     "fund": "n. 基金 | 기금"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "동문": "同门",
+     "기금에": "基金 + 에",
+     "돈을": "钱 + 을",
+     "기부했다": "기부하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "alumni association",
+    "zh": "校友会",
+    "ko": "동문회"
+   }
+  ]
+ },
+ {
+  "w": "campus",
+  "ipa": "/ˈkæmpəs/",
+  "pos": "n.",
+  "zh": "（大学）校园；校区",
+  "ko": "캠퍼스；교정",
+  "kor": "kaempeoseu",
+  "mn": {
+   "r": "拉丁语 campus“田野”",
+   "d": "与 camp（营地）、champion 同源：“一片开阔的场地”＝校园。on campus 在校内；off campus 校外；campus life 校园生活。",
+   "fam": [
+    "grounds 场地",
+    "university 大学",
+    "site 场所"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most first-year students live on campus in university halls.",
+    "src": "雅思风格",
+    "zh": "大多数一年级学生住在校内的大学宿舍里。",
+    "ko": "대부분의 1학년 학생들은 캠퍼스 내 기숙사에 산다.",
+    "g": {
+     "most": "adj. 大多数 | 대부분",
+     "first-year": "adj. 一年级的 | 1학년",
+     "students": "n. 学生（复数）| 학생들",
+     "live": "v. 居住 | 살다",
+     "campus": "n. 校园 | 캠퍼스",
+     "university": "n. 大学 | 대학",
+     "halls": "n. 宿舍（复数）| 기숙사"
+    },
+    "kg": {
+     "대부분의": "大部分 + 의",
+     "1학년": "一学年",
+     "학생들은": "学生们 + 은",
+     "캠퍼스": "校园",
+     "내": "内",
+     "기숙사에": "寄宿舍 + 에",
+     "산다": "살다 现在时"
+    },
+    "gram": [
+     {
+      "t": "on campus / off campus",
+      "d": "在校内用 on campus（不加冠词）；在校外 off campus。",
+      "ex": [
+       {
+        "en": "There is a gym on campus.",
+        "zh": "校内有健身房。",
+        "ko": "캠퍼스 안에 체육관이 있다."
+       },
+       {
+        "en": "Many students rent flats off campus.",
+        "zh": "许多学生在校外租房。",
+        "ko": "많은 학생들이 학교 밖에서 집을 빌린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The campus is beautiful in spring.",
+    "src": "",
+    "zh": "春天的校园很美。",
+    "ko": "봄의 캠퍼스는 아름답다.",
+    "g": {
+     "campus": "n. 校园 | 캠퍼스",
+     "beautiful": "adj. 美丽的 | 아름다운",
+     "spring": "n. 春天 | 봄"
+    },
+    "kg": {
+     "봄의": "春天 + 의",
+     "캠퍼스는": "校园 + 는",
+     "아름답다": "美丽"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on campus",
+    "zh": "在校内",
+    "ko": "교내에서"
+   },
+   {
+    "en": "campus life",
+    "zh": "校园生活",
+    "ko": "캠퍼스 생활"
+   }
+  ]
+ },
+ {
+  "w": "orientation",
+  "ipa": "/ˌɔːriənˈteɪʃn/",
+  "pos": "n.",
+  "zh": "新生入学教育；方向；取向",
+  "ko": "오리엔테이션；방향；성향",
+  "kor": "orientesyeon",
+  "mn": {
+   "r": "orient(东方；定方向) + -ation",
+   "d": "orient 原指“太阳升起的东方”，古人以东方定方向 → orientation 定向、方向感；新生“熟悉方向”的介绍活动＝入学教育。sexual orientation 性取向。",
+   "fam": [
+    "introduction 介绍",
+    "direction 方向",
+    "induction 入职培训"
+   ]
+  },
+  "ex": [
+   {
+    "en": "All new students must attend an orientation session on their first day.",
+    "src": "雅思风格",
+    "zh": "所有新生第一天都必须参加入学说明会。",
+    "ko": "모든 신입생은 첫날 오리엔테이션에 참석해야 한다.",
+    "g": {
+     "all": "det. 所有 | 모든",
+     "new": "adj. 新的 | 신",
+     "students": "n. 学生（复数）| 입생",
+     "must": "modal. 必须 | ~해야 한다",
+     "attend": "v. 参加 | 참석하다",
+     "orientation": "n. 入学教育 | 오리엔테이션",
+     "session": "n. （一段）会议 | 시간",
+     "their": "pron. 他们的 | 그들의",
+     "first": "adj. 第一的 | 첫",
+     "day": "n. 天 | 날"
+    },
+    "kg": {
+     "모든": "所有",
+     "신입생은": "新入生 + 은",
+     "첫날": "第一天",
+     "오리엔테이션에": "入学教育 + 에",
+     "참석해야": "참석하다（参加）+ 여야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "attend 的用法",
+      "d": "attend 是及物动词：attend a meeting/class/school（不加 to）。",
+      "ex": [
+       {
+        "en": "He didn't attend the meeting.",
+        "zh": "他没参加会议。",
+        "ko": "그는 회의에 참석하지 않았다."
+       },
+       {
+        "en": "She attends a local school.",
+        "zh": "她在当地一所学校上学。",
+        "ko": "그녀는 지역 학교에 다닌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I lost my sense of orientation.",
+    "src": "",
+    "zh": "我迷失了方向感。",
+    "ko": "나는 방향 감각을 잃었다.",
+    "g": {
+     "lost": "v. 失去（过去式）| 잃었다",
+     "sense": "n. 感觉 | 감각",
+     "orientation": "n. 方向 | 방향"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "방향": "方向",
+     "감각을": "感觉 + 을",
+     "잃었다": "잃다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "orientation week",
+    "zh": "新生迎新周",
+    "ko": "오리엔테이션 주간"
+   }
+  ]
+ },
+ {
+  "w": "platform",
+  "ipa": "/ˈplætfɔːm/",
+  "pos": "n.",
+  "zh": "平台；站台；讲台；（政党）纲领",
+  "ko": "플랫폼；승강장；연단；강령",
+  "kor": "peullaetpom",
+  "mn": {
+   "r": "plat(平的) + form(形状)",
+   "d": "“平平的一块形状”＝台子：站台、讲台；引申为网络平台、政治纲领。online learning platform 在线学习平台；platform 3 三号站台。",
+   "fam": [
+    "stage 舞台",
+    "podium 讲台",
+    "system 系统"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The university uses an online platform where students can submit their essays.",
+    "src": "雅思风格",
+    "zh": "这所大学使用一个在线平台，学生可以在上面提交论文。",
+    "ko": "그 대학은 학생들이 과제물을 제출할 수 있는 온라인 플랫폼을 사용한다.",
+    "g": {
+     "university": "n. 大学 | 대학",
+     "uses": "v. 使用 | 사용하다",
+     "online": "adj. 在线的 | 온라인",
+     "platform": "n. 平台 | 플랫폼",
+     "where": "adv. （关系副词）在那里 | ~는",
+     "students": "n. 学生（复数）| 학생들",
+     "submit": "v. 提交 | 제출하다",
+     "their": "pron. 他们的 | 그들의",
+     "essays": "n. 论文（复数）| 과제물"
+    },
+    "kg": {
+     "그": "那个",
+     "대학은": "大学 + 은",
+     "학생들이": "学生们 + 이",
+     "과제물을": "课题物 + 을",
+     "제출할": "제출하다 + ㄹ",
+     "수": "可能",
+     "있는": "있다 + 는",
+     "온라인": "在线",
+     "플랫폼을": "平台 + 을",
+     "사용한다": "사용하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "where 引导定语从句",
+      "d": "where 在定语从句中作地点状语，= in/on/at which。",
+      "ex": [
+       {
+        "en": "This is the town where I was born.",
+        "zh": "这是我出生的小镇。",
+        "ko": "여기가 내가 태어난 마을이다."
+       },
+       {
+        "en": "I know a café where we can talk.",
+        "zh": "我知道一家能聊天的咖啡馆。",
+        "ko": "이야기할 수 있는 카페를 안다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The train leaves from platform two.",
+    "src": "",
+    "zh": "火车从二号站台出发。",
+    "ko": "기차는 2번 승강장에서 출발한다.",
+    "g": {
+     "train": "n. 火车 | 기차",
+     "leaves": "v. 离开 | 출발하다",
+     "from": "prep. 从 | ~에서",
+     "platform": "n. 站台 | 승강장",
+     "two": "num. 二 | 2"
+    },
+    "kg": {
+     "기차는": "汽车（火车）+ 는",
+     "2번": "二号",
+     "승강장에서": "升降场 + 에서",
+     "출발한다": "출발하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "online platform",
+    "zh": "在线平台",
+    "ko": "온라인 플랫폼"
+   }
+  ]
+ },
+ {
+  "w": "coed",
+  "ipa": "/ˌkəʊˈed/",
+  "pos": "adj./n.",
+  "zh": "男女同校的；（美，旧）女大学生",
+  "ko": "남녀 공학의；여대생",
+  "kor": "namnyeo gonghak",
+  "mn": {
+   "r": "co-educational 的缩写",
+   "d": "co(共同) + ed(ucation)：男女共同接受教育＝男女同校的。a coed school 男女同校的学校；反义 single-sex school 单性别学校。",
+   "fam": [
+    "mixed 混合的",
+    "co-educational 男女同校的",
+    "single-sex 单性别的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Research shows mixed results on whether coed schools are better than single-sex ones.",
+    "src": "雅思风格",
+    "zh": "关于男女同校是否优于单性别学校，研究结果不一。",
+    "ko": "남녀 공학이 단성 학교보다 나은지에 대한 연구 결과는 엇갈린다.",
+    "g": {
+     "research": "n. 研究 | 연구",
+     "shows": "v. 显示 | 보여 주다",
+     "mixed": "adj. 混合的；好坏参半的 | 엇갈린",
+     "results": "n. 结果（复数）| 결과",
+     "whether": "conj. 是否 | ~인지",
+     "coed": "adj. 男女同校的 | 남녀 공학",
+     "schools": "n. 学校（复数）| 학교",
+     "better": "adj. 更好的 | 나은",
+     "single-sex": "adj. 单性别的 | 단성",
+     "ones": "pron. （代替 schools）| 것"
+    },
+    "kg": {
+     "남녀": "男女",
+     "공학이": "共学 + 이",
+     "단성": "单性",
+     "학교보다": "学校 + 보다",
+     "나은지에": "낫다 + 은지 + 에",
+     "대한": "关于",
+     "연구": "研究",
+     "결과는": "结果 + 는",
+     "엇갈린다": "엇갈리다（交错）现在时"
+    },
+    "gram": [
+     {
+      "t": "one / ones 代替名词",
+      "d": "one/ones 代替前面提到的可数名词，避免重复。",
+      "ex": [
+       {
+        "en": "I don't like this shirt. Show me another one.",
+        "zh": "我不喜欢这件衬衫，给我看看别的。",
+        "ko": "이 셔츠는 마음에 안 들어요. 다른 걸 보여 주세요."
+       },
+       {
+        "en": "The old shoes are better than the new ones.",
+        "zh": "旧鞋比新鞋好。",
+        "ko": "헌 신발이 새 신발보다 낫다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I went to a coed school.",
+    "src": "",
+    "zh": "我上的是男女同校的学校。",
+    "ko": "나는 남녀 공학에 다녔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 다녔다",
+     "coed": "adj. 男女同校的 | 남녀 공학",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "남녀": "男女",
+     "공학에": "共学 + 에",
+     "다녔다": "다니다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "coed school",
+    "zh": "男女同校",
+    "ko": "남녀 공학"
+   }
+  ]
+ },
+ {
+  "w": "register",
+  "ipa": "/ˈredʒɪstə(r)/",
+  "pos": "v./n.",
+  "zh": "登记；注册；记录；登记簿；花名册",
+  "ko": "등록하다；기록하다；명부；출석부",
+  "kor": "deungnokada",
+  "mn": {
+   "r": "re(回) + gist(带来)",
+   "d": "gest/gist＝带来、记录（suggest 建议）。“把事情带回来记录下”＝登记。register for a course 报名课程；take the register 点名；registration n. 注册。",
+   "fam": [
+    "enrol 注册",
+    "record 记录",
+    "sign up 报名"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students must register for their courses before the end of September.",
+    "src": "雅思风格",
+    "zh": "学生必须在九月底之前注册课程。",
+    "ko": "학생들은 9월 말 이전에 수강 신청을 해야 한다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "must": "modal. 必须 | ~해야 한다",
+     "register": "v. 注册 | 신청하다",
+     "their": "pron. 他们的 | 그들의",
+     "courses": "n. 课程（复数）| 수강",
+     "before": "prep. 在……之前 | ~이전에",
+     "end": "n. 末尾 | 말",
+     "september": "n. 九月 | 9월"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "9월": "九月",
+     "말": "末",
+     "이전에": "以前 + 에",
+     "수강": "受讲（听课）",
+     "신청을": "申请 + 을",
+     "해야": "하다 + 여야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "register for / with",
+      "d": "register for + 课程/活动 = 报名参加；register with + 机构 = 在……登记。",
+      "ex": [
+       {
+        "en": "I registered for a yoga class.",
+        "zh": "我报了瑜伽课。",
+        "ko": "나는 요가 수업에 등록했다."
+       },
+       {
+        "en": "You must register with a doctor.",
+        "zh": "你必须在医生处登记。",
+        "ko": "의사에게 등록해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The teacher took the register.",
+    "src": "",
+    "zh": "老师点了名。",
+    "ko": "선생님이 출석을 불렀다.",
+    "g": {
+     "teacher": "n. 老师 | 선생님",
+     "took": "v. 做（take the register 点名）| 불렀다",
+     "register": "n. 花名册 | 출석부"
+    },
+    "kg": {
+     "선생님이": "老师 + 이",
+     "출석을": "出席 + 을",
+     "불렀다": "부르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "register for",
+    "zh": "报名参加",
+    "ko": "~에 등록하다"
+   },
+   {
+    "en": "take the register",
+    "zh": "点名",
+    "ko": "출석을 부르다"
+   }
+  ]
+ },
+ {
+  "w": "roster",
+  "ipa": "/ˈrɒstə(r)/",
+  "pos": "n.",
+  "zh": "值班表；花名册；名单",
+  "ko": "근무표；명단；명부",
+  "kor": "myeongdan",
+  "mn": {
+   "r": "荷兰语 rooster“格子；烤架”",
+   "d": "原指“烤架”，值班表上横竖交错的格子很像烤架 → 名单、值勤表。duty roster 值班表；on the roster 在名单上。",
+   "fam": [
+    "rota 轮值表",
+    "list 名单",
+    "schedule 时间表"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The cleaning roster shows which student is responsible for each day.",
+    "src": "雅思风格",
+    "zh": "值日表显示了每天由哪位学生负责。",
+    "ko": "청소 당번표에는 매일 어느 학생이 담당하는지 나와 있다.",
+    "g": {
+     "cleaning": "n. 打扫 | 청소",
+     "roster": "n. 值班表 | 당번표",
+     "shows": "v. 显示 | 나와 있다",
+     "which": "det. 哪个 | 어느",
+     "student": "n. 学生 | 학생",
+     "responsible": "adj. 负责的 | 담당하는",
+     "each": "det. 每个 | 매",
+     "day": "n. 天 | 일"
+    },
+    "kg": {
+     "청소": "清扫",
+     "당번표에는": "当番表 + 에 + 는",
+     "매일": "每日",
+     "어느": "哪个",
+     "학생이": "学生 + 이",
+     "담당하는지": "담당하다 + 는지",
+     "나와": "나오다 + 아",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be responsible for",
+      "d": "be responsible for (doing) sth = 对……负责。",
+      "ex": [
+       {
+        "en": "Who is responsible for this mess?",
+        "zh": "谁该为这一团糟负责？",
+        "ko": "이 엉망은 누구 책임이야?"
+       },
+       {
+        "en": "She is responsible for training staff.",
+        "zh": "她负责培训员工。",
+        "ko": "그녀는 직원 교육을 담당한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "ji_whether",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Check the roster for your shift.",
+    "src": "",
+    "zh": "查一下值班表看你的班次。",
+    "ko": "근무표에서 네 교대 시간을 확인해.",
+    "g": {
+     "check": "v. 查看 | 확인하다",
+     "roster": "n. 值班表 | 근무표",
+     "your": "pron. 你的 | 너의",
+     "shift": "n. 班次 | 교대 시간"
+    },
+    "kg": {
+     "근무표에서": "勤务表 + 에서",
+     "네": "你的",
+     "교대": "交代（轮班）",
+     "시간을": "时间 + 을",
+     "확인해": "확인하다 + 여"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "duty roster",
+    "zh": "值班表",
+    "ko": "당번표"
+   }
+  ]
+ },
+ {
+  "w": "enrol",
+  "ipa": "/ɪnˈrəʊl/",
+  "pos": "v.",
+  "zh": "注册；入学；招收",
+  "ko": "등록하다；입학하다",
+  "kor": "ipakada",
+  "mn": {
+   "r": "en(使进入) + rol(名册)",
+   "d": "roll＝名册：“把名字写进名册”＝注册入学。enrol on/in a course 报读课程；enrolment n. 注册人数。美式拼作 enroll。",
+   "fam": [
+    "register 注册",
+    "sign up 报名",
+    "admit 接纳"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Over two thousand students enrolled on the free online English course.",
+    "src": "雅思风格",
+    "zh": "超过两千名学生报读了这门免费的在线英语课程。",
+    "ko": "2천 명이 넘는 학생들이 무료 온라인 영어 강좌에 등록했다.",
+    "g": {
+     "over": "prep. 超过 | 넘는",
+     "two": "num. 二 | 2",
+     "thousand": "num. 千 | 천",
+     "students": "n. 学生（复数）| 학생들",
+     "enrolled": "v. 注册（过去式）| 등록했다",
+     "free": "adj. 免费的 | 무료",
+     "online": "adj. 在线的 | 온라인",
+     "english": "adj. 英语的 | 영어",
+     "course": "n. 课程 | 강좌"
+    },
+    "kg": {
+     "2천": "两千",
+     "명이": "名 + 이",
+     "넘는": "넘다 + 는",
+     "학생들이": "学生们 + 이",
+     "무료": "无料",
+     "온라인": "在线",
+     "영어": "英语",
+     "강좌에": "讲座 + 에",
+     "등록했다": "등록하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "over / more than + 数字",
+      "d": "over 和 more than 都可表示“超过……”。",
+      "ex": [
+       {
+        "en": "Over 100 people came.",
+        "zh": "来了一百多人。",
+        "ko": "100명이 넘는 사람이 왔다."
+       },
+       {
+        "en": "It costs more than £50.",
+        "zh": "它要五十多英镑。",
+        "ko": "50파운드가 넘는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She enrolled her son in a music school.",
+    "src": "",
+    "zh": "她给儿子报了音乐学校。",
+    "ko": "그녀는 아들을 음악 학교에 등록시켰다.",
+    "g": {
+     "enrolled": "v. 使注册（过去式）| 등록시켰다",
+     "son": "n. 儿子 | 아들",
+     "music": "n. 音乐 | 음악",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "아들을": "儿子 + 을",
+     "음악": "音乐",
+     "학교에": "学校 + 에",
+     "등록시켰다": "등록시키다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "sikida",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "enrol on a course",
+    "zh": "报读课程",
+    "ko": "강좌에 등록하다"
+   }
+  ]
+ },
+ {
+  "w": "matriculation",
+  "ipa": "/məˌtrɪkjuˈleɪʃn/",
+  "pos": "n.",
+  "zh": "（大学）录取注册；入学考试",
+  "ko": "대학 입학 허가；입학 등록",
+  "kor": "ipak deungnok",
+  "mn": {
+   "r": "matricula(名册) + -ation",
+   "d": "拉丁语 matrix“母体；登记册”→ matricula 名册。“名字被正式登记进大学名册”＝录取入学。matriculate v. 被录取入学。",
+   "fam": [
+    "enrolment 注册",
+    "admission 录取",
+    "registration 登记"
+   ]
+  },
+  "ex": [
+   {
+    "en": "At Oxford, new students wear formal gowns for their matriculation ceremony.",
+    "src": "雅思风格",
+    "zh": "在牛津，新生们穿着正式的长袍参加入学典礼。",
+    "ko": "옥스퍼드에서 신입생들은 입학식 때 정식 가운을 입는다.",
+    "g": {
+     "oxford": "n. 牛津 | 옥스퍼드",
+     "new": "adj. 新的 | 신",
+     "students": "n. 学生（复数）| 입생들",
+     "wear": "v. 穿 | 입다",
+     "formal": "adj. 正式的 | 정식",
+     "gowns": "n. 长袍（复数）| 가운",
+     "their": "pron. 他们的 | 그들의",
+     "matriculation": "n. 入学注册 | 입학",
+     "ceremony": "n. 典礼 | 식"
+    },
+    "kg": {
+     "옥스퍼드에서": "牛津 + 에서",
+     "신입생들은": "新入生们 + 은",
+     "입학식": "入学式",
+     "때": "时候",
+     "정식": "正式",
+     "가운을": "长袍 + 을",
+     "입는다": "입다 现在时"
+    },
+    "gram": [
+     {
+      "t": "wear 与 put on",
+      "d": "wear 表示“穿着”的状态；put on 表示“穿上”的动作。",
+      "ex": [
+       {
+        "en": "She is wearing a red dress.",
+        "zh": "她穿着一条红裙子。",
+        "ko": "그녀는 빨간 드레스를 입고 있다."
+       },
+       {
+        "en": "Put on your coat.",
+        "zh": "穿上外套。",
+        "ko": "코트를 입어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Matriculation takes place in October.",
+    "src": "",
+    "zh": "入学注册在十月进行。",
+    "ko": "입학 등록은 10월에 진행된다.",
+    "g": {
+     "matriculation": "n. 入学注册 | 입학 등록",
+     "takes": "v. 发生（take place）| 진행되다",
+     "place": "n. 地方 | 장소",
+     "october": "n. 十月 | 10월"
+    },
+    "kg": {
+     "입학": "入学",
+     "등록은": "登录 + 은",
+     "10월에": "十月 + 에",
+     "진행된다": "진행되다（进行）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "matriculation ceremony",
+    "zh": "入学典礼",
+    "ko": "입학식"
+   }
+  ]
+ },
+ {
+  "w": "accommodation",
+  "ipa": "/əˌkɒməˈdeɪʃn/",
+  "pos": "n.",
+  "zh": "住处；膳宿；适应",
+  "ko": "숙소；숙박 시설；적응",
+  "kor": "sukso",
+  "mn": {
+   "r": "ac(加强) + commod(方便) + -ation",
+   "d": "commod＝方便、合适（commodity 商品）。“提供方便”＝住处。英式不可数：student accommodation 学生宿舍。拼写注意双 c 双 m。",
+   "fam": [
+    "housing 住房",
+    "lodging 住所",
+    "dormitory 宿舍"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Finding affordable accommodation is one of the biggest challenges for international students.",
+    "src": "雅思风格",
+    "zh": "找到负担得起的住处是国际学生面临的最大挑战之一。",
+    "ko": "저렴한 숙소를 찾는 것은 유학생들에게 가장 큰 어려움 중 하나다.",
+    "g": {
+     "finding": "v. 找到（动名词）| 찾는 것",
+     "affordable": "adj. 负担得起的 | 저렴한",
+     "accommodation": "n. 住处 | 숙소",
+     "biggest": "adj. 最大的 | 가장 큰",
+     "challenges": "n. 挑战（复数）| 어려움",
+     "international": "adj. 国际的 | 유학",
+     "students": "n. 学生（复数）| 생들"
+    },
+    "kg": {
+     "저렴한": "低廉的",
+     "숙소를": "宿所 + 를",
+     "찾는": "찾다 + 는",
+     "것은": "것 + 은",
+     "유학생들에게": "留学生们 + 에게",
+     "가장": "最",
+     "큰": "大的",
+     "어려움": "困难",
+     "중": "中",
+     "하나다": "一个 + 다"
+    },
+    "gram": [
+     {
+      "t": "one of the + 最高级 + 复数名词",
+      "d": "one of the + 形容词最高级 + 复数名词 = 最……的之一；谓语用单数。",
+      "ex": [
+       {
+        "en": "She is one of the best students.",
+        "zh": "她是最好的学生之一。",
+        "ko": "그녀는 가장 우수한 학생 중 한 명이다."
+       },
+       {
+        "en": "It is one of the oldest cities in Europe.",
+        "zh": "它是欧洲最古老的城市之一。",
+        "ko": "그곳은 유럽에서 가장 오래된 도시 중 하나다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The price includes accommodation.",
+    "src": "",
+    "zh": "价格包含住宿。",
+    "ko": "가격에 숙박이 포함되어 있다.",
+    "g": {
+     "price": "n. 价格 | 가격",
+     "includes": "v. 包括 | 포함하다",
+     "accommodation": "n. 住宿 | 숙박"
+    },
+    "kg": {
+     "가격에": "价格 + 에",
+     "숙박이": "宿泊 + 이",
+     "포함되어": "포함되다 + 어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_subj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "student accommodation",
+    "zh": "学生宿舍",
+    "ko": "학생 기숙사"
+   }
+  ]
+ },
+ {
+  "w": "don",
+  "ipa": "/dɒn/",
+  "pos": "n./v.",
+  "zh": "（牛津、剑桥的）大学教师；穿上，戴上",
+  "ko": "（옥스퍼드·케임브리지의）교수；입다",
+  "kor": "gyosu",
+  "mn": {
+   "r": "拉丁语 dominus“主人”",
+   "d": "西班牙语 Don（先生）同源：牛津剑桥称教师为 don（尊称）。动词 don = do on 的缩合：穿上（正式用语）；反义 doff 脱下。",
+   "fam": [
+    "tutor 导师",
+    "fellow 院士",
+    "put on 穿上"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As a young don at Cambridge, he taught ancient history to small groups of students.",
+    "src": "雅思风格",
+    "zh": "作为剑桥的年轻教师，他给小组学生教古代史。",
+    "ko": "케임브리지의 젊은 교수로서 그는 소규모 학생들에게 고대사를 가르쳤다.",
+    "g": {
+     "young": "adj. 年轻的 | 젊은",
+     "don": "n. 大学教师 | 교수",
+     "cambridge": "n. 剑桥 | 케임브리지",
+     "taught": "v. 教（teach 过去式）| 가르쳤다",
+     "ancient": "adj. 古代的 | 고대",
+     "history": "n. 历史 | 사",
+     "small": "adj. 小的 | 소",
+     "groups": "n. 组（复数）| 규모",
+     "students": "n. 学生（复数）| 학생들"
+    },
+    "kg": {
+     "케임브리지의": "剑桥 + 의",
+     "젊은": "젊다 + 은",
+     "교수로서": "教授 + 로서（作为）",
+     "그는": "他 + 는",
+     "소규모": "小规模",
+     "학생들에게": "学生们 + 에게",
+     "고대사를": "古代史 + 를",
+     "가르쳤다": "가르치다 过去式"
+    },
+    "gram": [
+     {
+      "t": "teach sth to sb / teach sb sth",
+      "d": "teach 可接双宾语：teach sb sth = teach sth to sb。",
+      "ex": [
+       {
+        "en": "She teaches us maths.",
+        "zh": "她教我们数学。",
+        "ko": "그녀는 우리에게 수학을 가르친다."
+       },
+       {
+        "en": "He taught English to children.",
+        "zh": "他教孩子们英语。",
+        "ko": "그는 아이들에게 영어를 가르쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He donned his coat and left.",
+    "src": "",
+    "zh": "他穿上外套离开了。",
+    "ko": "그는 코트를 입고 떠났다.",
+    "g": {
+     "donned": "v. 穿上（过去式）| 입었다",
+     "coat": "n. 外套 | 코트",
+     "left": "v. 离开（leave 过去式）| 떠났다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "코트를": "外套 + 를",
+     "입고": "입다 + 고",
+     "떠났다": "떠나다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Oxford don",
+    "zh": "牛津导师",
+    "ko": "옥스퍼드 교수"
+   }
+  ]
+ },
+ {
+  "w": "dining",
+  "ipa": "/ˈdaɪnɪŋ/",
+  "pos": "n./adj.",
+  "zh": "用餐；进餐的",
+  "ko": "식사；식사용의",
+  "kor": "siksa",
+  "mn": {
+   "r": "dine(用餐) + -ing",
+   "d": "dine 正式用餐（dinner 晚餐同源）。dining hall 餐厅（学校食堂）；dining room 饭厅；dining table 餐桌；fine dining 高级餐饮。",
+   "fam": [
+    "eating 吃",
+    "dinner 晚餐",
+    "restaurant 餐馆"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students eat breakfast and dinner together in the college dining hall.",
+    "src": "雅思风格",
+    "zh": "学生们在学院餐厅一起吃早餐和晚餐。",
+    "ko": "학생들은 대학 식당에서 아침과 저녁을 함께 먹는다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "eat": "v. 吃 | 먹다",
+     "breakfast": "n. 早餐 | 아침",
+     "dinner": "n. 晚餐 | 저녁",
+     "together": "adv. 一起 | 함께",
+     "college": "n. 学院 | 대학",
+     "dining": "n. 用餐 | 식",
+     "hall": "n. 大厅 | 당"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "대학": "大学",
+     "식당에서": "食堂 + 에서",
+     "아침과": "早饭 + 과",
+     "저녁을": "晚饭 + 을",
+     "함께": "一起",
+     "먹는다": "먹다 现在时"
+    },
+    "gram": [
+     {
+      "t": "三餐前不加冠词",
+      "d": "breakfast/lunch/dinner 前一般不加 a/the：have breakfast；有形容词修饰时可加 a：a big lunch。",
+      "ex": [
+       {
+        "en": "What did you have for lunch?",
+        "zh": "你午饭吃了什么？",
+        "ko": "점심에 뭐 먹었어?"
+       },
+       {
+        "en": "We had a delicious dinner.",
+        "zh": "我们吃了一顿美味的晚餐。",
+        "ko": "우리는 맛있는 저녁을 먹었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We need a new dining table.",
+    "src": "",
+    "zh": "我们需要一张新餐桌。",
+    "ko": "우리는 새 식탁이 필요하다.",
+    "g": {
+     "need": "v. 需要 | 필요하다",
+     "new": "adj. 新的 | 새",
+     "dining": "adj. 用餐的 | 식",
+     "table": "n. 桌子 | 탁"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "새": "新",
+     "식탁이": "食桌 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dining hall",
+    "zh": "（学校）餐厅",
+    "ko": "식당"
+   },
+   {
+    "en": "dining room",
+    "zh": "饭厅",
+    "ko": "식당"
+   }
+  ]
+ },
+ {
+  "w": "hall",
+  "ipa": "/hɔːl/",
+  "pos": "n.",
+  "zh": "大厅；礼堂；走廊；（大学）宿舍楼",
+  "ko": "홀；강당；복도；기숙사",
+  "kor": "hol",
+  "mn": {
+   "r": "古英语 heall“大房子”",
+   "d": "原指贵族的大厅 → 礼堂、门厅。hall of residence（英）学生宿舍楼；concert hall 音乐厅；town hall 市政厅；sports hall 体育馆。",
+   "fam": [
+    "corridor 走廊",
+    "auditorium 礼堂",
+    "dormitory 宿舍"
+   ]
+  },
+  "ex": [
+   {
+    "en": "First-year students are usually guaranteed a room in a hall of residence.",
+    "src": "雅思风格",
+    "zh": "一年级学生通常保证能在学生宿舍楼里分到一个房间。",
+    "ko": "1학년 학생들은 보통 기숙사 방을 보장받는다.",
+    "g": {
+     "first-year": "adj. 一年级的 | 1학년",
+     "students": "n. 学生（复数）| 학생들",
+     "usually": "adv. 通常 | 보통",
+     "guaranteed": "v. 保证（过去分词）| 보장받다",
+     "room": "n. 房间 | 방",
+     "hall": "n. 宿舍楼 | 기숙사",
+     "residence": "n. 住所 | 사"
+    },
+    "kg": {
+     "1학년": "一学年",
+     "학생들은": "学生们 + 은",
+     "보통": "通常",
+     "기숙사": "寄宿舍",
+     "방을": "房间 + 을",
+     "보장받는다": "보장받다（得到保障）现在时"
+    },
+    "gram": [
+     {
+      "t": "be guaranteed sth",
+      "d": "guarantee sb sth 的被动：sb is guaranteed sth = 某人得到……的保证。",
+      "ex": [
+       {
+        "en": "All staff are guaranteed a pay rise.",
+        "zh": "所有员工都保证加薪。",
+        "ko": "모든 직원은 임금 인상이 보장된다."
+       },
+       {
+        "en": "You are guaranteed a seat.",
+        "zh": "保证你有座位。",
+        "ko": "좌석이 보장됩니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Wait for me in the hall.",
+    "src": "",
+    "zh": "在门厅等我。",
+    "ko": "현관에서 기다려.",
+    "g": {
+     "wait": "v. 等 | 기다리다",
+     "hall": "n. 门厅 | 현관"
+    },
+    "kg": {
+     "현관에서": "玄关 + 에서",
+     "기다려": "기다리다 + 어"
+    },
+    "gram": [],
+    "kgr": [
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hall of residence",
+    "zh": "学生宿舍",
+    "ko": "기숙사"
+   },
+   {
+    "en": "concert hall",
+    "zh": "音乐厅",
+    "ko": "콘서트홀"
+   }
+  ]
+ },
+ {
+  "w": "canteen",
+  "ipa": "/kænˈtiːn/",
+  "pos": "n.",
+  "zh": "（学校、工厂的）食堂；水壶",
+  "ko": "구내식당；수통",
+  "kor": "gunaesikdang",
+  "mn": {
+   "r": "意大利语 cantina“酒窖”",
+   "d": "原指地窖、小卖部 → 单位内部的食堂；军用水壶也叫 canteen。school canteen 学校食堂；staff canteen 员工食堂。",
+   "fam": [
+    "cafeteria 自助餐厅",
+    "dining hall 餐厅",
+    "refectory 食堂"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The school canteen now serves healthier meals with more vegetables and less sugar.",
+    "src": "雅思风格",
+    "zh": "学校食堂现在提供更健康的饭菜，蔬菜更多、糖更少。",
+    "ko": "학교 식당은 이제 채소가 더 많고 설탕이 적은 건강한 식사를 제공한다.",
+    "g": {
+     "school": "n. 学校 | 학교",
+     "canteen": "n. 食堂 | 식당",
+     "now": "adv. 现在 | 이제",
+     "serves": "v. 提供（饭菜）| 제공하다",
+     "healthier": "adj. 更健康的 | 건강한",
+     "meals": "n. 饭菜（复数）| 식사",
+     "with": "prep. 带有 | ~이 있는",
+     "more": "adj. 更多的 | 더 많은",
+     "vegetables": "n. 蔬菜（复数）| 채소",
+     "less": "adj. 更少的 | 적은",
+     "sugar": "n. 糖 | 설탕"
+    },
+    "kg": {
+     "학교": "学校",
+     "식당은": "食堂 + 은",
+     "이제": "现在",
+     "채소가": "菜蔬 + 가",
+     "더": "更",
+     "많고": "많다 + 고",
+     "설탕이": "糖 + 이",
+     "적은": "적다 + 은",
+     "건강한": "健康的",
+     "식사를": "食事 + 를",
+     "제공한다": "제공하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "more / less / fewer",
+      "d": "more + 可数/不可数；less + 不可数；fewer + 可数复数。",
+      "ex": [
+       {
+        "en": "Eat less salt.",
+        "zh": "少吃盐。",
+        "ko": "소금을 덜 먹어라."
+       },
+       {
+        "en": "There are fewer cars today.",
+        "zh": "今天车少一些。",
+        "ko": "오늘은 차가 더 적다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's have lunch in the canteen.",
+    "src": "",
+    "zh": "我们去食堂吃午饭吧。",
+    "ko": "구내식당에서 점심 먹자.",
+    "g": {
+     "let's": "v. 让我们 | ~하자",
+     "lunch": "n. 午饭 | 점심",
+     "canteen": "n. 食堂 | 구내식당"
+    },
+    "kg": {
+     "구내식당에서": "构内食堂 + 에서",
+     "점심": "午饭",
+     "먹자": "먹다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "school canteen",
+    "zh": "学校食堂",
+    "ko": "학교 식당"
+   }
+  ]
+ },
+ {
+  "w": "laboratory",
+  "ipa": "/ləˈbɒrətri/",
+  "pos": "n.",
+  "zh": "实验室；研究室",
+  "ko": "실험실；연구소",
+  "kor": "silheomsil",
+  "mn": {
+   "r": "labor(劳动) + -atory(场所)",
+   "d": "“干活的地方”＝实验室。口语缩写 lab。language laboratory 语言实验室；laboratory experiment 实验室实验。",
+   "fam": [
+    "lab 实验室",
+    "workshop 车间",
+    "research centre 研究中心"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students must wear safety glasses at all times in the chemistry laboratory.",
+    "src": "雅思风格",
+    "zh": "在化学实验室里，学生必须始终佩戴护目镜。",
+    "ko": "학생들은 화학 실험실에서 항상 보안경을 착용해야 한다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "must": "modal. 必须 | ~해야 한다",
+     "wear": "v. 戴 | 착용하다",
+     "safety": "n. 安全 | 보안",
+     "glasses": "n. 眼镜 | 경",
+     "times": "n. 时候（at all times 始终）| 항상",
+     "chemistry": "n. 化学 | 화학",
+     "laboratory": "n. 实验室 | 실험실"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "화학": "化学",
+     "실험실에서": "实验室 + 에서",
+     "항상": "总是",
+     "보안경을": "保眼镜 + 을",
+     "착용해야": "착용하다（穿戴）+ 여야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "at all times",
+      "d": "at all times = 始终、一直（比 always 正式，常见于规定）。",
+      "ex": [
+       {
+        "en": "Keep your bag with you at all times.",
+        "zh": "请随时携带好您的包。",
+        "ko": "가방을 항상 소지하세요."
+       },
+       {
+        "en": "Children must be supervised at all times.",
+        "zh": "儿童必须始终有人看管。",
+        "ko": "아이들은 항상 감독을 받아야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The samples were sent to a laboratory.",
+    "src": "",
+    "zh": "样本被送往实验室。",
+    "ko": "샘플은 실험실로 보내졌다.",
+    "g": {
+     "samples": "n. 样本（复数）| 샘플",
+     "sent": "v. 送（过去分词）| 보내졌다",
+     "laboratory": "n. 实验室 | 실험실"
+    },
+    "kg": {
+     "샘플은": "样本 + 은",
+     "실험실로": "实验室 + 로",
+     "보내졌다": "보내지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "language laboratory",
+    "zh": "语言实验室",
+    "ko": "어학실"
+   }
+  ]
+ },
+ {
+  "w": "experiment",
+  "ipa": "/ɪkˈsperɪmənt/",
+  "pos": "n./v.",
+  "zh": "实验；试验；做实验，尝试",
+  "ko": "실험；실험하다",
+  "kor": "silheom",
+  "mn": {
+   "r": "ex(出) + peri(尝试) + -ment",
+   "d": "peri＝尝试（experience 经验、expert 专家同源）。“试出结果来”＝实验。carry out/conduct an experiment 做实验；experiment with 尝试；experimental adj. 实验性的。",
+   "fam": [
+    "test 测试",
+    "trial 试验",
+    "research 研究"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The students carried out an experiment to test how temperature affects plant growth.",
+    "src": "雅思风格",
+    "zh": "学生们做了一个实验，测试温度如何影响植物生长。",
+    "ko": "학생들은 온도가 식물 성장에 어떤 영향을 미치는지 알아보기 위해 실험을 했다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "carried": "v. 执行（carry out）| 했다",
+     "experiment": "n. 实验 | 실험",
+     "test": "v. 测试 | 알아보다",
+     "how": "adv. 如何 | 어떻게",
+     "temperature": "n. 温度 | 온도",
+     "affects": "v. 影响 | 영향을 미치다",
+     "plant": "n. 植物 | 식물",
+     "growth": "n. 生长 | 성장"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "온도가": "温度 + 가",
+     "식물": "植物",
+     "성장에": "成长 + 에",
+     "어떤": "什么样的",
+     "영향을": "影响 + 을",
+     "미치는지": "미치다 + 는지",
+     "알아보기": "알아보다 + 기",
+     "위해": "为了",
+     "실험을": "实验 + 을",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "carry out",
+      "d": "carry out = 执行、开展（实验、研究、计划、调查）。",
+      "ex": [
+       {
+        "en": "They carried out a survey.",
+        "zh": "他们进行了一项调查。",
+        "ko": "그들은 설문 조사를 실시했다."
+       },
+       {
+        "en": "The plan was carried out successfully.",
+        "zh": "计划顺利执行了。",
+        "ko": "계획은 성공적으로 실행되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "ji_whether",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "He likes to experiment with recipes.",
+    "src": "",
+    "zh": "他喜欢尝试新做法做菜。",
+    "ko": "그는 요리법을 실험해 보는 것을 좋아한다.",
+    "g": {
+     "likes": "v. 喜欢 | 좋아하다",
+     "experiment": "v. 尝试 | 실험하다",
+     "with": "prep. 用 | ~으로",
+     "recipes": "n. 食谱（复数）| 요리법"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "요리법을": "料理法 + 을",
+     "실험해": "실험하다 + 여",
+     "보는": "보다 + 는",
+     "것을": "것 + 을",
+     "좋아한다": "좋아하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "carry out an experiment",
+    "zh": "做实验",
+    "ko": "실험을 하다"
+   },
+   {
+    "en": "experiment with",
+    "zh": "尝试",
+    "ko": "~을 실험하다"
+   }
+  ]
+ },
+ {
+  "w": "data",
+  "ipa": "/ˈdeɪtə/",
+  "pos": "n.",
+  "zh": "数据；资料",
+  "ko": "데이터；자료",
+  "kor": "deiteo",
+  "mn": {
+   "r": "拉丁语 datum“给出的东西”的复数",
+   "d": "dat＝给（date 日期原指“给出的”）。data 原为复数，现多当不可数名词，谓语单复数均可。collect/analyse data 收集/分析数据；database 数据库。",
+   "fam": [
+    "information 信息",
+    "figures 数字",
+    "statistics 统计数据"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The researchers collected data from over ten thousand students across the country.",
+    "src": "雅思风格",
+    "zh": "研究人员收集了全国一万多名学生的数据。",
+    "ko": "연구자들은 전국 1만 명 이상의 학생들로부터 데이터를 수집했다.",
+    "g": {
+     "researchers": "n. 研究人员（复数）| 연구자들",
+     "collected": "v. 收集（过去式）| 수집했다",
+     "data": "n. 数据 | 데이터",
+     "from": "prep. 从 | ~로부터",
+     "over": "prep. 超过 | 이상",
+     "ten": "num. 十 | 1",
+     "thousand": "num. 千 | 만",
+     "students": "n. 学生（复数）| 학생들",
+     "across": "prep. 遍及 | 전",
+     "country": "n. 国家 | 국"
+    },
+    "kg": {
+     "연구자들은": "研究者们 + 은",
+     "전국": "全国",
+     "1만": "一万",
+     "명": "名",
+     "이상의": "以上 + 의",
+     "학생들로부터": "学生们 + 로부터",
+     "데이터를": "数据 + 를",
+     "수집했다": "수집하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "across the country",
+      "d": "across + 地区 = 遍及……（across the world / across Europe）。",
+      "ex": [
+       {
+        "en": "The news spread across the world.",
+        "zh": "消息传遍了全世界。",
+        "ko": "그 소식은 전 세계로 퍼졌다."
+       },
+       {
+        "en": "Schools across Europe closed.",
+        "zh": "全欧洲的学校都关闭了。",
+        "ko": "유럽 전역의 학교가 문을 닫았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The data shows a clear trend.",
+    "src": "",
+    "zh": "数据显示出明显的趋势。",
+    "ko": "데이터는 뚜렷한 추세를 보여 준다.",
+    "g": {
+     "data": "n. 数据 | 데이터",
+     "shows": "v. 显示 | 보여 주다",
+     "clear": "adj. 明显的 | 뚜렷한",
+     "trend": "n. 趋势 | 추세"
+    },
+    "kg": {
+     "데이터는": "数据 + 는",
+     "뚜렷한": "明显的",
+     "추세를": "趋势 + 를",
+     "보여": "보이다 + 어",
+     "준다": "주다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "collect data",
+    "zh": "收集数据",
+    "ko": "데이터를 수집하다"
+   },
+   {
+    "en": "analyse data",
+    "zh": "分析数据",
+    "ko": "데이터를 분석하다"
+   }
+  ]
+ },
+ {
+  "w": "quantity",
+  "ipa": "/ˈkwɒntəti/",
+  "pos": "n.",
+  "zh": "数量；量；大量",
+  "ko": "양；수량；다량",
+  "kor": "suryang",
+  "mn": {
+   "r": "quant(多少) + -ity",
+   "d": "quant＝多少（quantum 量子）。quantity 数量 vs quality 质量（雅思常对比）。a large quantity of 大量的；in large quantities 大量地。",
+   "fam": [
+    "amount 数量",
+    "number 数目",
+    "quality 质量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Schools should focus on the quality of teaching, not just the quantity of homework.",
+    "src": "雅思风格",
+    "zh": "学校应该注重教学质量，而不仅仅是作业的数量。",
+    "ko": "학교는 숙제의 양뿐만 아니라 교육의 질에 집중해야 한다.",
+    "g": {
+     "schools": "n. 学校（复数）| 학교",
+     "should": "modal. 应该 | ~해야 하다",
+     "focus": "v. 集中（focus on）| 집중하다",
+     "quality": "n. 质量 | 질",
+     "teaching": "n. 教学 | 교육",
+     "just": "adv. 仅仅 | ~뿐",
+     "quantity": "n. 数量 | 양",
+     "homework": "n. 作业 | 숙제"
+    },
+    "kg": {
+     "학교는": "学校 + 는",
+     "숙제의": "作业 + 의",
+     "양뿐만": "量 + 뿐만",
+     "아니라": "而且",
+     "교육의": "教育 + 의",
+     "질에": "质 + 에",
+     "집중해야": "집중하다 + 여야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "focus on",
+      "d": "focus on sth = 专注于、集中于；focus attention on 把注意力集中在……",
+      "ex": [
+       {
+        "en": "I can't focus on my work.",
+        "zh": "我无法专心工作。",
+        "ko": "일에 집중할 수가 없다."
+       },
+       {
+        "en": "The talk focused on climate change.",
+        "zh": "讲座聚焦于气候变化。",
+        "ko": "그 강연은 기후 변화에 초점을 맞췄다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ppun",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They bought food in large quantities.",
+    "src": "",
+    "zh": "他们大量购买食物。",
+    "ko": "그들은 음식을 대량으로 샀다.",
+    "g": {
+     "bought": "v. 买（过去式）| 샀다",
+     "food": "n. 食物 | 음식",
+     "large": "adj. 大的 | 대",
+     "quantities": "n. 数量（复数）| 량"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "음식을": "饮食 + 을",
+     "대량으로": "大量 + 으로",
+     "샀다": "사다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a large quantity of",
+    "zh": "大量的",
+    "ko": "다량의"
+   },
+   {
+    "en": "in large quantities",
+    "zh": "大量地",
+    "ko": "대량으로"
+   }
+  ]
+ },
+ {
+  "w": "quality",
+  "ipa": "/ˈkwɒləti/",
+  "pos": "n./adj.",
+  "zh": "质量；品质；特性；优质的",
+  "ko": "질；품질；자질；고급의",
+  "kor": "pumjil",
+  "mn": {
+   "r": "qual(什么样的) + -ity",
+   "d": "拉丁语 qualis“什么样的”。“是什么样子”＝性质、品质。high-quality 高质量的；quality of life 生活质量；leadership qualities 领导素质。",
+   "fam": [
+    "standard 标准",
+    "grade 等级",
+    "quantity 数量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Small classes allow teachers to give each pupil more attention, which improves the quality of learning.",
+    "src": "雅思风格",
+    "zh": "小班教学让老师能更关注每个学生，从而提高学习质量。",
+    "ko": "소규모 학급은 교사가 각 학생에게 더 많은 관심을 기울일 수 있게 해 학습의 질을 높인다.",
+    "g": {
+     "small": "adj. 小的 | 소규모",
+     "classes": "n. 班级（复数）| 학급",
+     "allow": "v. 使能够 | ~할 수 있게 하다",
+     "teachers": "n. 老师（复数）| 교사",
+     "give": "v. 给予 | 기울이다",
+     "each": "det. 每个 | 각",
+     "pupil": "n. 学生 | 학생",
+     "more": "adj. 更多的 | 더 많은",
+     "attention": "n. 关注 | 관심",
+     "which": "pron. 这（指前面整件事）| 이는",
+     "improves": "v. 提高 | 높이다",
+     "quality": "n. 质量 | 질",
+     "learning": "n. 学习 | 학습"
+    },
+    "kg": {
+     "소규모": "小规模",
+     "학급은": "学级 + 은",
+     "교사가": "教师 + 가",
+     "각": "各",
+     "학생에게": "学生 + 에게",
+     "더": "更",
+     "많은": "많다 + 은",
+     "관심을": "关心 + 을",
+     "기울일": "기울이다（倾注）+ ㄹ",
+     "수": "可能",
+     "있게": "있다 + 게",
+     "해": "하다 + 여",
+     "학습의": "学习 + 의",
+     "질을": "质 + 을",
+     "높인다": "높이다 现在时"
+    },
+    "gram": [
+     {
+      "t": "which 指代整个句子",
+      "d": "非限定定语从句中 which 可指代前面整句话的内容。",
+      "ex": [
+       {
+        "en": "He passed the exam, which surprised everyone.",
+        "zh": "他通过了考试，这让所有人吃惊。",
+        "ko": "그가 시험에 합격해서 모두가 놀랐다."
+       },
+       {
+        "en": "It rained all day, which was annoying.",
+        "zh": "下了一整天雨，真烦人。",
+        "ko": "하루 종일 비가 와서 짜증 났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ge_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Patience is an important quality.",
+    "src": "",
+    "zh": "耐心是一种重要的品质。",
+    "ko": "인내심은 중요한 자질이다.",
+    "g": {
+     "patience": "n. 耐心 | 인내심",
+     "important": "adj. 重要的 | 중요한",
+     "quality": "n. 品质 | 자질"
+    },
+    "kg": {
+     "인내심은": "忍耐心 + 은",
+     "중요한": "重要的",
+     "자질이다": "资质 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "high-quality",
+    "zh": "高质量的",
+    "ko": "고품질의"
+   },
+   {
+    "en": "quality of life",
+    "zh": "生活质量",
+    "ko": "삶의 질"
+   }
+  ]
+ },
+ {
+  "w": "library",
+  "ipa": "/ˈlaɪbrəri/",
+  "pos": "n.",
+  "zh": "图书馆；藏书",
+  "ko": "도서관；장서",
+  "kor": "doseogwan",
+  "mn": {
+   "r": "libr(书) + -ary(场所)",
+   "d": "拉丁语 liber“树皮→书”。“放书的地方”＝图书馆。注意 bookshop 才是书店。public library 公共图书馆；library card 借书证；librarian 图书管理员。",
+   "fam": [
+    "bookshop 书店",
+    "archive 档案馆",
+    "collection 收藏"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The university library is open twenty-four hours a day during the exam period.",
+    "src": "雅思风格",
+    "zh": "考试期间，大学图书馆二十四小时开放。",
+    "ko": "시험 기간에는 대학 도서관이 24시간 개방된다.",
+    "g": {
+     "university": "n. 大学 | 대학",
+     "library": "n. 图书馆 | 도서관",
+     "open": "adj. 开放的 | 개방된",
+     "twenty-four": "num. 二十四 | 24",
+     "hours": "n. 小时（复数）| 시간",
+     "day": "n. 天 | 하루",
+     "during": "prep. 在……期间 | ~동안",
+     "exam": "n. 考试 | 시험",
+     "period": "n. 时期 | 기간"
+    },
+    "kg": {
+     "시험": "考试",
+     "기간에는": "期间 + 에 + 는",
+     "대학": "大学",
+     "도서관이": "图书馆 + 이",
+     "24시간": "二十四小时",
+     "개방된다": "개방되다（开放）现在时"
+    },
+    "gram": [
+     {
+      "t": "during + 名词",
+      "d": "during + 名词 = 在……期间（后面不接从句；接从句用 while）。",
+      "ex": [
+       {
+        "en": "I fell asleep during the film.",
+        "zh": "我看电影时睡着了。",
+        "ko": "나는 영화를 보다가 잠들었다."
+       },
+       {
+        "en": "Don't talk while I'm working.",
+        "zh": "我工作时别说话。",
+        "ko": "내가 일하는 동안 말하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I borrowed this book from the library.",
+    "src": "",
+    "zh": "我从图书馆借了这本书。",
+    "ko": "나는 이 책을 도서관에서 빌렸다.",
+    "g": {
+     "borrowed": "v. 借（过去式）| 빌렸다",
+     "this": "pron. 这 | 이",
+     "book": "n. 书 | 책",
+     "from": "prep. 从 | ~에서",
+     "library": "n. 图书馆 | 도서관"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "이": "这",
+     "책을": "书 + 을",
+     "도서관에서": "图书馆 + 에서",
+     "빌렸다": "빌리다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "public library",
+    "zh": "公共图书馆",
+    "ko": "공공 도서관"
+   },
+   {
+    "en": "library card",
+    "zh": "借书证",
+    "ko": "도서관 카드"
+   }
+  ]
+ },
+ {
+  "w": "literature",
+  "ipa": "/ˈlɪtrətʃə(r)/",
+  "pos": "n.",
+  "zh": "文学；文献；（宣传）资料",
+  "ko": "문학；문헌；인쇄물",
+  "kor": "munhak",
+  "mn": {
+   "r": "liter(文字) + -ature",
+   "d": "liter＝文字（literate 识字的）。“文字作品”＝文学；学术上“相关文献”：literature review 文献综述；宣传品也叫 literature。",
+   "fam": [
+    "writing 作品",
+    "texts 文本",
+    "publications 出版物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She is studying English literature, with a focus on nineteenth-century novels.",
+    "src": "雅思风格",
+    "zh": "她在学习英国文学，重点研究十九世纪小说。",
+    "ko": "그녀는 19세기 소설을 중심으로 영문학을 공부하고 있다.",
+    "g": {
+     "studying": "v. 学习（现在分词）| 공부하고 있다",
+     "english": "adj. 英国的 | 영",
+     "literature": "n. 文学 | 문학",
+     "with": "prep. 带有 | ~으로",
+     "focus": "n. 重点 | 중심",
+     "nineteenth-century": "adj. 十九世纪的 | 19세기",
+     "novels": "n. 小说（复数）| 소설"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "19세기": "十九世纪",
+     "소설을": "小说 + 을",
+     "중심으로": "中心 + 으로",
+     "영문학을": "英文学 + 을",
+     "공부하고": "공부하다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "with a focus on",
+      "d": "with a focus/an emphasis on sth = 侧重于……",
+      "ex": [
+       {
+        "en": "a course with a focus on speaking",
+        "zh": "一门侧重口语的课程",
+        "ko": "말하기에 중점을 둔 강좌"
+       },
+       {
+        "en": "The diet has an emphasis on vegetables.",
+        "zh": "这种饮食侧重蔬菜。",
+        "ko": "그 식단은 채소에 중점을 둔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Read the literature on this topic.",
+    "src": "",
+    "zh": "读一读有关这个课题的文献。",
+    "ko": "이 주제에 관한 문헌을 읽어라.",
+    "g": {
+     "read": "v. 读 | 읽다",
+     "literature": "n. 文献 | 문헌",
+     "this": "pron. 这 | 이",
+     "topic": "n. 课题 | 주제"
+    },
+    "kg": {
+     "이": "这",
+     "주제에": "主题 + 에",
+     "관한": "关于",
+     "문헌을": "文献 + 을",
+     "읽어라": "읽다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "e_gwanhan",
+     "ga_ra",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "English literature",
+    "zh": "英国文学",
+    "ko": "영문학"
+   },
+   {
+    "en": "literature review",
+    "zh": "文献综述",
+    "ko": "문헌 검토"
+   }
+  ]
+ },
+ {
+  "w": "article",
+  "ipa": "/ˈɑːtɪkl/",
+  "pos": "n.",
+  "zh": "文章；物品；条款；冠词",
+  "ko": "기사；논문；물품；조항；관사",
+  "kor": "gisa",
+  "mn": {
+   "r": "arti(关节；部分) + -cle(小)",
+   "d": "拉丁语 articulus“小关节”→ 一个个小部分：文章、条款、物品；语法上的冠词（a/an/the）。newspaper article 报纸文章；articles of clothing 衣物。",
+   "fam": [
+    "essay 文章",
+    "item 物品",
+    "clause 条款"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He has published several articles on education in academic journals.",
+    "src": "雅思风格",
+    "zh": "他在学术期刊上发表了几篇关于教育的文章。",
+    "ko": "그는 학술지에 교육에 관한 논문을 여러 편 발표했다.",
+    "g": {
+     "published": "v. 发表（过去分词）| 발표했다",
+     "several": "det. 几个 | 여러",
+     "articles": "n. 文章（复数）| 논문",
+     "education": "n. 教育 | 교육",
+     "academic": "adj. 学术的 | 학술",
+     "journals": "n. 期刊（复数）| 지"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "학술지에": "学术志 + 에",
+     "교육에": "教育 + 에",
+     "관한": "关于",
+     "논문을": "论文 + 을",
+     "여러": "几个",
+     "편": "篇",
+     "발표했다": "발표하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "an article on/about",
+      "d": "an article/book/talk on sth = 关于……的文章/书/讲座（on 更正式、学术）。",
+      "ex": [
+       {
+        "en": "a book on history",
+        "zh": "一本关于历史的书",
+        "ko": "역사에 관한 책"
+       },
+       {
+        "en": "a talk about healthy eating",
+        "zh": "一场关于健康饮食的讲座",
+        "ko": "건강한 식습관에 관한 강연"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_gwanhan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I read an interesting article.",
+    "src": "",
+    "zh": "我读了一篇有趣的文章。",
+    "ko": "나는 흥미로운 기사를 읽었다.",
+    "g": {
+     "read": "v. 读（过去式）| 읽었다",
+     "interesting": "adj. 有趣的 | 흥미로운",
+     "article": "n. 文章 | 기사"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "흥미로운": "有趣的",
+     "기사를": "记事 + 를",
+     "읽었다": "읽다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "newspaper article",
+    "zh": "报纸文章",
+    "ko": "신문 기사"
+   },
+   {
+    "en": "definite article",
+    "zh": "定冠词",
+    "ko": "정관사"
+   }
+  ]
+ }
+]
