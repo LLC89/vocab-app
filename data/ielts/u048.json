@@ -1,0 +1,2826 @@
+[
+ {
+  "w": "medium",
+  "ipa": "/ˈmiːdiəm/",
+  "pos": "n./adj.",
+  "zh": "媒介；手段；媒体；中等的",
+  "ko": "매체；수단；중간의",
+  "kor": "maeche",
+  "mn": {
+   "r": "拉丁语 medius“中间”",
+   "d": "medi＝中间（media、mediate、Mediterranean）。复数 media/mediums。a medium of communication 交流媒介；medium-sized 中等大小的；medium steak 五分熟牛排。",
+   "fam": [
+    "means 手段",
+    "channel 渠道",
+    "average 中等的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "English has become the main medium of communication in international business.",
+    "src": "雅思风格",
+    "zh": "英语已成为国际商务中主要的交流媒介。",
+    "ko": "영어는 국제 비즈니스에서 주요 의사소통 수단이 되었다.",
+    "g": {
+     "english": "n. 英语 | 영어",
+     "become": "v. 成为（过去分词）| 되었다",
+     "main": "adj. 主要的 | 주요",
+     "medium": "n. 媒介 | 수단",
+     "communication": "n. 交流 | 의사소통",
+     "international": "adj. 国际的 | 국제",
+     "business": "n. 商务 | 비즈니스"
+    },
+    "kg": {
+     "영어는": "英语 + 는",
+     "국제": "国际",
+     "비즈니스에서": "商务 + 에서",
+     "주요": "主要",
+     "의사소통": "意思疏通",
+     "수단이": "手段 + 이",
+     "되었다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "medium 复数 media",
+      "d": "medium → media（媒体）；类似 datum → data，phenomenon → phenomena。",
+      "ex": [
+       {
+        "en": "The media report daily.",
+        "zh": "媒体每天报道。",
+        "ko": "언론은 매일 보도한다."
+       },
+       {
+        "en": "These phenomena are rare.",
+        "zh": "这些现象很罕见。",
+        "ko": "이런 현상들은 드물다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I'd like a medium coffee.",
+    "src": "",
+    "zh": "我要一杯中杯咖啡。",
+    "ko": "중간 사이즈 커피 주세요.",
+    "g": {
+     "like": "v. 想要 | 주세요",
+     "medium": "adj. 中等的 | 중간",
+     "coffee": "n. 咖啡 | 커피"
+    },
+    "kg": {
+     "중간": "中间",
+     "사이즈": "尺寸",
+     "커피": "咖啡",
+     "주세요": "주다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a medium of communication",
+    "zh": "交流媒介",
+    "ko": "의사소통 수단"
+   }
+  ]
+ },
+ {
+  "w": "press",
+  "ipa": "/pres/",
+  "pos": "n./v.",
+  "zh": "新闻界；报刊；印刷机；按；压；催促",
+  "ko": "언론；신문；인쇄기；누르다；압박하다",
+  "kor": "eollon",
+  "mn": {
+   "r": "拉丁语 pressare“压”",
+   "d": "印刷要“压”→ 印刷机 → 报刊 → 新闻界（the press 集体名词）。press conference 记者招待会；freedom of the press 新闻自由；press the button 按按钮。",
+   "fam": [
+    "media 媒体",
+    "push 按",
+    "journalism 新闻业"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Freedom of the press is essential in a democratic society.",
+    "src": "雅思风格",
+    "zh": "新闻自由在民主社会中至关重要。",
+    "ko": "언론의 자유는 민주 사회에서 필수적이다.",
+    "g": {
+     "freedom": "n. 自由 | 자유",
+     "press": "n. 新闻界 | 언론",
+     "essential": "adj. 必不可少的 | 필수적",
+     "democratic": "adj. 民主的 | 민주",
+     "society": "n. 社会 | 사회"
+    },
+    "kg": {
+     "언론의": "言论 + 의",
+     "자유는": "自由 + 는",
+     "민주": "民主",
+     "사회에서": "社会 + 에서",
+     "필수적이다": "必须的 + 이다"
+    },
+    "gram": [
+     {
+      "t": "press sb for/to do",
+      "d": "press sb for sth / to do = 催促、逼迫某人……",
+      "ex": [
+       {
+        "en": "They pressed him for an answer.",
+        "zh": "他们逼他给答复。",
+        "ko": "그들은 그에게 답을 재촉했다."
+       },
+       {
+        "en": "She pressed me to stay.",
+        "zh": "她再三要我留下。",
+        "ko": "그녀는 나에게 남으라고 졸랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Press the red button.",
+    "src": "",
+    "zh": "按红色按钮。",
+    "ko": "빨간 버튼을 눌러라.",
+    "g": {
+     "press": "v. 按 | 누르다",
+     "red": "adj. 红色的 | 빨간",
+     "button": "n. 按钮 | 버튼"
+    },
+    "kg": {
+     "빨간": "红色的",
+     "버튼을": "按钮 + 을",
+     "눌러라": "누르다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "press conference",
+    "zh": "记者招待会",
+    "ko": "기자 회견"
+   },
+   {
+    "en": "freedom of the press",
+    "zh": "新闻自由",
+    "ko": "언론의 자유"
+   }
+  ]
+ },
+ {
+  "w": "journalist",
+  "ipa": "/ˈdʒɜːnəlɪst/",
+  "pos": "n.",
+  "zh": "记者；新闻工作者",
+  "ko": "기자；언론인",
+  "kor": "gija",
+  "mn": {
+   "r": "journal(日报) + -ist",
+   "d": "journal 来自法语 jour“日”：每日记录 → 日报 → 记者。journalism n. 新闻业；investigative journalist 调查记者。",
+   "fam": [
+    "reporter 记者",
+    "correspondent 通讯员",
+    "editor 编辑"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many journalists risk their lives to report from war zones.",
+    "src": "雅思风格",
+    "zh": "许多记者冒着生命危险在战区报道。",
+    "ko": "많은 기자들이 전쟁 지역에서 보도하기 위해 목숨을 건다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "journalists": "n. 记者（复数）| 기자들",
+     "risk": "v. 冒……的风险 | 걸다",
+     "their": "pron. 他们的 | 그들의",
+     "lives": "n. 生命（复数）| 목숨",
+     "report": "v. 报道 | 보도하다",
+     "war": "n. 战争 | 전쟁",
+     "zones": "n. 地区（复数）| 지역"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "기자들이": "记者们 + 이",
+     "전쟁": "战争",
+     "지역에서": "地域 + 에서",
+     "보도하기": "报道 + 하기",
+     "위해": "为了",
+     "목숨을": "性命 + 을",
+     "건다": "걸다 现在时"
+    },
+    "gram": [
+     {
+      "t": "risk doing / risk one's life",
+      "d": "risk + n./V-ing = 冒……的风险；risk one's life 冒生命危险。",
+      "ex": [
+       {
+        "en": "Don't risk losing your job.",
+        "zh": "别冒丢工作的风险。",
+        "ko": "일자리를 잃을 위험을 감수하지 마."
+       },
+       {
+        "en": "He risked his life to save her.",
+        "zh": "他冒着生命危险救她。",
+        "ko": "그는 목숨을 걸고 그녀를 구했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She wants to be a journalist.",
+    "src": "",
+    "zh": "她想当记者。",
+    "ko": "그녀는 기자가 되고 싶어 한다.",
+    "g": {
+     "wants": "v. 想要 | 싶어 하다",
+     "journalist": "n. 记者 | 기자"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "기자가": "记者 + 가",
+     "되고": "되다 + 고",
+     "싶어": "싶다 + 어",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "go_sipda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "investigative journalist",
+    "zh": "调查记者",
+    "ko": "탐사 기자"
+   }
+  ]
+ },
+ {
+  "w": "critic",
+  "ipa": "/ˈkrɪtɪk/",
+  "pos": "n.",
+  "zh": "评论家；批评者",
+  "ko": "비평가；비판자",
+  "kor": "bipyeongga",
+  "mn": {
+   "r": "希腊语 kritikos“能判断的”",
+   "d": "crit/cri＝判断、分开（crisis 危机、criterion 标准）。film critic 影评人；critical adj. 批评的；关键的；criticise v. 批评；criticism n.",
+   "fam": [
+    "reviewer 评论者",
+    "commentator 评论员",
+    "supporter 支持者"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The film was praised by critics but failed to attract large audiences.",
+    "src": "雅思风格",
+    "zh": "这部电影受到评论家称赞，却未能吸引大量观众。",
+    "ko": "그 영화는 비평가들에게 호평을 받았지만 많은 관객을 끌지 못했다.",
+    "g": {
+     "film": "n. 电影 | 영화",
+     "praised": "v. 称赞（过去分词）| 호평을 받았다",
+     "critics": "n. 评论家（复数）| 비평가들",
+     "failed": "v. 未能（过去式）| ~지 못했다",
+     "attract": "v. 吸引 | 끌다",
+     "large": "adj. 大量的 | 많은",
+     "audiences": "n. 观众（复数）| 관객"
+    },
+    "kg": {
+     "그": "那个",
+     "영화는": "电影 + 는",
+     "비평가들에게": "批评家们 + 에게",
+     "호평을": "好评 + 을",
+     "받았지만": "받다 + 았지만",
+     "많은": "많다 + 은",
+     "관객을": "观客 + 을",
+     "끌지": "끌다 + 지",
+     "못했다": "没能"
+    },
+    "gram": [
+     {
+      "t": "fail to do",
+      "d": "fail to do = 未能做到……（≠ fail in 失败于）。",
+      "ex": [
+       {
+        "en": "He failed to arrive on time.",
+        "zh": "他没能准时到。",
+        "ko": "그는 제시간에 도착하지 못했다."
+       },
+       {
+        "en": "Don't fail to call me.",
+        "zh": "一定要给我打电话。",
+        "ko": "꼭 전화해."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "ji_whether",
+     "jiman",
+     "past"
+    ]
+   },
+   {
+    "en": "He is a harsh critic of the government.",
+    "src": "",
+    "zh": "他是政府的严厉批评者。",
+    "ko": "그는 정부를 신랄하게 비판하는 사람이다.",
+    "g": {
+     "harsh": "adj. 严厉的 | 신랄하게",
+     "critic": "n. 批评者 | 비판하는 사람",
+     "government": "n. 政府 | 정부"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "정부를": "政府 + 를",
+     "신랄하게": "辛辣地",
+     "비판하는": "批判 + 하는",
+     "사람이다": "人 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "film critic",
+    "zh": "影评人",
+    "ko": "영화 평론가"
+   }
+  ]
+ },
+ {
+  "w": "commentator",
+  "ipa": "/ˈkɒmənteɪtə(r)/",
+  "pos": "n.",
+  "zh": "解说员；评论员；时事评论家",
+  "ko": "해설자；논평가；해설가",
+  "kor": "haeseolja",
+  "mn": {
+   "r": "comment + -ator",
+   "d": "commentary 解说 → commentator 解说的人。sports commentator 体育解说员；political commentator 政治评论员。",
+   "fam": [
+    "analyst 分析员",
+    "announcer 播音员",
+    "critic 评论家"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Political commentators expect the election to be very close.",
+    "src": "雅思风格",
+    "zh": "政治评论员预计这次选举会非常胶着。",
+    "ko": "정치 평론가들은 선거가 매우 접전일 것으로 예상한다.",
+    "g": {
+     "political": "adj. 政治的 | 정치",
+     "commentators": "n. 评论员（复数）| 평론가들",
+     "expect": "v. 预计 | 예상하다",
+     "election": "n. 选举 | 선거",
+     "very": "adv. 非常 | 매우",
+     "close": "adj. 势均力敌的 | 접전"
+    },
+    "kg": {
+     "정치": "政治",
+     "평론가들은": "评论家们 + 은",
+     "선거가": "选举 + 가",
+     "매우": "非常",
+     "접전일": "接战 + 일",
+     "것으로": "것 + 으로",
+     "예상한다": "预想 + 한다"
+    },
+    "gram": [
+     {
+      "t": "expect sb/sth to do",
+      "d": "expect sb/sth to do = 预计/期望……会……",
+      "ex": [
+       {
+        "en": "We expect prices to rise.",
+        "zh": "我们预计价格会上涨。",
+        "ko": "우리는 가격이 오를 것으로 예상한다."
+       },
+       {
+        "en": "I didn't expect you to come.",
+        "zh": "没想到你会来。",
+        "ko": "네가 올 줄 몰랐어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The commentator got very excited.",
+    "src": "",
+    "zh": "解说员非常激动。",
+    "ko": "해설자가 몹시 흥분했다.",
+    "g": {
+     "commentator": "n. 解说员 | 해설자",
+     "got": "v. 变得（get 过去式）| 했다",
+     "very": "adv. 非常 | 몹시",
+     "excited": "adj. 激动的 | 흥분한"
+    },
+    "kg": {
+     "해설자가": "解说者 + 가",
+     "몹시": "非常",
+     "흥분했다": "兴奋 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sports commentator",
+    "zh": "体育解说员",
+    "ko": "스포츠 해설자"
+   }
+  ]
+ },
+ {
+  "w": "exponent",
+  "ipa": "/ɪkˈspəʊnənt/",
+  "pos": "n.",
+  "zh": "倡导者；代表人物；（数学）指数",
+  "ko": "주창자；대표적 인물；지수",
+  "kor": "juchangja",
+  "mn": {
+   "r": "ex(出) + pon(放) + -ent",
+   "d": "pon/pos＝放（component、opponent）：“把观点摆出来的人”＝倡导者。a leading exponent of 的主要倡导者；exponential adj. 指数的；激增的。",
+   "fam": [
+    "advocate 倡导者",
+    "champion 拥护者",
+    "opponent 反对者"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She is a leading exponent of renewable energy in the region.",
+    "src": "雅思风格",
+    "zh": "她是该地区可再生能源的主要倡导者。",
+    "ko": "그녀는 그 지역에서 재생 에너지의 대표적인 주창자이다.",
+    "g": {
+     "leading": "adj. 主要的 | 대표적인",
+     "exponent": "n. 倡导者 | 주창자",
+     "renewable": "adj. 可再生的 | 재생",
+     "energy": "n. 能源 | 에너지",
+     "region": "n. 地区 | 지역"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "그": "那个",
+     "지역에서": "地域 + 에서",
+     "재생": "再生",
+     "에너지의": "能源 + 의",
+     "대표적인": "代表性的",
+     "주창자이다": "主唱者 + 이다"
+    },
+    "gram": [
+     {
+      "t": "exponential growth",
+      "d": "exponential growth/increase = 指数级增长（图表作文高分词）。",
+      "ex": [
+       {
+        "en": "Internet use grew exponentially.",
+        "zh": "互联网使用呈指数增长。",
+        "ko": "인터넷 사용이 기하급수적으로 늘었다."
+       },
+       {
+        "en": "There was exponential growth in sales.",
+        "zh": "销量激增。",
+        "ko": "매출이 폭발적으로 증가했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "In 2³, 3 is the exponent.",
+    "src": "",
+    "zh": "在 2³ 中，3 是指数。",
+    "ko": "2³에서 3은 지수이다.",
+    "g": {
+     "exponent": "n. 指数 | 지수"
+    },
+    "kg": {
+     "2³에서": "2³ + 에서",
+     "3은": "3 + 은",
+     "지수이다": "指数 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a leading exponent",
+    "zh": "主要倡导者",
+    "ko": "대표적인 주창자"
+   }
+  ]
+ },
+ {
+  "w": "announcer",
+  "ipa": "/əˈnaʊnsə(r)/",
+  "pos": "n.",
+  "zh": "播音员；广播员；宣告者",
+  "ko": "아나운서；방송인",
+  "kor": "anaunseo",
+  "mn": {
+   "r": "announce(宣布) + -er",
+   "d": "an(向) + nounce(报告)。announce v. 宣布；announcement n. 公告。radio announcer 电台播音员。",
+   "fam": [
+    "presenter 主持人",
+    "broadcaster 播音员",
+    "newsreader 新闻播报员"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The announcer apologised for the delay and said the train would arrive in ten minutes.",
+    "src": "雅思风格",
+    "zh": "广播员为延误道歉，并说列车将在十分钟后到达。",
+    "ko": "안내 방송원은 지연에 대해 사과하고 열차가 10분 후에 도착할 것이라고 말했다.",
+    "g": {
+     "announcer": "n. 广播员 | 안내 방송원",
+     "apologised": "v. 道歉（过去式）| 사과했다",
+     "delay": "n. 延误 | 지연",
+     "said": "v. 说（say 过去式）| 말했다",
+     "train": "n. 火车 | 열차",
+     "would": "modal. 将会 | ~ㄹ 것이다",
+     "arrive": "v. 到达 | 도착하다",
+     "ten": "num. 十 | 10",
+     "minutes": "n. 分钟（复数）| 분"
+    },
+    "kg": {
+     "안내": "案内（引导）",
+     "방송원은": "广播员 + 은",
+     "지연에": "迟延 + 에",
+     "대해": "关于",
+     "사과하고": "谢过（道歉）+ 하고",
+     "열차가": "列车 + 가",
+     "10분": "十分钟",
+     "후에": "后 + 에",
+     "도착할": "到着 + 할",
+     "것이라고": "것 + 이라고",
+     "말했다": "말하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "apologise for",
+      "d": "apologise (to sb) for sth/doing = （向某人）为……道歉。",
+      "ex": [
+       {
+        "en": "I apologise for being late.",
+        "zh": "我为迟到道歉。",
+        "ko": "늦어서 죄송합니다."
+       },
+       {
+        "en": "He apologised to her.",
+        "zh": "他向她道了歉。",
+        "ko": "그는 그녀에게 사과했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "n_hue",
+     "e_daehan",
+     "dago"
+    ]
+   },
+   {
+    "en": "My uncle is a radio announcer.",
+    "src": "",
+    "zh": "我叔叔是电台播音员。",
+    "ko": "우리 삼촌은 라디오 아나운서다.",
+    "g": {
+     "uncle": "n. 叔叔 | 삼촌",
+     "radio": "n. 电台 | 라디오",
+     "announcer": "n. 播音员 | 아나운서"
+    },
+    "kg": {
+     "우리": "我们（我的）",
+     "삼촌은": "三寸（叔叔）+ 은",
+     "라디오": "电台",
+     "아나운서다": "播音员 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "radio announcer",
+    "zh": "电台播音员",
+    "ko": "라디오 아나운서"
+   }
+  ]
+ },
+ {
+  "w": "correspondent",
+  "ipa": "/ˌkɒrəˈspɒndənt/",
+  "pos": "n./adj.",
+  "zh": "记者；通讯员；通信者；相应的",
+  "ko": "특파원；통신원；편지 쓰는 사람；일치하는",
+  "kor": "teukpawon",
+  "mn": {
+   "r": "cor(共同) + respond(回应) + -ent",
+   "d": "correspond v. 通信；相符 → correspondent 驻外记者、通信者。foreign/war correspondent 驻外/战地记者；correspondence n. 通信；对应。",
+   "fam": [
+    "reporter 记者",
+    "journalist 记者",
+    "pen pal 笔友"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Our Asia correspondent reports from Tokyo on the latest developments.",
+    "src": "雅思风格",
+    "zh": "我们的驻亚洲记者从东京报道最新进展。",
+    "ko": "우리 아시아 특파원이 도쿄에서 최신 상황을 보도한다.",
+    "g": {
+     "our": "pron. 我们的 | 우리",
+     "asia": "n. 亚洲 | 아시아",
+     "correspondent": "n. 驻外记者 | 특파원",
+     "reports": "v. 报道 | 보도하다",
+     "tokyo": "n. 东京 | 도쿄",
+     "latest": "adj. 最新的 | 최신",
+     "developments": "n. 进展（复数）| 상황"
+    },
+    "kg": {
+     "우리": "我们",
+     "아시아": "亚洲",
+     "특파원이": "特派员 + 이",
+     "도쿄에서": "东京 + 에서",
+     "최신": "最新",
+     "상황을": "状况 + 을",
+     "보도한다": "报道 + 한다"
+    },
+    "gram": [
+     {
+      "t": "correspond to/with",
+      "d": "correspond to/with = 与……相符；correspond with sb = 与某人通信。",
+      "ex": [
+       {
+        "en": "The figures correspond with the report.",
+        "zh": "数字与报告相符。",
+        "ko": "수치가 보고서와 일치한다."
+       },
+       {
+        "en": "We corresponded for years.",
+        "zh": "我们通信多年。",
+        "ko": "우리는 몇 년 동안 편지를 주고받았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She was a war correspondent.",
+    "src": "",
+    "zh": "她曾是一名战地记者。",
+    "ko": "그녀는 종군 기자였다.",
+    "g": {
+     "war": "n. 战争 | 종군",
+     "correspondent": "n. 记者 | 기자"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "종군": "从军",
+     "기자였다": "记者 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "foreign correspondent",
+    "zh": "驻外记者",
+    "ko": "해외 특파원"
+   }
+  ]
+ },
+ {
+  "w": "messenger",
+  "ipa": "/ˈmesɪndʒə(r)/",
+  "pos": "n.",
+  "zh": "信使；送信人；通讯员；即时通讯软件",
+  "ko": "전령；메신저；심부름꾼",
+  "kor": "jeollyeong",
+  "mn": {
+   "r": "message(信息) + -er",
+   "d": "“带消息的人”＝信使。don't shoot the messenger 别迁怒于报信人；instant messenger 即时通讯软件。",
+   "fam": [
+    "courier 快递员",
+    "envoy 使者",
+    "carrier 传递者"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In ancient times, messengers ran long distances to deliver important news.",
+    "src": "雅思风格",
+    "zh": "在古代，信使要长途奔跑来传递重要消息。",
+    "ko": "고대에는 전령들이 중요한 소식을 전하기 위해 먼 거리를 달렸다.",
+    "g": {
+     "ancient": "adj. 古代的 | 고대",
+     "times": "n. 时代（复数）| 시대",
+     "messengers": "n. 信使（复数）| 전령들",
+     "ran": "v. 跑（run 过去式）| 달렸다",
+     "long": "adj. 长的 | 먼",
+     "distances": "n. 距离（复数）| 거리",
+     "deliver": "v. 传递 | 전하다",
+     "important": "adj. 重要的 | 중요한",
+     "news": "n. 消息 | 소식"
+    },
+    "kg": {
+     "고대에는": "古代 + 에 + 는",
+     "전령들이": "传令们 + 이",
+     "중요한": "重要的",
+     "소식을": "消息 + 을",
+     "전하기": "传 + 하기",
+     "위해": "为了",
+     "먼": "远的",
+     "거리를": "距离 + 를",
+     "달렸다": "달리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "deliver",
+      "d": "deliver a letter/speech/baby = 递送信件/发表演讲/接生。",
+      "ex": [
+       {
+        "en": "He delivered a great speech.",
+        "zh": "他发表了精彩演讲。",
+        "ko": "그는 훌륭한 연설을 했다."
+       },
+       {
+        "en": "We deliver free of charge.",
+        "zh": "我们免费送货。",
+        "ko": "무료로 배달해 드립니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't shoot the messenger!",
+    "src": "",
+    "zh": "别冲报信的人发火！",
+    "ko": "전달자한테 화내지 마!",
+    "g": {
+     "shoot": "v. 射击 | 화내다",
+     "messenger": "n. 报信人 | 전달자"
+    },
+    "kg": {
+     "전달자한테": "传达者 + 한테",
+     "화내지": "发火 + 지",
+     "마": "말다"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "instant messenger",
+    "zh": "即时通讯软件",
+    "ko": "인스턴트 메신저"
+   }
+  ]
+ },
+ {
+  "w": "editor",
+  "ipa": "/ˈedɪtə(r)/",
+  "pos": "n.",
+  "zh": "编辑；主编；编辑器（软件）",
+  "ko": "편집자；편집장；에디터",
+  "kor": "pyeonjipja",
+  "mn": {
+   "r": "edit(编辑) + -or",
+   "d": "edit v. 编辑；edition n. 版本；editorial n. 社论。chief editor/editor-in-chief 主编；video editor 视频编辑。",
+   "fam": [
+    "journalist 记者",
+    "publisher 出版者",
+    "reviser 修订者"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The editor asked the journalist to cut the article down to five hundred words.",
+    "src": "雅思风格",
+    "zh": "编辑要求记者把文章删减到五百字。",
+    "ko": "편집자는 기자에게 기사를 500단어로 줄이라고 했다.",
+    "g": {
+     "editor": "n. 编辑 | 편집자",
+     "asked": "v. 要求（过去式）| ~라고 했다",
+     "journalist": "n. 记者 | 기자",
+     "cut": "v. 删减 | 줄이다",
+     "article": "n. 文章 | 기사",
+     "down": "adv. 减少（cut down）| 줄이다",
+     "five": "num. 五 | 5",
+     "hundred": "num. 百 | 00",
+     "words": "n. 单词（复数）| 단어"
+    },
+    "kg": {
+     "편집자는": "编辑者 + 는",
+     "기자에게": "记者 + 에게",
+     "기사를": "记事（文章）+ 를",
+     "500단어로": "五百单词 + 로",
+     "줄이라고": "줄이다 + 라고",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "ask sb to do",
+      "d": "ask sb to do = 要求某人做；ask sb not to do = 要求某人不做。",
+      "ex": [
+       {
+        "en": "She asked me to help.",
+        "zh": "她请我帮忙。",
+        "ko": "그녀는 나에게 도와 달라고 했다."
+       },
+       {
+        "en": "He asked us not to talk.",
+        "zh": "他叫我们别说话。",
+        "ko": "그는 우리에게 말하지 말라고 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is the editor of a magazine.",
+    "src": "",
+    "zh": "她是一家杂志的主编。",
+    "ko": "그녀는 잡지 편집장이다.",
+    "g": {
+     "editor": "n. 主编 | 편집장",
+     "magazine": "n. 杂志 | 잡지"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "잡지": "杂志",
+     "편집장이다": "编辑长 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "chief editor",
+    "zh": "主编",
+    "ko": "편집장"
+   }
+  ]
+ },
+ {
+  "w": "typist",
+  "ipa": "/ˈtaɪpɪst/",
+  "pos": "n.",
+  "zh": "打字员",
+  "ko": "타자수；타이피스트",
+  "kor": "tajasu",
+  "mn": {
+   "r": "type(打字) + -ist",
+   "d": "type v. 打字；typewriter 打字机。a fast typist 打字快的人。电脑普及后 typist 职业大量消失。",
+   "fam": [
+    "secretary 秘书",
+    "clerk 文员",
+    "stenographer 速记员"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Fifty years ago, many offices employed typists to produce letters and reports.",
+    "src": "雅思风格",
+    "zh": "五十年前，许多办公室雇用打字员来打信件和报告。",
+    "ko": "50년 전에는 많은 사무실이 편지와 보고서를 작성하기 위해 타자수를 고용했다.",
+    "g": {
+     "fifty": "num. 五十 | 50",
+     "years": "n. 年（复数）| 년",
+     "ago": "adv. 以前 | 전",
+     "many": "adj. 许多 | 많은",
+     "offices": "n. 办公室（复数）| 사무실",
+     "employed": "v. 雇用（过去式）| 고용했다",
+     "typists": "n. 打字员（复数）| 타자수",
+     "produce": "v. 制作 | 작성하다",
+     "letters": "n. 信件（复数）| 편지",
+     "reports": "n. 报告（复数）| 보고서"
+    },
+    "kg": {
+     "50년": "五十年",
+     "전에는": "前 + 에 + 는",
+     "많은": "많다 + 은",
+     "사무실이": "事务室 + 이",
+     "편지와": "信 + 와",
+     "보고서를": "报告书 + 를",
+     "작성하기": "作成 + 하기",
+     "위해": "为了",
+     "타자수를": "打字手 + 를",
+     "고용했다": "雇用 + 했다"
+    },
+    "gram": [
+     {
+      "t": "时间 + ago",
+      "d": "时间段 + ago = ……以前（用一般过去时，不与现在完成时连用）。",
+      "ex": [
+       {
+        "en": "I met him two years ago.",
+        "zh": "我两年前见过他。",
+        "ko": "나는 2년 전에 그를 만났다."
+       },
+       {
+        "en": "She left an hour ago.",
+        "zh": "她一小时前走了。",
+        "ko": "그녀는 한 시간 전에 떠났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eo_boda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is a very fast typist.",
+    "src": "",
+    "zh": "她打字非常快。",
+    "ko": "그녀는 타자를 아주 빨리 친다.",
+    "g": {
+     "very": "adv. 非常 | 아주",
+     "fast": "adj. 快的 | 빨리",
+     "typist": "n. 打字员 | 타자"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "타자를": "打字 + 를",
+     "아주": "非常",
+     "빨리": "快",
+     "친다": "치다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a fast typist",
+    "zh": "打字快的人",
+    "ko": "타자가 빠른 사람"
+   }
+  ]
+ },
+ {
+  "w": "handout",
+  "ipa": "/ˈhændaʊt/",
+  "pos": "n.",
+  "zh": "讲义；传单；救济品；施舍",
+  "ko": "유인물；배포 자료；보조금",
+  "kor": "yuinmul",
+  "mn": {
+   "r": "hand out(分发) 的名词",
+   "d": "hand out 分发 → handout 发下来的材料。lecture handouts 讲义；government handouts 政府救济（常含贬义）。",
+   "fam": [
+    "leaflet 传单",
+    "worksheet 练习单",
+    "flyer 传单"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The lecturer gave everyone a handout summarising the main points of the talk.",
+    "src": "雅思风格",
+    "zh": "讲师给每人发了一份总结讲座要点的讲义。",
+    "ko": "강사는 모든 사람에게 강연의 요점을 정리한 유인물을 나눠 주었다.",
+    "g": {
+     "lecturer": "n. 讲师 | 강사",
+     "gave": "v. 给（give 过去式）| 나눠 주었다",
+     "everyone": "pron. 每个人 | 모든 사람",
+     "handout": "n. 讲义 | 유인물",
+     "summarising": "v. 总结（现在分词）| 정리한",
+     "main": "adj. 主要的 | 요",
+     "points": "n. 要点（复数）| 점",
+     "talk": "n. 讲座 | 강연"
+    },
+    "kg": {
+     "강사는": "讲师 + 는",
+     "모든": "所有",
+     "사람에게": "人 + 에게",
+     "강연의": "讲演 + 의",
+     "요점을": "要点 + 을",
+     "정리한": "整理 + 한",
+     "유인물을": "油印物 + 을",
+     "나눠": "나누다 + 어",
+     "주었다": "주다 过去式"
+    },
+    "gram": [
+     {
+      "t": "现在分词作后置定语",
+      "d": "n. + V-ing … = 正在/用来……的（a handout summarising …）。",
+      "ex": [
+       {
+        "en": "The man standing there is my boss.",
+        "zh": "站在那里的人是我老板。",
+        "ko": "저기 서 있는 사람이 우리 사장님이다."
+       },
+       {
+        "en": "a sign showing the way",
+        "zh": "一块指路的牌子",
+        "ko": "길을 알려 주는 표지판"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Please read the handout.",
+    "src": "",
+    "zh": "请阅读讲义。",
+    "ko": "유인물을 읽어 주세요.",
+    "g": {
+     "read": "v. 阅读 | 읽다",
+     "handout": "n. 讲义 | 유인물"
+    },
+    "kg": {
+     "유인물을": "油印物 + 을",
+     "읽어": "읽다 + 어",
+     "주세요": "주다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lecture handout",
+    "zh": "讲义",
+    "ko": "강의 유인물"
+   }
+  ]
+ },
+ {
+  "w": "leaflet",
+  "ipa": "/ˈliːflət/",
+  "pos": "n./v.",
+  "zh": "传单；小册子；散发传单",
+  "ko": "전단지；리플릿；전단을 돌리다",
+  "kor": "jeondanji",
+  "mn": {
+   "r": "leaf(叶；页) + -let(小)",
+   "d": "-let 表示“小”（booklet 小册子、piglet 小猪）：“一小片纸”＝传单。hand out leaflets 发传单；information leaflet 说明单。",
+   "fam": [
+    "flyer 传单",
+    "brochure 宣传册",
+    "pamphlet 小册子"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Volunteers handed out leaflets explaining how to recycle household waste.",
+    "src": "雅思风格",
+    "zh": "志愿者们分发传单，说明如何回收生活垃圾。",
+    "ko": "자원봉사자들은 생활 쓰레기를 재활용하는 방법을 설명하는 전단지를 나눠 주었다.",
+    "g": {
+     "volunteers": "n. 志愿者（复数）| 자원봉사자들",
+     "handed": "v. 分发（hand out）| 나눠 주었다",
+     "out": "adv. 分出 | 나눠",
+     "leaflets": "n. 传单（复数）| 전단지",
+     "explaining": "v. 说明（现在分词）| 설명하는",
+     "how": "adv. 如何 | 방법",
+     "recycle": "v. 回收 | 재활용하다",
+     "household": "adj. 家庭的 | 생활",
+     "waste": "n. 垃圾 | 쓰레기"
+    },
+    "kg": {
+     "자원봉사자들은": "自愿奉仕者们 + 은",
+     "생활": "生活",
+     "쓰레기를": "垃圾 + 를",
+     "재활용하는": "再活用 + 하는",
+     "방법을": "方法 + 을",
+     "설명하는": "说明 + 하는",
+     "전단지를": "传单纸 + 를",
+     "나눠": "나누다 + 어",
+     "주었다": "주다 过去式"
+    },
+    "gram": [
+     {
+      "t": "-let 指小后缀",
+      "d": "-let = 小：booklet、piglet、droplet、bracelet。",
+      "ex": [
+       {
+        "en": "Read the booklet first.",
+        "zh": "先读小册子。",
+        "ko": "먼저 소책자를 읽어라."
+       },
+       {
+        "en": "Tiny droplets formed on the glass.",
+        "zh": "玻璃上形成小水珠。",
+        "ko": "유리에 작은 물방울이 맺혔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Read the leaflet inside the box.",
+    "src": "",
+    "zh": "阅读盒内的说明单。",
+    "ko": "상자 안의 설명서를 읽어라.",
+    "g": {
+     "read": "v. 阅读 | 읽다",
+     "leaflet": "n. 说明单 | 설명서",
+     "inside": "prep. 在……里面 | 안",
+     "box": "n. 盒子 | 상자"
+    },
+    "kg": {
+     "상자": "箱子",
+     "안의": "里面 + 의",
+     "설명서를": "说明书 + 를",
+     "읽어라": "읽다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hand out leaflets",
+    "zh": "发传单",
+    "ko": "전단지를 돌리다"
+   }
+  ]
+ },
+ {
+  "w": "propaganda",
+  "ipa": "/ˌprɒpəˈɡændə/",
+  "pos": "n.",
+  "zh": "（政治）宣传；鼓吹",
+  "ko": "선전；프로파간다",
+  "kor": "seonjeon",
+  "mn": {
+   "r": "拉丁语 propagare“繁殖；传播”",
+   "d": "propagate v. 传播 → propaganda 有偏向、带误导的宣传（贬义）。war propaganda 战争宣传；a propaganda campaign 宣传运动。",
+   "fam": [
+    "publicity 宣传",
+    "misinformation 错误信息",
+    "advertising 广告"
+   ]
+  },
+  "ex": [
+   {
+    "en": "During the war, both sides used propaganda to influence public opinion.",
+    "src": "雅思风格",
+    "zh": "战争期间，双方都利用宣传来影响公众舆论。",
+    "ko": "전쟁 중에 양측은 여론에 영향을 미치기 위해 선전을 이용했다.",
+    "g": {
+     "during": "prep. 在……期间 | ~중에",
+     "war": "n. 战争 | 전쟁",
+     "both": "det. 双方 | 양",
+     "sides": "n. 方（复数）| 측",
+     "used": "v. 利用（过去式）| 이용했다",
+     "propaganda": "n. 宣传 | 선전",
+     "influence": "v. 影响 | 영향을 미치다",
+     "public": "adj. 公众的 | 여",
+     "opinion": "n. 舆论 | 론"
+    },
+    "kg": {
+     "전쟁": "战争",
+     "중에": "中 + 에",
+     "양측은": "两侧 + 은",
+     "여론에": "舆论 + 에",
+     "영향을": "影响 + 을",
+     "미치기": "미치다 + 기",
+     "위해": "为了",
+     "선전을": "宣传 + 을",
+     "이용했다": "利用 + 했다"
+    },
+    "gram": [
+     {
+      "t": "influence 名/动",
+      "d": "influence v. 影响（不加 on）；have an influence on 对……有影响。",
+      "ex": [
+       {
+        "en": "Parents influence their children.",
+        "zh": "父母影响孩子。",
+        "ko": "부모는 자녀에게 영향을 준다."
+       },
+       {
+        "en": "TV has a big influence on kids.",
+        "zh": "电视对孩子影响很大。",
+        "ko": "TV는 아이들에게 큰 영향을 미친다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "jung",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "That's just propaganda.",
+    "src": "",
+    "zh": "那只是宣传而已。",
+    "ko": "그건 그냥 선전일 뿐이야.",
+    "g": {
+     "just": "adv. 只是 | 그냥",
+     "propaganda": "n. 宣传 | 선전"
+    },
+    "kg": {
+     "그건": "那个 + 은",
+     "그냥": "只是",
+     "선전일": "宣传 + 일",
+     "뿐이야": "而已"
+    },
+    "gram": [],
+    "kgr": [
+     "ppun",
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "political propaganda",
+    "zh": "政治宣传",
+    "ko": "정치 선전"
+   }
+  ]
+ },
+ {
+  "w": "publish",
+  "ipa": "/ˈpʌblɪʃ/",
+  "pos": "v.",
+  "zh": "出版；发表；公布",
+  "ko": "출판하다；발표하다；공표하다",
+  "kor": "chulpanhada",
+  "mn": {
+   "r": "拉丁语 publicare“公开”",
+   "d": "public（公众的）同源：“公之于众”。publish a book/paper 出书/发论文；publisher n. 出版社；publication n. 出版物。",
+   "fam": [
+    "issue 发行",
+    "release 发布",
+    "print 印刷"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The findings were published in a leading medical journal last month.",
+    "src": "雅思风格",
+    "zh": "这些研究结果上个月发表在一份权威医学期刊上。",
+    "ko": "그 연구 결과는 지난달 한 유명 의학 저널에 발표되었다.",
+    "g": {
+     "findings": "n. 研究结果（复数）| 연구 결과",
+     "published": "v. 发表（过去分词）| 발표되었다",
+     "leading": "adj. 领先的 | 유명",
+     "medical": "adj. 医学的 | 의학",
+     "journal": "n. 期刊 | 저널",
+     "last": "adj. 上一个 | 지난",
+     "month": "n. 月 | 달"
+    },
+    "kg": {
+     "그": "那个",
+     "연구": "研究",
+     "결과는": "结果 + 는",
+     "지난달": "上个月",
+     "한": "一个",
+     "유명": "有名",
+     "의학": "医学",
+     "저널에": "期刊 + 에",
+     "발표되었다": "发表 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "一般过去时被动",
+      "d": "was/were + 过去分词 = 过去被……",
+      "ex": [
+       {
+        "en": "The house was built in 1990.",
+        "zh": "这房子建于 1990 年。",
+        "ko": "그 집은 1990년에 지어졌다."
+       },
+       {
+        "en": "The letters were sent yesterday.",
+        "zh": "信昨天寄出了。",
+        "ko": "편지는 어제 발송되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Her first novel was published in 2020.",
+    "src": "",
+    "zh": "她的第一部小说于 2020 年出版。",
+    "ko": "그녀의 첫 소설은 2020년에 출판되었다.",
+    "g": {
+     "her": "pron. 她的 | 그녀의",
+     "first": "adj. 第一的 | 첫",
+     "novel": "n. 小说 | 소설",
+     "published": "v. 出版（过去分词）| 출판되었다"
+    },
+    "kg": {
+     "그녀의": "她 + 의",
+     "첫": "第一",
+     "소설은": "小说 + 은",
+     "2020년에": "2020年 + 에",
+     "출판되었다": "出版 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "publish a paper",
+    "zh": "发表论文",
+    "ko": "논문을 발표하다"
+   }
+  ]
+ },
+ {
+  "w": "disseminate",
+  "ipa": "/dɪˈsemɪneɪt/",
+  "pos": "v.",
+  "zh": "传播；散布（信息、知识）",
+  "ko": "퍼뜨리다；보급하다；유포하다",
+  "kor": "bogeuphada",
+  "mn": {
+   "r": "dis(分散) + semin(种子) + -ate",
+   "d": "semin＝种子（seminar 研讨会：思想的苗圃）。“到处撒种子”＝传播。disseminate information/knowledge 传播信息/知识；dissemination n.",
+   "fam": [
+    "spread 传播",
+    "circulate 流传",
+    "distribute 分发"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Social media allows false information to be disseminated very quickly.",
+    "src": "雅思风格",
+    "zh": "社交媒体使虚假信息能够极快地传播。",
+    "ko": "소셜 미디어는 잘못된 정보가 매우 빠르게 퍼지게 한다.",
+    "g": {
+     "social": "adj. 社交的 | 소셜",
+     "media": "n. 媒体 | 미디어",
+     "allows": "v. 使能够 | ~게 하다",
+     "false": "adj. 虚假的 | 잘못된",
+     "information": "n. 信息 | 정보",
+     "disseminated": "v. 传播（过去分词）| 퍼지다",
+     "very": "adv. 非常 | 매우",
+     "quickly": "adv. 快速地 | 빠르게"
+    },
+    "kg": {
+     "소셜": "社交",
+     "미디어는": "媒体 + 는",
+     "잘못된": "错误的",
+     "정보가": "情报 + 가",
+     "매우": "非常",
+     "빠르게": "快速地",
+     "퍼지게": "퍼지다 + 게",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "allow sth to be done",
+      "d": "allow sb/sth to do / to be done = 允许、使……（被）……",
+      "ex": [
+       {
+        "en": "The law allows data to be shared.",
+        "zh": "法律允许数据共享。",
+        "ko": "법은 데이터 공유를 허용한다."
+       },
+       {
+        "en": "This allows us to save time.",
+        "zh": "这使我们能节省时间。",
+        "ko": "이것은 시간을 절약하게 해 준다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Universities disseminate knowledge.",
+    "src": "",
+    "zh": "大学传播知识。",
+    "ko": "대학은 지식을 보급한다.",
+    "g": {
+     "universities": "n. 大学（复数）| 대학",
+     "disseminate": "v. 传播 | 보급하다",
+     "knowledge": "n. 知识 | 지식"
+    },
+    "kg": {
+     "대학은": "大学 + 은",
+     "지식을": "知识 + 을",
+     "보급한다": "普及 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "disseminate information",
+    "zh": "传播信息",
+    "ko": "정보를 퍼뜨리다"
+   }
+  ]
+ },
+ {
+  "w": "foresee",
+  "ipa": "/fɔːˈsiː/",
+  "pos": "v.",
+  "zh": "预见；预知",
+  "ko": "예견하다；내다보다",
+  "kor": "yegyeonhada",
+  "mn": {
+   "r": "fore(预先) + see(看)",
+   "d": "fore＝前（forecast 预报、foretell 预言）。foresaw, foreseen。foreseeable adj. 可预见的：in the foreseeable future 在可预见的将来。",
+   "fam": [
+    "predict 预测",
+    "anticipate 预期",
+    "forecast 预报"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Nobody could have foreseen how quickly smartphones would change our lives.",
+    "src": "雅思风格",
+    "zh": "没人能预见智能手机会如此迅速地改变我们的生活。",
+    "ko": "스마트폰이 우리의 삶을 얼마나 빠르게 바꿀지 아무도 예견하지 못했을 것이다.",
+    "g": {
+     "nobody": "pron. 没有人 | 아무도",
+     "could": "modal. 能 | ~ㄹ 수 있다",
+     "foreseen": "v. 预见（过去分词）| 예견하다",
+     "how": "adv. 多么 | 얼마나",
+     "quickly": "adv. 快速地 | 빠르게",
+     "smartphones": "n. 智能手机（复数）| 스마트폰",
+     "would": "modal. 将会 | ~ㄹ지",
+     "change": "v. 改变 | 바꾸다",
+     "our": "pron. 我们的 | 우리의",
+     "lives": "n. 生活（复数）| 삶"
+    },
+    "kg": {
+     "스마트폰이": "智能手机 + 이",
+     "우리의": "我们 + 의",
+     "삶을": "生活 + 을",
+     "얼마나": "多么",
+     "빠르게": "快速地",
+     "바꿀지": "바꾸다 + ㄹ지",
+     "아무도": "谁也",
+     "예견하지": "预见 + 하지",
+     "못했을": "못하다 + 았을",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "could have done",
+      "d": "could have + 过去分词 = 本可能……（对过去的推测）；couldn't have done = 不可能……",
+      "ex": [
+       {
+        "en": "You could have told me.",
+        "zh": "你本可以告诉我的。",
+        "ko": "나한테 말해 줄 수도 있었잖아."
+       },
+       {
+        "en": "He couldn't have known.",
+        "zh": "他不可能知道。",
+        "ko": "그가 알았을 리가 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "ji_motada",
+     "ji_whether",
+     "past"
+    ]
+   },
+   {
+    "en": "No changes are foreseen.",
+    "src": "",
+    "zh": "预计不会有变化。",
+    "ko": "변화는 예상되지 않는다.",
+    "g": {
+     "changes": "n. 变化（复数）| 변화",
+     "foreseen": "v. 预见（过去分词）| 예상되다"
+    },
+    "kg": {
+     "변화는": "变化 + 는",
+     "예상되지": "预想 + 되지",
+     "않는다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in the foreseeable future",
+    "zh": "在可预见的将来",
+    "ko": "가까운 미래에"
+   }
+  ]
+ },
+ {
+  "w": "anticipate",
+  "ipa": "/ænˈtɪsɪpeɪt/",
+  "pos": "v.",
+  "zh": "预期；预料；期望；提前做",
+  "ko": "예상하다；기대하다；앞서 하다",
+  "kor": "yesanghada",
+  "mn": {
+   "r": "anti(=ante 前) + cip(拿) + -ate",
+   "d": "“提前拿到”＝预料。cip/cap＝拿（capture、participate）。anticipate doing 预期做……；anticipation n. 期待。",
+   "fam": [
+    "expect 预期",
+    "foresee 预见",
+    "predict 预测"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The organisers anticipate that more than ten thousand people will attend the festival.",
+    "src": "雅思风格",
+    "zh": "组织者预计将有一万多人参加这个节日。",
+    "ko": "주최 측은 만 명이 넘는 사람들이 축제에 참석할 것으로 예상한다.",
+    "g": {
+     "organisers": "n. 组织者（复数）| 주최 측",
+     "anticipate": "v. 预计 | 예상하다",
+     "more": "adj. 更多（more than）| 넘는",
+     "than": "conj. 比 | 넘는",
+     "ten": "num. 十 | 만",
+     "thousand": "num. 千 | 만",
+     "people": "n. 人们 | 사람들",
+     "attend": "v. 参加 | 참석하다",
+     "festival": "n. 节日 | 축제"
+    },
+    "kg": {
+     "주최": "主催",
+     "측은": "侧 + 은",
+     "만": "万",
+     "명이": "名 + 이",
+     "넘는": "넘다 + 는",
+     "사람들이": "人们 + 이",
+     "축제에": "祝祭 + 에",
+     "참석할": "参席 + 할",
+     "것으로": "것 + 으로",
+     "예상한다": "预想 + 한다"
+    },
+    "gram": [
+     {
+      "t": "anticipate doing",
+      "d": "anticipate + n./V-ing/that 从句（不接 to do）。",
+      "ex": [
+       {
+        "en": "We anticipate having some problems.",
+        "zh": "我们预计会有些问题。",
+        "ko": "몇 가지 문제가 있을 것으로 예상한다."
+       },
+       {
+        "en": "I didn't anticipate this.",
+        "zh": "我没料到这个。",
+        "ko": "이건 예상 못 했어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Sales were better than anticipated.",
+    "src": "",
+    "zh": "销售比预期好。",
+    "ko": "매출이 예상보다 좋았다.",
+    "g": {
+     "sales": "n. 销售额 | 매출",
+     "better": "adj. 更好的 | 좋았다",
+     "than": "conj. 比 | ~보다",
+     "anticipated": "v. 预期（过去分词）| 예상"
+    },
+    "kg": {
+     "매출이": "卖出 + 이",
+     "예상보다": "预想 + 보다",
+     "좋았다": "좋다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "than anticipated",
+    "zh": "比预期",
+    "ko": "예상보다"
+   }
+  ]
+ },
+ {
+  "w": "expect",
+  "ipa": "/ɪkˈspekt/",
+  "pos": "v.",
+  "zh": "期待；预计；料想；要求",
+  "ko": "기대하다；예상하다；요구하다",
+  "kor": "gidaehada",
+  "mn": {
+   "r": "ex(出) + spect(看)",
+   "d": "spect＝看（inspect、prospect）：“向外看着等”＝期待。expect sb to do 期望某人做；be expecting (a baby) 怀孕；expectation n.；life expectancy 预期寿命。",
+   "fam": [
+    "anticipate 预期",
+    "predict 预测",
+    "hope 希望"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Life expectancy is expected to rise further as medical technology improves.",
+    "src": "雅思风格",
+    "zh": "随着医疗技术的进步，预期寿命预计会进一步提高。",
+    "ko": "의료 기술이 발전함에 따라 기대 수명은 더 늘어날 것으로 예상된다.",
+    "g": {
+     "life": "n. 生命 | 수명",
+     "expectancy": "n. 预期 | 기대",
+     "expected": "v. 预计（过去分词）| 예상되다",
+     "rise": "v. 上升 | 늘어나다",
+     "further": "adv. 进一步 | 더",
+     "medical": "adj. 医疗的 | 의료",
+     "technology": "n. 技术 | 기술",
+     "improves": "v. 进步 | 발전하다"
+    },
+    "kg": {
+     "의료": "医疗",
+     "기술이": "技术 + 이",
+     "발전함에": "发展 + 함 + 에",
+     "따라": "随着",
+     "기대": "期待",
+     "수명은": "寿命 + 은",
+     "더": "更",
+     "늘어날": "늘어나다 + ㄹ",
+     "것으로": "것 + 으로",
+     "예상된다": "预想 + 된다"
+    },
+    "gram": [
+     {
+      "t": "sth is expected to do",
+      "d": "sth is expected/predicted to do = ……预计会……（图表预测句）。",
+      "ex": [
+       {
+        "en": "The population is expected to double.",
+        "zh": "人口预计会翻倍。",
+        "ko": "인구가 두 배가 될 것으로 예상된다."
+       },
+       {
+        "en": "Prices are predicted to fall.",
+        "zh": "价格预计会下降。",
+        "ko": "가격이 떨어질 것으로 예측된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttara",
+     "neun_geot",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "I didn't expect to see you here.",
+    "src": "",
+    "zh": "没想到在这里见到你。",
+    "ko": "여기서 너를 볼 줄 몰랐어.",
+    "g": {
+     "expect": "v. 料想 | ~줄 알다",
+     "see": "v. 见到 | 보다",
+     "here": "adv. 这里 | 여기"
+    },
+    "kg": {
+     "여기서": "这里 + 서",
+     "너를": "你 + 를",
+     "볼": "보다 + ㄹ",
+     "줄": "……的事",
+     "몰랐어": "모르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "jul_alda",
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "life expectancy",
+    "zh": "预期寿命",
+    "ko": "기대 수명"
+   }
+  ]
+ },
+ {
+  "w": "await",
+  "ipa": "/əˈweɪt/",
+  "pos": "v.",
+  "zh": "等候；等待；（将）降临到",
+  "ko": "기다리다；대기하다",
+  "kor": "gidarida",
+  "mn": {
+   "r": "a(加强) + wait(等)",
+   "d": "比 wait 正式，且直接接宾语：await sth（= wait for sth）。eagerly awaited 期待已久的；a surprise awaits you 惊喜在等着你。",
+   "fam": [
+    "wait for 等待",
+    "expect 期待",
+    "anticipate 预期"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Thousands of fans eagerly awaited the release of the band's new album.",
+    "src": "雅思风格",
+    "zh": "成千上万的歌迷热切期待着乐队新专辑的发行。",
+    "ko": "수천 명의 팬들이 밴드의 새 앨범 발매를 간절히 기다렸다.",
+    "g": {
+     "thousands": "n. 数千 | 수천",
+     "fans": "n. 歌迷（复数）| 팬들",
+     "eagerly": "adv. 热切地 | 간절히",
+     "awaited": "v. 等待（过去式）| 기다렸다",
+     "release": "n. 发行 | 발매",
+     "band's": "n. 乐队的 | 밴드의",
+     "new": "adj. 新的 | 새",
+     "album": "n. 专辑 | 앨범"
+    },
+    "kg": {
+     "수천": "数千",
+     "명의": "名 + 의",
+     "팬들이": "粉丝们 + 이",
+     "밴드의": "乐队 + 의",
+     "새": "新",
+     "앨범": "专辑",
+     "발매를": "发卖 + 를",
+     "간절히": "恳切地",
+     "기다렸다": "기다리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "await = wait for",
+      "d": "await + 宾语（无介词）= wait for + 宾语。",
+      "ex": [
+       {
+        "en": "We await your reply.",
+        "zh": "我们等候您的回复。",
+        "ko": "귀하의 답변을 기다립니다."
+       },
+       {
+        "en": "I'm waiting for the bus.",
+        "zh": "我在等公交。",
+        "ko": "버스를 기다리고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "A warm welcome awaits you.",
+    "src": "",
+    "zh": "热情的欢迎在等着你。",
+    "ko": "따뜻한 환영이 당신을 기다리고 있습니다.",
+    "g": {
+     "warm": "adj. 热情的 | 따뜻한",
+     "welcome": "n. 欢迎 | 환영",
+     "awaits": "v. 等待 | 기다리다"
+    },
+    "kg": {
+     "따뜻한": "温暖的",
+     "환영이": "欢迎 + 이",
+     "당신을": "您 + 을",
+     "기다리고": "기다리다 + 고",
+     "있습니다": "있다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "hamnida",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "eagerly awaited",
+    "zh": "期待已久的",
+    "ko": "간절히 기다려진"
+   }
+  ]
+ },
+ {
+  "w": "pastime",
+  "ipa": "/ˈpɑːstaɪm/",
+  "pos": "n.",
+  "zh": "消遣；娱乐；爱好",
+  "ko": "취미；오락；기분 전환",
+  "kor": "chwimi",
+  "mn": {
+   "r": "pass(度过) + time(时间)",
+   "d": "“打发时间的事”＝消遣（拼写只有一个 s！）。a popular pastime 流行的消遣；national pastime 国民消遣（如棒球）。",
+   "fam": [
+    "hobby 爱好",
+    "leisure activity 休闲活动",
+    "recreation 娱乐"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Fishing is a popular pastime among older men in many countries.",
+    "src": "雅思风格",
+    "zh": "在许多国家，钓鱼是老年男性中流行的消遣。",
+    "ko": "많은 나라에서 낚시는 나이 든 남성들 사이에서 인기 있는 취미이다.",
+    "g": {
+     "fishing": "n. 钓鱼 | 낚시",
+     "popular": "adj. 流行的 | 인기 있는",
+     "pastime": "n. 消遣 | 취미",
+     "among": "prep. 在……之中 | 사이에서",
+     "older": "adj. 年长的 | 나이 든",
+     "men": "n. 男人（复数）| 남성들",
+     "many": "adj. 许多 | 많은",
+     "countries": "n. 国家（复数）| 나라"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "나라에서": "国家 + 에서",
+     "낚시는": "钓鱼 + 는",
+     "나이": "年纪",
+     "든": "들다 + ㄴ",
+     "남성들": "男性们",
+     "사이에서": "之间 + 에서",
+     "인기": "人气",
+     "있는": "있다 + 는",
+     "취미이다": "趣味 + 이다"
+    },
+    "gram": [
+     {
+      "t": "among vs between",
+      "d": "among 三者以上之间；between 两者之间。",
+      "ex": [
+       {
+        "en": "She is popular among students.",
+        "zh": "她在学生中很受欢迎。",
+        "ko": "그녀는 학생들 사이에서 인기가 있다."
+       },
+       {
+        "en": "Choose between A and B.",
+        "zh": "在 A 和 B 之间选择。",
+        "ko": "A와 B 중에서 골라라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "si",
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Reading is my favourite pastime.",
+    "src": "",
+    "zh": "读书是我最喜欢的消遣。",
+    "ko": "독서는 내가 가장 좋아하는 취미다.",
+    "g": {
+     "reading": "n. 读书 | 독서",
+     "favourite": "adj. 最喜欢的 | 가장 좋아하는",
+     "pastime": "n. 消遣 | 취미"
+    },
+    "kg": {
+     "독서는": "读书 + 는",
+     "내가": "我 + 가",
+     "가장": "最",
+     "좋아하는": "喜欢的",
+     "취미다": "趣味 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a popular pastime",
+    "zh": "流行的消遣",
+    "ko": "인기 있는 취미"
+   }
+  ]
+ },
+ {
+  "w": "entertain",
+  "ipa": "/ˌentəˈteɪn/",
+  "pos": "v.",
+  "zh": "使娱乐；招待；款待；怀有（想法）",
+  "ko": "즐겁게 하다；대접하다；품다",
+  "kor": "jeulgeopge hada",
+  "mn": {
+   "r": "enter(=inter 之间) + tain(握)",
+   "d": "tain＝握住（contain、maintain）：“把客人握在中间照顾”＝招待 → 娱乐。entertainment n.；entertainer n. 艺人；entertain an idea 考虑一个想法。",
+   "fam": [
+    "amuse 逗乐",
+    "host 招待",
+    "bore 使厌烦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The purpose of many TV programmes is to entertain rather than educate.",
+    "src": "雅思风格",
+    "zh": "许多电视节目的目的是娱乐而不是教育。",
+    "ko": "많은 TV 프로그램의 목적은 교육보다는 즐거움을 주는 것이다.",
+    "g": {
+     "purpose": "n. 目的 | 목적",
+     "many": "adj. 许多 | 많은",
+     "tv": "n. 电视 | TV",
+     "programmes": "n. 节目（复数）| 프로그램",
+     "entertain": "v. 娱乐 | 즐거움을 주다",
+     "rather": "adv. 而不是（rather than）| ~보다는",
+     "than": "conj. 比 | ~보다는",
+     "educate": "v. 教育 | 교육"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "TV": "电视",
+     "프로그램의": "节目 + 의",
+     "목적은": "目的 + 은",
+     "교육보다는": "教育 + 보다 + 는",
+     "즐거움을": "快乐 + 을",
+     "주는": "주다 + 는",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "The purpose of … is to do",
+      "d": "The purpose/aim of sth is to do = ……的目的是……",
+      "ex": [
+       {
+        "en": "The aim of the law is to protect children.",
+        "zh": "该法律旨在保护儿童。",
+        "ko": "그 법의 목적은 아이들을 보호하는 것이다."
+       },
+       {
+        "en": "The purpose of this essay is to compare …",
+        "zh": "本文旨在比较……",
+        "ko": "이 글의 목적은 ~을 비교하는 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "daneun",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "We often entertain guests at home.",
+    "src": "",
+    "zh": "我们常在家招待客人。",
+    "ko": "우리는 자주 집에서 손님을 대접한다.",
+    "g": {
+     "often": "adv. 常常 | 자주",
+     "entertain": "v. 招待 | 대접하다",
+     "guests": "n. 客人（复数）| 손님",
+     "home": "n. 家 | 집"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "자주": "常常",
+     "집에서": "家 + 에서",
+     "손님을": "客人 + 을",
+     "대접한다": "待接 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "entertain guests",
+    "zh": "招待客人",
+    "ko": "손님을 대접하다"
+   }
+  ]
+ },
+ {
+  "w": "recreation",
+  "ipa": "/ˌrekriˈeɪʃn/",
+  "pos": "n.",
+  "zh": "娱乐；消遣；休闲活动",
+  "ko": "레크리에이션；휴양；오락",
+  "kor": "hyuyang",
+  "mn": {
+   "r": "re(再) + create(创造) + -ion",
+   "d": "“让身心重新被创造”＝娱乐、恢复精力。recreational adj. 娱乐的；recreation ground 游乐场；recreational facilities 休闲设施。",
+   "fam": [
+    "leisure 休闲",
+    "entertainment 娱乐",
+    "work 工作"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city plans to turn the old factory site into a park for public recreation.",
+    "src": "雅思风格",
+    "zh": "这座城市计划把旧工厂旧址改造成供公众休闲的公园。",
+    "ko": "시는 옛 공장 부지를 시민 휴식을 위한 공원으로 바꿀 계획이다.",
+    "g": {
+     "city": "n. 城市 | 시",
+     "plans": "v. 计划 | 계획이다",
+     "turn": "v. 把……变成 | 바꾸다",
+     "old": "adj. 旧的 | 옛",
+     "factory": "n. 工厂 | 공장",
+     "site": "n. 场地 | 부지",
+     "park": "n. 公园 | 공원",
+     "public": "adj. 公众的 | 시민",
+     "recreation": "n. 休闲 | 휴식"
+    },
+    "kg": {
+     "시는": "市 + 는",
+     "옛": "旧的",
+     "공장": "工场",
+     "부지를": "敷地 + 를",
+     "시민": "市民",
+     "휴식을": "休息 + 을",
+     "위한": "为了……的",
+     "공원으로": "公园 + 으로",
+     "바꿀": "바꾸다 + ㄹ",
+     "계획이다": "计划 + 이다"
+    },
+    "gram": [
+     {
+      "t": "plan to do",
+      "d": "plan to do = 计划做……；plan on doing 同义（口语）。",
+      "ex": [
+       {
+        "en": "We plan to travel next year.",
+        "zh": "我们计划明年旅行。",
+        "ko": "우리는 내년에 여행할 계획이다."
+       },
+       {
+        "en": "I'm planning on staying home.",
+        "zh": "我打算待在家。",
+        "ko": "나는 집에 있을 생각이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "si",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Swimming is good recreation.",
+    "src": "",
+    "zh": "游泳是很好的休闲活动。",
+    "ko": "수영은 좋은 레크리에이션이다.",
+    "g": {
+     "swimming": "n. 游泳 | 수영",
+     "good": "adj. 好的 | 좋은",
+     "recreation": "n. 休闲活动 | 레크리에이션"
+    },
+    "kg": {
+     "수영은": "水泳 + 은",
+     "좋은": "好的",
+     "레크리에이션이다": "休闲活动 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "recreational facilities",
+    "zh": "休闲设施",
+    "ko": "여가 시설"
+   }
+  ]
+ },
+ {
+  "w": "amuse",
+  "ipa": "/əˈmjuːz/",
+  "pos": "v.",
+  "zh": "逗乐；使发笑；给……娱乐",
+  "ko": "즐겁게 하다；웃기다",
+  "kor": "utgida",
+  "mn": {
+   "r": "a(使) + muse(发呆；沉思)",
+   "d": "“让人从沉思中出来”＝消遣、逗乐。amused adj. 被逗乐的；amusing adj. 有趣的；amusement park 游乐园；keep the children amused 让孩子们开心。",
+   "fam": [
+    "entertain 娱乐",
+    "delight 使高兴",
+    "bore 使厌烦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The clown amused the children with his silly tricks.",
+    "src": "雅思风格",
+    "zh": "小丑用滑稽的把戏逗乐了孩子们。",
+    "ko": "광대는 우스꽝스러운 묘기로 아이들을 즐겁게 했다.",
+    "g": {
+     "clown": "n. 小丑 | 광대",
+     "amused": "v. 逗乐（过去式）| 즐겁게 했다",
+     "children": "n. 孩子们 | 아이들",
+     "silly": "adj. 滑稽的 | 우스꽝스러운",
+     "tricks": "n. 把戏（复数）| 묘기"
+    },
+    "kg": {
+     "광대는": "小丑 + 는",
+     "우스꽝스러운": "滑稽的",
+     "묘기로": "妙技 + 로",
+     "아이들을": "孩子们 + 을",
+     "즐겁게": "快乐地",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "-ed vs -ing 形容词",
+      "d": "amused/bored 人的感受；amusing/boring 事物的特性。",
+      "ex": [
+       {
+        "en": "I was amused by the story.",
+        "zh": "我被故事逗乐了。",
+        "ko": "나는 그 이야기에 웃었다."
+       },
+       {
+        "en": "The story was amusing.",
+        "zh": "故事很有趣。",
+        "ko": "그 이야기는 재미있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We went to an amusement park.",
+    "src": "",
+    "zh": "我们去了游乐园。",
+    "ko": "우리는 놀이공원에 갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 갔다",
+     "amusement": "n. 娱乐 | 놀이",
+     "park": "n. 公园 | 공원"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "놀이공원에": "游乐公园 + 에",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "amusement park",
+    "zh": "游乐园",
+    "ko": "놀이공원"
+   }
+  ]
+ },
+ {
+  "w": "bumper",
+  "ipa": "/ˈbʌmpə(r)/",
+  "pos": "n./adj.",
+  "zh": "（汽车）保险杠；特大的；丰盛的",
+  "ko": "범퍼；풍성한；대량의",
+  "kor": "beompeo",
+  "mn": {
+   "r": "bump(撞) + -er",
+   "d": "“撞的地方”＝保险杠。形容词“特大的”：a bumper harvest 大丰收；bumper crop 丰收作物；bumper-to-bumper 车水马龙（堵车）。",
+   "fam": [
+    "record 创纪录的",
+    "abundant 丰富的",
+    "poor 歉收的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Thanks to good weather, farmers enjoyed a bumper harvest this year.",
+    "src": "雅思风格",
+    "zh": "多亏天气好，农民们今年迎来了大丰收。",
+    "ko": "좋은 날씨 덕분에 농부들은 올해 대풍작을 거두었다.",
+    "g": {
+     "thanks": "n. 多亏（thanks to）| 덕분에",
+     "good": "adj. 好的 | 좋은",
+     "weather": "n. 天气 | 날씨",
+     "farmers": "n. 农民（复数）| 농부들",
+     "enjoyed": "v. 享有（过去式）| 거두었다",
+     "bumper": "adj. 丰盛的 | 대",
+     "harvest": "n. 收成 | 풍작",
+     "year": "n. 年 | 올해"
+    },
+    "kg": {
+     "좋은": "好的",
+     "날씨": "天气",
+     "덕분에": "多亏",
+     "농부들은": "农夫们 + 은",
+     "올해": "今年",
+     "대풍작을": "大丰作 + 을",
+     "거두었다": "거두다 过去式"
+    },
+    "gram": [
+     {
+      "t": "thanks to",
+      "d": "thanks to + n. = 多亏、由于（好坏都可，好的居多）。",
+      "ex": [
+       {
+        "en": "Thanks to you, we won.",
+        "zh": "多亏了你，我们赢了。",
+        "ko": "네 덕분에 이겼어."
+       },
+       {
+        "en": "Thanks to the rain, the game was cancelled.",
+        "zh": "由于下雨，比赛取消了。",
+        "ko": "비 때문에 경기가 취소되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "deokbune",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The car's bumper was damaged.",
+    "src": "",
+    "zh": "汽车的保险杠被撞坏了。",
+    "ko": "차 범퍼가 파손되었다.",
+    "g": {
+     "car's": "n. 汽车的 | 차",
+     "bumper": "n. 保险杠 | 범퍼",
+     "damaged": "v. 损坏（过去分词）| 파손되었다"
+    },
+    "kg": {
+     "차": "车",
+     "범퍼가": "保险杠 + 가",
+     "파손되었다": "破损 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a bumper harvest",
+    "zh": "大丰收",
+    "ko": "대풍작"
+   }
+  ]
+ },
+ {
+  "w": "gossip",
+  "ipa": "/ˈɡɒsɪp/",
+  "pos": "n./v.",
+  "zh": "闲话；流言蜚语；爱说长道短的人；闲聊",
+  "ko": "험담；소문；수다쟁이；수다를 떨다",
+  "kor": "sumun",
+  "mn": {
+   "r": "古英语 godsibb“教父母”",
+   "d": "god + sibb（亲戚）：教父母常聚在一起聊家常 → 闲话。celebrity gossip 名人八卦；gossip about sb 说某人闲话；a gossip column 八卦专栏。",
+   "fam": [
+    "rumour 谣言",
+    "chatter 闲聊",
+    "hearsay 传闻"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Office gossip can damage relationships between colleagues.",
+    "src": "雅思风格",
+    "zh": "办公室里的闲话会破坏同事之间的关系。",
+    "ko": "사무실 험담은 동료 간의 관계를 해칠 수 있다.",
+    "g": {
+     "office": "n. 办公室 | 사무실",
+     "gossip": "n. 闲话 | 험담",
+     "damage": "v. 损害 | 해치다",
+     "relationships": "n. 关系（复数）| 관계",
+     "between": "prep. 在……之间 | 간",
+     "colleagues": "n. 同事（复数）| 동료"
+    },
+    "kg": {
+     "사무실": "事务室",
+     "험담은": "险谈（坏话）+ 은",
+     "동료": "同僚",
+     "간의": "间 + 의",
+     "관계를": "关系 + 를",
+     "해칠": "해치다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "gossip about",
+      "d": "gossip about sb = 说某人的闲话；spread gossip/rumours = 散布流言。",
+      "ex": [
+       {
+        "en": "They gossiped about their neighbours.",
+        "zh": "他们议论邻居的闲话。",
+        "ko": "그들은 이웃에 대해 수다를 떨었다."
+       },
+       {
+        "en": "Don't spread rumours.",
+        "zh": "别散布谣言。",
+        "ko": "소문을 퍼뜨리지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Have you heard the latest gossip?",
+    "src": "",
+    "zh": "你听说最新的八卦了吗？",
+    "ko": "최신 소문 들었어?",
+    "g": {
+     "heard": "v. 听说（hear 过去分词）| 들었다",
+     "latest": "adj. 最新的 | 최신",
+     "gossip": "n. 八卦 | 소문"
+    },
+    "kg": {
+     "최신": "最新",
+     "소문": "所闻（传闻）",
+     "들었어": "듣다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "celebrity gossip",
+    "zh": "名人八卦",
+    "ko": "연예인 가십"
+   }
+  ]
+ },
+ {
+  "w": "rumour",
+  "ipa": "/ˈruːmə(r)/",
+  "pos": "n./v.",
+  "zh": "谣言；传闻；谣传",
+  "ko": "소문；풍문；소문을 내다",
+  "kor": "pungmun",
+  "mn": {
+   "r": "拉丁语 rumor“嘈杂声；传言”",
+   "d": "美式 rumor。Rumour has it that … 据传……；be rumoured to be 据传是……；spread a rumour 散布谣言。",
+   "fam": [
+    "gossip 闲话",
+    "hearsay 传闻",
+    "fact 事实"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Rumour has it that the company is planning to close its London office.",
+    "src": "雅思风格",
+    "zh": "据传这家公司正计划关闭伦敦办事处。",
+    "ko": "소문에 따르면 그 회사가 런던 사무소를 폐쇄할 계획이라고 한다.",
+    "g": {
+     "rumour": "n. 传闻 | 소문",
+     "has": "v. 有（rumour has it）| ~에 따르면",
+     "company": "n. 公司 | 회사",
+     "planning": "v. 计划（现在分词）| 계획이다",
+     "close": "v. 关闭 | 폐쇄하다",
+     "its": "pron. 它的 | 그",
+     "london": "n. 伦敦 | 런던",
+     "office": "n. 办事处 | 사무소"
+    },
+    "kg": {
+     "소문에": "传闻 + 에",
+     "따르면": "根据",
+     "그": "那个",
+     "회사가": "会社（公司）+ 가",
+     "런던": "伦敦",
+     "사무소를": "事务所 + 를",
+     "폐쇄할": "闭锁 + 할",
+     "계획이라고": "计划 + 이라고",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "be rumoured to be",
+      "d": "sb/sth is rumoured/said/believed to be … = 据传/据说/人们认为……",
+      "ex": [
+       {
+        "en": "He is rumoured to be very rich.",
+        "zh": "据传他很有钱。",
+        "ko": "그는 매우 부자라는 소문이 있다."
+       },
+       {
+        "en": "She is said to be a genius.",
+        "zh": "据说她是天才。",
+        "ko": "그녀는 천재라고 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "dago",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It's just a rumour.",
+    "src": "",
+    "zh": "那只是谣言。",
+    "ko": "그냥 소문일 뿐이야.",
+    "g": {
+     "just": "adv. 只是 | 그냥",
+     "rumour": "n. 谣言 | 소문"
+    },
+    "kg": {
+     "그냥": "只是",
+     "소문일": "传闻 + 일",
+     "뿐이야": "而已"
+    },
+    "gram": [],
+    "kgr": [
+     "ppun",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Rumour has it that",
+    "zh": "据传",
+    "ko": "소문에 따르면"
+   }
+  ]
+ },
+ {
+  "w": "consensus",
+  "ipa": "/kənˈsensəs/",
+  "pos": "n.",
+  "zh": "共识；一致意见",
+  "ko": "합의；의견 일치；공감대",
+  "kor": "hapui",
+  "mn": {
+   "r": "con(共同) + sens(感觉) + -us",
+   "d": "“共同的感觉”＝共识。reach a consensus 达成共识；a general consensus 普遍共识；scientific consensus 科学共识。注意拼写不是 concensus。",
+   "fam": [
+    "agreement 一致",
+    "accord 协议",
+    "disagreement 分歧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a broad scientific consensus that human activity is causing global warming.",
+    "src": "雅思风格",
+    "zh": "科学界普遍认为人类活动正在导致全球变暖。",
+    "ko": "인간 활동이 지구 온난화를 일으키고 있다는 데 폭넓은 과학적 합의가 있다.",
+    "g": {
+     "broad": "adj. 广泛的 | 폭넓은",
+     "scientific": "adj. 科学的 | 과학적",
+     "consensus": "n. 共识 | 합의",
+     "human": "adj. 人类的 | 인간",
+     "activity": "n. 活动 | 활동",
+     "causing": "v. 导致（现在分词）| 일으키고 있다",
+     "global": "adj. 全球的 | 지구",
+     "warming": "n. 变暖 | 온난화"
+    },
+    "kg": {
+     "인간": "人间（人类）",
+     "활동이": "活动 + 이",
+     "지구": "地球",
+     "온난화를": "温暖化 + 를",
+     "일으키고": "일으키다 + 고",
+     "있다는": "있다 + 다는",
+     "데": "在……上",
+     "폭넓은": "广泛的",
+     "과학적": "科学的",
+     "합의가": "合意 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "同位语从句 that",
+      "d": "consensus/fact/idea/belief + that 从句 = ……的共识/事实/想法（解释内容）。",
+      "ex": [
+       {
+        "en": "There is evidence that it works.",
+        "zh": "有证据表明它有效。",
+        "ko": "그것이 효과가 있다는 증거가 있다."
+       },
+       {
+        "en": "I like the idea that we share.",
+        "zh": "我喜欢我们分享的想法。",
+        "ko": "우리가 나눈다는 생각이 좋다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "neun_de_space",
+     "daneun",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We finally reached a consensus.",
+    "src": "",
+    "zh": "我们终于达成了共识。",
+    "ko": "우리는 마침내 합의에 도달했다.",
+    "g": {
+     "finally": "adv. 终于 | 마침내",
+     "reached": "v. 达成（过去式）| 도달했다",
+     "consensus": "n. 共识 | 합의"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "마침내": "终于",
+     "합의에": "合意 + 에",
+     "도달했다": "到达 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reach a consensus",
+    "zh": "达成共识",
+    "ko": "합의에 이르다"
+   }
+  ]
+ },
+ {
+  "w": "festival",
+  "ipa": "/ˈfestɪvl/",
+  "pos": "n.",
+  "zh": "节日；节庆；（音乐、电影等）节",
+  "ko": "축제；명절；페스티벌",
+  "kor": "chukje",
+  "mn": {
+   "r": "拉丁语 festivus“欢乐的”",
+   "d": "fest＝节日（feast 盛宴、festive 节日的）。the Spring Festival 春节；music/film festival 音乐节/电影节；Chuseok is a harvest festival 中秋节是丰收节。",
+   "fam": [
+    "celebration 庆祝",
+    "carnival 狂欢节",
+    "holiday 假日"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Chuseok is one of the most important traditional festivals in Korea.",
+    "src": "雅思风格",
+    "zh": "中秋节是韩国最重要的传统节日之一。",
+    "ko": "추석은 한국에서 가장 중요한 전통 명절 중 하나이다.",
+    "g": {
+     "chuseok": "n. 中秋节（韩）| 추석",
+     "one": "pron. 之一 | 하나",
+     "most": "adv. 最 | 가장",
+     "important": "adj. 重要的 | 중요한",
+     "traditional": "adj. 传统的 | 전통",
+     "festivals": "n. 节日（复数）| 명절",
+     "korea": "n. 韩国 | 한국"
+    },
+    "kg": {
+     "추석은": "秋夕 + 은",
+     "한국에서": "韩国 + 에서",
+     "가장": "最",
+     "중요한": "重要的",
+     "전통": "传统",
+     "명절": "名节（节日）",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "festival 搭配",
+      "d": "celebrate/hold/attend a festival = 庆祝/举办/参加节日。",
+      "ex": [
+       {
+        "en": "The town holds a festival every May.",
+        "zh": "小镇每年五月举办节日。",
+        "ko": "그 마을은 매년 5월에 축제를 연다."
+       },
+       {
+        "en": "We attended a jazz festival.",
+        "zh": "我们参加了爵士音乐节。",
+        "ko": "우리는 재즈 페스티벌에 갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "The film festival starts tomorrow.",
+    "src": "",
+    "zh": "电影节明天开幕。",
+    "ko": "영화제가 내일 시작한다.",
+    "g": {
+     "film": "n. 电影 | 영화",
+     "festival": "n. 节 | 제",
+     "starts": "v. 开始 | 시작하다",
+     "tomorrow": "adv. 明天 | 내일"
+    },
+    "kg": {
+     "영화제가": "电影祭 + 가",
+     "내일": "明天",
+     "시작한다": "开始 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "music festival",
+    "zh": "音乐节",
+    "ko": "음악 축제"
+   },
+   {
+    "en": "the Spring Festival",
+    "zh": "春节",
+    "ko": "춘절"
+   }
+  ]
+ }
+]

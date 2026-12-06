@@ -1,0 +1,2908 @@
+[
+ {
+  "w": "feast",
+  "ipa": "/fiːst/",
+  "pos": "n./v.",
+  "zh": "盛宴；宴会；节日；尽情享用",
+  "ko": "잔치；연회；축제일；포식하다",
+  "kor": "janchi",
+  "mn": {
+   "r": "拉丁语 festa“节日”",
+   "d": "festival 同源。a wedding feast 婚宴；a feast for the eyes 视觉盛宴；feast on 尽情享用。",
+   "fam": [
+    "banquet 宴会",
+    "meal 餐",
+    "famine 饥荒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The whole village gathered for a feast to celebrate the end of the harvest.",
+    "src": "雅思风格",
+    "zh": "全村人聚在一起举行盛宴，庆祝收获结束。",
+    "ko": "온 마을 사람들이 추수가 끝난 것을 축하하기 위해 잔치에 모였다.",
+    "g": {
+     "whole": "adj. 整个的 | 온",
+     "village": "n. 村庄 | 마을",
+     "gathered": "v. 聚集（过去式）| 모였다",
+     "feast": "n. 盛宴 | 잔치",
+     "celebrate": "v. 庆祝 | 축하하다",
+     "end": "n. 结束 | 끝",
+     "harvest": "n. 收获 | 추수"
+    },
+    "kg": {
+     "온": "全",
+     "마을": "村庄",
+     "사람들이": "人们 + 이",
+     "추수가": "秋收 + 가",
+     "끝난": "끝나다 + ㄴ",
+     "것을": "것 + 을",
+     "축하하기": "祝贺 + 하기",
+     "위해": "为了",
+     "잔치에": "宴席 + 에",
+     "모였다": "모이다 过去式"
+    },
+    "gram": [
+     {
+      "t": "feast on",
+      "d": "feast on sth = 尽情享用……",
+      "ex": [
+       {
+        "en": "We feasted on fresh seafood.",
+        "zh": "我们大吃新鲜海鲜。",
+        "ko": "우리는 신선한 해산물을 실컷 먹었다."
+       },
+       {
+        "en": "Birds feasted on the berries.",
+        "zh": "鸟儿饱餐浆果。",
+        "ko": "새들이 열매를 포식했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "neun_geot",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The garden is a feast for the eyes.",
+    "src": "",
+    "zh": "这座花园是一场视觉盛宴。",
+    "ko": "그 정원은 눈을 즐겁게 한다.",
+    "g": {
+     "garden": "n. 花园 | 정원",
+     "feast": "n. 盛宴 | 즐거움",
+     "eyes": "n. 眼睛（复数）| 눈"
+    },
+    "kg": {
+     "그": "那个",
+     "정원은": "庭园 + 은",
+     "눈을": "眼睛 + 을",
+     "즐겁게": "快乐地",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a feast for the eyes",
+    "zh": "视觉盛宴",
+    "ko": "눈의 호사"
+   }
+  ]
+ },
+ {
+  "w": "programme",
+  "ipa": "/ˈprəʊɡræm/",
+  "pos": "n./v.",
+  "zh": "节目；计划；方案；课程；编程（美式 program）",
+  "ko": "프로그램；계획；과정；프로그래밍하다",
+  "kor": "peurogeuraem",
+  "mn": {
+   "r": "pro(预先) + gram(写)",
+   "d": "“预先写好的”＝节目单、计划。英式 programme（节目/计划），计算机程序两国都写 program。TV programme 电视节目；training programme 培训计划。",
+   "fam": [
+    "show 节目",
+    "plan 计划",
+    "scheme 方案"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government has launched a programme to help young people find jobs.",
+    "src": "雅思风格",
+    "zh": "政府启动了一项帮助年轻人就业的计划。",
+    "ko": "정부는 청년들의 취업을 돕기 위한 프로그램을 시작했다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "launched": "v. 启动（过去分词）| 시작했다",
+     "programme": "n. 计划 | 프로그램",
+     "help": "v. 帮助 | 돕다",
+     "young": "adj. 年轻的 | 청",
+     "people": "n. 人们 | 년들",
+     "find": "v. 找到 | 취업",
+     "jobs": "n. 工作（复数）| 취업"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "청년들의": "青年们 + 의",
+     "취업을": "就业 + 을",
+     "돕기": "돕다 + 기",
+     "위한": "为了……的",
+     "프로그램을": "项目 + 을",
+     "시작했다": "开始 + 했다"
+    },
+    "gram": [
+     {
+      "t": "launch",
+      "d": "launch a programme/campaign/product = 启动计划/发起运动/推出产品。",
+      "ex": [
+       {
+        "en": "They launched a new phone.",
+        "zh": "他们推出了新手机。",
+        "ko": "그들은 새 휴대폰을 출시했다."
+       },
+       {
+        "en": "The rocket was launched today.",
+        "zh": "火箭今天发射了。",
+        "ko": "로켓이 오늘 발사되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "What's your favourite TV programme?",
+    "src": "",
+    "zh": "你最喜欢什么电视节目？",
+    "ko": "가장 좋아하는 TV 프로그램이 뭐야?",
+    "g": {
+     "favourite": "adj. 最喜欢的 | 가장 좋아하는",
+     "tv": "n. 电视 | TV",
+     "programme": "n. 节目 | 프로그램"
+    },
+    "kg": {
+     "가장": "最",
+     "좋아하는": "喜欢的",
+     "TV": "电视",
+     "프로그램이": "节目 + 이",
+     "뭐야": "什么"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "TV programme",
+    "zh": "电视节目",
+    "ko": "TV 프로그램"
+   }
+  ]
+ },
+ {
+  "w": "rehearsal",
+  "ipa": "/rɪˈhɜːsl/",
+  "pos": "n.",
+  "zh": "排练；排演；预演",
+  "ko": "리허설；예행연습",
+  "kor": "rihoseol",
+  "mn": {
+   "r": "rehearse(排练) + -al",
+   "d": "古法语 rehercier“再耙一遍地”→ 反复练。dress rehearsal 彩排（穿戏服的最后一次排练）；rehearse v. 排练。",
+   "fam": [
+    "practice 练习",
+    "run-through 排练",
+    "performance 演出"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The actors had only one week of rehearsals before the opening night.",
+    "src": "雅思风格",
+    "zh": "首演之夜前，演员们只排练了一周。",
+    "ko": "배우들은 첫 공연 전에 겨우 일주일 동안 리허설을 했다.",
+    "g": {
+     "actors": "n. 演员（复数）| 배우들",
+     "only": "adv. 只 | 겨우",
+     "one": "num. 一 | 일",
+     "week": "n. 周 | 주일",
+     "rehearsals": "n. 排练（复数）| 리허설",
+     "before": "prep. 在……之前 | 전에",
+     "opening": "adj. 首次的 | 첫",
+     "night": "n. 夜晚 | 공연"
+    },
+    "kg": {
+     "배우들은": "演员们 + 은",
+     "첫": "第一",
+     "공연": "公演",
+     "전에": "前 + 에",
+     "겨우": "仅仅",
+     "일주일": "一周",
+     "동안": "期间",
+     "리허설을": "排练 + 을",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "opening night",
+      "d": "opening night = 首演之夜；premiere = 首映/首演。",
+      "ex": [
+       {
+        "en": "Tickets for opening night sold out.",
+        "zh": "首演票卖光了。",
+        "ko": "첫 공연 표가 매진되었다."
+       },
+       {
+        "en": "The film's premiere is in May.",
+        "zh": "电影五月首映。",
+        "ko": "영화 시사회는 5월이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The dress rehearsal went well.",
+    "src": "",
+    "zh": "彩排很顺利。",
+    "ko": "드레스 리허설은 잘 진행되었다.",
+    "g": {
+     "dress": "n. 服装 | 드레스",
+     "rehearsal": "n. 排练 | 리허설",
+     "went": "v. 进行（go 过去式）| 진행되었다",
+     "well": "adv. 好 | 잘"
+    },
+    "kg": {
+     "드레스": "服装",
+     "리허설은": "排练 + 은",
+     "잘": "好",
+     "진행되었다": "进行 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dress rehearsal",
+    "zh": "彩排",
+    "ko": "최종 리허설"
+   }
+  ]
+ },
+ {
+  "w": "perform",
+  "ipa": "/pəˈfɔːm/",
+  "pos": "v.",
+  "zh": "表演；演出；执行；表现",
+  "ko": "공연하다；수행하다；성과를 내다",
+  "kor": "gongyeonhada",
+  "mn": {
+   "r": "per(完全) + form(提供)",
+   "d": "“完全做出来”＝执行 → 表演。perform a task/operation 执行任务/做手术；perform well 表现好；performance n.；performer n.",
+   "fam": [
+    "act 表演",
+    "carry out 执行",
+    "execute 执行"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students who sleep well tend to perform better in exams.",
+    "src": "雅思风格",
+    "zh": "睡眠好的学生往往考试表现更好。",
+    "ko": "잠을 잘 자는 학생들이 시험에서 더 좋은 성적을 내는 경향이 있다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "who": "pron. （关系代词）| ~는",
+     "sleep": "v. 睡觉 | 자다",
+     "well": "adv. 好 | 잘",
+     "tend": "v. 往往（tend to）| 경향이 있다",
+     "perform": "v. 表现 | 성적을 내다",
+     "better": "adv. 更好地 | 더 좋은",
+     "exams": "n. 考试（复数）| 시험"
+    },
+    "kg": {
+     "잠을": "觉 + 을",
+     "잘": "好",
+     "자는": "자다 + 는",
+     "학생들이": "学生们 + 이",
+     "시험에서": "考试 + 에서",
+     "더": "更",
+     "좋은": "好的",
+     "성적을": "成绩 + 을",
+     "내는": "내다 + 는",
+     "경향이": "倾向 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "tend to do",
+      "d": "tend to do = 往往、倾向于……（议论文常用的谨慎表达）。",
+      "ex": [
+       {
+        "en": "People tend to eat more in winter.",
+        "zh": "人们冬天往往吃得多。",
+        "ko": "사람들은 겨울에 더 많이 먹는 경향이 있다."
+       },
+       {
+        "en": "Prices tend to rise.",
+        "zh": "价格往往上涨。",
+        "ko": "가격은 오르는 경향이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gyeonghyang",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The band will perform tonight.",
+    "src": "",
+    "zh": "乐队今晚将演出。",
+    "ko": "밴드는 오늘 밤 공연할 것이다.",
+    "g": {
+     "band": "n. 乐队 | 밴드",
+     "perform": "v. 演出 | 공연하다",
+     "tonight": "adv. 今晚 | 오늘 밤"
+    },
+    "kg": {
+     "밴드는": "乐队 + 는",
+     "오늘": "今天",
+     "밤": "夜晚",
+     "공연할": "公演 + 할",
+     "것이다": "것 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "perform well",
+    "zh": "表现好",
+    "ko": "좋은 성과를 내다"
+   }
+  ]
+ },
+ {
+  "w": "imitate",
+  "ipa": "/ˈɪmɪteɪt/",
+  "pos": "v.",
+  "zh": "模仿；仿效；仿制",
+  "ko": "모방하다；흉내 내다",
+  "kor": "mobanghada",
+  "mn": {
+   "r": "拉丁语 imitari“模仿”",
+   "d": "image（形象）同源。imitation n. 模仿；仿制品（imitation leather 人造革）。Children learn by imitating adults. 孩子通过模仿大人学习。",
+   "fam": [
+    "copy 模仿",
+    "mimic 模仿",
+    "emulate 效仿"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Young children often learn by imitating the behaviour of their parents.",
+    "src": "雅思风格",
+    "zh": "幼儿常常通过模仿父母的行为来学习。",
+    "ko": "어린아이들은 흔히 부모의 행동을 흉내 내면서 배운다.",
+    "g": {
+     "young": "adj. 年幼的 | 어린",
+     "children": "n. 孩子们 | 아이들",
+     "often": "adv. 常常 | 흔히",
+     "learn": "v. 学习 | 배우다",
+     "imitating": "v. 模仿（动名词）| 흉내 내다",
+     "behaviour": "n. 行为 | 행동",
+     "their": "pron. 他们的 | 그들의",
+     "parents": "n. 父母（复数）| 부모"
+    },
+    "kg": {
+     "어린아이들은": "小孩子们 + 은",
+     "흔히": "常常",
+     "부모의": "父母 + 의",
+     "행동을": "行动 + 을",
+     "흉내": "模仿",
+     "내면서": "내다 + 면서",
+     "배운다": "배우다 现在时"
+    },
+    "gram": [
+     {
+      "t": "by doing",
+      "d": "by + V-ing = 通过……方式。",
+      "ex": [
+       {
+        "en": "You learn a language by using it.",
+        "zh": "语言要通过使用来学。",
+        "ko": "언어는 사용하면서 배운다."
+       },
+       {
+        "en": "He got fit by running daily.",
+        "zh": "他靠每天跑步健身。",
+        "ko": "그는 매일 달려서 건강해졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeonseo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He can imitate his teacher's voice.",
+    "src": "",
+    "zh": "他能模仿老师的声音。",
+    "ko": "그는 선생님 목소리를 흉내 낼 수 있다.",
+    "g": {
+     "imitate": "v. 模仿 | 흉내 내다",
+     "his": "pron. 他的 | 그의",
+     "teacher's": "n. 老师的 | 선생님",
+     "voice": "n. 声音 | 목소리"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "선생님": "老师",
+     "목소리를": "嗓音 + 를",
+     "흉내": "模仿",
+     "낼": "내다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "imitation leather",
+    "zh": "人造革",
+    "ko": "인조 가죽"
+   }
+  ]
+ },
+ {
+  "w": "mimic",
+  "ipa": "/ˈmɪmɪk/",
+  "pos": "v./n.",
+  "zh": "模仿（以逗乐）；模拟；善于模仿的人",
+  "ko": "흉내 내다；모방하다；흉내쟁이",
+  "kor": "hyungnae",
+  "mn": {
+   "r": "希腊语 mimos“模仿者；哑剧演员”",
+   "d": "mime（哑剧）同源。过去式 mimicked（加 k）。mimic sb's accent 模仿口音；mimicry n. 拟态（生物）。",
+   "fam": [
+    "imitate 模仿",
+    "copy 复制",
+    "impersonate 扮演"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some insects mimic the appearance of leaves to hide from predators.",
+    "src": "雅思风格",
+    "zh": "有些昆虫模拟树叶的外观来躲避捕食者。",
+    "ko": "어떤 곤충들은 포식자로부터 숨기 위해 나뭇잎의 모습을 흉내 낸다.",
+    "g": {
+     "some": "det. 一些 | 어떤",
+     "insects": "n. 昆虫（复数）| 곤충들",
+     "mimic": "v. 模拟 | 흉내 내다",
+     "appearance": "n. 外观 | 모습",
+     "leaves": "n. 树叶（复数）| 나뭇잎",
+     "hide": "v. 躲藏 | 숨다",
+     "from": "prep. 从 | ~로부터",
+     "predators": "n. 捕食者（复数）| 포식자"
+    },
+    "kg": {
+     "어떤": "某些",
+     "곤충들은": "昆虫们 + 은",
+     "포식자로부터": "捕食者 + 로부터",
+     "숨기": "숨다 + 기",
+     "위해": "为了",
+     "나뭇잎의": "树叶 + 의",
+     "모습을": "模样 + 을",
+     "흉내": "模仿",
+     "낸다": "내다 现在时"
+    },
+    "gram": [
+     {
+      "t": "hide from",
+      "d": "hide (sth) from sb = 躲避某人；对某人隐瞒某事。",
+      "ex": [
+       {
+        "en": "The cat hid from the dog.",
+        "zh": "猫躲着狗。",
+        "ko": "고양이가 개를 피해 숨었다."
+       },
+       {
+        "en": "Don't hide the truth from me.",
+        "zh": "别对我隐瞒真相。",
+        "ko": "나한테 진실을 숨기지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Parrots can mimic human speech.",
+    "src": "",
+    "zh": "鹦鹉能模仿人说话。",
+    "ko": "앵무새는 사람의 말을 흉내 낼 수 있다.",
+    "g": {
+     "parrots": "n. 鹦鹉（复数）| 앵무새",
+     "mimic": "v. 模仿 | 흉내 내다",
+     "human": "adj. 人类的 | 사람의",
+     "speech": "n. 说话 | 말"
+    },
+    "kg": {
+     "앵무새는": "鹦鹉 + 는",
+     "사람의": "人 + 의",
+     "말을": "话 + 을",
+     "흉내": "模仿",
+     "낼": "내다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mimic an accent",
+    "zh": "模仿口音",
+    "ko": "억양을 흉내 내다"
+   }
+  ]
+ },
+ {
+  "w": "simulate",
+  "ipa": "/ˈsɪmjuleɪt/",
+  "pos": "v.",
+  "zh": "模拟；仿真；假装",
+  "ko": "모의 실험하다；시뮬레이션하다；가장하다",
+  "kor": "simyulleisyeon",
+  "mn": {
+   "r": "拉丁语 simulare“使相似”",
+   "d": "simil/simul＝相似（similar、simultaneous）。simulation n. 模拟；flight simulator 飞行模拟器；simulate an earthquake 模拟地震。",
+   "fam": [
+    "imitate 模仿",
+    "replicate 复制",
+    "model 建模"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Pilots train on machines that simulate real flying conditions.",
+    "src": "雅思风格",
+    "zh": "飞行员在模拟真实飞行条件的机器上训练。",
+    "ko": "조종사들은 실제 비행 상황을 모의로 재현하는 기계로 훈련한다.",
+    "g": {
+     "pilots": "n. 飞行员（复数）| 조종사들",
+     "train": "v. 训练 | 훈련하다",
+     "machines": "n. 机器（复数）| 기계",
+     "simulate": "v. 模拟 | 모의로 재현하다",
+     "real": "adj. 真实的 | 실제",
+     "flying": "n. 飞行 | 비행",
+     "conditions": "n. 条件（复数）| 상황"
+    },
+    "kg": {
+     "조종사들은": "操纵士们 + 은",
+     "실제": "实际",
+     "비행": "飞行",
+     "상황을": "状况 + 을",
+     "모의로": "模拟 + 로",
+     "재현하는": "再现 + 하는",
+     "기계로": "机械 + 로",
+     "훈련한다": "训练 + 한다"
+    },
+    "gram": [
+     {
+      "t": "computer simulation",
+      "d": "computer simulation/model = 计算机模拟/模型（科技类阅读常见）。",
+      "ex": [
+       {
+        "en": "Scientists ran a computer simulation.",
+        "zh": "科学家进行了计算机模拟。",
+        "ko": "과학자들은 컴퓨터 시뮬레이션을 돌렸다."
+       },
+       {
+        "en": "The model predicts rising seas.",
+        "zh": "模型预测海平面上升。",
+        "ko": "모델은 해수면 상승을 예측한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The game simulates city life.",
+    "src": "",
+    "zh": "这款游戏模拟城市生活。",
+    "ko": "그 게임은 도시 생활을 시뮬레이션한다.",
+    "g": {
+     "game": "n. 游戏 | 게임",
+     "simulates": "v. 模拟 | 시뮬레이션하다",
+     "city": "n. 城市 | 도시",
+     "life": "n. 生活 | 생활"
+    },
+    "kg": {
+     "그": "那个",
+     "게임은": "游戏 + 은",
+     "도시": "都市",
+     "생활을": "生活 + 을",
+     "시뮬레이션한다": "模拟 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "flight simulator",
+    "zh": "飞行模拟器",
+    "ko": "비행 시뮬레이터"
+   }
+  ]
+ },
+ {
+  "w": "circus",
+  "ipa": "/ˈsɜːkəs/",
+  "pos": "n.",
+  "zh": "马戏团；马戏表演；（古罗马）圆形竞技场；广场",
+  "ko": "서커스；곡예단；원형 광장",
+  "kor": "seokeoseu",
+  "mn": {
+   "r": "拉丁语 circus“圆圈”",
+   "d": "circ＝圆（circle、circuit）：表演在圆形场地进行。Piccadilly Circus 皮卡迪利广场（圆形交叉口）；media circus 媒体炒作。",
+   "fam": [
+    "show 表演",
+    "carnival 嘉年华",
+    "acrobat 杂技演员"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many people now believe that using wild animals in circuses is cruel.",
+    "src": "雅思风格",
+    "zh": "现在很多人认为在马戏团中使用野生动物是残忍的。",
+    "ko": "이제 많은 사람들은 서커스에서 야생 동물을 이용하는 것이 잔인하다고 생각한다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "people": "n. 人们 | 사람들",
+     "now": "adv. 现在 | 이제",
+     "believe": "v. 认为 | 생각하다",
+     "using": "v. 使用（动名词）| 이용하는 것",
+     "wild": "adj. 野生的 | 야생",
+     "animals": "n. 动物（复数）| 동물",
+     "circuses": "n. 马戏团（复数）| 서커스",
+     "cruel": "adj. 残忍的 | 잔인한"
+    },
+    "kg": {
+     "이제": "现在",
+     "많은": "많다 + 은",
+     "사람들은": "人们 + 은",
+     "서커스에서": "马戏 + 에서",
+     "야생": "野生",
+     "동물을": "动物 + 을",
+     "이용하는": "利用 + 하는",
+     "것이": "것 + 이",
+     "잔인하다고": "残忍 + 하다고",
+     "생각한다": "想 + 한다"
+    },
+    "gram": [
+     {
+      "t": "动名词短语作主语",
+      "d": "Using animals in circuses is … = 动名词短语作主语，谓语单数。",
+      "ex": [
+       {
+        "en": "Keeping pets is popular.",
+        "zh": "养宠物很流行。",
+        "ko": "반려동물을 키우는 것은 인기가 있다."
+       },
+       {
+        "en": "Eating vegetables is healthy.",
+        "zh": "吃蔬菜有益健康。",
+        "ko": "채소를 먹는 것은 건강에 좋다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The circus came to town.",
+    "src": "",
+    "zh": "马戏团来镇上了。",
+    "ko": "서커스단이 마을에 왔다.",
+    "g": {
+     "circus": "n. 马戏团 | 서커스단",
+     "came": "v. 来（come 过去式）| 왔다",
+     "town": "n. 镇 | 마을"
+    },
+    "kg": {
+     "서커스단이": "马戏团 + 이",
+     "마을에": "村镇 + 에",
+     "왔다": "오다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "media circus",
+    "zh": "媒体炒作",
+    "ko": "언론의 야단법석"
+   }
+  ]
+ },
+ {
+  "w": "magic",
+  "ipa": "/ˈmædʒɪk/",
+  "pos": "n./adj.",
+  "zh": "魔术；魔法；魅力；有魔力的；神奇的",
+  "ko": "마술；마법；매력；마법의；신기한",
+  "kor": "masul",
+  "mn": {
+   "r": "希腊语 magikē“波斯祭司（magi）的法术”",
+   "d": "magician n. 魔术师；magical adj. 神奇的；like magic 神奇地；the magic of cinema 电影的魅力。",
+   "fam": [
+    "sorcery 巫术",
+    "illusion 幻术",
+    "charm 魅力"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The magician performed a trick that seemed to make a coin disappear.",
+    "src": "雅思风格",
+    "zh": "魔术师表演了一个似乎让硬币消失的戏法。",
+    "ko": "마술사는 동전을 사라지게 하는 것처럼 보이는 마술을 선보였다.",
+    "g": {
+     "magician": "n. 魔术师 | 마술사",
+     "performed": "v. 表演（过去式）| 선보였다",
+     "trick": "n. 戏法 | 마술",
+     "seemed": "v. 似乎（过去式）| ~처럼 보이다",
+     "make": "v. 使 | ~게 하다",
+     "coin": "n. 硬币 | 동전",
+     "disappear": "v. 消失 | 사라지다"
+    },
+    "kg": {
+     "마술사는": "魔术师 + 는",
+     "동전을": "铜钱 + 을",
+     "사라지게": "사라지다 + 게",
+     "하는": "하다 + 는",
+     "것처럼": "것 + 처럼",
+     "보이는": "보이다 + 는",
+     "마술을": "魔术 + 을",
+     "선보였다": "선보이다 过去式"
+    },
+    "gram": [
+     {
+      "t": "seem to do",
+      "d": "seem to do / It seems that … = 似乎……",
+      "ex": [
+       {
+        "en": "She seems to be tired.",
+        "zh": "她似乎累了。",
+        "ko": "그녀는 피곤해 보인다."
+       },
+       {
+        "en": "It seems that he left.",
+        "zh": "看来他走了。",
+        "ko": "그는 떠난 것 같다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "cheoreom",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The medicine worked like magic.",
+    "src": "",
+    "zh": "这药效果神奇。",
+    "ko": "그 약은 마법처럼 효과가 있었다.",
+    "g": {
+     "medicine": "n. 药 | 약",
+     "worked": "v. 起作用（过去式）| 효과가 있었다",
+     "like": "prep. 像 | ~처럼",
+     "magic": "n. 魔法 | 마법"
+    },
+    "kg": {
+     "그": "那个",
+     "약은": "药 + 은",
+     "마법처럼": "魔法 + 처럼",
+     "효과가": "效果 + 가",
+     "있었다": "있다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "cheoreom",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "like magic",
+    "zh": "神奇地",
+    "ko": "마법처럼"
+   },
+   {
+    "en": "magic trick",
+    "zh": "魔术戏法",
+    "ko": "마술 트릭"
+   }
+  ]
+ },
+ {
+  "w": "drama",
+  "ipa": "/ˈdrɑːmə/",
+  "pos": "n.",
+  "zh": "戏剧；剧本；电视剧；戏剧性事件",
+  "ko": "드라마；연극；극적인 사건",
+  "kor": "deurama",
+  "mn": {
+   "r": "希腊语 drama“行动；动作”",
+   "d": "dramatic adj. 戏剧性的；（变化）剧烈的——图表作文“a dramatic increase 急剧增长”。K-drama 韩剧；drama school 戏剧学校；make a drama out of 小题大做。",
+   "fam": [
+    "play 戏剧",
+    "theatre 戏剧",
+    "comedy 喜剧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Korean dramas have become extremely popular across Asia and beyond.",
+    "src": "雅思风格",
+    "zh": "韩剧在亚洲乃至更远的地区都变得极受欢迎。",
+    "ko": "한국 드라마는 아시아와 그 너머에서 엄청난 인기를 얻게 되었다.",
+    "g": {
+     "korean": "adj. 韩国的 | 한국",
+     "dramas": "n. 电视剧（复数）| 드라마",
+     "become": "v. 变得（过去分词）| 되었다",
+     "extremely": "adv. 极其 | 엄청난",
+     "popular": "adj. 受欢迎的 | 인기",
+     "across": "prep. 遍及 | ~에서",
+     "asia": "n. 亚洲 | 아시아",
+     "beyond": "adv. 在更远处 | 그 너머"
+    },
+    "kg": {
+     "한국": "韩国",
+     "드라마는": "电视剧 + 는",
+     "아시아와": "亚洲 + 와",
+     "그": "那",
+     "너머에서": "那边 + 에서",
+     "엄청난": "巨大的",
+     "인기를": "人气 + 를",
+     "얻게": "얻다 + 게",
+     "되었다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "dramatic 描述趋势",
+      "d": "a dramatic rise/fall = 急剧上升/下降；rise dramatically 急剧上升。",
+      "ex": [
+       {
+        "en": "There was a dramatic fall in sales.",
+        "zh": "销量急剧下降。",
+        "ko": "매출이 급격히 감소했다."
+       },
+       {
+        "en": "Prices rose dramatically.",
+        "zh": "价格急剧上涨。",
+        "ko": "가격이 급등했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_doeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She studied drama at university.",
+    "src": "",
+    "zh": "她在大学学的是戏剧。",
+    "ko": "그녀는 대학에서 연극을 전공했다.",
+    "g": {
+     "studied": "v. 学习（过去式）| 전공했다",
+     "drama": "n. 戏剧 | 연극",
+     "university": "n. 大学 | 대학"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "대학에서": "大学 + 에서",
+     "연극을": "演剧 + 을",
+     "전공했다": "专攻 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "K-drama",
+    "zh": "韩剧",
+    "ko": "K-드라마"
+   },
+   {
+    "en": "a dramatic increase",
+    "zh": "急剧增长",
+    "ko": "급격한 증가"
+   }
+  ]
+ },
+ {
+  "w": "concert",
+  "ipa": "/ˈkɒnsət/",
+  "pos": "n.",
+  "zh": "音乐会；演唱会；一致",
+  "ko": "콘서트；음악회；협력",
+  "kor": "konseoteu",
+  "mn": {
+   "r": "意大利语 concerto“协调”",
+   "d": "con(一起) + cert(努力)：一起协调演奏。go to a concert 去听音乐会；in concert with 与……合作；concerto 协奏曲。",
+   "fam": [
+    "performance 演出",
+    "gig 演出",
+    "recital 独奏会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Tickets for the K-pop concert sold out within minutes of going on sale.",
+    "src": "雅思风格",
+    "zh": "这场 K-pop 演唱会的门票开售几分钟内就售罄了。",
+    "ko": "그 K-팝 콘서트 표는 판매 시작 몇 분 만에 매진되었다.",
+    "g": {
+     "tickets": "n. 票（复数）| 표",
+     "k-pop": "n. 韩国流行音乐 | K-팝",
+     "concert": "n. 演唱会 | 콘서트",
+     "sold": "v. 卖（sell 过去式，sell out 售罄）| 매진되었다",
+     "out": "adv. 完 | 매진",
+     "within": "prep. 在……之内 | ~만에",
+     "minutes": "n. 分钟（复数）| 분",
+     "going": "v. 进入（go on sale）| 시작",
+     "sale": "n. 出售 | 판매"
+    },
+    "kg": {
+     "그": "那个",
+     "K-팝": "K-pop",
+     "콘서트": "演唱会",
+     "표는": "票 + 는",
+     "판매": "贩卖",
+     "시작": "开始",
+     "몇": "几",
+     "분": "分钟",
+     "만에": "之后",
+     "매진되었다": "卖尽 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "sell out",
+      "d": "sell out = 售罄；be sold out = 卖完了。",
+      "ex": [
+       {
+        "en": "The tickets sold out fast.",
+        "zh": "票很快卖光了。",
+        "ko": "표가 빨리 매진되었다."
+       },
+       {
+        "en": "Sorry, we're sold out.",
+        "zh": "抱歉，已经卖完了。",
+        "ko": "죄송합니다, 다 팔렸어요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We went to a concert last night.",
+    "src": "",
+    "zh": "我们昨晚去听了音乐会。",
+    "ko": "우리는 어젯밤 콘서트에 갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 갔다",
+     "concert": "n. 音乐会 | 콘서트",
+     "last": "adj. 上一个 | 어제",
+     "night": "n. 夜晚 | 밤"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "어젯밤": "昨晚",
+     "콘서트에": "演唱会 + 에",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "live concert",
+    "zh": "现场音乐会",
+    "ko": "라이브 콘서트"
+   }
+  ]
+ },
+ {
+  "w": "symphony",
+  "ipa": "/ˈsɪmfəni/",
+  "pos": "n.",
+  "zh": "交响乐；交响曲；交响乐团；和谐",
+  "ko": "교향곡；교향악단；조화",
+  "kor": "gyohyanggok",
+  "mn": {
+   "r": "sym(一起) + phon(声音) + -y",
+   "d": "“声音合在一起”＝交响乐。Beethoven's Ninth Symphony 贝多芬第九交响曲；symphony orchestra 交响乐团；a symphony of colours 色彩的和谐。",
+   "fam": [
+    "orchestra 管弦乐队",
+    "concerto 协奏曲",
+    "harmony 和谐"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Beethoven composed his Ninth Symphony when he was almost completely deaf.",
+    "src": "雅思风格",
+    "zh": "贝多芬创作第九交响曲时几乎完全失聪。",
+    "ko": "베토벤은 거의 완전히 귀가 들리지 않을 때 9번 교향곡을 작곡했다.",
+    "g": {
+     "beethoven": "n. 贝多芬 | 베토벤",
+     "composed": "v. 作曲（过去式）| 작곡했다",
+     "his": "pron. 他的 | 그의",
+     "ninth": "adj. 第九的 | 9번",
+     "symphony": "n. 交响曲 | 교향곡",
+     "when": "conj. 当……时 | ~ㄹ 때",
+     "almost": "adv. 几乎 | 거의",
+     "completely": "adv. 完全地 | 완전히",
+     "deaf": "adj. 聋的 | 귀가 들리지 않는"
+    },
+    "kg": {
+     "베토벤은": "贝多芬 + 은",
+     "거의": "几乎",
+     "완전히": "完全地",
+     "귀가": "耳朵 + 가",
+     "들리지": "들리다 + 지",
+     "않을": "않다 + 을",
+     "때": "时",
+     "9번": "第九号",
+     "교향곡을": "交响曲 + 을",
+     "작곡했다": "作曲 + 했다"
+    },
+    "gram": [
+     {
+      "t": "序数词",
+      "d": "first, second, third, fifth, ninth, twelfth（注意拼写：ninth 无 e）。",
+      "ex": [
+       {
+        "en": "It's my ninth visit.",
+        "zh": "这是我第九次来访。",
+        "ko": "이번이 아홉 번째 방문이다."
+       },
+       {
+        "en": "She came twelfth.",
+        "zh": "她得了第十二名。",
+        "ko": "그녀는 12등을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "ji_anta",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He plays in a symphony orchestra.",
+    "src": "",
+    "zh": "他在交响乐团演奏。",
+    "ko": "그는 교향악단에서 연주한다.",
+    "g": {
+     "plays": "v. 演奏 | 연주하다",
+     "symphony": "n. 交响乐 | 교향",
+     "orchestra": "n. 乐团 | 악단"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "교향악단에서": "交响乐团 + 에서",
+     "연주한다": "演奏 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "symphony orchestra",
+    "zh": "交响乐团",
+    "ko": "교향악단"
+   }
+  ]
+ },
+ {
+  "w": "orchestra",
+  "ipa": "/ˈɔːkɪstrə/",
+  "pos": "n.",
+  "zh": "管弦乐队；（剧院的）乐池",
+  "ko": "오케스트라；관현악단",
+  "kor": "okeseuteura",
+  "mn": {
+   "r": "希腊语 orkhēstra“舞台前的舞池”",
+   "d": "ch 读 /k/。orchestral adj. 管弦乐的；orchestrate v. 精心策划（an orchestrated campaign 精心策划的活动）。conductor 指挥。",
+   "fam": [
+    "band 乐队",
+    "ensemble 合奏团",
+    "symphony 交响乐团"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The conductor stands in front of the orchestra and controls the speed of the music.",
+    "src": "雅思风格",
+    "zh": "指挥站在管弦乐队前面，控制音乐的速度。",
+    "ko": "지휘자는 오케스트라 앞에 서서 음악의 빠르기를 조절한다.",
+    "g": {
+     "conductor": "n. 指挥 | 지휘자",
+     "stands": "v. 站 | 서다",
+     "front": "n. 前面（in front of）| 앞",
+     "orchestra": "n. 管弦乐队 | 오케스트라",
+     "controls": "v. 控制 | 조절하다",
+     "speed": "n. 速度 | 빠르기",
+     "music": "n. 音乐 | 음악"
+    },
+    "kg": {
+     "지휘자는": "指挥者 + 는",
+     "오케스트라": "管弦乐队",
+     "앞에": "前面 + 에",
+     "서서": "서다 + 어서",
+     "음악의": "音乐 + 의",
+     "빠르기를": "速度 + 를",
+     "조절한다": "调节 + 한다"
+    },
+    "gram": [
+     {
+      "t": "in front of vs in the front of",
+      "d": "in front of = 在……前面（外部）；in the front of = 在……前部（内部）。",
+      "ex": [
+       {
+        "en": "A tree is in front of the house.",
+        "zh": "房前有棵树。",
+        "ko": "집 앞에 나무가 있다."
+       },
+       {
+        "en": "I sat in the front of the car.",
+        "zh": "我坐在车的前排。",
+        "ko": "나는 차 앞자리에 앉았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She plays violin in the school orchestra.",
+    "src": "",
+    "zh": "她在学校管弦乐队拉小提琴。",
+    "ko": "그녀는 학교 오케스트라에서 바이올린을 연주한다.",
+    "g": {
+     "plays": "v. 演奏 | 연주하다",
+     "violin": "n. 小提琴 | 바이올린",
+     "school": "n. 学校 | 학교",
+     "orchestra": "n. 管弦乐队 | 오케스트라"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "학교": "学校",
+     "오케스트라에서": "管弦乐队 + 에서",
+     "바이올린을": "小提琴 + 을",
+     "연주한다": "演奏 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "symphony orchestra",
+    "zh": "交响乐团",
+    "ko": "교향악단"
+   }
+  ]
+ },
+ {
+  "w": "ballet",
+  "ipa": "/ˈbæleɪ/",
+  "pos": "n.",
+  "zh": "芭蕾舞；芭蕾舞剧；芭蕾舞团",
+  "ko": "발레；발레단",
+  "kor": "balle",
+  "mn": {
+   "r": "法语，来自意大利语 balletto“小舞”",
+   "d": "t 不发音（法语词）。ballet dancer 芭蕾舞演员；ballerina 芭蕾舞女演员；Swan Lake is a famous ballet.《天鹅湖》是著名芭蕾舞剧。",
+   "fam": [
+    "dance 舞蹈",
+    "opera 歌剧",
+    "choreography 编舞"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Becoming a professional ballet dancer requires years of hard training from childhood.",
+    "src": "雅思风格",
+    "zh": "成为一名职业芭蕾舞演员需要从小开始多年的刻苦训练。",
+    "ko": "프로 발레 무용수가 되려면 어릴 때부터 수년간의 혹독한 훈련이 필요하다.",
+    "g": {
+     "becoming": "v. 成为（动名词）| 되려면",
+     "professional": "adj. 职业的 | 프로",
+     "ballet": "n. 芭蕾舞 | 발레",
+     "dancer": "n. 舞者 | 무용수",
+     "requires": "v. 需要 | 필요하다",
+     "years": "n. 年（复数）| 수년간",
+     "hard": "adj. 艰苦的 | 혹독한",
+     "training": "n. 训练 | 훈련",
+     "childhood": "n. 童年 | 어릴 때"
+    },
+    "kg": {
+     "프로": "职业",
+     "발레": "芭蕾",
+     "무용수가": "舞踊手 + 가",
+     "되려면": "되다 + 려면",
+     "어릴": "어리다 + ㄹ",
+     "때부터": "时 + 부터",
+     "수년간의": "数年间 + 의",
+     "혹독한": "酷毒的",
+     "훈련이": "训练 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "require",
+      "d": "require + n./V-ing / sb to do = 需要；要求。",
+      "ex": [
+       {
+        "en": "The job requires patience.",
+        "zh": "这份工作需要耐心。",
+        "ko": "그 일은 인내심이 필요하다."
+       },
+       {
+        "en": "Students are required to wear uniforms.",
+        "zh": "学生必须穿校服。",
+        "ko": "학생들은 교복을 입어야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeomyeon",
+     "p_subj",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "My daughter takes ballet lessons.",
+    "src": "",
+    "zh": "我女儿在上芭蕾课。",
+    "ko": "내 딸은 발레 수업을 받는다.",
+    "g": {
+     "daughter": "n. 女儿 | 딸",
+     "takes": "v. 上（课）| 받다",
+     "ballet": "n. 芭蕾舞 | 발레",
+     "lessons": "n. 课（复数）| 수업"
+    },
+    "kg": {
+     "내": "我的",
+     "딸은": "女儿 + 은",
+     "발레": "芭蕾",
+     "수업을": "授业 + 을",
+     "받는다": "받다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ballet dancer",
+    "zh": "芭蕾舞演员",
+    "ko": "발레 무용수"
+   }
+  ]
+ },
+ {
+  "w": "opera",
+  "ipa": "/ˈɒprə/",
+  "pos": "n.",
+  "zh": "歌剧；歌剧院；歌剧艺术",
+  "ko": "오페라；가극；오페라 극장",
+  "kor": "opera",
+  "mn": {
+   "r": "意大利语 opera“作品”",
+   "d": "拉丁语 opus（作品）的复数。soap opera 肥皂剧；opera house 歌剧院（悉尼歌剧院 Sydney Opera House）；Beijing opera 京剧。",
+   "fam": [
+    "musical 音乐剧",
+    "ballet 芭蕾舞",
+    "concert 音乐会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Sydney Opera House is one of the most famous buildings of the twentieth century.",
+    "src": "雅思风格",
+    "zh": "悉尼歌剧院是二十世纪最著名的建筑之一。",
+    "ko": "시드니 오페라 하우스는 20세기의 가장 유명한 건축물 중 하나이다.",
+    "g": {
+     "sydney": "n. 悉尼 | 시드니",
+     "opera": "n. 歌剧 | 오페라",
+     "house": "n. 剧院 | 하우스",
+     "one": "pron. 之一 | 하나",
+     "most": "adv. 最 | 가장",
+     "famous": "adj. 著名的 | 유명한",
+     "buildings": "n. 建筑（复数）| 건축물",
+     "twentieth": "adj. 第二十的 | 20",
+     "century": "n. 世纪 | 세기"
+    },
+    "kg": {
+     "시드니": "悉尼",
+     "오페라": "歌剧",
+     "하우스는": "剧院 + 는",
+     "20세기의": "二十世纪 + 의",
+     "가장": "最",
+     "유명한": "有名的",
+     "건축물": "建筑物",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "世纪表达",
+      "d": "in the twentieth century / the 1990s（the + 年代 s）。",
+      "ex": [
+       {
+        "en": "It was built in the 19th century.",
+        "zh": "它建于 19 世纪。",
+        "ko": "그것은 19세기에 지어졌다."
+       },
+       {
+        "en": "Life was different in the 1980s.",
+        "zh": "20 世纪 80 年代生活不同。",
+        "ko": "1980년대에는 삶이 달랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "My mother loves watching soap operas.",
+    "src": "",
+    "zh": "我妈妈喜欢看肥皂剧。",
+    "ko": "우리 엄마는 연속극 보는 것을 좋아한다.",
+    "g": {
+     "mother": "n. 妈妈 | 엄마",
+     "loves": "v. 喜爱 | 좋아하다",
+     "watching": "v. 观看（动名词）| 보는 것",
+     "soap": "n. 肥皂 | 연속극",
+     "operas": "n. 剧（复数）| 연속극"
+    },
+    "kg": {
+     "우리": "我们（我的）",
+     "엄마는": "妈妈 + 는",
+     "연속극": "连续剧",
+     "보는": "보다 + 는",
+     "것을": "것 + 을",
+     "좋아한다": "좋아하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "soap opera",
+    "zh": "肥皂剧",
+    "ko": "연속극"
+   },
+   {
+    "en": "opera house",
+    "zh": "歌剧院",
+    "ko": "오페라 극장"
+   }
+  ]
+ },
+ {
+  "w": "comedy",
+  "ipa": "/ˈkɒmədi/",
+  "pos": "n.",
+  "zh": "喜剧；喜剧片；滑稽",
+  "ko": "코미디；희극；희극적 요소",
+  "kor": "komedi",
+  "mn": {
+   "r": "希腊语 kōmōidia“狂欢的歌”",
+   "d": "comedian n. 喜剧演员；comic adj. 喜剧的；romantic comedy (rom-com) 浪漫喜剧；stand-up comedy 单口喜剧。",
+   "fam": [
+    "humour 幽默",
+    "farce 闹剧",
+    "tragedy 悲剧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Watching a comedy is a great way to relax after a stressful day.",
+    "src": "雅思风格",
+    "zh": "在压力大的一天后，看一部喜剧是放松的好方法。",
+    "ko": "스트레스 받은 하루 뒤에 코미디를 보는 것은 긴장을 푸는 좋은 방법이다.",
+    "g": {
+     "watching": "v. 观看（动名词）| 보는 것",
+     "comedy": "n. 喜剧 | 코미디",
+     "great": "adj. 很好的 | 좋은",
+     "way": "n. 方法 | 방법",
+     "relax": "v. 放松 | 긴장을 풀다",
+     "after": "prep. 在……之后 | 뒤에",
+     "stressful": "adj. 有压力的 | 스트레스 받은",
+     "day": "n. 天 | 하루"
+    },
+    "kg": {
+     "스트레스": "压力",
+     "받은": "받다 + 은",
+     "하루": "一天",
+     "뒤에": "之后",
+     "코미디를": "喜剧 + 를",
+     "보는": "보다 + 는",
+     "것은": "것 + 은",
+     "긴장을": "紧张 + 을",
+     "푸는": "풀다 + 는",
+     "좋은": "好的",
+     "방법이다": "方法 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a great way to do",
+      "d": "a great/good way to do = 做……的好方法。",
+      "ex": [
+       {
+        "en": "Cycling is a great way to keep fit.",
+        "zh": "骑车是健身的好方法。",
+        "ko": "자전거 타기는 건강을 유지하는 좋은 방법이다."
+       },
+       {
+        "en": "That's a good way to save money.",
+        "zh": "那是省钱的好办法。",
+        "ko": "그건 돈을 아끼는 좋은 방법이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I prefer comedies to horror films.",
+    "src": "",
+    "zh": "比起恐怖片，我更喜欢喜剧片。",
+    "ko": "나는 공포 영화보다 코미디를 더 좋아한다.",
+    "g": {
+     "prefer": "v. 更喜欢 | 더 좋아하다",
+     "comedies": "n. 喜剧（复数）| 코미디",
+     "horror": "n. 恐怖 | 공포",
+     "films": "n. 电影（复数）| 영화"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "공포": "恐怖",
+     "영화보다": "电影 + 보다",
+     "코미디를": "喜剧 + 를",
+     "더": "更",
+     "좋아한다": "좋아하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "romantic comedy",
+    "zh": "浪漫喜剧",
+    "ko": "로맨틱 코미디"
+   }
+  ]
+ },
+ {
+  "w": "tragedy",
+  "ipa": "/ˈtrædʒədi/",
+  "pos": "n.",
+  "zh": "悲剧；惨案；不幸",
+  "ko": "비극；참사；불행",
+  "kor": "bigeuk",
+  "mn": {
+   "r": "希腊语 tragōidia“山羊之歌”",
+   "d": "tragos（山羊）+ ōidē（歌）：古希腊悲剧表演可能以山羊为祭品。tragic adj. 悲惨的；Shakespeare's tragedies 莎士比亚悲剧；It's a tragedy that … ……真是不幸。",
+   "fam": [
+    "disaster 灾难",
+    "catastrophe 大灾难",
+    "comedy 喜剧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "\"Hamlet\" is one of Shakespeare's best-known tragedies.",
+    "src": "雅思风格",
+    "zh": "《哈姆雷特》是莎士比亚最著名的悲剧之一。",
+    "ko": "\"햄릿\"은 셰익스피어의 가장 잘 알려진 비극 중 하나이다.",
+    "g": {
+     "hamlet": "n. 哈姆雷特 | 햄릿",
+     "one": "pron. 之一 | 하나",
+     "shakespeare's": "n. 莎士比亚的 | 셰익스피어의",
+     "best-known": "adj. 最著名的 | 가장 잘 알려진",
+     "tragedies": "n. 悲剧（复数）| 비극"
+    },
+    "kg": {
+     "햄릿은": "哈姆雷特 + 은",
+     "셰익스피어의": "莎士比亚 + 의",
+     "가장": "最",
+     "잘": "好",
+     "알려진": "알려지다 + ㄴ",
+     "비극": "悲剧",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "well-known / best-known",
+      "d": "well-known（著名的）→ better-known → best-known（复合形容词比较级）。",
+      "ex": [
+       {
+        "en": "She is a well-known writer.",
+        "zh": "她是知名作家。",
+        "ko": "그녀는 잘 알려진 작가다."
+       },
+       {
+        "en": "his best-known work",
+        "zh": "他最著名的作品",
+        "ko": "그의 가장 유명한 작품"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "The accident was a terrible tragedy.",
+    "src": "",
+    "zh": "这次事故是一场可怕的悲剧。",
+    "ko": "그 사고는 끔찍한 비극이었다.",
+    "g": {
+     "accident": "n. 事故 | 사고",
+     "terrible": "adj. 可怕的 | 끔찍한",
+     "tragedy": "n. 悲剧 | 비극"
+    },
+    "kg": {
+     "그": "那个",
+     "사고는": "事故 + 는",
+     "끔찍한": "可怕的",
+     "비극이었다": "悲剧 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a tragic accident",
+    "zh": "悲惨的事故",
+    "ko": "비극적인 사고"
+   }
+  ]
+ },
+ {
+  "w": "animation",
+  "ipa": "/ˌænɪˈmeɪʃn/",
+  "pos": "n.",
+  "zh": "动画；动画制作；活力；生气",
+  "ko": "애니메이션；만화 영화；활기",
+  "kor": "aenimeisyeon",
+  "mn": {
+   "r": "anim(生命；灵魂) + -ation",
+   "d": "anim＝生命（animal 动物、animate 使有生气）：“让画面活起来”＝动画。animated adj. 动画的；活跃的（an animated discussion 热烈讨论）。",
+   "fam": [
+    "cartoon 卡通",
+    "film 电影",
+    "liveliness 活力"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Modern computer animation allows filmmakers to create incredibly realistic worlds.",
+    "src": "雅思风格",
+    "zh": "现代计算机动画让电影人能够创造出极其逼真的世界。",
+    "ko": "현대의 컴퓨터 애니메이션은 영화 제작자들이 놀랍도록 사실적인 세계를 만들 수 있게 해 준다.",
+    "g": {
+     "modern": "adj. 现代的 | 현대의",
+     "computer": "n. 计算机 | 컴퓨터",
+     "animation": "n. 动画 | 애니메이션",
+     "allows": "v. 使能够 | ~게 해 주다",
+     "filmmakers": "n. 电影人（复数）| 영화 제작자들",
+     "create": "v. 创造 | 만들다",
+     "incredibly": "adv. 难以置信地 | 놀랍도록",
+     "realistic": "adj. 逼真的 | 사실적인",
+     "worlds": "n. 世界（复数）| 세계"
+    },
+    "kg": {
+     "현대의": "现代 + 의",
+     "컴퓨터": "电脑",
+     "애니메이션은": "动画 + 은",
+     "영화": "电影",
+     "제작자들이": "制作者们 + 이",
+     "놀랍도록": "令人惊讶地",
+     "사실적인": "写实的",
+     "세계를": "世界 + 를",
+     "만들": "만들다 + ㄹ",
+     "수": "可能",
+     "있게": "있다 + 게",
+     "해": "하다 + 여",
+     "준다": "주다 现在时"
+    },
+    "gram": [
+     {
+      "t": "allow sb to do",
+      "d": "allow/enable/permit sb to do = 使/允许某人能够……",
+      "ex": [
+       {
+        "en": "The scholarship enabled her to study abroad.",
+        "zh": "奖学金使她能出国留学。",
+        "ko": "장학금 덕분에 그녀는 유학할 수 있었다."
+       },
+       {
+        "en": "This allows us to work faster.",
+        "zh": "这让我们工作更快。",
+        "ko": "이것은 우리가 더 빨리 일하게 해 준다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ge_hada",
+     "eo_juda",
+     "doro"
+    ]
+   },
+   {
+    "en": "Japanese animation is popular worldwide.",
+    "src": "",
+    "zh": "日本动画风靡全球。",
+    "ko": "일본 애니메이션은 전 세계적으로 인기가 있다.",
+    "g": {
+     "japanese": "adj. 日本的 | 일본",
+     "animation": "n. 动画 | 애니메이션",
+     "popular": "adj. 受欢迎的 | 인기가 있다",
+     "worldwide": "adv. 全世界 | 전 세계적으로"
+    },
+    "kg": {
+     "일본": "日本",
+     "애니메이션은": "动画 + 은",
+     "전": "全",
+     "세계적으로": "世界的 + 으로",
+     "인기가": "人气 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "computer animation",
+    "zh": "计算机动画",
+    "ko": "컴퓨터 애니메이션"
+   }
+  ]
+ },
+ {
+  "w": "film",
+  "ipa": "/fɪlm/",
+  "pos": "n./v.",
+  "zh": "电影；胶片；薄膜；拍摄",
+  "ko": "영화；필름；막；촬영하다",
+  "kor": "yeonghwa",
+  "mn": {
+   "r": "古英语 filmen“薄膜”",
+   "d": "英式 film = 美式 movie。film industry 电影业；a thin film of oil 一层薄油膜；film a scene 拍一个场景；filmmaker 电影人。",
+   "fam": [
+    "movie 电影",
+    "cinema 电影院",
+    "layer 层"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The film was shot entirely in Jeju Island over a period of three months.",
+    "src": "雅思风格",
+    "zh": "这部电影历时三个月，全部在济州岛拍摄。",
+    "ko": "그 영화는 3개월에 걸쳐 전부 제주도에서 촬영되었다.",
+    "g": {
+     "film": "n. 电影 | 영화",
+     "shot": "v. 拍摄（shoot 过去分词）| 촬영되었다",
+     "entirely": "adv. 完全地 | 전부",
+     "jeju": "n. 济州 | 제주",
+     "island": "n. 岛 | 도",
+     "over": "prep. 在……期间 | ~에 걸쳐",
+     "period": "n. 时期 | 기간",
+     "three": "num. 三 | 3",
+     "months": "n. 月（复数）| 개월"
+    },
+    "kg": {
+     "그": "那个",
+     "영화는": "电影 + 는",
+     "3개월에": "三个月 + 에",
+     "걸쳐": "经过",
+     "전부": "全部",
+     "제주도에서": "济州岛 + 에서",
+     "촬영되었다": "摄影 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "shoot a film",
+      "d": "shoot（拍摄）- shot - shot：shoot a film/scene/video。",
+      "ex": [
+       {
+        "en": "They shot the video in one day.",
+        "zh": "他们一天拍完视频。",
+        "ko": "그들은 하루 만에 영상을 찍었다."
+       },
+       {
+        "en": "Where was the film shot?",
+        "zh": "这部电影在哪拍的？",
+        "ko": "그 영화는 어디서 촬영됐어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_geolchyeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's watch a film tonight.",
+    "src": "",
+    "zh": "今晚我们看部电影吧。",
+    "ko": "오늘 밤 영화 보자.",
+    "g": {
+     "let's": "v. 让我们 | ~자",
+     "watch": "v. 观看 | 보다",
+     "film": "n. 电影 | 영화",
+     "tonight": "adv. 今晚 | 오늘 밤"
+    },
+    "kg": {
+     "오늘": "今天",
+     "밤": "夜晚",
+     "영화": "电影",
+     "보자": "보다 + 자"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "film industry",
+    "zh": "电影业",
+    "ko": "영화 산업"
+   }
+  ]
+ },
+ {
+  "w": "movie",
+  "ipa": "/ˈmuːvi/",
+  "pos": "n.",
+  "zh": "电影（美式）；电影院",
+  "ko": "영화；영화관",
+  "kor": "yeonghwa",
+  "mn": {
+   "r": "moving picture 的缩写",
+   "d": "“会动的画”＝电影。go to the movies 去看电影；movie star 电影明星；movie theater（美）电影院 = cinema（英）。",
+   "fam": [
+    "film 电影",
+    "picture 电影",
+    "cinema 电影院"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Streaming services have changed the way people watch movies at home.",
+    "src": "雅思风格",
+    "zh": "流媒体服务改变了人们在家看电影的方式。",
+    "ko": "스트리밍 서비스는 사람들이 집에서 영화를 보는 방식을 바꾸어 놓았다.",
+    "g": {
+     "streaming": "n. 流媒体 | 스트리밍",
+     "services": "n. 服务（复数）| 서비스",
+     "changed": "v. 改变（过去分词）| 바꾸어 놓았다",
+     "way": "n. 方式 | 방식",
+     "people": "n. 人们 | 사람들",
+     "watch": "v. 观看 | 보다",
+     "movies": "n. 电影（复数）| 영화",
+     "home": "n. 家 | 집"
+    },
+    "kg": {
+     "스트리밍": "流媒体",
+     "서비스는": "服务 + 는",
+     "사람들이": "人们 + 이",
+     "집에서": "家 + 에서",
+     "영화를": "电影 + 를",
+     "보는": "보다 + 는",
+     "방식을": "方式 + 을",
+     "바꾸어": "바꾸다 + 어",
+     "놓았다": "놓다 过去式"
+    },
+    "gram": [
+     {
+      "t": "the way (that) …",
+      "d": "the way (that/in which) + 从句 = ……的方式。",
+      "ex": [
+       {
+        "en": "I like the way she talks.",
+        "zh": "我喜欢她说话的方式。",
+        "ko": "그녀가 말하는 방식이 좋다."
+       },
+       {
+        "en": "This is the way it works.",
+        "zh": "它就是这么运作的。",
+        "ko": "이게 작동 방식이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_nota",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Do you want to go to the movies?",
+    "src": "",
+    "zh": "你想去看电影吗？",
+    "ko": "영화 보러 갈래?",
+    "g": {
+     "want": "v. 想要 | ~ㄹ래",
+     "go": "v. 去 | 가다",
+     "movies": "n. 电影院 | 영화"
+    },
+    "kg": {
+     "영화": "电影",
+     "보러": "보다 + 러",
+     "갈래": "가다 + ㄹ래"
+    },
+    "gram": [],
+    "kgr": [
+     "lae"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go to the movies",
+    "zh": "去看电影",
+    "ko": "영화 보러 가다"
+   }
+  ]
+ },
+ {
+  "w": "X-rated",
+  "ipa": "/ˈeks reɪtɪd/",
+  "pos": "adj.",
+  "zh": "X 级的；成人级的；色情的",
+  "ko": "성인용의；X 등급의",
+  "kor": "seonginyong",
+  "mn": {
+   "r": "X + rated(被评级的)",
+   "d": "旧时电影分级中 X 表示“仅限成人”。现多用 18-rated / adults only。rating n. 评级：a PG rating 家长指导级。",
+   "fam": [
+    "adult 成人的",
+    "explicit 露骨的",
+    "family-friendly 适合全家的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "X-rated films may only be shown to audiences over the age of eighteen.",
+    "src": "雅思风格",
+    "zh": "X 级电影只能给十八岁以上的观众放映。",
+    "ko": "X 등급 영화는 18세 이상의 관객에게만 상영될 수 있다.",
+    "g": {
+     "x-rated": "adj. X 级的 | X 등급",
+     "films": "n. 电影（复数）| 영화",
+     "may": "modal. 可以 | ~ㄹ 수 있다",
+     "only": "adv. 只 | ~만",
+     "shown": "v. 放映（show 过去分词）| 상영되다",
+     "audiences": "n. 观众（复数）| 관객",
+     "over": "prep. 超过 | 이상",
+     "age": "n. 年龄 | 세",
+     "eighteen": "num. 十八 | 18"
+    },
+    "kg": {
+     "X": "X",
+     "등급": "等级",
+     "영화는": "电影 + 는",
+     "18세": "十八岁",
+     "이상의": "以上 + 의",
+     "관객에게만": "观客 + 에게 + 만",
+     "상영될": "上映 + 될",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "over the age of",
+      "d": "over/under the age of 18 = 18 岁以上/以下。",
+      "ex": [
+       {
+        "en": "Children under the age of 5 travel free.",
+        "zh": "五岁以下儿童免费乘车。",
+        "ko": "5세 미만 어린이는 무료로 탑승한다."
+       },
+       {
+        "en": "People over 65 get a discount.",
+        "zh": "65 岁以上享受折扣。",
+        "ko": "65세 이상은 할인을 받는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "doeda",
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "This film is X-rated.",
+    "src": "",
+    "zh": "这部电影是成人级的。",
+    "ko": "이 영화는 성인용이다.",
+    "g": {
+     "film": "n. 电影 | 영화",
+     "x-rated": "adj. 成人级的 | 성인용"
+    },
+    "kg": {
+     "이": "这",
+     "영화는": "电影 + 는",
+     "성인용이다": "成人用 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "X-rated film",
+    "zh": "成人级电影",
+    "ko": "성인 영화"
+   }
+  ]
+ },
+ {
+  "w": "artist",
+  "ipa": "/ˈɑːtɪst/",
+  "pos": "n.",
+  "zh": "艺术家；画家；艺人；能手",
+  "ko": "예술가；화가；아티스트",
+  "kor": "yesulga",
+  "mn": {
+   "r": "art(艺术) + -ist",
+   "d": "artistic adj. 艺术的；有艺术天赋的；artwork n. 艺术品；a con artist 骗子（贬义）。",
+   "fam": [
+    "painter 画家",
+    "musician 音乐家",
+    "craftsman 工匠"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many artists struggle to earn a living from their work alone.",
+    "src": "雅思风格",
+    "zh": "许多艺术家很难仅靠作品维持生计。",
+    "ko": "많은 예술가들은 작품만으로 생계를 꾸리는 데 어려움을 겪는다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "artists": "n. 艺术家（复数）| 예술가들",
+     "struggle": "v. 挣扎 | 어려움을 겪다",
+     "earn": "v. 赚取 | 꾸리다",
+     "living": "n. 生计 | 생계",
+     "their": "pron. 他们的 | 그들의",
+     "work": "n. 作品 | 작품",
+     "alone": "adv. 仅仅 | ~만으로"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "예술가들은": "艺术家们 + 은",
+     "작품만으로": "作品 + 만 + 으로",
+     "생계를": "生计 + 를",
+     "꾸리는": "꾸리다 + 는",
+     "데": "在……方面",
+     "어려움을": "困难 + 을",
+     "겪는다": "겪다 现在时"
+    },
+    "gram": [
+     {
+      "t": "struggle to do / earn a living",
+      "d": "struggle to do = 努力挣扎着做；earn/make a living = 谋生。",
+      "ex": [
+       {
+        "en": "He struggled to pay the rent.",
+        "zh": "他勉强付得起房租。",
+        "ko": "그는 월세를 내느라 힘들었다."
+       },
+       {
+        "en": "She makes a living as a writer.",
+        "zh": "她以写作为生。",
+        "ko": "그녀는 작가로 생계를 꾸린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is a talented artist.",
+    "src": "",
+    "zh": "她是一位有才华的艺术家。",
+    "ko": "그녀는 재능 있는 예술가다.",
+    "g": {
+     "talented": "adj. 有才华的 | 재능 있는",
+     "artist": "n. 艺术家 | 예술가"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "재능": "才能",
+     "있는": "있다 + 는",
+     "예술가다": "艺术家 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a talented artist",
+    "zh": "有才华的艺术家",
+    "ko": "재능 있는 예술가"
+   }
+  ]
+ },
+ {
+  "w": "craftsman",
+  "ipa": "/ˈkrɑːftsmən/",
+  "pos": "n.",
+  "zh": "工匠；手艺人；工艺师",
+  "ko": "장인；공예가",
+  "kor": "jangin",
+  "mn": {
+   "r": "craft(手艺) + s + man",
+   "d": "craft 手艺；craftsmanship n. 手艺、工艺；handicraft 手工艺品。性别中立词 craftsperson。master craftsman 能工巧匠。",
+   "fam": [
+    "artisan 工匠",
+    "artist 艺术家",
+    "labourer 劳工"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Each piece of furniture is made by hand by skilled craftsmen.",
+    "src": "雅思风格",
+    "zh": "每件家具都由技艺娴熟的工匠手工制作。",
+    "ko": "모든 가구는 숙련된 장인들이 손으로 만든다.",
+    "g": {
+     "each": "det. 每件 | 모든",
+     "piece": "n. 件 | 개",
+     "furniture": "n. 家具 | 가구",
+     "made": "v. 制作（过去分词）| 만들다",
+     "hand": "n. 手（by hand 手工）| 손",
+     "skilled": "adj. 熟练的 | 숙련된",
+     "craftsmen": "n. 工匠（复数）| 장인들"
+    },
+    "kg": {
+     "모든": "所有",
+     "가구는": "家具 + 는",
+     "숙련된": "熟练的",
+     "장인들이": "匠人们 + 이",
+     "손으로": "手 + 으로",
+     "만든다": "만들다 现在时"
+    },
+    "gram": [
+     {
+      "t": "by hand / by machine",
+      "d": "made by hand = 手工制作；made by machine = 机器制造；handmade adj.",
+      "ex": [
+       {
+        "en": "These shoes are handmade.",
+        "zh": "这些鞋是手工做的。",
+        "ko": "이 신발은 수제품이다."
+       },
+       {
+        "en": "Most toys are made by machine.",
+        "zh": "大多数玩具是机器制造的。",
+        "ko": "대부분의 장난감은 기계로 만든다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "My grandfather was a master craftsman.",
+    "src": "",
+    "zh": "我爷爷是一位能工巧匠。",
+    "ko": "우리 할아버지는 명장이셨다.",
+    "g": {
+     "grandfather": "n. 爷爷 | 할아버지",
+     "master": "adj. 大师级的 | 명",
+     "craftsman": "n. 工匠 | 장"
+    },
+    "kg": {
+     "우리": "我们（我的）",
+     "할아버지는": "爷爷 + 는",
+     "명장이셨다": "名匠 + 이셨다"
+    },
+    "gram": [],
+    "kgr": [
+     "si",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "skilled craftsman",
+    "zh": "技艺娴熟的工匠",
+    "ko": "숙련된 장인"
+   }
+  ]
+ },
+ {
+  "w": "painter",
+  "ipa": "/ˈpeɪntə(r)/",
+  "pos": "n.",
+  "zh": "画家；油漆工",
+  "ko": "화가；페인트공",
+  "kor": "hwaga",
+  "mn": {
+   "r": "paint(画；涂) + -er",
+   "d": "painting n. 绘画；画作。portrait/landscape painter 肖像/风景画家；a house painter 粉刷工。",
+   "fam": [
+    "artist 艺术家",
+    "decorator 装修工",
+    "sculptor 雕塑家"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Van Gogh is now regarded as a great painter, but he sold only one painting during his life.",
+    "src": "雅思风格",
+    "zh": "梵高现在被视为伟大的画家，但他生前只卖出过一幅画。",
+    "ko": "반 고흐는 지금은 위대한 화가로 여겨지지만 생전에 그림을 단 한 점만 팔았다.",
+    "g": {
+     "van": "n. 梵 | 반",
+     "gogh": "n. 高 | 고흐",
+     "now": "adv. 现在 | 지금",
+     "regarded": "v. 视为（过去分词）| 여겨지다",
+     "great": "adj. 伟大的 | 위대한",
+     "painter": "n. 画家 | 화가",
+     "sold": "v. 卖（sell 过去式）| 팔았다",
+     "only": "adv. 只 | 단",
+     "one": "num. 一 | 한",
+     "painting": "n. 画 | 그림",
+     "during": "prep. 在……期间 | ~에",
+     "life": "n. 一生 | 생전"
+    },
+    "kg": {
+     "반": "梵",
+     "고흐는": "高 + 는",
+     "지금은": "现在 + 은",
+     "위대한": "伟大的",
+     "화가로": "画家 + 로",
+     "여겨지지만": "여겨지다 + 지만",
+     "생전에": "生前 + 에",
+     "그림을": "画 + 을",
+     "단": "仅",
+     "한": "一",
+     "점만": "点（幅）+ 만",
+     "팔았다": "팔다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be regarded as",
+      "d": "be regarded/considered/seen as = 被视为……",
+      "ex": [
+       {
+        "en": "He is considered a hero.",
+        "zh": "他被视为英雄。",
+        "ko": "그는 영웅으로 여겨진다."
+       },
+       {
+        "en": "It is seen as a symbol of hope.",
+        "zh": "它被视为希望的象征。",
+        "ko": "그것은 희망의 상징으로 여겨진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We hired a painter for the kitchen.",
+    "src": "",
+    "zh": "我们雇了个油漆工粉刷厨房。",
+    "ko": "우리는 부엌 칠을 위해 페인트공을 고용했다.",
+    "g": {
+     "hired": "v. 雇用（过去式）| 고용했다",
+     "painter": "n. 油漆工 | 페인트공",
+     "kitchen": "n. 厨房 | 부엌"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "부엌": "厨房",
+     "칠을": "漆 + 을",
+     "위해": "为了",
+     "페인트공을": "油漆工 + 을",
+     "고용했다": "雇用 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "landscape painter",
+    "zh": "风景画家",
+    "ko": "풍경화가"
+   }
+  ]
+ },
+ {
+  "w": "role",
+  "ipa": "/rəʊl/",
+  "pos": "n.",
+  "zh": "角色；作用；职责",
+  "ko": "역할；배역；임무",
+  "kor": "yeokal",
+  "mn": {
+   "r": "法语 rôle“写台词的卷轴”",
+   "d": "roll（卷）同源。play a role in 在……中起作用（作文高频！）；leading role 主角；role model 榜样；role-play 角色扮演。",
+   "fam": [
+    "part 角色",
+    "function 作用",
+    "position 职位"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Parents play a key role in shaping their children's attitudes towards learning.",
+    "src": "雅思风格",
+    "zh": "父母在塑造孩子的学习态度方面起着关键作用。",
+    "ko": "부모는 자녀의 학습 태도를 형성하는 데 핵심적인 역할을 한다.",
+    "g": {
+     "parents": "n. 父母（复数）| 부모",
+     "play": "v. 扮演 | 하다",
+     "key": "adj. 关键的 | 핵심적인",
+     "role": "n. 作用 | 역할",
+     "shaping": "v. 塑造（动名词）| 형성하다",
+     "their": "pron. 他们的 | 그들의",
+     "children's": "n. 孩子的 | 자녀의",
+     "attitudes": "n. 态度（复数）| 태도",
+     "towards": "prep. 对于 | ~에 대한",
+     "learning": "n. 学习 | 학습"
+    },
+    "kg": {
+     "부모는": "父母 + 는",
+     "자녀의": "子女 + 의",
+     "학습": "学习",
+     "태도를": "态度 + 를",
+     "형성하는": "形成 + 하는",
+     "데": "在……方面",
+     "핵심적인": "核心的",
+     "역할을": "役割（作用）+ 을",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "play a role in doing",
+      "d": "play a(n) important/key/vital role in (doing) sth = 在……中起重要作用。",
+      "ex": [
+       {
+        "en": "Exercise plays a vital role in health.",
+        "zh": "运动对健康至关重要。",
+        "ko": "운동은 건강에 매우 중요한 역할을 한다."
+       },
+       {
+        "en": "Technology plays a big role in education.",
+        "zh": "科技在教育中作用很大。",
+        "ko": "기술은 교육에서 큰 역할을 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She got the leading role.",
+    "src": "",
+    "zh": "她得到了主角。",
+    "ko": "그녀가 주연을 맡았다.",
+    "g": {
+     "got": "v. 得到（get 过去式）| 맡았다",
+     "leading": "adj. 主要的 | 주",
+     "role": "n. 角色 | 연"
+    },
+    "kg": {
+     "그녀가": "她 + 가",
+     "주연을": "主演 + 을",
+     "맡았다": "맡다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "play a role in",
+    "zh": "在……中起作用",
+    "ko": "~에서 역할을 하다"
+   },
+   {
+    "en": "role model",
+    "zh": "榜样",
+    "ko": "롤 모델"
+   }
+  ]
+ },
+ {
+  "w": "scene",
+  "ipa": "/siːn/",
+  "pos": "n.",
+  "zh": "场景；现场；（戏剧的）一场；景色；圈子",
+  "ko": "장면；현장；경치；분야",
+  "kor": "jangmyeon",
+  "mn": {
+   "r": "希腊语 skēnē“帐篷；舞台”",
+   "d": "c 不发音，同 seen。scenery n. 风景（不可数）；at the scene 在现场；behind the scenes 在幕后；the music scene 音乐圈。",
+   "fam": [
+    "setting 背景",
+    "view 景色",
+    "site 现场"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Police arrived at the scene of the accident within five minutes.",
+    "src": "雅思风格",
+    "zh": "警察在五分钟内赶到了事故现场。",
+    "ko": "경찰은 5분 안에 사고 현장에 도착했다.",
+    "g": {
+     "police": "n. 警察 | 경찰",
+     "arrived": "v. 到达（过去式）| 도착했다",
+     "scene": "n. 现场 | 현장",
+     "accident": "n. 事故 | 사고",
+     "within": "prep. 在……之内 | 안에",
+     "five": "num. 五 | 5",
+     "minutes": "n. 分钟（复数）| 분"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "5분": "五分钟",
+     "안에": "之内",
+     "사고": "事故",
+     "현장에": "现场 + 에",
+     "도착했다": "到着 + 했다"
+    },
+    "gram": [
+     {
+      "t": "behind the scenes",
+      "d": "behind the scenes = 在幕后、秘密地。",
+      "ex": [
+       {
+        "en": "Many people work behind the scenes.",
+        "zh": "很多人在幕后工作。",
+        "ko": "많은 사람들이 막후에서 일한다."
+       },
+       {
+        "en": "a behind-the-scenes look",
+        "zh": "幕后花絮",
+        "ko": "비하인드 장면"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The last scene made me cry.",
+    "src": "",
+    "zh": "最后一幕让我哭了。",
+    "ko": "마지막 장면에서 울었다.",
+    "g": {
+     "last": "adj. 最后的 | 마지막",
+     "scene": "n. 场景 | 장면",
+     "made": "v. 使（make 过去式）| ~게 하다",
+     "cry": "v. 哭 | 울다"
+    },
+    "kg": {
+     "마지막": "最后",
+     "장면에서": "场面 + 에서",
+     "울었다": "울다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the scene of the crime",
+    "zh": "犯罪现场",
+    "ko": "범죄 현장"
+   },
+   {
+    "en": "behind the scenes",
+    "zh": "在幕后",
+    "ko": "막후에서"
+   }
+  ]
+ },
+ {
+  "w": "stage",
+  "ipa": "/steɪdʒ/",
+  "pos": "n./v.",
+  "zh": "舞台；阶段；时期；上演；举办",
+  "ko": "무대；단계；시기；상연하다；개최하다",
+  "kor": "dangye",
+  "mn": {
+   "r": "古法语 estage“站立的地方”",
+   "d": "at this stage 在现阶段；in the early stages 在初期；on stage 在台上；stage a protest 举行抗议。流程图作文常用 the first stage。",
+   "fam": [
+    "phase 阶段",
+    "step 步骤",
+    "platform 平台"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the first stage of the process, the raw materials are washed and sorted.",
+    "src": "雅思风格",
+    "zh": "在该流程的第一阶段，原材料被清洗和分类。",
+    "ko": "공정의 첫 번째 단계에서 원재료는 세척되고 분류된다.",
+    "g": {
+     "first": "adj. 第一的 | 첫 번째",
+     "stage": "n. 阶段 | 단계",
+     "process": "n. 流程 | 공정",
+     "raw": "adj. 未加工的 | 원",
+     "materials": "n. 材料（复数）| 재료",
+     "washed": "v. 清洗（过去分词）| 세척되다",
+     "sorted": "v. 分类（过去分词）| 분류되다"
+    },
+    "kg": {
+     "공정의": "工程 + 의",
+     "첫": "第一",
+     "번째": "第……个",
+     "단계에서": "阶段 + 에서",
+     "원재료는": "原材料 + 는",
+     "세척되고": "洗涤 + 되고",
+     "분류된다": "分类 + 된다"
+    },
+    "gram": [
+     {
+      "t": "流程图描述",
+      "d": "流程图用一般现在时被动 + 顺序词（first, then, next, finally）。",
+      "ex": [
+       {
+        "en": "Next, the beans are roasted.",
+        "zh": "接着，豆子被烘焙。",
+        "ko": "다음으로, 콩이 볶아진다."
+       },
+       {
+        "en": "Finally, the product is packaged.",
+        "zh": "最后，产品被包装。",
+        "ko": "마지막으로, 제품이 포장된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She felt nervous on stage.",
+    "src": "",
+    "zh": "她在台上感到紧张。",
+    "ko": "그녀는 무대 위에서 긴장했다.",
+    "g": {
+     "felt": "v. 感到（feel 过去式）| 했다",
+     "nervous": "adj. 紧张的 | 긴장한",
+     "stage": "n. 舞台 | 무대"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "무대": "舞台",
+     "위에서": "上面 + 에서",
+     "긴장했다": "紧张 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "at this stage",
+    "zh": "在现阶段",
+    "ko": "현 단계에서"
+   },
+   {
+    "en": "on stage",
+    "zh": "在台上",
+    "ko": "무대 위에서"
+   }
+  ]
+ },
+ {
+  "w": "gallery",
+  "ipa": "/ˈɡæləri/",
+  "pos": "n.",
+  "zh": "美术馆；画廊；（剧院）楼座；长廊",
+  "ko": "미술관；화랑；갤러리",
+  "kor": "misulgwan",
+  "mn": {
+   "r": "中世纪拉丁语 galeria“门廊”",
+   "d": "art gallery 美术馆；the National Gallery 英国国家美术馆；photo gallery 相册；play to the gallery 哗众取宠。",
+   "fam": [
+    "museum 博物馆",
+    "exhibition 展览",
+    "studio 工作室"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many national galleries offer free entry so that everyone can enjoy art.",
+    "src": "雅思风格",
+    "zh": "许多国家美术馆免费开放，让每个人都能欣赏艺术。",
+    "ko": "많은 국립 미술관은 모든 사람이 예술을 즐길 수 있도록 무료 입장을 제공한다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "national": "adj. 国家的 | 국립",
+     "galleries": "n. 美术馆（复数）| 미술관",
+     "offer": "v. 提供 | 제공하다",
+     "free": "adj. 免费的 | 무료",
+     "entry": "n. 入场 | 입장",
+     "everyone": "pron. 每个人 | 모든 사람",
+     "enjoy": "v. 欣赏 | 즐기다",
+     "art": "n. 艺术 | 예술"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "국립": "国立",
+     "미술관은": "美术馆 + 은",
+     "모든": "所有",
+     "사람이": "人 + 이",
+     "예술을": "艺术 + 을",
+     "즐길": "즐기다 + ㄹ",
+     "수": "可能",
+     "있도록": "있다 + 도록",
+     "무료": "无料（免费）",
+     "입장을": "入场 + 을",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [
+     {
+      "t": "so that 目的从句",
+      "d": "so that + 主语 + can/will … = 以便……",
+      "ex": [
+       {
+        "en": "Speak louder so that we can hear.",
+        "zh": "大声点，好让我们听见。",
+        "ko": "들을 수 있게 더 크게 말해."
+       },
+       {
+        "en": "I saved money so that I could travel.",
+        "zh": "我存钱以便旅行。",
+        "ko": "여행하려고 돈을 모았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "doro",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's visit the art gallery.",
+    "src": "",
+    "zh": "我们去参观美术馆吧。",
+    "ko": "미술관에 가 보자.",
+    "g": {
+     "let's": "v. 让我们 | ~자",
+     "visit": "v. 参观 | 가 보다",
+     "art": "n. 艺术 | 미술",
+     "gallery": "n. 美术馆 | 관"
+    },
+    "kg": {
+     "미술관에": "美术馆 + 에",
+     "가": "가다 + 아",
+     "보자": "보다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "art gallery",
+    "zh": "美术馆",
+    "ko": "미술관"
+   }
+  ]
+ },
+ {
+  "w": "exhibition",
+  "ipa": "/ˌeksɪˈbɪʃn/",
+  "pos": "n.",
+  "zh": "展览；展览会；表现",
+  "ko": "전시회；박람회；발휘",
+  "kor": "jeonsihoe",
+  "mn": {
+   "r": "ex(出) + hibit(拿) + -ion",
+   "d": "h 不发音。exhibit v./n. 展出；展品。hold/stage an exhibition 举办展览；on exhibition 在展出中；exhibition centre 展览中心。",
+   "fam": [
+    "show 展示",
+    "display 陈列",
+    "exposition 博览会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The museum is holding a special exhibition of ancient Korean pottery.",
+    "src": "雅思风格",
+    "zh": "博物馆正在举办古代韩国陶器特展。",
+    "ko": "박물관에서 고대 한국 도자기 특별 전시회를 열고 있다.",
+    "g": {
+     "museum": "n. 博物馆 | 박물관",
+     "holding": "v. 举办（现在分词）| 열고 있다",
+     "special": "adj. 特别的 | 특별",
+     "exhibition": "n. 展览 | 전시회",
+     "ancient": "adj. 古代的 | 고대",
+     "korean": "adj. 韩国的 | 한국",
+     "pottery": "n. 陶器 | 도자기"
+    },
+    "kg": {
+     "박물관에서": "博物馆 + 에서",
+     "고대": "古代",
+     "한국": "韩国",
+     "도자기": "陶瓷器",
+     "특별": "特别",
+     "전시회를": "展示会 + 를",
+     "열고": "열다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "hold an exhibition",
+      "d": "hold/stage/put on an exhibition = 举办展览。",
+      "ex": [
+       {
+        "en": "The gallery put on a new show.",
+        "zh": "画廊推出了新展。",
+        "ko": "갤러리는 새 전시를 열었다."
+       },
+       {
+        "en": "An exhibition will be held in June.",
+        "zh": "展览将于六月举行。",
+        "ko": "6월에 전시회가 열릴 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_obj",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "The paintings are on exhibition now.",
+    "src": "",
+    "zh": "这些画正在展出。",
+    "ko": "그 그림들은 지금 전시 중이다.",
+    "g": {
+     "paintings": "n. 画（复数）| 그림들",
+     "exhibition": "n. 展览 | 전시",
+     "now": "adv. 现在 | 지금"
+    },
+    "kg": {
+     "그": "那个",
+     "그림들은": "画们 + 은",
+     "지금": "现在",
+     "전시": "展示",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hold an exhibition",
+    "zh": "举办展览",
+    "ko": "전시회를 열다"
+   }
+  ]
+ }
+]
