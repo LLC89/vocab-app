@@ -1,0 +1,2861 @@
+[
+ {
+  "w": "diagram",
+  "ipa": "/ˈdaɪəɡræm/",
+  "pos": "n.",
+  "zh": "图解；示意图；图表",
+  "ko": "도표；도해；다이어그램",
+  "kor": "dohae",
+  "mn": {
+   "r": "dia(穿过) + gram(写；画)",
+   "d": "gram＝写、画（grammar 语法、telegram 电报）。“画出来说明的图”＝示意图。雅思小作文 process diagram 流程图。",
+   "fam": [
+    "chart 图表",
+    "sketch 草图",
+    "illustration 插图"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The diagram shows the process of recycling plastic bottles.",
+    "src": "雅思风格",
+    "zh": "这张示意图展示了塑料瓶回收的过程。",
+    "ko": "그 도표는 플라스틱 병을 재활용하는 과정을 보여 준다.",
+    "g": {
+     "diagram": "n. 示意图 | 도표",
+     "shows": "v. 展示 | 보여 주다",
+     "process": "n. 过程 | 과정",
+     "recycling": "v. 回收（动名词）| 재활용하는",
+     "plastic": "n. 塑料 | 플라스틱",
+     "bottles": "n. 瓶子（复数）| 병"
+    },
+    "kg": {
+     "그": "那个",
+     "도표는": "图表 + 는",
+     "플라스틱": "塑料",
+     "병을": "瓶 + 을",
+     "재활용하는": "재활용하다（再利用）+ 는",
+     "과정을": "过程 + 을",
+     "보여": "보이다 + 어",
+     "준다": "주다 现在时"
+    },
+    "gram": [
+     {
+      "t": "流程图常用被动语态",
+      "d": "描述流程图时多用一般现在时被动语态：First, the bottles are collected…",
+      "ex": [
+       {
+        "en": "First, the bottles are collected.",
+        "zh": "首先，瓶子被收集起来。",
+        "ko": "먼저 병이 수거된다."
+       },
+       {
+        "en": "Then they are washed and crushed.",
+        "zh": "然后它们被清洗并压碎。",
+        "ko": "그다음 세척되고 분쇄된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Label the parts of the diagram.",
+    "src": "",
+    "zh": "标出示意图的各个部分。",
+    "ko": "도표의 각 부분에 이름을 붙여라.",
+    "g": {
+     "label": "v. 标注 | 이름을 붙이다",
+     "parts": "n. 部分（复数）| 부분",
+     "diagram": "n. 示意图 | 도표"
+    },
+    "kg": {
+     "도표의": "图表 + 의",
+     "각": "各",
+     "부분에": "部分 + 에",
+     "이름을": "名字 + 을",
+     "붙여라": "붙이다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "process diagram",
+    "zh": "流程图",
+    "ko": "공정도"
+   }
+  ]
+ },
+ {
+  "w": "table",
+  "ipa": "/ˈteɪbl/",
+  "pos": "n./v.",
+  "zh": "桌子；表格；提出（议案）",
+  "ko": "탁자；표；제출하다",
+  "kor": "pyo",
+  "mn": {
+   "r": "拉丁语 tabula“木板”",
+   "d": "木板 → 桌子；写在木板上的 → 表格。times table 乘法表；table of contents 目录；英式 table a motion 提出议案。雅思小作文常见 table 题型。",
+   "fam": [
+    "chart 图表",
+    "list 列表",
+    "desk 书桌"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The table compares the cost of living in five major cities.",
+    "src": "雅思风格",
+    "zh": "这张表格比较了五个大城市的生活成本。",
+    "ko": "그 표는 다섯 개 주요 도시의 생활비를 비교한다.",
+    "g": {
+     "table": "n. 表格 | 표",
+     "compares": "v. 比较 | 비교하다",
+     "cost": "n. 成本 | 비",
+     "living": "n. 生活 | 생활",
+     "five": "num. 五 | 다섯",
+     "major": "adj. 主要的 | 주요",
+     "cities": "n. 城市（复数）| 도시"
+    },
+    "kg": {
+     "그": "那个",
+     "표는": "表 + 는",
+     "다섯": "五",
+     "개": "个",
+     "주요": "主要",
+     "도시의": "都市 + 의",
+     "생활비를": "生活费 + 를",
+     "비교한다": "비교하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "compare A with/to B",
+      "d": "compare A with B = 把 A 和 B 比较；compare A to B = 把 A 比作 B。",
+      "ex": [
+       {
+        "en": "Compare this year with last year.",
+        "zh": "把今年和去年作比较。",
+        "ko": "올해를 작년과 비교해 봐라."
+       },
+       {
+        "en": "He compared her to a flower.",
+        "zh": "他把她比作花。",
+        "ko": "그는 그녀를 꽃에 비유했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Children learn their times tables.",
+    "src": "",
+    "zh": "孩子们背乘法表。",
+    "ko": "아이들은 구구단을 외운다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들",
+     "learn": "v. 学；背 | 외우다",
+     "their": "pron. 他们的 | 그들의",
+     "times": "n. 乘（times table 乘法表）| 구구",
+     "tables": "n. 表（复数）| 단"
+    },
+    "kg": {
+     "아이들은": "孩子们 + 은",
+     "구구단을": "九九段（乘法表）+ 을",
+     "외운다": "외우다（背）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "times table",
+    "zh": "乘法表",
+    "ko": "구구단"
+   },
+   {
+    "en": "table of contents",
+    "zh": "目录",
+    "ko": "목차"
+   }
+  ]
+ },
+ {
+  "w": "matrix",
+  "ipa": "/ˈmeɪtrɪks/",
+  "pos": "n.",
+  "zh": "矩阵；模型；母体；（社会）环境",
+  "ko": "행렬；모체；기반",
+  "kor": "haengnyeol",
+  "mn": {
+   "r": "拉丁语 matrix“子宫；母体”",
+   "d": "mater＝母亲（maternal 母亲的）。“孕育事物的母体”→ 基质、环境；数学上的矩阵。复数 matrices。",
+   "fam": [
+    "grid 网格",
+    "framework 框架",
+    "environment 环境"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In maths, a matrix is a set of numbers arranged in rows and columns.",
+    "src": "雅思风格",
+    "zh": "在数学中，矩阵是一组按行和列排列的数字。",
+    "ko": "수학에서 행렬은 행과 열로 배열된 숫자들의 집합이다.",
+    "g": {
+     "maths": "n. 数学 | 수학",
+     "matrix": "n. 矩阵 | 행렬",
+     "set": "n. 一组 | 집합",
+     "numbers": "n. 数字（复数）| 숫자들",
+     "arranged": "v. 排列（过去分词）| 배열된",
+     "rows": "n. 行（复数）| 행",
+     "columns": "n. 列（复数）| 열"
+    },
+    "kg": {
+     "수학에서": "数学 + 에서",
+     "행렬은": "行列 + 은",
+     "행과": "行 + 과",
+     "열로": "列 + 로",
+     "배열된": "배열되다 + ㄴ",
+     "숫자들의": "数字们 + 의",
+     "집합이다": "集合 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a set of",
+      "d": "a set of + 复数名词 = 一套、一组……",
+      "ex": [
+       {
+        "en": "a set of keys",
+        "zh": "一串钥匙",
+        "ko": "열쇠 한 꾸러미"
+       },
+       {
+        "en": "She bought a set of plates.",
+        "zh": "她买了一套盘子。",
+        "ko": "그녀는 접시 한 세트를 샀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Culture is the matrix of language.",
+    "src": "",
+    "zh": "文化是语言的母体。",
+    "ko": "문화는 언어의 모체다.",
+    "g": {
+     "culture": "n. 文化 | 문화",
+     "matrix": "n. 母体 | 모체",
+     "language": "n. 语言 | 언어"
+    },
+    "kg": {
+     "문화는": "文化 + 는",
+     "언어의": "语言 + 의",
+     "모체다": "母体 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "matrix algebra",
+    "zh": "矩阵代数",
+    "ko": "행렬 대수"
+   }
+  ]
+ },
+ {
+  "w": "rectangle",
+  "ipa": "/ˈrektæŋɡl/",
+  "pos": "n.",
+  "zh": "长方形；矩形",
+  "ko": "직사각형",
+  "kor": "jiksagakhyeong",
+  "mn": {
+   "r": "rect(直) + angle(角)",
+   "d": "rect＝直、正（correct 正确的、direct 直接的）。“四个角都是直角”＝矩形。rectangular adj. 长方形的。square 正方形。",
+   "fam": [
+    "square 正方形",
+    "oblong 长方形",
+    "triangle 三角形"
+   ]
+  },
+  "ex": [
+   {
+    "en": "To find the area of a rectangle, multiply its length by its width.",
+    "src": "雅思风格",
+    "zh": "要求长方形的面积，就用长乘以宽。",
+    "ko": "직사각형의 넓이를 구하려면 길이에 너비를 곱하면 된다.",
+    "g": {
+     "find": "v. 求出 | 구하다",
+     "area": "n. 面积 | 넓이",
+     "rectangle": "n. 长方形 | 직사각형",
+     "multiply": "v. 乘 | 곱하다",
+     "length": "n. 长度 | 길이",
+     "width": "n. 宽度 | 너비"
+    },
+    "kg": {
+     "직사각형의": "直四角形 + 의",
+     "넓이를": "面积 + 를",
+     "구하려면": "구하다 + 려면",
+     "길이에": "长度 + 에",
+     "너비를": "宽度 + 를",
+     "곱하면": "곱하다 + 면",
+     "된다": "되다（就行）"
+    },
+    "gram": [
+     {
+      "t": "To do…, 句首表目的",
+      "d": "不定式放句首表目的：To pass the exam, you need to study.",
+      "ex": [
+       {
+        "en": "To get there, take the bus.",
+        "zh": "要去那里，就坐公交。",
+        "ko": "거기 가려면 버스를 타라."
+       },
+       {
+        "en": "To save money, we cooked at home.",
+        "zh": "为了省钱，我们在家做饭。",
+        "ko": "돈을 아끼려고 집에서 요리했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeomyeon",
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Draw a rectangle.",
+    "src": "",
+    "zh": "画一个长方形。",
+    "ko": "직사각형을 그려라.",
+    "g": {
+     "draw": "v. 画 | 그리다",
+     "rectangle": "n. 长方形 | 직사각형"
+    },
+    "kg": {
+     "직사각형을": "直四角形 + 을",
+     "그려라": "그리다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rectangular table",
+    "zh": "长方形桌子",
+    "ko": "직사각형 탁자"
+   }
+  ]
+ },
+ {
+  "w": "cube",
+  "ipa": "/kjuːb/",
+  "pos": "n./v.",
+  "zh": "立方体；立方；切成小块",
+  "ko": "정육면체；세제곱；깍둑썰기하다",
+  "kor": "jeongyungmyeonche",
+  "mn": {
+   "r": "希腊语 kubos“骰子”",
+   "d": "骰子的形状＝立方体。ice cube 冰块；the cube of 3 is 27（3 的立方）；cubic metre 立方米；cube carrots 把胡萝卜切丁。",
+   "fam": [
+    "block 块",
+    "square 平方",
+    "dice 骰子"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Cut the cheese into small cubes and add them to the salad.",
+    "src": "雅思风格",
+    "zh": "把奶酪切成小丁，加到沙拉里。",
+    "ko": "치즈를 작은 정육면체 모양으로 썰어 샐러드에 넣어라.",
+    "g": {
+     "cut": "v. 切 | 썰다",
+     "cheese": "n. 奶酪 | 치즈",
+     "into": "prep. 成为 | ~으로",
+     "small": "adj. 小的 | 작은",
+     "cubes": "n. 小方块（复数）| 정육면체",
+     "add": "v. 加 | 넣다",
+     "them": "pron. 它们 | 그것들",
+     "salad": "n. 沙拉 | 샐러드"
+    },
+    "kg": {
+     "치즈를": "奶酪 + 를",
+     "작은": "작다 + 은",
+     "정육면체": "正六面体",
+     "모양으로": "模样 + 으로",
+     "썰어": "썰다（切）+ 어",
+     "샐러드에": "沙拉 + 에",
+     "넣어라": "넣다 + 어라"
+    },
+    "gram": [
+     {
+      "t": "cut A into B",
+      "d": "cut/divide/break A into B = 把 A 切/分/打碎成 B。",
+      "ex": [
+       {
+        "en": "Cut the paper into squares.",
+        "zh": "把纸剪成正方形。",
+        "ko": "종이를 정사각형으로 잘라라."
+       },
+       {
+        "en": "The glass broke into pieces.",
+        "zh": "玻璃碎成了碎片。",
+        "ko": "유리가 산산조각 났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ga_ra",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Put two ice cubes in my drink.",
+    "src": "",
+    "zh": "我的饮料里放两块冰。",
+    "ko": "내 음료에 얼음 두 개 넣어 줘.",
+    "g": {
+     "put": "v. 放 | 넣다",
+     "two": "num. 二 | 두",
+     "ice": "n. 冰 | 얼음",
+     "cubes": "n. 块（复数）| 개",
+     "drink": "n. 饮料 | 음료"
+    },
+    "kg": {
+     "내": "我的",
+     "음료에": "饮料 + 에",
+     "얼음": "冰",
+     "두": "两",
+     "개": "个",
+     "넣어": "넣다 + 어",
+     "줘": "주다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ice cube",
+    "zh": "冰块",
+    "ko": "얼음 조각"
+   },
+   {
+    "en": "cubic metre",
+    "zh": "立方米",
+    "ko": "세제곱미터"
+   }
+  ]
+ },
+ {
+  "w": "angle",
+  "ipa": "/ˈæŋɡl/",
+  "pos": "n./v.",
+  "zh": "角；角度；观点；使倾斜；钓鱼",
+  "ko": "각；각도；관점；기울이다",
+  "kor": "gakdo",
+  "mn": {
+   "r": "拉丁语 angulus“角”",
+   "d": "与 ankle（脚踝）同源。right angle 直角；from a different angle 从不同角度；angler 钓鱼人（钩子有角）。triangle 三角形、rectangle 矩形都含 angle。",
+   "fam": [
+    "corner 角落",
+    "viewpoint 观点",
+    "perspective 视角"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Let's look at the problem from a different angle.",
+    "src": "雅思风格",
+    "zh": "让我们从不同的角度看这个问题。",
+    "ko": "그 문제를 다른 각도에서 보자.",
+    "g": {
+     "let's": "v. 让我们 | ~하자",
+     "look": "v. 看 | 보다",
+     "problem": "n. 问题 | 문제",
+     "from": "prep. 从 | ~에서",
+     "different": "adj. 不同的 | 다른",
+     "angle": "n. 角度 | 각도"
+    },
+    "kg": {
+     "그": "那个",
+     "문제를": "问题 + 를",
+     "다른": "不同的",
+     "각도에서": "角度 + 에서",
+     "보자": "보다 + 자"
+    },
+    "gram": [
+     {
+      "t": "Let's do",
+      "d": "Let's + 动词原形 = 我们……吧（提议）；否定 Let's not do。",
+      "ex": [
+       {
+        "en": "Let's go for a walk.",
+        "zh": "我们去散步吧。",
+        "ko": "산책하러 가자."
+       },
+       {
+        "en": "Let's not argue.",
+        "zh": "我们别吵了。",
+        "ko": "싸우지 말자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_obj",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "A square has four right angles.",
+    "src": "",
+    "zh": "正方形有四个直角。",
+    "ko": "정사각형에는 직각이 네 개 있다.",
+    "g": {
+     "square": "n. 正方形 | 정사각형",
+     "four": "num. 四 | 네",
+     "right": "adj. 直的 | 직",
+     "angles": "n. 角（复数）| 각"
+    },
+    "kg": {
+     "정사각형에는": "正四角形 + 에 + 는",
+     "직각이": "直角 + 이",
+     "네": "四",
+     "개": "个",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "right angle",
+    "zh": "直角",
+    "ko": "직각"
+   },
+   {
+    "en": "from a different angle",
+    "zh": "从不同角度",
+    "ko": "다른 각도에서"
+   }
+  ]
+ },
+ {
+  "w": "triangle",
+  "ipa": "/ˈtraɪæŋɡl/",
+  "pos": "n.",
+  "zh": "三角形；三角关系；三角铁（乐器）",
+  "ko": "삼각형；삼각관계；트라이앵글",
+  "kor": "samgakhyeong",
+  "mn": {
+   "r": "tri(三) + angle(角)",
+   "d": "“三个角”＝三角形。triangular adj. 三角形的；love triangle 三角恋；Bermuda Triangle 百慕大三角。",
+   "fam": [
+    "shape 形状",
+    "square 正方形",
+    "rectangle 长方形"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The angles inside a triangle always add up to 180 degrees.",
+    "src": "雅思风格",
+    "zh": "三角形的内角和总是 180 度。",
+    "ko": "삼각형의 내각의 합은 항상 180도이다.",
+    "g": {
+     "angles": "n. 角（复数）| 각",
+     "inside": "prep. 在……里面 | 내",
+     "triangle": "n. 三角形 | 삼각형",
+     "always": "adv. 总是 | 항상",
+     "add": "v. 加（add up to 总计）| 합",
+     "degrees": "n. 度（复数）| 도"
+    },
+    "kg": {
+     "삼각형의": "三角形 + 의",
+     "내각의": "内角 + 의",
+     "합은": "合 + 은",
+     "항상": "总是",
+     "180도이다": "180 度 + 이다"
+    },
+    "gram": [
+     {
+      "t": "add up to",
+      "d": "add up to = 总计达；add up = 合情合理（口语）。",
+      "ex": [
+       {
+        "en": "The bills add up to £300.",
+        "zh": "账单共计 300 英镑。",
+        "ko": "청구서가 총 300파운드다."
+       },
+       {
+        "en": "His story doesn't add up.",
+        "zh": "他的说法讲不通。",
+        "ko": "그의 이야기는 앞뒤가 안 맞는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "Cut the sandwich into triangles.",
+    "src": "",
+    "zh": "把三明治切成三角形。",
+    "ko": "샌드위치를 삼각형으로 잘라라.",
+    "g": {
+     "cut": "v. 切 | 자르다",
+     "sandwich": "n. 三明治 | 샌드위치",
+     "into": "prep. 成为 | ~으로",
+     "triangles": "n. 三角形（复数）| 삼각형"
+    },
+    "kg": {
+     "샌드위치를": "三明治 + 를",
+     "삼각형으로": "三角形 + 으로",
+     "잘라라": "자르다 + 아라"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "love triangle",
+    "zh": "三角恋",
+    "ko": "삼각관계"
+   }
+  ]
+ },
+ {
+  "w": "diagonal",
+  "ipa": "/daɪˈæɡənl/",
+  "pos": "adj./n.",
+  "zh": "对角线的；斜的；对角线；斜线",
+  "ko": "대각선의；사선의；대각선",
+  "kor": "daegakseon",
+  "mn": {
+   "r": "dia(穿过) + gon(角) + -al",
+   "d": "gon＝角（polygon 多边形、pentagon 五边形）。“穿过两个角的线”＝对角线。diagonally adv. 斜对着地；diagonal stripes 斜条纹。",
+   "fam": [
+    "slanting 倾斜的",
+    "oblique 斜的",
+    "straight 直的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A square has two diagonals that cross in the centre.",
+    "src": "雅思风格",
+    "zh": "正方形有两条在中心相交的对角线。",
+    "ko": "정사각형에는 중심에서 교차하는 대각선이 두 개 있다.",
+    "g": {
+     "square": "n. 正方形 | 정사각형",
+     "two": "num. 二 | 두",
+     "diagonals": "n. 对角线（复数）| 대각선",
+     "that": "pron. （关系代词）| ~는",
+     "cross": "v. 交叉 | 교차하다",
+     "centre": "n. 中心 | 중심"
+    },
+    "kg": {
+     "정사각형에는": "正四角形 + 에 + 는",
+     "중심에서": "中心 + 에서",
+     "교차하는": "교차하다 + 는",
+     "대각선이": "对角线 + 이",
+     "두": "两",
+     "개": "个",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "in the centre / in the middle",
+      "d": "in the centre of = 在……的中心；in the middle of = 在……中间（也可指时间）。",
+      "ex": [
+       {
+        "en": "The statue stands in the centre of the square.",
+        "zh": "雕像立在广场中央。",
+        "ko": "동상은 광장 중앙에 서 있다."
+       },
+       {
+        "en": "He woke up in the middle of the night.",
+        "zh": "他半夜醒了。",
+        "ko": "그는 한밤중에 깼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The shop is diagonally opposite.",
+    "src": "",
+    "zh": "商店在斜对面。",
+    "ko": "가게는 대각선 맞은편에 있다.",
+    "g": {
+     "shop": "n. 商店 | 가게",
+     "diagonally": "adv. 斜对着地 | 대각선",
+     "opposite": "adv. 在对面 | 맞은편"
+    },
+    "kg": {
+     "가게는": "店 + 는",
+     "대각선": "对角线",
+     "맞은편에": "对面 + 에",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "diagonal line",
+    "zh": "对角线",
+    "ko": "대각선"
+   }
+  ]
+ },
+ {
+  "w": "straight",
+  "ipa": "/streɪt/",
+  "pos": "adj./adv.",
+  "zh": "直的；笔直的；坦率的；连续的；直接地",
+  "ko": "곧은；솔직한；연속의；곧장",
+  "kor": "godeun",
+  "mn": {
+   "r": "古英语 streht“伸展的”",
+   "d": "与 stretch（伸展）同源：“拉直的”。straight line 直线；go straight home 直接回家；three straight wins 三连胜；tell me straight 跟我直说。",
+   "fam": [
+    "direct 直接的",
+    "honest 坦率的",
+    "curved 弯曲的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Use a ruler to draw a straight line, then go straight on to the next question.",
+    "src": "雅思风格",
+    "zh": "用尺子画一条直线，然后直接做下一题。",
+    "ko": "자를 사용해 직선을 그은 다음 바로 다음 문제로 넘어가라.",
+    "g": {
+     "use": "v. 使用 | 사용하다",
+     "ruler": "n. 尺子 | 자",
+     "draw": "v. 画 | 긋다",
+     "straight": "adj. 直的；adv. 直接 | 곧은；바로",
+     "line": "n. 线 | 선",
+     "then": "adv. 然后 | 다음",
+     "next": "adj. 下一个 | 다음",
+     "question": "n. 问题 | 문제"
+    },
+    "kg": {
+     "자를": "尺 + 를",
+     "사용해": "사용하다 + 여",
+     "직선을": "直线 + 을",
+     "그은": "긋다（画线）+ 은",
+     "다음": "之后",
+     "바로": "马上",
+     "문제로": "问题 + 로",
+     "넘어가라": "넘어가다 + 아라"
+    },
+    "gram": [
+     {
+      "t": "straight 作副词",
+      "d": "straight 本身可作副词（不加 -ly）：go straight 直走；straight away 立刻。",
+      "ex": [
+       {
+        "en": "Go straight ahead.",
+        "zh": "一直往前走。",
+        "ko": "곧장 앞으로 가세요."
+       },
+       {
+        "en": "I'll do it straight away.",
+        "zh": "我马上就做。",
+        "ko": "당장 할게요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ga_ra",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "They won five games straight.",
+    "src": "",
+    "zh": "他们连赢了五场。",
+    "ko": "그들은 5연승을 했다.",
+    "g": {
+     "won": "v. 赢（win 过去式）| 이겼다",
+     "five": "num. 五 | 5",
+     "games": "n. 比赛（复数）| 경기",
+     "straight": "adv. 连续地 | 연속"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "5연승을": "五连胜 + 을",
+     "했다": "하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "straight line",
+    "zh": "直线",
+    "ko": "직선"
+   },
+   {
+    "en": "straight away",
+    "zh": "立刻",
+    "ko": "즉시"
+   }
+  ]
+ },
+ {
+  "w": "circle",
+  "ipa": "/ˈsɜːkl/",
+  "pos": "n./v.",
+  "zh": "圆；圆圈；圈子；环绕；圈出",
+  "ko": "원；동그라미；모임；돌다；동그라미를 치다",
+  "kor": "won",
+  "mn": {
+   "r": "拉丁语 circulus“小圆环”",
+   "d": "circ＝圆（circus 马戏团、circuit 电路）。draw a circle 画圆；circle the right answer 圈出正确答案；a circle of friends 朋友圈；circular adj. 圆形的。",
+   "fam": [
+    "ring 环",
+    "round 圆形",
+    "group 圈子"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Circle the correct answer, and then sit in a circle for group discussion.",
+    "src": "雅思风格",
+    "zh": "圈出正确答案，然后围坐成一圈进行小组讨论。",
+    "ko": "정답에 동그라미를 친 다음 둥글게 앉아 모둠 토론을 하세요.",
+    "g": {
+     "circle": "v. 圈出；n. 圆圈 | 동그라미를 치다；둥글게",
+     "correct": "adj. 正确的 | 정",
+     "answer": "n. 答案 | 답",
+     "then": "adv. 然后 | 다음",
+     "sit": "v. 坐 | 앉다",
+     "group": "n. 小组 | 모둠",
+     "discussion": "n. 讨论 | 토론"
+    },
+    "kg": {
+     "정답에": "正答 + 에",
+     "동그라미를": "圆圈 + 를",
+     "친": "치다 + ㄴ",
+     "다음": "之后",
+     "둥글게": "둥글다（圆）+ 게",
+     "앉아": "앉다 + 아",
+     "모둠": "小组",
+     "토론을": "讨论 + 을",
+     "하세요": "하다 + 세요"
+    },
+    "gram": [
+     {
+      "t": "in a circle / in a row",
+      "d": "in a circle 围成一圈；in a row 排成一排（也表“连续”）。",
+      "ex": [
+       {
+        "en": "The children sat in a circle.",
+        "zh": "孩子们围坐成一圈。",
+        "ko": "아이들은 둥글게 앉았다."
+       },
+       {
+        "en": "We stood in a row.",
+        "zh": "我们站成一排。",
+        "ko": "우리는 한 줄로 섰다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge",
+     "seyo",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "She has a wide circle of friends.",
+    "src": "",
+    "zh": "她交友广泛。",
+    "ko": "그녀는 교우 관계가 넓다.",
+    "g": {
+     "wide": "adj. 广泛的 | 넓은",
+     "circle": "n. 圈子 | 관계",
+     "friends": "n. 朋友（复数）| 교우"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "교우": "交友",
+     "관계가": "关系 + 가",
+     "넓다": "宽"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "circle of friends",
+    "zh": "朋友圈",
+    "ko": "교우 관계"
+   }
+  ]
+ },
+ {
+  "w": "round",
+  "ipa": "/raʊnd/",
+  "pos": "adj./n./prep./adv./v.",
+  "zh": "圆的；一轮；回合；环绕；到处；四舍五入",
+  "ko": "둥근；회；라운드；주위에；반올림하다",
+  "kor": "dunggeun",
+  "mn": {
+   "r": "拉丁语 rotundus“圆的”",
+   "d": "与 rotate（旋转）同源。round table 圆桌；the first round 第一轮；round the world 环游世界；round up/down 向上/下取整；all year round 一年到头。",
+   "fam": [
+    "circular 圆形的",
+    "stage 阶段",
+    "around 周围"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Round your answer to two decimal places, then move on to the second round of questions.",
+    "src": "雅思风格",
+    "zh": "把答案四舍五入保留两位小数，然后进入第二轮问题。",
+    "ko": "답을 소수점 둘째 자리까지 반올림한 다음 두 번째 문제 라운드로 넘어가세요.",
+    "g": {
+     "round": "v. 四舍五入；n. 一轮 | 반올림하다；라운드",
+     "your": "pron. 你的 | 너의",
+     "answer": "n. 答案 | 답",
+     "two": "num. 二 | 둘째",
+     "decimal": "adj. 小数的 | 소수점",
+     "places": "n. 位（复数）| 자리",
+     "then": "adv. 然后 | 다음",
+     "move": "v. 移动（move on to 进入）| 넘어가다",
+     "second": "adj. 第二的 | 두 번째",
+     "questions": "n. 问题（复数）| 문제"
+    },
+    "kg": {
+     "답을": "答 + 을",
+     "소수점": "小数点",
+     "둘째": "第二",
+     "자리까지": "位 + 까지",
+     "반올림한": "반올림하다（四舍五入）+ ㄴ",
+     "다음": "之后",
+     "두": "两",
+     "번째": "第……次",
+     "문제": "问题",
+     "라운드로": "轮 + 로",
+     "넘어가세요": "넘어가다 + 세요"
+    },
+    "gram": [
+     {
+      "t": "move on (to)",
+      "d": "move on (to sth) = 继续进行（下一项）；也表示“放下过去、向前看”。",
+      "ex": [
+       {
+        "en": "Let's move on to the next topic.",
+        "zh": "我们进入下一个话题吧。",
+        "ko": "다음 주제로 넘어가자."
+       },
+       {
+        "en": "It's time to move on.",
+        "zh": "是时候向前看了。",
+        "ko": "이제 털고 일어날 때다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "seyo",
+     "p_obj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "The shop is open all year round.",
+    "src": "",
+    "zh": "这家店全年营业。",
+    "ko": "그 가게는 일 년 내내 연다.",
+    "g": {
+     "shop": "n. 商店 | 가게",
+     "open": "adj. 营业的 | 연",
+     "year": "n. 年 | 년",
+     "round": "adv. 到头（all year round）| 내내"
+    },
+    "kg": {
+     "그": "那个",
+     "가게는": "店 + 는",
+     "일": "一",
+     "년": "年",
+     "내내": "始终",
+     "연다": "열다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "all year round",
+    "zh": "一年到头",
+    "ko": "일 년 내내"
+   },
+   {
+    "en": "round up",
+    "zh": "向上取整；聚拢",
+    "ko": "반올림하다"
+   }
+  ]
+ },
+ {
+  "w": "dot",
+  "ipa": "/dɒt/",
+  "pos": "n./v.",
+  "zh": "点；小圆点；星罗棋布于",
+  "ko": "점；점을 찍다；산재하다",
+  "kor": "jeom",
+  "mn": {
+   "r": "古英语 dott“头；斑点”",
+   "d": "小圆点；读网址时 . 读作 dot（例：bbc dot com）。on the dot 准时；be dotted with 点缀着、星罗棋布。",
+   "fam": [
+    "point 点",
+    "spot 斑点",
+    "speck 微粒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The hillside is dotted with small farms, and the bus arrives at eight on the dot.",
+    "src": "雅思风格",
+    "zh": "山坡上散布着小农场，公交车八点整准时到达。",
+    "ko": "언덕에는 작은 농장들이 점점이 흩어져 있고 버스는 정각 8시에 도착한다.",
+    "g": {
+     "hillside": "n. 山坡 | 언덕",
+     "dotted": "v. 星罗棋布（过去分词）| 흩어져 있는",
+     "with": "prep. 带有 | ~로",
+     "small": "adj. 小的 | 작은",
+     "farms": "n. 农场（复数）| 농장들",
+     "bus": "n. 公交车 | 버스",
+     "arrives": "v. 到达 | 도착하다",
+     "eight": "num. 八 | 8",
+     "dot": "n. 点（on the dot 准时）| 정각"
+    },
+    "kg": {
+     "언덕에는": "山坡 + 에 + 는",
+     "작은": "작다 + 은",
+     "농장들이": "农场们 + 이",
+     "점점이": "点点地",
+     "흩어져": "흩어지다（散开）+ 어",
+     "있고": "있다 + 고",
+     "버스는": "公交 + 는",
+     "정각": "正刻",
+     "8시에": "八点 + 에",
+     "도착한다": "도착하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "be dotted / covered / filled with",
+      "d": "be + 过去分词 + with = 布满/覆盖/充满……",
+      "ex": [
+       {
+        "en": "The sky was dotted with stars.",
+        "zh": "天空繁星点点。",
+        "ko": "하늘에 별이 총총했다."
+       },
+       {
+        "en": "The ground was covered with snow.",
+        "zh": "地上覆盖着雪。",
+        "ko": "땅은 눈으로 덮여 있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Join the dots to make a picture.",
+    "src": "",
+    "zh": "把点连起来组成一幅画。",
+    "ko": "점을 이어서 그림을 만들어라.",
+    "g": {
+     "join": "v. 连接 | 잇다",
+     "dots": "n. 点（复数）| 점",
+     "make": "v. 组成 | 만들다",
+     "picture": "n. 画 | 그림"
+    },
+    "kg": {
+     "점을": "点 + 을",
+     "이어서": "잇다 + 어서（ㅅ 不规则）",
+     "그림을": "画 + 을",
+     "만들어라": "만들다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "eoseo",
+     "ga_ra",
+     "p_obj",
+     "irr_s"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on the dot",
+    "zh": "准时",
+    "ko": "정각에"
+   }
+  ]
+ },
+ {
+  "w": "sphere",
+  "ipa": "/sfɪə(r)/",
+  "pos": "n.",
+  "zh": "球体；球形；范围；领域",
+  "ko": "구；구체；영역；분야",
+  "kor": "gu",
+  "mn": {
+   "r": "希腊语 sphaira“球”",
+   "d": "atmosphere 大气层（atmo 蒸汽 + sphere 球层）、hemisphere 半球同源。sphere of influence 势力范围；in the political sphere 在政治领域。spherical adj. 球形的。",
+   "fam": [
+    "ball 球",
+    "globe 球体",
+    "field 领域"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Earth is not a perfect sphere; it is slightly flatter at the poles.",
+    "src": "雅思风格",
+    "zh": "地球不是一个完美的球体，它在两极处稍扁。",
+    "ko": "지구는 완벽한 구가 아니라 극지방에서 약간 더 평평하다.",
+    "g": {
+     "earth": "n. 地球 | 지구",
+     "perfect": "adj. 完美的 | 완벽한",
+     "sphere": "n. 球体 | 구",
+     "slightly": "adv. 稍微 | 약간",
+     "flatter": "adj. 更扁的 | 더 평평한",
+     "poles": "n. 极（复数）| 극지방"
+    },
+    "kg": {
+     "지구는": "地球 + 는",
+     "완벽한": "完璧的",
+     "구가": "球 + 가",
+     "아니라": "不是……而是",
+     "극지방에서": "极地方 + 에서",
+     "약간": "若干",
+     "더": "更",
+     "평평하다": "平"
+    },
+    "gram": [
+     {
+      "t": "分号的用法",
+      "d": "分号（;）连接两个意思紧密相关的独立句子。",
+      "ex": [
+       {
+        "en": "It was late; we went home.",
+        "zh": "天晚了，我们就回家了。",
+        "ko": "늦어서 우리는 집에 갔다."
+       },
+       {
+        "en": "Some like tea; others prefer coffee.",
+        "zh": "有人喜欢茶，有人更爱咖啡。",
+        "ko": "어떤 이는 차를 좋아하고 다른 이는 커피를 선호한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She works in the public sphere.",
+    "src": "",
+    "zh": "她在公共领域工作。",
+    "ko": "그녀는 공공 분야에서 일한다.",
+    "g": {
+     "works": "v. 工作 | 일하다",
+     "public": "adj. 公共的 | 공공",
+     "sphere": "n. 领域 | 분야"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "공공": "公共",
+     "분야에서": "分野 + 에서",
+     "일한다": "일하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sphere of influence",
+    "zh": "势力范围",
+    "ko": "세력권"
+   }
+  ]
+ },
+ {
+  "w": "cent",
+  "ipa": "/sent/",
+  "pos": "n.",
+  "zh": "分（货币单位）；百",
+  "ko": "센트；백",
+  "kor": "senteu",
+  "mn": {
+   "r": "拉丁语 centum“百”",
+   "d": "cent＝百（century 世纪、centimetre 厘米）。一美元的百分之一＝1 分；per cent 百分之……；not a cent 一分钱也没有。",
+   "fam": [
+    "penny 便士",
+    "coin 硬币",
+    "percent 百分比"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Prices rose by five per cent, so a coffee now costs ten cents more.",
+    "src": "雅思风格",
+    "zh": "物价上涨了百分之五，所以一杯咖啡现在贵了十美分。",
+    "ko": "물가가 5퍼센트 올라서 커피 한 잔이 이제 10센트 더 비싸다.",
+    "g": {
+     "prices": "n. 物价（复数）| 물가",
+     "rose": "v. 上涨（rise 过去式）| 올랐다",
+     "five": "num. 五 | 5",
+     "per": "prep. 每（per cent 百分之）| 퍼",
+     "cent": "n. 百 | 센트",
+     "coffee": "n. 咖啡 | 커피",
+     "now": "adv. 现在 | 이제",
+     "costs": "v. 花费 | 비싸다",
+     "ten": "num. 十 | 10",
+     "cents": "n. 分（复数）| 센트",
+     "more": "adv. 更多 | 더"
+    },
+    "kg": {
+     "물가가": "物价 + 가",
+     "5퍼센트": "5%",
+     "올라서": "오르다 + 아서",
+     "커피": "咖啡",
+     "한": "一",
+     "잔이": "杯 + 이",
+     "이제": "现在",
+     "10센트": "10 美分",
+     "더": "更",
+     "비싸다": "贵"
+    },
+    "gram": [
+     {
+      "t": "数量 + 比较级",
+      "d": "表示差额时，数量词放在比较级前：ten cents more 多十美分；two years older 大两岁。",
+      "ex": [
+       {
+        "en": "She is three years older than me.",
+        "zh": "她比我大三岁。",
+        "ko": "그녀는 나보다 세 살 많다."
+       },
+       {
+        "en": "This one costs £5 more.",
+        "zh": "这个贵五英镑。",
+        "ko": "이것은 5파운드 더 비싸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I don't have a cent.",
+    "src": "",
+    "zh": "我一分钱都没有。",
+    "ko": "나는 한 푼도 없다.",
+    "g": {
+     "have": "v. 有 | 있다",
+     "cent": "n. 分 | 푼"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "한": "一",
+     "푼도": "文钱 + 도",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_do"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "per cent",
+    "zh": "百分之……",
+    "ko": "퍼센트"
+   }
+  ]
+ },
+ {
+  "w": "extent",
+  "ipa": "/ɪkˈstent/",
+  "pos": "n.",
+  "zh": "程度；范围；面积",
+  "ko": "정도；범위；규모",
+  "kor": "jeongdo",
+  "mn": {
+   "r": "ex(出) + tent(伸展)",
+   "d": "tend/tent＝伸展（extend 扩展、tension 张力）。“伸展出去的范围”＝程度、范围。to some extent 在某种程度上；to what extent 在多大程度上（雅思大作文高频）。",
+   "fam": [
+    "degree 程度",
+    "scope 范围",
+    "scale 规模"
+   ]
+  },
+  "ex": [
+   {
+    "en": "To what extent do you agree that university education should be free?",
+    "src": "雅思风格",
+    "zh": "你在多大程度上同意大学教育应该免费？",
+    "ko": "대학 교육이 무료여야 한다는 데 어느 정도 동의하십니까?",
+    "g": {
+     "what": "det. 什么 | 어느",
+     "extent": "n. 程度 | 정도",
+     "agree": "v. 同意 | 동의하다",
+     "that": "conj. （宾语从句）| ~다는",
+     "university": "n. 大学 | 대학",
+     "education": "n. 教育 | 교육",
+     "should": "modal. 应该 | ~여야 하다",
+     "free": "adj. 免费的 | 무료"
+    },
+    "kg": {
+     "대학": "大学",
+     "교육이": "教育 + 이",
+     "무료여야": "无料 + 여야",
+     "한다는": "하다 + ㄴ다는",
+     "데": "在……方面",
+     "어느": "哪个",
+     "정도": "程度",
+     "동의하십니까": "동의하다 + 십니까"
+    },
+    "gram": [
+     {
+      "t": "to some extent / to a large extent",
+      "d": "to some/a certain extent = 在某种程度上；to a large/great extent = 在很大程度上。",
+      "ex": [
+       {
+        "en": "I agree with him to some extent.",
+        "zh": "我在某种程度上同意他。",
+        "ko": "나는 어느 정도 그에게 동의한다."
+       },
+       {
+        "en": "Success depends to a large extent on hard work.",
+        "zh": "成功在很大程度上取决于努力。",
+        "ko": "성공은 상당 부분 노력에 달려 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "neun_de_space",
+     "nikka",
+     "daneun"
+    ]
+   },
+   {
+    "en": "We don't know the full extent of the damage.",
+    "src": "",
+    "zh": "我们还不知道损失的全部程度。",
+    "ko": "피해의 전체 규모는 아직 알 수 없다.",
+    "g": {
+     "know": "v. 知道 | 알다",
+     "full": "adj. 全部的 | 전체",
+     "extent": "n. 程度 | 규모",
+     "damage": "n. 损失 | 피해"
+    },
+    "kg": {
+     "피해의": "被害 + 의",
+     "전체": "全体",
+     "규모는": "规模 + 는",
+     "아직": "还",
+     "알": "알다 + ㄹ",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "to some extent",
+    "zh": "在某种程度上",
+    "ko": "어느 정도"
+   },
+   {
+    "en": "to what extent",
+    "zh": "在多大程度上",
+    "ko": "어느 정도까지"
+   }
+  ]
+ },
+ {
+  "w": "width",
+  "ipa": "/wɪdθ/",
+  "pos": "n.",
+  "zh": "宽度；宽",
+  "ko": "너비；폭",
+  "kor": "neobi",
+  "mn": {
+   "r": "wide(宽的) + -th",
+   "d": "wide → width（宽度），long → length（长度），deep → depth（深度），high → height（高度），strong → strength（力量）。in width 宽度为……",
+   "fam": [
+    "breadth 宽度",
+    "length 长度",
+    "depth 深度"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The room is five metres in length and four metres in width.",
+    "src": "雅思风格",
+    "zh": "这个房间长五米，宽四米。",
+    "ko": "그 방은 길이가 5미터, 너비가 4미터이다.",
+    "g": {
+     "room": "n. 房间 | 방",
+     "five": "num. 五 | 5",
+     "metres": "n. 米（复数）| 미터",
+     "length": "n. 长度 | 길이",
+     "four": "num. 四 | 4",
+     "width": "n. 宽度 | 너비"
+    },
+    "kg": {
+     "그": "那个",
+     "방은": "房间 + 은",
+     "길이가": "长度 + 가",
+     "5미터": "五米",
+     "너비가": "宽度 + 가",
+     "4미터이다": "四米 + 이다"
+    },
+    "gram": [
+     {
+      "t": "尺寸的表达",
+      "d": "数字 + 单位 + in length/width/height，或 数字 + 单位 + long/wide/high。",
+      "ex": [
+       {
+        "en": "The river is 50 metres wide.",
+        "zh": "这条河宽 50 米。",
+        "ko": "그 강은 폭이 50미터다."
+       },
+       {
+        "en": "The wall is two metres in height.",
+        "zh": "这堵墙高两米。",
+        "ko": "그 벽은 높이가 2미터다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Measure the width of the window.",
+    "src": "",
+    "zh": "量一下窗户的宽度。",
+    "ko": "창문의 너비를 재라.",
+    "g": {
+     "measure": "v. 测量 | 재다",
+     "width": "n. 宽度 | 너비",
+     "window": "n. 窗户 | 창문"
+    },
+    "kg": {
+     "창문의": "窗门 + 의",
+     "너비를": "宽度 + 를",
+     "재라": "재다 + 아라"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in width",
+    "zh": "宽度为",
+    "ko": "너비가"
+   }
+  ]
+ },
+ {
+  "w": "length",
+  "ipa": "/leŋθ/",
+  "pos": "n.",
+  "zh": "长度；时间长短；篇幅",
+  "ko": "길이；기간；분량",
+  "kor": "giri",
+  "mn": {
+   "r": "long(长的) + -th",
+   "d": "long → length。at length 详细地；终于；go to great lengths 不遗余力；the length of the course 课程时长。lengthen v. 加长。",
+   "fam": [
+    "distance 距离",
+    "duration 持续时间",
+    "width 宽度"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The length of the essay should be between 250 and 300 words.",
+    "src": "雅思风格",
+    "zh": "文章的长度应在 250 到 300 词之间。",
+    "ko": "에세이의 분량은 250에서 300단어 사이여야 한다.",
+    "g": {
+     "length": "n. 长度 | 분량",
+     "essay": "n. 文章 | 에세이",
+     "should": "modal. 应该 | ~여야 하다",
+     "between": "prep. 在……之间 | ~사이",
+     "words": "n. 词（复数）| 단어"
+    },
+    "kg": {
+     "에세이의": "论文 + 의",
+     "분량은": "分量 + 은",
+     "250에서": "250 + 에서",
+     "300단어": "300 单词",
+     "사이여야": "之间 + 여야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "go to great lengths",
+      "d": "go to great lengths to do = 不遗余力地做……",
+      "ex": [
+       {
+        "en": "She went to great lengths to help us.",
+        "zh": "她不遗余力地帮助我们。",
+        "ko": "그녀는 우리를 돕기 위해 온갖 노력을 다했다."
+       },
+       {
+        "en": "They went to great lengths to hide it.",
+        "zh": "他们千方百计地隐瞒。",
+        "ko": "그들은 그것을 숨기려고 갖은 애를 썼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He talked at length about his trip.",
+    "src": "",
+    "zh": "他详细地谈了他的旅行。",
+    "ko": "그는 여행에 대해 길게 이야기했다.",
+    "g": {
+     "talked": "v. 谈（过去式）| 이야기했다",
+     "length": "n. 长度（at length 详细地）| 길게",
+     "about": "prep. 关于 | ~에 대해",
+     "trip": "n. 旅行 | 여행"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "여행에": "旅行 + 에",
+     "대해": "关于",
+     "길게": "길다 + 게",
+     "이야기했다": "이야기하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "e_daehan",
+     "ge",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "at length",
+    "zh": "详细地；终于",
+    "ko": "길게；마침내"
+   }
+  ]
+ },
+ {
+  "w": "decimal",
+  "ipa": "/ˈdesɪml/",
+  "pos": "adj./n.",
+  "zh": "十进制的；小数的；小数",
+  "ko": "십진법의；소수의；소수",
+  "kor": "sosu",
+  "mn": {
+   "r": "拉丁语 decimus“第十”",
+   "d": "dec＝十（decade 十年、December 原为第十月）。decimal point 小数点；decimal system 十进制；to two decimal places 保留两位小数。",
+   "fam": [
+    "fraction 分数",
+    "digit 数字",
+    "number 数"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In English, the decimal point is written as a dot, not a comma.",
+    "src": "雅思风格",
+    "zh": "在英语中，小数点写作圆点，而不是逗号。",
+    "ko": "영어에서 소수점은 쉼표가 아니라 점으로 쓴다.",
+    "g": {
+     "english": "n. 英语 | 영어",
+     "decimal": "adj. 小数的 | 소수",
+     "point": "n. 点 | 점",
+     "written": "v. 写（过去分词）| 쓰다",
+     "dot": "n. 圆点 | 점",
+     "comma": "n. 逗号 | 쉼표"
+    },
+    "kg": {
+     "영어에서": "英语 + 에서",
+     "소수점은": "小数点 + 은",
+     "쉼표가": "逗号 + 가",
+     "아니라": "不是……而是",
+     "점으로": "点 + 으로",
+     "쓴다": "쓰다 现在时"
+    },
+    "gram": [
+     {
+      "t": "小数的读法",
+      "d": "小数点读作 point，小数点后的数字逐个读：3.14 = three point one four。",
+      "ex": [
+       {
+        "en": "2.5 is read as two point five.",
+        "zh": "2.5 读作 two point five。",
+        "ko": "2.5는 이 점 오라고 읽는다."
+       },
+       {
+        "en": "0.75 = nought point seven five",
+        "zh": "0.75 读作 nought point seven five",
+        "ko": "0.75는 영 점 칠오"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Give the answer as a decimal.",
+    "src": "",
+    "zh": "用小数表示答案。",
+    "ko": "답을 소수로 나타내라.",
+    "g": {
+     "give": "v. 给出 | 나타내다",
+     "answer": "n. 答案 | 답",
+     "decimal": "n. 小数 | 소수"
+    },
+    "kg": {
+     "답을": "答 + 을",
+     "소수로": "小数 + 로",
+     "나타내라": "나타내다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "decimal point",
+    "zh": "小数点",
+    "ko": "소수점"
+   },
+   {
+    "en": "decimal places",
+    "zh": "小数位",
+    "ko": "소수 자릿수"
+   }
+  ]
+ },
+ {
+  "w": "per",
+  "ipa": "/pɜː(r)/",
+  "pos": "prep.",
+  "zh": "每；每一；按照",
+  "ko": "~당；~마다；~에 따라",
+  "kor": "dang",
+  "mn": {
+   "r": "拉丁语 per“通过；每”",
+   "d": "表示比率：per hour 每小时；per person 每人；per cent 百分之……；per year 每年；as per 按照。",
+   "fam": [
+    "a 每",
+    "each 每个",
+    "every 每一"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Tickets cost ten pounds per person, and the bus travels at sixty kilometres per hour.",
+    "src": "雅思风格",
+    "zh": "门票每人十英镑，公交车以每小时六十公里的速度行驶。",
+    "ko": "표는 1인당 10파운드이고 버스는 시속 60킬로미터로 달린다.",
+    "g": {
+     "tickets": "n. 票（复数）| 표",
+     "cost": "v. 花费 | ~이다",
+     "ten": "num. 十 | 10",
+     "pounds": "n. 英镑（复数）| 파운드",
+     "per": "prep. 每 | ~당",
+     "person": "n. 人 | 인",
+     "bus": "n. 公交车 | 버스",
+     "travels": "v. 行驶 | 달리다",
+     "sixty": "num. 六十 | 60",
+     "kilometres": "n. 公里（复数）| 킬로미터",
+     "hour": "n. 小时 | 시"
+    },
+    "kg": {
+     "표는": "票 + 는",
+     "1인당": "每人",
+     "10파운드이고": "10 英镑 + 이고",
+     "버스는": "公交 + 는",
+     "시속": "时速",
+     "60킬로미터로": "60 公里 + 로",
+     "달린다": "달리다 现在时"
+    },
+    "gram": [
+     {
+      "t": "per 后名词不加冠词",
+      "d": "per + 单数名词（不加 a/the）：per day, per week, per kilo。",
+      "ex": [
+       {
+        "en": "We meet twice per week.",
+        "zh": "我们每周见两次。",
+        "ko": "우리는 일주일에 두 번 만난다."
+       },
+       {
+        "en": "Apples are £2 per kilo.",
+        "zh": "苹果每公斤两英镑。",
+        "ko": "사과는 킬로당 2파운드다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He earns £20 per hour.",
+    "src": "",
+    "zh": "他每小时挣二十英镑。",
+    "ko": "그는 시간당 20파운드를 번다.",
+    "g": {
+     "earns": "v. 挣 | 벌다",
+     "per": "prep. 每 | ~당",
+     "hour": "n. 小时 | 시간"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "시간당": "每小时",
+     "20파운드를": "20 英镑 + 를",
+     "번다": "벌다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "per person",
+    "zh": "每人",
+    "ko": "1인당"
+   },
+   {
+    "en": "per cent",
+    "zh": "百分之……",
+    "ko": "퍼센트"
+   }
+  ]
+ },
+ {
+  "w": "proportion",
+  "ipa": "/prəˈpɔːʃn/",
+  "pos": "n.",
+  "zh": "比例；部分；份额；均衡",
+  "ko": "비율；부분；균형",
+  "kor": "biyul",
+  "mn": {
+   "r": "pro(按照) + portion(部分)",
+   "d": "“按各部分来分配”＝比例。a large proportion of 很大一部分；in proportion to 与……成比例；out of proportion 不成比例、过分。雅思图表高频。",
+   "fam": [
+    "ratio 比率",
+    "percentage 百分比",
+    "share 份额"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A large proportion of students work part-time to pay for their studies.",
+    "src": "雅思风格",
+    "zh": "很大一部分学生做兼职来支付学费。",
+    "ko": "학생들 중 상당수가 학비를 마련하기 위해 아르바이트를 한다.",
+    "g": {
+     "large": "adj. 大的 | 상당",
+     "proportion": "n. 比例；部分 | 수",
+     "students": "n. 学生（复数）| 학생들",
+     "work": "v. 工作 | 하다",
+     "part-time": "adv. 兼职地 | 아르바이트",
+     "pay": "v. 支付 | 마련하다",
+     "their": "pron. 他们的 | 그들의",
+     "studies": "n. 学业（复数）| 학비"
+    },
+    "kg": {
+     "학생들": "学生们",
+     "중": "中",
+     "상당수가": "相当数 + 가",
+     "학비를": "学费 + 를",
+     "마련하기": "마련하다（筹备）+ 기",
+     "위해": "为了",
+     "아르바이트를": "打工 + 를",
+     "한다": "하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "in proportion to",
+      "d": "in proportion to = 与……成比例；out of proportion = 不成比例、过分。",
+      "ex": [
+       {
+        "en": "Pay rises in proportion to experience.",
+        "zh": "工资随经验成比例增长。",
+        "ko": "급여는 경력에 비례해 오른다."
+       },
+       {
+        "en": "His reaction was out of proportion.",
+        "zh": "他的反应过激了。",
+        "ko": "그의 반응은 지나쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The proportion of women in parliament has risen.",
+    "src": "",
+    "zh": "议会中女性的比例上升了。",
+    "ko": "의회 내 여성 비율이 높아졌다.",
+    "g": {
+     "proportion": "n. 比例 | 비율",
+     "women": "n. 女性（复数）| 여성",
+     "parliament": "n. 议会 | 의회",
+     "risen": "v. 上升（rise 过去分词）| 높아졌다"
+    },
+    "kg": {
+     "의회": "议会",
+     "내": "内",
+     "여성": "女性",
+     "비율이": "比率 + 이",
+     "높아졌다": "높아지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a large proportion of",
+    "zh": "很大一部分",
+    "ko": "상당 부분"
+   },
+   {
+    "en": "in proportion to",
+    "zh": "与……成比例",
+    "ko": "~에 비례하여"
+   }
+  ]
+ },
+ {
+  "w": "rate",
+  "ipa": "/reɪt/",
+  "pos": "n./v.",
+  "zh": "比率；速度；费用；评价，评级",
+  "ko": "비율；속도；요금；평가하다",
+  "kor": "biyul",
+  "mn": {
+   "r": "拉丁语 rata“计算好的（份额）”",
+   "d": "ratio 比率同源。birth rate 出生率；at a rate of 以……的速度；interest rate 利率；at any rate 无论如何；rate sth highly 高度评价。",
+   "fam": [
+    "ratio 比率",
+    "speed 速度",
+    "evaluate 评价"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The unemployment rate among young graduates has fallen at a steady rate.",
+    "src": "雅思风格",
+    "zh": "年轻毕业生的失业率一直在稳步下降。",
+    "ko": "젊은 졸업생들의 실업률이 꾸준한 속도로 떨어졌다.",
+    "g": {
+     "unemployment": "n. 失业 | 실업",
+     "rate": "n. 比率；速度 | 률；속도",
+     "among": "prep. 在……之中 | ~의",
+     "young": "adj. 年轻的 | 젊은",
+     "graduates": "n. 毕业生（复数）| 졸업생들",
+     "fallen": "v. 下降（fall 过去分词）| 떨어졌다",
+     "steady": "adj. 稳定的 | 꾸준한"
+    },
+    "kg": {
+     "젊은": "젊다 + 은",
+     "졸업생들의": "毕业生们 + 의",
+     "실업률이": "失业率 + 이",
+     "꾸준한": "持续的",
+     "속도로": "速度 + 로",
+     "떨어졌다": "떨어지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "at a … rate",
+      "d": "at a + adj. + rate = 以……的速度/比率。",
+      "ex": [
+       {
+        "en": "The population is growing at an alarming rate.",
+        "zh": "人口正以惊人的速度增长。",
+        "ko": "인구가 놀라운 속도로 증가하고 있다."
+       },
+       {
+        "en": "Prices rose at a rate of 3% a year.",
+        "zh": "物价以每年 3% 的速度上涨。",
+        "ko": "물가가 연 3%씩 올랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Critics rated the film highly.",
+    "src": "",
+    "zh": "影评人对这部电影评价很高。",
+    "ko": "평론가들은 그 영화를 높이 평가했다.",
+    "g": {
+     "critics": "n. 评论家（复数）| 평론가들",
+     "rated": "v. 评价（过去式）| 평가했다",
+     "film": "n. 电影 | 영화",
+     "highly": "adv. 高度地 | 높이"
+    },
+    "kg": {
+     "평론가들은": "评论家们 + 은",
+     "그": "那个",
+     "영화를": "电影 + 를",
+     "높이": "高高地",
+     "평가했다": "평가하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "birth rate",
+    "zh": "出生率",
+    "ko": "출생률"
+   },
+   {
+    "en": "at any rate",
+    "zh": "无论如何",
+    "ko": "어쨌든"
+   }
+  ]
+ },
+ {
+  "w": "ratio",
+  "ipa": "/ˈreɪʃiəʊ/",
+  "pos": "n.",
+  "zh": "比率；比例",
+  "ko": "비율；비",
+  "kor": "biyul",
+  "mn": {
+   "r": "拉丁语 ratio“计算”",
+   "d": "与 rate、rational 同源。the ratio of A to B A 与 B 之比；student-teacher ratio 师生比；in a ratio of 3:1 以三比一的比例。",
+   "fam": [
+    "proportion 比例",
+    "rate 比率",
+    "percentage 百分比"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The school has a student-teacher ratio of fifteen to one.",
+    "src": "雅思风格",
+    "zh": "这所学校的师生比是十五比一。",
+    "ko": "그 학교의 학생 대 교사 비율은 15 대 1이다.",
+    "g": {
+     "school": "n. 学校 | 학교",
+     "student-teacher": "adj. 学生与教师的 | 학생 대 교사",
+     "ratio": "n. 比率 | 비율",
+     "fifteen": "num. 十五 | 15",
+     "one": "num. 一 | 1"
+    },
+    "kg": {
+     "그": "那个",
+     "학교의": "学校 + 의",
+     "학생": "学生",
+     "대": "对",
+     "교사": "教师",
+     "비율은": "比率 + 은",
+     "15": "十五",
+     "1이다": "一 + 이다"
+    },
+    "gram": [
+     {
+      "t": "the ratio of A to B",
+      "d": "比例读法：3:1 读作 three to one；the ratio of A to B = A 与 B 之比。",
+      "ex": [
+       {
+        "en": "The ratio of boys to girls is 2:1.",
+        "zh": "男女生比例是二比一。",
+        "ko": "남학생 대 여학생 비율은 2 대 1이다."
+       },
+       {
+        "en": "Mix them in a ratio of 3 to 1.",
+        "zh": "按三比一的比例混合。",
+        "ko": "3 대 1의 비율로 섞어라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "What is the ratio?",
+    "src": "",
+    "zh": "比例是多少？",
+    "ko": "비율이 어떻게 되나요?",
+    "g": {
+     "what": "pron. 什么 | 어떻게",
+     "ratio": "n. 比例 | 비율"
+    },
+    "kg": {
+     "비율이": "比率 + 이",
+     "어떻게": "怎样",
+     "되나요": "되다 + 나요"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_doeda",
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "student-teacher ratio",
+    "zh": "师生比",
+    "ko": "학생 대 교사 비율"
+   }
+  ]
+ },
+ {
+  "w": "fraction",
+  "ipa": "/ˈfrækʃn/",
+  "pos": "n.",
+  "zh": "分数；小部分；一点儿",
+  "ko": "분수；일부；아주 조금",
+  "kor": "bunsu",
+  "mn": {
+   "r": "fract(打碎) + -ion",
+   "d": "fract＝破碎（fracture 骨折、fragment 碎片）。“打碎后的一小块”＝一小部分；数学上的分数。a fraction of 一小部分；for a fraction of a second 一刹那。",
+   "fam": [
+    "part 部分",
+    "portion 份",
+    "decimal 小数"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Only a small fraction of applicants are offered a place at the top universities.",
+    "src": "雅思风格",
+    "zh": "只有一小部分申请者能被顶尖大学录取。",
+    "ko": "지원자 중 극히 일부만이 명문 대학에 합격한다.",
+    "g": {
+     "only": "adv. 只 | ~만",
+     "small": "adj. 小的 | 극히",
+     "fraction": "n. 一小部分 | 일부",
+     "applicants": "n. 申请者（复数）| 지원자",
+     "offered": "v. 给予（过去分词）| 합격하다",
+     "place": "n. 名额 | 자리",
+     "top": "adj. 顶尖的 | 명문",
+     "universities": "n. 大学（复数）| 대학"
+    },
+    "kg": {
+     "지원자": "志愿者（申请人）",
+     "중": "中",
+     "극히": "极其",
+     "일부만이": "一部 + 만 + 이",
+     "명문": "名门",
+     "대학에": "大学 + 에",
+     "합격한다": "합격하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "be offered a place",
+      "d": "offer sb a place 的被动：sb is offered a place = 某人被（学校）录取。",
+      "ex": [
+       {
+        "en": "She was offered a place at Oxford.",
+        "zh": "她被牛津录取了。",
+        "ko": "그녀는 옥스퍼드에 합격했다."
+       },
+       {
+        "en": "He was offered a job in London.",
+        "zh": "他得到了伦敦的一份工作。",
+        "ko": "그는 런던에서 일자리를 제안받았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It costs a fraction of the price.",
+    "src": "",
+    "zh": "它的价格只有原价的零头。",
+    "ko": "그것은 가격의 일부밖에 안 된다.",
+    "g": {
+     "costs": "v. 花费 | 들다",
+     "fraction": "n. 小部分 | 일부",
+     "price": "n. 价格 | 가격"
+    },
+    "kg": {
+     "그것은": "那 + 은",
+     "가격의": "价格 + 의",
+     "일부밖에": "一部 + 밖에（只有）",
+     "안": "不",
+     "된다": "되다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "bakke",
+     "an_mot",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a fraction of",
+    "zh": "一小部分",
+    "ko": "일부"
+   }
+  ]
+ },
+ {
+  "w": "scale",
+  "ipa": "/skeɪl/",
+  "pos": "n./v.",
+  "zh": "规模；等级；刻度；比例尺；鳞；秤；攀登",
+  "ko": "규모；등급；눈금；축척；비늘；저울；오르다",
+  "kor": "gyumo",
+  "mn": {
+   "r": "拉丁语 scala“梯子”",
+   "d": "梯子 → 一级一级的“等级、刻度”→ 规模、比例尺；攀登（scale a wall）。on a large scale 大规模地；on a scale of 1 to 10 按 1 到 10 分；scales 秤；鱼鳞另有词源。",
+   "fam": [
+    "size 规模",
+    "range 范围",
+    "climb 攀登"
+   ]
+  },
+  "ex": [
+   {
+    "en": "On a scale of one to ten, how would you rate the course, and how large is its scale?",
+    "src": "雅思风格",
+    "zh": "按一到十分打分，你会给这门课程打几分？它的规模有多大？",
+    "ko": "1에서 10까지의 척도로 그 강좌를 몇 점으로 평가하시겠어요? 규모는 얼마나 큰가요?",
+    "g": {
+     "scale": "n. 等级；规模 | 척도；규모",
+     "one": "num. 一 | 1",
+     "ten": "num. 十 | 10",
+     "would": "modal. 会 | ~겠어요",
+     "rate": "v. 评价 | 평가하다",
+     "course": "n. 课程 | 강좌",
+     "large": "adj. 大的 | 큰"
+    },
+    "kg": {
+     "1에서": "一 + 에서",
+     "10까지의": "十 + 까지 + 의",
+     "척도로": "尺度 + 로",
+     "그": "那个",
+     "강좌를": "讲座 + 를",
+     "몇": "几",
+     "점으로": "分 + 으로",
+     "평가하시겠어요": "평가하다 + 시겠어요",
+     "규모는": "规模 + 는",
+     "얼마나": "多么",
+     "큰가요": "크다 + ㄴ가요"
+    },
+    "gram": [
+     {
+      "t": "on a large/small scale",
+      "d": "on a large/small/global scale = 大规模/小规模/全球范围地。",
+      "ex": [
+       {
+        "en": "The disease spread on a large scale.",
+        "zh": "疾病大规模传播。",
+        "ko": "그 질병은 대규모로 퍼졌다."
+       },
+       {
+        "en": "They produce cheese on a small scale.",
+        "zh": "他们小规模生产奶酪。",
+        "ko": "그들은 소규모로 치즈를 생산한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gess",
+     "yo",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Step on the scales.",
+    "src": "",
+    "zh": "站到秤上来。",
+    "ko": "저울 위에 올라가세요.",
+    "g": {
+     "step": "v. 踏 | 올라가다",
+     "scales": "n. 秤 | 저울"
+    },
+    "kg": {
+     "저울": "秤",
+     "위에": "上 + 에",
+     "올라가세요": "올라가다 + 세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on a large scale",
+    "zh": "大规模地",
+    "ko": "대규모로"
+   },
+   {
+    "en": "scale model",
+    "zh": "比例模型",
+    "ko": "축척 모형"
+   }
+  ]
+ },
+ {
+  "w": "ounce",
+  "ipa": "/aʊns/",
+  "pos": "n.",
+  "zh": "盎司；少量",
+  "ko": "온스；조금",
+  "kor": "onseu",
+  "mn": {
+   "r": "拉丁语 uncia“十二分之一”",
+   "d": "原为一磅的十二分之一（金衡）→ 现常衡 1 盎司 ≈ 28.35 克。缩写 oz。not an ounce of 一点也没有：not an ounce of truth 毫无真实性。",
+   "fam": [
+    "gram 克",
+    "pound 磅",
+    "bit 一点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The recipe calls for eight ounces of flour, which is about 225 grams.",
+    "src": "雅思风格",
+    "zh": "这个食谱需要八盎司面粉，约合 225 克。",
+    "ko": "그 요리법에는 밀가루 8온스, 즉 약 225그램이 필요하다.",
+    "g": {
+     "recipe": "n. 食谱 | 요리법",
+     "calls": "v. 需要（call for）| 필요하다",
+     "eight": "num. 八 | 8",
+     "ounces": "n. 盎司（复数）| 온스",
+     "flour": "n. 面粉 | 밀가루",
+     "which": "pron. 这（指前述）| 즉",
+     "about": "adv. 大约 | 약",
+     "grams": "n. 克（复数）| 그램"
+    },
+    "kg": {
+     "그": "那个",
+     "요리법에는": "料理法 + 에 + 는",
+     "밀가루": "面粉",
+     "8온스": "8 盎司",
+     "즉": "即",
+     "약": "约",
+     "225그램이": "225 克 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "call for",
+      "d": "call for = 需要、要求；也指“去接（某人）”。",
+      "ex": [
+       {
+        "en": "This job calls for patience.",
+        "zh": "这份工作需要耐心。",
+        "ko": "이 일은 인내심이 필요하다."
+       },
+       {
+        "en": "I'll call for you at seven.",
+        "zh": "我七点来接你。",
+        "ko": "7시에 데리러 갈게."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He doesn't have an ounce of sense.",
+    "src": "",
+    "zh": "他一点头脑都没有。",
+    "ko": "그는 분별력이 조금도 없다.",
+    "g": {
+     "have": "v. 有 | 있다",
+     "ounce": "n. 少量 | 조금",
+     "sense": "n. 头脑 | 분별력"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "분별력이": "分别力 + 이",
+     "조금도": "一点 + 도",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "an ounce of",
+    "zh": "一点点",
+    "ko": "조금의"
+   }
+  ]
+ },
+ {
+  "w": "density",
+  "ipa": "/ˈdensəti/",
+  "pos": "n.",
+  "zh": "密度；稠密度",
+  "ko": "밀도；농도",
+  "kor": "mildo",
+  "mn": {
+   "r": "dense(稠密的) + -ity",
+   "d": "拉丁语 densus“厚的、密的”。population density 人口密度；the density of water 水的密度；high-density housing 高密度住宅。",
+   "fam": [
+    "thickness 厚度",
+    "concentration 浓度",
+    "mass 质量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Hong Kong has one of the highest population densities in the world.",
+    "src": "雅思风格",
+    "zh": "香港是世界上人口密度最高的地区之一。",
+    "ko": "홍콩은 세계에서 인구 밀도가 가장 높은 곳 중 하나다.",
+    "g": {
+     "hong": "n. 香港（Hong Kong）| 홍",
+     "kong": "n. 香港（Hong Kong）| 콩",
+     "highest": "adj. 最高的 | 가장 높은",
+     "population": "n. 人口 | 인구",
+     "densities": "n. 密度（复数）| 밀도",
+     "world": "n. 世界 | 세계"
+    },
+    "kg": {
+     "홍콩은": "香港 + 은",
+     "세계에서": "世界 + 에서",
+     "인구": "人口",
+     "밀도가": "密度 + 가",
+     "가장": "最",
+     "높은": "높다 + 은",
+     "곳": "地方",
+     "중": "中",
+     "하나다": "一个 + 다"
+    },
+    "gram": [
+     {
+      "t": "in the world",
+      "d": "最高级 + in the world = 世界上最……的。",
+      "ex": [
+       {
+        "en": "It is the longest river in the world.",
+        "zh": "它是世界上最长的河。",
+        "ko": "그것은 세계에서 가장 긴 강이다."
+       },
+       {
+        "en": "She is the best player in the team.",
+        "zh": "她是队里最好的球员。",
+        "ko": "그녀는 팀에서 가장 뛰어난 선수다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Ice has a lower density than water.",
+    "src": "",
+    "zh": "冰的密度比水小。",
+    "ko": "얼음은 물보다 밀도가 낮다.",
+    "g": {
+     "ice": "n. 冰 | 얼음",
+     "lower": "adj. 更低的 | 낮은",
+     "density": "n. 密度 | 밀도",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "얼음은": "冰 + 은",
+     "물보다": "水 + 보다",
+     "밀도가": "密度 + 가",
+     "낮다": "低"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "population density",
+    "zh": "人口密度",
+    "ko": "인구 밀도"
+   }
+  ]
+ },
+ {
+  "w": "Fahrenheit",
+  "ipa": "/ˈfærənhaɪt/",
+  "pos": "n./adj.",
+  "zh": "华氏温度（的）",
+  "ko": "화씨（의）",
+  "kor": "hwassi",
+  "mn": {
+   "r": "德国物理学家 Fahrenheit",
+   "d": "以发明者华伦海特命名。水在 32°F 结冰，212°F 沸腾。美国常用华氏，大多数国家用摄氏（Celsius）。换算：°F = °C × 1.8 + 32。",
+   "fam": [
+    "Celsius 摄氏",
+    "temperature 温度",
+    "degree 度"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the USA, temperatures are usually given in Fahrenheit rather than Celsius.",
+    "src": "雅思风格",
+    "zh": "在美国，温度通常用华氏度而不是摄氏度表示。",
+    "ko": "미국에서는 기온을 보통 섭씨가 아닌 화씨로 표시한다.",
+    "g": {
+     "usa": "n. 美国 | 미국",
+     "temperatures": "n. 温度（复数）| 기온",
+     "usually": "adv. 通常 | 보통",
+     "given": "v. 给出（过去分词）| 표시하다",
+     "fahrenheit": "n. 华氏 | 화씨",
+     "rather": "adv. 而不是（rather than）| ~가 아닌",
+     "celsius": "n. 摄氏 | 섭씨"
+    },
+    "kg": {
+     "미국에서는": "美国 + 에서 + 는",
+     "기온을": "气温 + 을",
+     "보통": "通常",
+     "섭씨가": "摄氏 + 가",
+     "아닌": "不是",
+     "화씨로": "华氏 + 로",
+     "표시한다": "표시하다（标示）现在时"
+    },
+    "gram": [
+     {
+      "t": "温度的读法",
+      "d": "30°C 读作 thirty degrees Celsius；-5°C 读作 minus five degrees。",
+      "ex": [
+       {
+        "en": "It's 75 degrees Fahrenheit.",
+        "zh": "现在华氏 75 度。",
+        "ko": "화씨 75도다."
+       },
+       {
+        "en": "Water freezes at 0°C.",
+        "zh": "水在零摄氏度结冰。",
+        "ko": "물은 섭씨 0도에서 언다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Water boils at 212 degrees Fahrenheit.",
+    "src": "",
+    "zh": "水在华氏 212 度沸腾。",
+    "ko": "물은 화씨 212도에서 끓는다.",
+    "g": {
+     "water": "n. 水 | 물",
+     "boils": "v. 沸腾 | 끓다",
+     "degrees": "n. 度（复数）| 도",
+     "fahrenheit": "n. 华氏 | 화씨"
+    },
+    "kg": {
+     "물은": "水 + 은",
+     "화씨": "华氏",
+     "212도에서": "212 度 + 에서",
+     "끓는다": "끓다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "degrees Fahrenheit",
+    "zh": "华氏度",
+    "ko": "화씨 온도"
+   }
+  ]
+ },
+ {
+  "w": "mercury",
+  "ipa": "/ˈmɜːkjəri/",
+  "pos": "n.",
+  "zh": "水银；汞；（Mercury）水星",
+  "ko": "수은；수성",
+  "kor": "sueun",
+  "mn": {
+   "r": "罗马神话信使 Mercury",
+   "d": "众神信使墨丘利跑得飞快 → 流动迅速的水银、绕太阳最快的水星。mercury thermometer 水银温度计；the mercury rose 气温上升。",
+   "fam": [
+    "thermometer 温度计",
+    "metal 金属",
+    "planet 行星"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Old thermometers contained mercury, which is now banned because it is poisonous.",
+    "src": "雅思风格",
+    "zh": "旧式温度计含有水银，由于水银有毒，现在已被禁用。",
+    "ko": "옛날 온도계에는 수은이 들어 있었는데 독성이 있어 지금은 금지되었다.",
+    "g": {
+     "old": "adj. 旧的 | 옛날",
+     "thermometers": "n. 温度计（复数）| 온도계",
+     "contained": "v. 含有（过去式）| 들어 있었다",
+     "mercury": "n. 水银 | 수은",
+     "which": "pron. （非限定从句）它 | ~는데",
+     "now": "adv. 现在 | 지금",
+     "banned": "v. 禁止（过去分词）| 금지되었다",
+     "because": "conj. 因为 | ~어서",
+     "poisonous": "adj. 有毒的 | 독성이 있는"
+    },
+    "kg": {
+     "옛날": "从前",
+     "온도계에는": "温度计 + 에 + 는",
+     "수은이": "水银 + 이",
+     "들어": "들다 + 어",
+     "있었는데": "있다 过去 + 는데",
+     "독성이": "毒性 + 이",
+     "있어": "있다 + 어",
+     "지금은": "现在 + 은",
+     "금지되었다": "금지되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "非限定定语从句 , which",
+      "d": "逗号 + which 对先行词补充说明，不能用 that 替代。",
+      "ex": [
+       {
+        "en": "Seoul, which is the capital, is huge.",
+        "zh": "首尔是首都，非常大。",
+        "ko": "수도인 서울은 매우 크다."
+       },
+       {
+        "en": "I read the book, which was boring.",
+        "zh": "我读了那本书，很无聊。",
+        "ko": "그 책을 읽었는데 지루했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "neunde",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Mercury is closest to the sun.",
+    "src": "",
+    "zh": "水星离太阳最近。",
+    "ko": "수성은 태양에 가장 가깝다.",
+    "g": {
+     "mercury": "n. 水星 | 수성",
+     "closest": "adj. 最近的 | 가장 가까운",
+     "sun": "n. 太阳 | 태양"
+    },
+    "kg": {
+     "수성은": "水星 + 은",
+     "태양에": "太阳 + 에",
+     "가장": "最",
+     "가깝다": "近"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mercury thermometer",
+    "zh": "水银温度计",
+    "ko": "수은 온도계"
+   }
+  ]
+ },
+ {
+  "w": "battery",
+  "ipa": "/ˈbætri/",
+  "pos": "n.",
+  "zh": "电池；一系列；（法律）殴打",
+  "ko": "배터리；전지；일련；구타",
+  "kor": "baeteori",
+  "mn": {
+   "r": "法语 batterie“击打”",
+   "d": "batter＝击打（battle 战斗）。原指一组火炮 → 一组电池单元＝电池；也指一连串（a battery of tests 一系列测试）；法律上的殴打罪。",
+   "fam": [
+    "cell 电池",
+    "series 系列",
+    "charger 充电器"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My phone battery died halfway through the online exam.",
+    "src": "雅思风格",
+    "zh": "在线考试进行到一半时，我的手机没电了。",
+    "ko": "온라인 시험 도중에 휴대폰 배터리가 다 됐다.",
+    "g": {
+     "phone": "n. 手机 | 휴대폰",
+     "battery": "n. 电池 | 배터리",
+     "died": "v. 没电（die 过去式）| 다 됐다",
+     "halfway": "adv. 中途 | 도중",
+     "through": "prep. 在……过程中 | ~에",
+     "online": "adj. 在线的 | 온라인",
+     "exam": "n. 考试 | 시험"
+    },
+    "kg": {
+     "온라인": "在线",
+     "시험": "考试",
+     "도중에": "途中 + 에",
+     "휴대폰": "手机",
+     "배터리가": "电池 + 가",
+     "다": "全部",
+     "됐다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "halfway through",
+      "d": "halfway through sth = 在……进行到一半时。",
+      "ex": [
+       {
+        "en": "I fell asleep halfway through the film.",
+        "zh": "电影看到一半我就睡着了。",
+        "ko": "영화 중간에 잠들었다."
+       },
+       {
+        "en": "We're halfway through the course.",
+        "zh": "课程我们已经上了一半。",
+        "ko": "우리는 과정의 절반을 마쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jung",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Patients undergo a battery of tests.",
+    "src": "",
+    "zh": "病人要接受一系列检查。",
+    "ko": "환자들은 일련의 검사를 받는다.",
+    "g": {
+     "patients": "n. 病人（复数）| 환자들",
+     "undergo": "v. 经历 | 받다",
+     "battery": "n. 一系列 | 일련",
+     "tests": "n. 检查（复数）| 검사"
+    },
+    "kg": {
+     "환자들은": "患者们 + 은",
+     "일련의": "一连 + 의",
+     "검사를": "检查 + 를",
+     "받는다": "받다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "battery life",
+    "zh": "电池续航",
+    "ko": "배터리 수명"
+   },
+   {
+    "en": "a battery of",
+    "zh": "一系列",
+    "ko": "일련의"
+   }
+  ]
+ }
+]

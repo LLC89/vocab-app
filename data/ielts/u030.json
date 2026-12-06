@@ -1,0 +1,2905 @@
+[
+ {
+  "w": "algebra",
+  "ipa": "/ˈældʒɪbrə/",
+  "pos": "n.",
+  "zh": "代数；代数学",
+  "ko": "대수학",
+  "kor": "daesuhak",
+  "mn": {
+   "r": "阿拉伯语 al-jabr“复原；合并”",
+   "d": "来自九世纪数学家花拉子米的著作书名，原意“把断开的部分重新合起来”（移项）。algebraic adj. 代数的；linear algebra 线性代数。",
+   "fam": [
+    "maths 数学",
+    "equation 方程",
+    "geometry 几何"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In algebra, letters such as x and y are used to stand for unknown numbers.",
+    "src": "雅思风格",
+    "zh": "在代数中，用 x 和 y 这样的字母来代表未知数。",
+    "ko": "대수학에서는 x와 y 같은 문자가 미지수를 나타내는 데 사용된다.",
+    "g": {
+     "algebra": "n. 代数 | 대수학",
+     "letters": "n. 字母（复数）| 문자",
+     "such": "adj. 例如（such as）| ~같은",
+     "used": "v. 使用（过去分词）| 사용되다",
+     "stand": "v. 代表（stand for）| 나타내다",
+     "unknown": "adj. 未知的 | 미지",
+     "numbers": "n. 数（复数）| 수"
+    },
+    "kg": {
+     "대수학에서는": "代数学 + 에서 + 는",
+     "x와": "x + 와",
+     "y": "y",
+     "같은": "像……的",
+     "문자가": "文字 + 가",
+     "미지수를": "未知数 + 를",
+     "나타내는": "나타내다（表示）+ 는",
+     "데": "在……方面",
+     "사용된다": "사용되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "stand for",
+      "d": "stand for = 代表、表示（缩写、符号）。",
+      "ex": [
+       {
+        "en": "What does UN stand for?",
+        "zh": "UN 代表什么？",
+        "ko": "UN은 무엇의 약자인가?"
+       },
+       {
+        "en": "The red light stands for danger.",
+        "zh": "红灯表示危险。",
+        "ko": "빨간불은 위험을 나타낸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I was never good at algebra.",
+    "src": "",
+    "zh": "我的代数一直不好。",
+    "ko": "나는 대수학을 잘한 적이 없다.",
+    "g": {
+     "never": "adv. 从不 | ~적이 없다",
+     "good": "adj. 擅长的 | 잘하는",
+     "algebra": "n. 代数 | 대수학"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "대수학을": "代数学 + 을",
+     "잘한": "잘하다 + ㄴ",
+     "적이": "经历 + 이",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "n_jeok",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "linear algebra",
+    "zh": "线性代数",
+    "ko": "선형 대수학"
+   }
+  ]
+ },
+ {
+  "w": "calculus",
+  "ipa": "/ˈkælkjələs/",
+  "pos": "n.",
+  "zh": "微积分；结石",
+  "ko": "미적분학；결석",
+  "kor": "mijeokbunhak",
+  "mn": {
+   "r": "拉丁语 calculus“小石子”",
+   "d": "古罗马人用小石子计数 → calculate 计算 → calculus 微积分；医学上指体内“结石”（kidney stone）。differential calculus 微分学。",
+   "fam": [
+    "maths 数学",
+    "calculation 计算",
+    "algebra 代数"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Newton and Leibniz developed calculus independently in the seventeenth century.",
+    "src": "雅思风格",
+    "zh": "牛顿和莱布尼茨在十七世纪各自独立地创立了微积分。",
+    "ko": "뉴턴과 라이프니츠는 17세기에 각자 독립적으로 미적분학을 발전시켰다.",
+    "g": {
+     "newton": "n. 牛顿 | 뉴턴",
+     "leibniz": "n. 莱布尼茨 | 라이프니츠",
+     "developed": "v. 创立（过去式）| 발전시켰다",
+     "calculus": "n. 微积分 | 미적분학",
+     "independently": "adv. 独立地 | 독립적으로",
+     "seventeenth": "num. 第十七 | 17",
+     "century": "n. 世纪 | 세기"
+    },
+    "kg": {
+     "뉴턴과": "牛顿 + 과",
+     "라이프니츠는": "莱布尼茨 + 는",
+     "17세기에": "十七世纪 + 에",
+     "각자": "各自",
+     "독립적으로": "独立的 + 으로",
+     "미적분학을": "微积分学 + 을",
+     "발전시켰다": "발전시키다 过去式"
+    },
+    "gram": [
+     {
+      "t": "in the + 序数词 + century",
+      "d": "“在第几世纪”用 in the + 序数词 + century。",
+      "ex": [
+       {
+        "en": "in the twenty-first century",
+        "zh": "在二十一世纪",
+        "ko": "21세기에"
+       },
+       {
+        "en": "The church was built in the 12th century.",
+        "zh": "这座教堂建于十二世纪。",
+        "ko": "그 교회는 12세기에 지어졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "sikida",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Calculus is hard for many students.",
+    "src": "",
+    "zh": "微积分对很多学生来说很难。",
+    "ko": "미적분학은 많은 학생들에게 어렵다.",
+    "g": {
+     "calculus": "n. 微积分 | 미적분학",
+     "hard": "adj. 难的 | 어려운",
+     "many": "adj. 许多 | 많은",
+     "students": "n. 学生（复数）| 학생들"
+    },
+    "kg": {
+     "미적분학은": "微积分学 + 은",
+     "많은": "많다 + 은",
+     "학생들에게": "学生们 + 에게",
+     "어렵다": "难"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "differential calculus",
+    "zh": "微分学",
+    "ko": "미분학"
+   }
+  ]
+ },
+ {
+  "w": "plus",
+  "ipa": "/plʌs/",
+  "pos": "prep./n./adj./conj.",
+  "zh": "加；外加；好处；正的；而且",
+  "ko": "더하기；게다가；이점；플러스의",
+  "kor": "deohagi",
+  "mn": {
+   "r": "拉丁语 plus“更多”",
+   "d": "plur＝多（plural 复数）。2 plus 3 equals 5；n. 优点、加分项：a big plus；口语连词“而且”。反义 minus。",
+   "fam": [
+    "and 和",
+    "advantage 好处",
+    "minus 减"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The course costs £500, plus £50 for books, and the flexible timetable is a real plus.",
+    "src": "雅思风格",
+    "zh": "这门课程费用 500 英镑，书本另加 50 英镑；灵活的课程表是一大优点。",
+    "ko": "그 강좌는 500파운드에 교재비 50파운드가 추가되며 유연한 시간표는 큰 장점이다.",
+    "g": {
+     "course": "n. 课程 | 강좌",
+     "costs": "v. 花费 | 들다",
+     "plus": "prep. 加上；n. 优点 | 추가；장점",
+     "books": "n. 书（复数）| 교재",
+     "flexible": "adj. 灵活的 | 유연한",
+     "timetable": "n. 课程表 | 시간표",
+     "real": "adj. 真正的 | 큰"
+    },
+    "kg": {
+     "그": "那个",
+     "강좌는": "讲座 + 는",
+     "500파운드에": "500 英镑 + 에",
+     "교재비": "教材费",
+     "50파운드가": "50 英镑 + 가",
+     "추가되며": "추가되다 + 며",
+     "유연한": "柔软的；灵活的",
+     "시간표는": "时间表 + 는",
+     "큰": "大的",
+     "장점이다": "长处 + 이다"
+    },
+    "gram": [
+     {
+      "t": "plus 作介词",
+      "d": "plus 作介词时，主语后谓语数不受 plus 后内容影响。",
+      "ex": [
+       {
+        "en": "Two plus two is four.",
+        "zh": "二加二等于四。",
+        "ko": "2 더하기 2는 4다."
+       },
+       {
+        "en": "The rent plus bills is £800.",
+        "zh": "房租加账单共 800 英镑。",
+        "ko": "집세와 공과금을 합쳐 800파운드다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It's cheap, plus it's near.",
+    "src": "",
+    "zh": "它便宜，而且离得近。",
+    "ko": "싸고 게다가 가깝다.",
+    "g": {
+     "cheap": "adj. 便宜的 | 싼",
+     "plus": "conj. 而且 | 게다가",
+     "near": "adj. 近的 | 가까운"
+    },
+    "kg": {
+     "싸고": "싸다 + 고",
+     "게다가": "而且",
+     "가깝다": "近"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "daga"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a big plus",
+    "zh": "一大优点",
+    "ko": "큰 장점"
+   }
+  ]
+ },
+ {
+  "w": "sum",
+  "ipa": "/sʌm/",
+  "pos": "n./v.",
+  "zh": "总数；金额；算术题；总结",
+  "ko": "합계；금액；계산；요약하다",
+  "kor": "hapgye",
+  "mn": {
+   "r": "拉丁语 summa“最高的；总数”",
+   "d": "古罗马人从下往上加，总数写在“最上面”（summit 顶峰同源）。a large sum of money 一大笔钱；do sums 做算术；sum up 总结；summary 摘要。",
+   "fam": [
+    "total 总数",
+    "amount 数额",
+    "summarise 总结"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The university received a large sum of money from a former student.",
+    "src": "雅思风格",
+    "zh": "这所大学从一位校友那里收到了一大笔钱。",
+    "ko": "그 대학은 한 졸업생으로부터 거액의 돈을 받았다.",
+    "g": {
+     "university": "n. 大学 | 대학",
+     "received": "v. 收到（过去式）| 받았다",
+     "large": "adj. 大的 | 거",
+     "sum": "n. 金额 | 액",
+     "money": "n. 钱 | 돈",
+     "from": "prep. 从 | ~으로부터",
+     "former": "adj. 以前的 | 졸업",
+     "student": "n. 学生 | 생"
+    },
+    "kg": {
+     "그": "那个",
+     "대학은": "大学 + 은",
+     "한": "一",
+     "졸업생으로부터": "毕业生 + 으로부터",
+     "거액의": "巨额 + 의",
+     "돈을": "钱 + 을",
+     "받았다": "받다 过去式"
+    },
+    "gram": [
+     {
+      "t": "sum up",
+      "d": "sum up = 总结、概括；to sum up = 总而言之（写作结尾常用）。",
+      "ex": [
+       {
+        "en": "To sum up, both sides have good points.",
+        "zh": "总之，双方都有道理。",
+        "ko": "요컨대 양측 모두 일리가 있다."
+       },
+       {
+        "en": "Can you sum up the story?",
+        "zh": "你能概括一下这个故事吗？",
+        "ko": "그 이야기를 요약해 줄래?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The kids are doing sums.",
+    "src": "",
+    "zh": "孩子们在做算术题。",
+    "ko": "아이들이 계산 문제를 풀고 있다.",
+    "g": {
+     "kids": "n. 孩子（复数）| 아이들",
+     "doing": "v. 做（现在分词）| 풀고 있다",
+     "sums": "n. 算术题（复数）| 계산 문제"
+    },
+    "kg": {
+     "아이들이": "孩子们 + 이",
+     "계산": "计算",
+     "문제를": "问题 + 를",
+     "풀고": "풀다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a sum of money",
+    "zh": "一笔钱",
+    "ko": "금액"
+   },
+   {
+    "en": "sum up",
+    "zh": "总结",
+    "ko": "요약하다"
+   }
+  ]
+ },
+ {
+  "w": "total",
+  "ipa": "/ˈtəʊtl/",
+  "pos": "n./adj./v.",
+  "zh": "总数；总的；完全的；总计达",
+  "ko": "합계；전체의；완전한；총 ~이 되다",
+  "kor": "chong",
+  "mn": {
+   "r": "拉丁语 totus“全部”",
+   "d": "tot＝全部。in total 总共；a total of… 总共……；total failure 彻底的失败；totally adv. 完全地。雅思图表题高频。",
+   "fam": [
+    "sum 总和",
+    "whole 全部的",
+    "complete 完全的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A total of 3,000 students took the exam, and the number of passes totalled 2,400.",
+    "src": "雅思风格",
+    "zh": "共有 3000 名学生参加考试，通过人数总计 2400 人。",
+    "ko": "총 3,000명의 학생이 시험을 봤고 합격자 수는 총 2,400명이었다.",
+    "g": {
+     "total": "n. 总数 | 총",
+     "students": "n. 学生（复数）| 학생",
+     "took": "v. 参加（take 过去式）| 봤다",
+     "exam": "n. 考试 | 시험",
+     "number": "n. 数量 | 수",
+     "passes": "n. 及格（复数）| 합격자",
+     "totalled": "v. 总计达（过去式）| 총 ~이었다"
+    },
+    "kg": {
+     "총": "总",
+     "3,000명의": "3000 名 + 의",
+     "학생이": "学生 + 이",
+     "시험을": "考试 + 을",
+     "봤고": "보다 过去 + 고",
+     "합격자": "合格者",
+     "수는": "数 + 는",
+     "2,400명이었다": "2400 名 + 이었다"
+    },
+    "gram": [
+     {
+      "t": "a total of + 复数名词",
+      "d": "a total of + 复数名词 = 总共……，谓语用复数。",
+      "ex": [
+       {
+        "en": "A total of 50 people were injured.",
+        "zh": "共有 50 人受伤。",
+        "ko": "총 50명이 다쳤다."
+       },
+       {
+        "en": "In total, we spent £200.",
+        "zh": "我们总共花了 200 英镑。",
+        "ko": "우리는 총 200파운드를 썼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It was a total disaster.",
+    "src": "",
+    "zh": "那简直是一场彻底的灾难。",
+    "ko": "그것은 완전한 재앙이었다.",
+    "g": {
+     "total": "adj. 完全的 | 완전한",
+     "disaster": "n. 灾难 | 재앙"
+    },
+    "kg": {
+     "그것은": "那 + 은",
+     "완전한": "完全的",
+     "재앙이었다": "灾殃 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in total",
+    "zh": "总共",
+    "ko": "모두 합쳐"
+   },
+   {
+    "en": "a total of",
+    "zh": "总计",
+    "ko": "총"
+   }
+  ]
+ },
+ {
+  "w": "merger",
+  "ipa": "/ˈmɜːdʒə(r)/",
+  "pos": "n.",
+  "zh": "合并；兼并",
+  "ko": "합병；통합",
+  "kor": "hapbyeong",
+  "mn": {
+   "r": "merge(合并) + -er",
+   "d": "拉丁语 mergere“浸入”：把两样东西浸到一起＝合并。merge v. 合并；mergers and acquisitions (M&A) 并购。",
+   "fam": [
+    "union 联合",
+    "combination 结合",
+    "takeover 收购"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The merger of the two colleges created one of the largest universities in the country.",
+    "src": "雅思风格",
+    "zh": "两所学院的合并造就了全国最大的大学之一。",
+    "ko": "두 대학의 합병으로 국내 최대 규모의 대학 중 하나가 탄생했다.",
+    "g": {
+     "merger": "n. 合并 | 합병",
+     "two": "num. 二 | 두",
+     "colleges": "n. 学院（复数）| 대학",
+     "created": "v. 创造（过去式）| 탄생했다",
+     "largest": "adj. 最大的 | 최대",
+     "universities": "n. 大学（复数）| 대학",
+     "country": "n. 国家 | 국내"
+    },
+    "kg": {
+     "두": "两",
+     "대학의": "大学 + 의",
+     "합병으로": "合并 + 으로",
+     "국내": "国内",
+     "최대": "最大",
+     "규모의": "规模 + 의",
+     "대학": "大学",
+     "중": "中",
+     "하나가": "一个 + 가",
+     "탄생했다": "탄생하다（诞生）过去式"
+    },
+    "gram": [
+     {
+      "t": "merge with / merge into",
+      "d": "A merges with B = A 与 B 合并；merge into = 并入。",
+      "ex": [
+       {
+        "en": "The bank merged with its rival.",
+        "zh": "这家银行与竞争对手合并了。",
+        "ko": "그 은행은 경쟁사와 합병했다."
+       },
+       {
+        "en": "The two roads merge into one.",
+        "zh": "两条路汇成一条。",
+        "ko": "두 길이 하나로 합쳐진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The merger was announced today.",
+    "src": "",
+    "zh": "合并于今天宣布。",
+    "ko": "합병이 오늘 발표되었다.",
+    "g": {
+     "merger": "n. 合并 | 합병",
+     "announced": "v. 宣布（过去分词）| 발표되었다",
+     "today": "adv. 今天 | 오늘"
+    },
+    "kg": {
+     "합병이": "合并 + 이",
+     "오늘": "今天",
+     "발표되었다": "발표되다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mergers and acquisitions",
+    "zh": "并购",
+    "ko": "인수 합병"
+   }
+  ]
+ },
+ {
+  "w": "equation",
+  "ipa": "/ɪˈkweɪʒn/",
+  "pos": "n.",
+  "zh": "方程式；等式；平衡；（需要考虑的）因素",
+  "ko": "방정식；등식；균형；요인",
+  "kor": "bangjeongsik",
+  "mn": {
+   "r": "equ(相等) + -ation",
+   "d": "equ＝相等（equal 相等的、equator 赤道）。“两边相等的式子”＝等式、方程。solve an equation 解方程；E = mc² is a famous equation。",
+   "fam": [
+    "formula 公式",
+    "balance 平衡",
+    "factor 因素"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students learn to solve simple equations in their first year of secondary school.",
+    "src": "雅思风格",
+    "zh": "学生在中学一年级学习解简单的方程。",
+    "ko": "학생들은 중학교 1학년 때 간단한 방정식을 푸는 법을 배운다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "learn": "v. 学习 | 배우다",
+     "solve": "v. 解 | 풀다",
+     "simple": "adj. 简单的 | 간단한",
+     "equations": "n. 方程（复数）| 방정식",
+     "their": "pron. 他们的 | 그들의",
+     "first": "adj. 第一的 | 1",
+     "year": "n. 年级 | 학년",
+     "secondary": "adj. 中等的 | 중",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "중학교": "中学校",
+     "1학년": "一学年",
+     "때": "时候",
+     "간단한": "简单的",
+     "방정식을": "方程式 + 을",
+     "푸는": "풀다 + 는",
+     "법을": "方法 + 을",
+     "배운다": "배우다 现在时"
+    },
+    "gram": [
+     {
+      "t": "learn to do",
+      "d": "learn to do = 学会做；learn how to do = 学习怎样做。",
+      "ex": [
+       {
+        "en": "She learned to swim at five.",
+        "zh": "她五岁学会了游泳。",
+        "ko": "그녀는 다섯 살에 수영을 배웠다."
+       },
+       {
+        "en": "I'm learning how to cook.",
+        "zh": "我在学做饭。",
+        "ko": "나는 요리하는 법을 배우고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Money is part of the equation.",
+    "src": "",
+    "zh": "钱也是需要考虑的因素。",
+    "ko": "돈도 고려 요인 중 하나다.",
+    "g": {
+     "money": "n. 钱 | 돈",
+     "part": "n. 部分 | 하나",
+     "equation": "n. 因素 | 요인"
+    },
+    "kg": {
+     "돈도": "钱 + 도",
+     "고려": "考虑",
+     "요인": "要因",
+     "중": "中",
+     "하나다": "一个 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_do"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "solve an equation",
+    "zh": "解方程",
+    "ko": "방정식을 풀다"
+   }
+  ]
+ },
+ {
+  "w": "identical",
+  "ipa": "/aɪˈdentɪkl/",
+  "pos": "adj.",
+  "zh": "完全相同的；同一的",
+  "ko": "똑같은；동일한",
+  "kor": "ttokgateun",
+  "mn": {
+   "r": "ident(相同) + -ical",
+   "d": "拉丁语 idem“同一个”（identity 身份、identify 识别）。identical twins 同卵双胞胎；be identical to/with 与……完全相同。",
+   "fam": [
+    "same 相同的",
+    "alike 相像的",
+    "different 不同的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The two essays were almost identical, so the teacher suspected one student had copied.",
+    "src": "雅思风格",
+    "zh": "这两篇文章几乎一模一样，所以老师怀疑有一个学生抄袭了。",
+    "ko": "두 에세이가 거의 똑같아서 선생님은 한 학생이 베꼈다고 의심했다.",
+    "g": {
+     "two": "num. 二 | 두",
+     "essays": "n. 文章（复数）| 에세이",
+     "almost": "adv. 几乎 | 거의",
+     "identical": "adj. 完全相同的 | 똑같은",
+     "teacher": "n. 老师 | 선생님",
+     "suspected": "v. 怀疑（过去式）| 의심했다",
+     "student": "n. 学生 | 학생",
+     "copied": "v. 抄袭（过去分词）| 베꼈다"
+    },
+    "kg": {
+     "두": "两",
+     "에세이가": "论文 + 가",
+     "거의": "几乎",
+     "똑같아서": "똑같다 + 아서",
+     "선생님은": "老师 + 은",
+     "한": "一",
+     "학생이": "学生 + 이",
+     "베꼈다고": "베끼다（抄）过去 + 고",
+     "의심했다": "의심하다（疑心）过去式"
+    },
+    "gram": [
+     {
+      "t": "suspect that / suspect sb of",
+      "d": "suspect that… = 怀疑（认为可能是）……；suspect sb of doing = 怀疑某人做了……",
+      "ex": [
+       {
+        "en": "I suspect that he is lying.",
+        "zh": "我怀疑他在撒谎。",
+        "ko": "그가 거짓말하는 것 같다."
+       },
+       {
+        "en": "She was suspected of stealing.",
+        "zh": "她被怀疑偷了东西。",
+        "ko": "그녀는 절도 혐의를 받았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They are identical twins.",
+    "src": "",
+    "zh": "他们是同卵双胞胎。",
+    "ko": "그들은 일란성 쌍둥이다.",
+    "g": {
+     "identical": "adj. 同卵的 | 일란성",
+     "twins": "n. 双胞胎（复数）| 쌍둥이"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "일란성": "一卵性",
+     "쌍둥이다": "双胞胎 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "identical twins",
+    "zh": "同卵双胞胎",
+    "ko": "일란성 쌍둥이"
+   },
+   {
+    "en": "identical to",
+    "zh": "与……完全相同",
+    "ko": "~와 똑같은"
+   }
+  ]
+ },
+ {
+  "w": "minus",
+  "ipa": "/ˈmaɪnəs/",
+  "pos": "prep./n./adj.",
+  "zh": "减；零下；缺点；负的",
+  "ko": "빼기；영하；단점；마이너스의",
+  "kor": "ppaegi",
+  "mn": {
+   "r": "拉丁语 minus“更少”",
+   "d": "min＝小、少。10 minus 3 is 7；minus ten degrees 零下十度；n. 缺点：pluses and minuses 利与弊。",
+   "fam": [
+    "less 减去",
+    "disadvantage 缺点",
+    "plus 加"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Ten minus four equals six, and the temperature last night was minus five.",
+    "src": "雅思风格",
+    "zh": "十减四等于六，昨晚气温是零下五度。",
+    "ko": "10 빼기 4는 6이고 어젯밤 기온은 영하 5도였다.",
+    "g": {
+     "ten": "num. 十 | 10",
+     "minus": "prep. 减；adj. 零下的 | 빼기；영하",
+     "four": "num. 四 | 4",
+     "equals": "v. 等于 | ~이다",
+     "six": "num. 六 | 6",
+     "temperature": "n. 气温 | 기온",
+     "last": "adj. 上一个 | 어제",
+     "night": "n. 夜晚 | 밤",
+     "five": "num. 五 | 5"
+    },
+    "kg": {
+     "10": "十",
+     "빼기": "减",
+     "4는": "四 + 는",
+     "6이고": "六 + 이고",
+     "어젯밤": "昨晚",
+     "기온은": "气温 + 은",
+     "영하": "零下",
+     "5도였다": "五度 + 였다"
+    },
+    "gram": [
+     {
+      "t": "数学运算的读法",
+      "d": "plus 加；minus 减；times / multiplied by 乘；divided by 除；equals / is 等于。",
+      "ex": [
+       {
+        "en": "Three times four is twelve.",
+        "zh": "三乘四等于十二。",
+        "ko": "3 곱하기 4는 12다."
+       },
+       {
+        "en": "Twenty divided by five equals four.",
+        "zh": "二十除以五等于四。",
+        "ko": "20 나누기 5는 4다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The price is a big minus.",
+    "src": "",
+    "zh": "价格是一大缺点。",
+    "ko": "가격이 큰 단점이다.",
+    "g": {
+     "price": "n. 价格 | 가격",
+     "big": "adj. 大的 | 큰",
+     "minus": "n. 缺点 | 단점"
+    },
+    "kg": {
+     "가격이": "价格 + 이",
+     "큰": "大的",
+     "단점이다": "短处 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pluses and minuses",
+    "zh": "利与弊",
+    "ko": "장단점"
+   }
+  ]
+ },
+ {
+  "w": "subtract",
+  "ipa": "/səbˈtrækt/",
+  "pos": "v.",
+  "zh": "减去；扣除",
+  "ko": "빼다；감하다",
+  "kor": "ppaeda",
+  "mn": {
+   "r": "sub(下) + tract(拉)",
+   "d": "tract＝拉（attract 吸引、tractor 拖拉机）。“从下面拉走”＝减去。subtract A from B 从 B 中减去 A；subtraction n. 减法。",
+   "fam": [
+    "deduct 扣除",
+    "take away 拿走",
+    "add 加"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If you subtract your expenses from your income, you can see how much you save.",
+    "src": "雅思风格",
+    "zh": "用你的收入减去开支，就能知道你存了多少钱。",
+    "ko": "수입에서 지출을 빼면 얼마를 저축하는지 알 수 있다.",
+    "g": {
+     "subtract": "v. 减去 | 빼다",
+     "your": "pron. 你的 | 너의",
+     "expenses": "n. 开支（复数）| 지출",
+     "from": "prep. 从 | ~에서",
+     "income": "n. 收入 | 수입",
+     "see": "v. 知道 | 알다",
+     "much": "adj. 多少（how much）| 얼마",
+     "save": "v. 存钱 | 저축하다"
+    },
+    "kg": {
+     "수입에서": "收入 + 에서",
+     "지출을": "支出 + 을",
+     "빼면": "빼다 + 면",
+     "얼마를": "多少 + 를",
+     "저축하는지": "저축하다 + 는지",
+     "알": "알다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "subtract A from B",
+      "d": "subtract A from B = 从 B 中减去 A（注意顺序）。",
+      "ex": [
+       {
+        "en": "Subtract 5 from 12.",
+        "zh": "十二减五。",
+        "ko": "12에서 5를 빼라."
+       },
+       {
+        "en": "Subtract the tax from the total.",
+        "zh": "从总额中扣除税款。",
+        "ko": "총액에서 세금을 빼라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ji_whether",
+     "myeon",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Children learn to add and subtract.",
+    "src": "",
+    "zh": "孩子们学习加减法。",
+    "ko": "아이들은 더하기와 빼기를 배운다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들",
+     "learn": "v. 学习 | 배우다",
+     "add": "v. 加 | 더하다",
+     "subtract": "v. 减 | 빼다"
+    },
+    "kg": {
+     "아이들은": "孩子们 + 은",
+     "더하기와": "加法 + 와",
+     "빼기를": "减法 + 를",
+     "배운다": "배우다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "subtract from",
+    "zh": "从……中减去",
+    "ko": "~에서 빼다"
+   }
+  ]
+ },
+ {
+  "w": "multiply",
+  "ipa": "/ˈmʌltɪplaɪ/",
+  "pos": "v.",
+  "zh": "乘；成倍增加；繁殖",
+  "ko": "곱하다；증가하다；번식하다",
+  "kor": "gopada",
+  "mn": {
+   "r": "multi(多) + ply(折叠)",
+   "d": "multi＝多（multimedia 多媒体）；ply＝折叠（reply 回复）。“折叠很多层”＝成倍增加、乘。multiply A by B A 乘以 B；multiplication n. 乘法。",
+   "fam": [
+    "increase 增加",
+    "grow 增长",
+    "divide 除"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If you multiply five by six, you get thirty.",
+    "src": "雅思风格",
+    "zh": "五乘以六等于三十。",
+    "ko": "5에 6을 곱하면 30이 된다.",
+    "g": {
+     "multiply": "v. 乘 | 곱하다",
+     "five": "num. 五 | 5",
+     "six": "num. 六 | 6",
+     "get": "v. 得到 | 되다",
+     "thirty": "num. 三十 | 30"
+    },
+    "kg": {
+     "5에": "五 + 에",
+     "6을": "六 + 을",
+     "곱하면": "곱하다 + 면",
+     "30이": "三十 + 이",
+     "된다": "되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "multiply A by B",
+      "d": "multiply A by B = A 乘以 B；divide A by B = A 除以 B。",
+      "ex": [
+       {
+        "en": "Multiply the length by the width.",
+        "zh": "用长乘以宽。",
+        "ko": "길이에 너비를 곱해라."
+       },
+       {
+        "en": "Divide 100 by 4.",
+        "zh": "一百除以四。",
+        "ko": "100을 4로 나눠라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Bacteria multiply quickly.",
+    "src": "",
+    "zh": "细菌繁殖很快。",
+    "ko": "세균은 빨리 번식한다.",
+    "g": {
+     "bacteria": "n. 细菌（复数）| 세균",
+     "multiply": "v. 繁殖 | 번식하다",
+     "quickly": "adv. 快速地 | 빨리"
+    },
+    "kg": {
+     "세균은": "细菌 + 은",
+     "빨리": "快",
+     "번식한다": "번식하다（繁殖）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "multiply by",
+    "zh": "乘以",
+    "ko": "~을 곱하다"
+   }
+  ]
+ },
+ {
+  "w": "divide",
+  "ipa": "/dɪˈvaɪd/",
+  "pos": "v./n.",
+  "zh": "分开；划分；除；分歧，鸿沟",
+  "ko": "나누다；분열시키다；격차",
+  "kor": "nanuda",
+  "mn": {
+   "r": "di(分开) + vid(分)",
+   "d": "“分开、分成份”。divide A into B 把 A 分成 B；divide A by B A 除以 B；the digital divide 数字鸿沟；division n. 除法；部门。",
+   "fam": [
+    "split 分开",
+    "separate 分离",
+    "multiply 乘"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a growing divide between rich and poor students in access to technology.",
+    "src": "雅思风格",
+    "zh": "在获得科技方面，富裕学生和贫困学生之间的差距越来越大。",
+    "ko": "기술 접근성에서 부유한 학생과 가난한 학생 사이의 격차가 점점 커지고 있다.",
+    "g": {
+     "growing": "adj. 越来越大的 | 점점 커지는",
+     "divide": "n. 鸿沟 | 격차",
+     "between": "prep. 在……之间 | ~사이의",
+     "rich": "adj. 富有的 | 부유한",
+     "poor": "adj. 贫穷的 | 가난한",
+     "students": "n. 学生（复数）| 학생",
+     "access": "n. 获得的机会 | 접근성",
+     "technology": "n. 科技 | 기술"
+    },
+    "kg": {
+     "기술": "技术",
+     "접근성에서": "接近性 + 에서",
+     "부유한": "富裕的",
+     "학생과": "学生 + 과",
+     "가난한": "贫穷的",
+     "학생": "学生",
+     "사이의": "之间 + 의",
+     "격차가": "隔差 + 가",
+     "점점": "渐渐",
+     "커지고": "커지다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "the + 形容词 表一类人",
+      "d": "the + 形容词（rich/poor/old/young）可表示一类人，谓语用复数。",
+      "ex": [
+       {
+        "en": "The rich are getting richer.",
+        "zh": "富人越来越富。",
+        "ko": "부자는 더 부자가 되고 있다."
+       },
+       {
+        "en": "We must help the poor.",
+        "zh": "我们必须帮助穷人。",
+        "ko": "우리는 가난한 사람들을 도와야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Divide the class into groups.",
+    "src": "",
+    "zh": "把全班分成小组。",
+    "ko": "반을 여러 모둠으로 나눠라.",
+    "g": {
+     "divide": "v. 分 | 나누다",
+     "class": "n. 班级 | 반",
+     "into": "prep. 成为 | ~으로",
+     "groups": "n. 组（复数）| 모둠"
+    },
+    "kg": {
+     "반을": "班 + 을",
+     "여러": "几个",
+     "모둠으로": "小组 + 으로",
+     "나눠라": "나누다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "digital divide",
+    "zh": "数字鸿沟",
+    "ko": "디지털 격차"
+   },
+   {
+    "en": "divide into",
+    "zh": "分成",
+    "ko": "~으로 나누다"
+   }
+  ]
+ },
+ {
+  "w": "dividend",
+  "ipa": "/ˈdɪvɪdend/",
+  "pos": "n.",
+  "zh": "股息；红利；被除数；回报",
+  "ko": "배당금；피제수；이익",
+  "kor": "baedanggeum",
+  "mn": {
+   "r": "divid(分) + -end(被……的)",
+   "d": "拉丁语 dividendum“要被分的东西”→ 被除数；公司把利润“分给”股东＝股息、红利。pay dividends 带来好处、有回报。",
+   "fam": [
+    "profit 利润",
+    "bonus 红利",
+    "return 回报"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Investing in early childhood education pays dividends for society in the long run.",
+    "src": "雅思风格",
+    "zh": "从长远看，投资幼儿教育会给社会带来回报。",
+    "ko": "유아 교육에 대한 투자는 장기적으로 사회에 이익을 가져다준다.",
+    "g": {
+     "investing": "v. 投资（动名词）| 투자",
+     "early": "adj. 早期的 | 유",
+     "childhood": "n. 童年 | 아",
+     "education": "n. 教育 | 교육",
+     "pays": "v. 带来（pay dividends 有回报）| 가져다주다",
+     "dividends": "n. 回报（复数）| 이익",
+     "society": "n. 社会 | 사회",
+     "long": "adj. 长的（in the long run 从长远看）| 장기적으로",
+     "run": "n. 时期 | 기간"
+    },
+    "kg": {
+     "유아": "幼儿",
+     "교육에": "教育 + 에",
+     "대한": "关于",
+     "투자는": "投资 + 는",
+     "장기적으로": "长期的 + 으로",
+     "사회에": "社会 + 에",
+     "이익을": "利益 + 을",
+     "가져다준다": "가져다주다（带来）现在时"
+    },
+    "gram": [
+     {
+      "t": "in the long run",
+      "d": "in the long run = 从长远来看；in the short run/term = 短期内。",
+      "ex": [
+       {
+        "en": "It will save money in the long run.",
+        "zh": "从长远看这会省钱。",
+        "ko": "장기적으로는 돈을 절약할 것이다."
+       },
+       {
+        "en": "Prices may rise in the short term.",
+        "zh": "短期内价格可能上涨。",
+        "ko": "단기적으로 가격이 오를 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The company paid a high dividend.",
+    "src": "",
+    "zh": "公司派发了高额股息。",
+    "ko": "그 회사는 높은 배당금을 지급했다.",
+    "g": {
+     "company": "n. 公司 | 회사",
+     "paid": "v. 支付（过去式）| 지급했다",
+     "high": "adj. 高的 | 높은",
+     "dividend": "n. 股息 | 배당금"
+    },
+    "kg": {
+     "그": "那个",
+     "회사는": "公司 + 는",
+     "높은": "높다 + 은",
+     "배당금을": "配当金 + 을",
+     "지급했다": "지급하다（支付）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pay dividends",
+    "zh": "带来回报",
+    "ko": "이익을 가져오다"
+   }
+  ]
+ },
+ {
+  "w": "remainder",
+  "ipa": "/rɪˈmeɪndə(r)/",
+  "pos": "n.",
+  "zh": "剩余部分；其余；余数",
+  "ko": "나머지；잔여",
+  "kor": "nameoji",
+  "mn": {
+   "r": "remain(剩下) + -der",
+   "d": "re(后) + main(停留)：“留在后面的”＝剩余部分；除法中的余数。the remainder of… ……的其余部分（谓语随后面名词）。",
+   "fam": [
+    "rest 其余",
+    "balance 余额",
+    "remains 剩余物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Half the students went home, and the remainder stayed to help clean up.",
+    "src": "雅思风格",
+    "zh": "一半学生回家了，其余的留下来帮忙打扫。",
+    "ko": "학생의 절반은 집에 갔고 나머지는 청소를 돕기 위해 남았다.",
+    "g": {
+     "half": "n. 一半 | 절반",
+     "students": "n. 学生（复数）| 학생",
+     "went": "v. 去（go 过去式）| 갔다",
+     "home": "adv. 回家 | 집에",
+     "remainder": "n. 其余 | 나머지",
+     "stayed": "v. 留下（过去式）| 남았다",
+     "help": "v. 帮助 | 돕다",
+     "clean": "v. 打扫（clean up）| 청소하다"
+    },
+    "kg": {
+     "학생의": "学生 + 의",
+     "절반은": "折半 + 은",
+     "집에": "家 + 에",
+     "갔고": "가다 过去 + 고",
+     "나머지는": "剩余 + 는",
+     "청소를": "清扫 + 를",
+     "돕기": "돕다 + 기",
+     "위해": "为了",
+     "남았다": "남다 过去式"
+    },
+    "gram": [
+     {
+      "t": "stay to do",
+      "d": "stay to do = 留下来做某事（不定式表目的）。",
+      "ex": [
+       {
+        "en": "Can you stay to have dinner?",
+        "zh": "你能留下来吃晚饭吗？",
+        "ko": "저녁 먹고 갈래?"
+       },
+       {
+        "en": "He stayed to finish the work.",
+        "zh": "他留下来完成了工作。",
+        "ko": "그는 일을 끝내려고 남았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "go",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Ten divided by three leaves a remainder of one.",
+    "src": "",
+    "zh": "十除以三余一。",
+    "ko": "10을 3으로 나누면 나머지가 1이다.",
+    "g": {
+     "ten": "num. 十 | 10",
+     "divided": "v. 除（过去分词）| 나누면",
+     "three": "num. 三 | 3",
+     "leaves": "v. 剩下 | 남다",
+     "remainder": "n. 余数 | 나머지",
+     "one": "num. 一 | 1"
+    },
+    "kg": {
+     "10을": "十 + 을",
+     "3으로": "三 + 으로",
+     "나누면": "나누다 + 면",
+     "나머지가": "余数 + 가",
+     "1이다": "一 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "myeon",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the remainder of",
+    "zh": "……的剩余部分",
+    "ko": "~의 나머지"
+   }
+  ]
+ },
+ {
+  "w": "rational",
+  "ipa": "/ˈræʃnəl/",
+  "pos": "adj.",
+  "zh": "理性的；合理的；有理数的",
+  "ko": "이성적인；합리적인；유리수의",
+  "kor": "iseongjeogin",
+  "mn": {
+   "r": "ratio(计算；理性) + -al",
+   "d": "拉丁语 ratio“计算、理性”（reason 理由同源）。rational decision 理性的决定；rational number 有理数；反义 irrational 非理性的。",
+   "fam": [
+    "logical 合乎逻辑的",
+    "reasonable 合理的",
+    "sensible 明智的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Try to stay calm and make a rational decision rather than an emotional one.",
+    "src": "雅思风格",
+    "zh": "试着保持冷静，做出理性的而不是感情用事的决定。",
+    "ko": "침착함을 유지하고 감정적인 결정보다는 이성적인 결정을 내리도록 하세요.",
+    "g": {
+     "try": "v. 尝试 | ~하도록 하다",
+     "stay": "v. 保持 | 유지하다",
+     "calm": "adj. 冷静的 | 침착한",
+     "make": "v. 做出 | 내리다",
+     "rational": "adj. 理性的 | 이성적인",
+     "decision": "n. 决定 | 결정",
+     "rather": "adv. 而不是（rather than）| ~보다는",
+     "emotional": "adj. 感情用事的 | 감정적인"
+    },
+    "kg": {
+     "침착함을": "沉着 + 함 + 을",
+     "유지하고": "유지하다 + 고",
+     "감정적인": "感情的",
+     "결정보다는": "决定 + 보다는",
+     "이성적인": "理性的",
+     "결정을": "决定 + 을",
+     "내리도록": "내리다 + 도록",
+     "하세요": "하다 + 세요"
+    },
+    "gram": [
+     {
+      "t": "stay + 形容词",
+      "d": "stay/keep/remain + adj. = 保持某种状态（系动词）。",
+      "ex": [
+       {
+        "en": "Stay calm!",
+        "zh": "保持冷静！",
+        "ko": "침착해!"
+       },
+       {
+        "en": "Try to keep warm.",
+        "zh": "尽量保暖。",
+        "ko": "따뜻하게 지내도록 해."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "doro",
+     "daneun",
+     "seyo"
+    ]
+   },
+   {
+    "en": "There must be a rational explanation.",
+    "src": "",
+    "zh": "一定有个合理的解释。",
+    "ko": "합리적인 설명이 있을 것이다.",
+    "g": {
+     "must": "modal. 一定 | ~것이다",
+     "rational": "adj. 合理的 | 합리적인",
+     "explanation": "n. 解释 | 설명"
+    },
+    "kg": {
+     "합리적인": "合理的",
+     "설명이": "说明 + 이",
+     "있을": "있다 + 을",
+     "것이다": "将"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rational decision",
+    "zh": "理性的决定",
+    "ko": "이성적인 결정"
+   }
+  ]
+ },
+ {
+  "w": "parameter",
+  "ipa": "/pəˈræmɪtə(r)/",
+  "pos": "n.",
+  "zh": "参数；范围；界限",
+  "ko": "매개변수；한도；범위",
+  "kor": "beomwi",
+  "mn": {
+   "r": "para(旁边) + meter(测量)",
+   "d": "para＝旁边（parallel 平行）；meter＝测量。“在旁边起测量作用的量”＝参数；引申为限定范围。within the parameters of… 在……范围内。",
+   "fam": [
+    "limit 限度",
+    "boundary 界限",
+    "variable 变量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The research must be carried out within the parameters set by the ethics committee.",
+    "src": "雅思风格",
+    "zh": "研究必须在伦理委员会设定的范围内进行。",
+    "ko": "연구는 윤리 위원회가 정한 범위 내에서 수행되어야 한다.",
+    "g": {
+     "research": "n. 研究 | 연구",
+     "must": "modal. 必须 | ~해야 한다",
+     "carried": "v. 执行（carry out）| 수행되다",
+     "within": "prep. 在……之内 | ~내에서",
+     "parameters": "n. 范围（复数）| 범위",
+     "set": "v. 设定（过去分词）| 정한",
+     "ethics": "n. 伦理 | 윤리",
+     "committee": "n. 委员会 | 위원회"
+    },
+    "kg": {
+     "연구는": "研究 + 는",
+     "윤리": "伦理",
+     "위원회가": "委员会 + 가",
+     "정한": "정하다（定）+ ㄴ",
+     "범위": "范围",
+     "내에서": "内 + 에서",
+     "수행되어야": "수행되다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "过去分词作后置定语",
+      "d": "过去分词短语放在名词后作定语，表被动：the rules set by… = the rules that were set by…",
+      "ex": [
+       {
+        "en": "a book written in 1900",
+        "zh": "一本写于 1900 年的书",
+        "ko": "1900년에 쓰인 책"
+       },
+       {
+        "en": "the money stolen from the bank",
+        "zh": "从银行被盗的钱",
+        "ko": "은행에서 도난당한 돈"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Change the parameter to 10.",
+    "src": "",
+    "zh": "把参数改为 10。",
+    "ko": "매개변수를 10으로 바꿔라.",
+    "g": {
+     "change": "v. 改变 | 바꾸다",
+     "parameter": "n. 参数 | 매개변수"
+    },
+    "kg": {
+     "매개변수를": "媒介变数 + 를",
+     "10으로": "十 + 으로",
+     "바꿔라": "바꾸다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "within the parameters of",
+    "zh": "在……范围内",
+    "ko": "~의 범위 내에서"
+   }
+  ]
+ },
+ {
+  "w": "variable",
+  "ipa": "/ˈveəriəbl/",
+  "pos": "adj./n.",
+  "zh": "变化的；可变的；多变的；变量",
+  "ko": "변하기 쉬운；가변적인；변수",
+  "kor": "byeonsu",
+  "mn": {
+   "r": "vari(变化) + -able",
+   "d": "vari＝变化（vary 变化、various 各种的）。variable weather 多变的天气；in an experiment, change only one variable 实验中只改变一个变量。invariable 不变的。",
+   "fam": [
+    "changeable 多变的",
+    "factor 因素",
+    "constant 常数"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In a fair experiment, you should change only one variable at a time.",
+    "src": "雅思风格",
+    "zh": "在公平的实验中，每次只应改变一个变量。",
+    "ko": "공정한 실험에서는 한 번에 하나의 변수만 바꿔야 한다.",
+    "g": {
+     "fair": "adj. 公平的 | 공정한",
+     "experiment": "n. 实验 | 실험",
+     "should": "modal. 应该 | ~해야 하다",
+     "change": "v. 改变 | 바꾸다",
+     "only": "adv. 只 | ~만",
+     "variable": "n. 变量 | 변수",
+     "time": "n. 次（at a time 每次）| 번"
+    },
+    "kg": {
+     "공정한": "公正的",
+     "실험에서는": "实验 + 에서 + 는",
+     "한": "一",
+     "번에": "次 + 에",
+     "하나의": "一个 + 의",
+     "변수만": "变数 + 만",
+     "바꿔야": "바꾸다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "at a time",
+      "d": "at a time = 每次、一次（多少）；one at a time 一个一个来。",
+      "ex": [
+       {
+        "en": "Please come in one at a time.",
+        "zh": "请一个一个进来。",
+        "ko": "한 명씩 들어오세요."
+       },
+       {
+        "en": "He climbed the stairs two at a time.",
+        "zh": "他一步两级地爬楼梯。",
+        "ko": "그는 계단을 두 칸씩 올라갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The weather here is very variable.",
+    "src": "",
+    "zh": "这里的天气变化无常。",
+    "ko": "이곳 날씨는 변덕스럽다.",
+    "g": {
+     "weather": "n. 天气 | 날씨",
+     "here": "adv. 这里 | 이곳",
+     "very": "adv. 非常 | 매우",
+     "variable": "adj. 多变的 | 변덕스러운"
+    },
+    "kg": {
+     "이곳": "这里",
+     "날씨는": "天气 + 는",
+     "변덕스럽다": "变化无常"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "independent variable",
+    "zh": "自变量",
+    "ko": "독립 변수"
+   }
+  ]
+ },
+ {
+  "w": "even",
+  "ipa": "/ˈiːvn/",
+  "pos": "adj./adv.",
+  "zh": "偶数的；平坦的；均匀的；甚至；更加",
+  "ko": "짝수의；평평한；고른；~조차；훨씬",
+  "kor": "jjaksu",
+  "mn": {
+   "r": "古英语 efen“平的；相等的”",
+   "d": "基本义“平的、均等的”→ 偶数（能平分）；副词“甚至”加强语气；even + 比较级 更加。even number 偶数；get even 报复；break even 不赔不赚。",
+   "fam": [
+    "flat 平的",
+    "equal 相等的",
+    "odd 奇数的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Two, four and six are even numbers, and even young children can learn this quickly.",
+    "src": "雅思风格",
+    "zh": "二、四、六是偶数，即使是幼儿也能很快学会这一点。",
+    "ko": "2, 4, 6은 짝수이며 어린아이들조차 이것을 빨리 배울 수 있다.",
+    "g": {
+     "two": "num. 二 | 2",
+     "four": "num. 四 | 4",
+     "six": "num. 六 | 6",
+     "even": "adj. 偶数的；adv. 甚至 | 짝수；~조차",
+     "numbers": "n. 数（复数）| 수",
+     "young": "adj. 年幼的 | 어린",
+     "children": "n. 孩子（复数）| 아이들",
+     "learn": "v. 学会 | 배우다",
+     "this": "pron. 这 | 이것",
+     "quickly": "adv. 快速地 | 빨리"
+    },
+    "kg": {
+     "2,": "二",
+     "4,": "四",
+     "6은": "六 + 은",
+     "짝수이며": "偶数 + 이며",
+     "어린아이들조차": "幼儿们 + 조차",
+     "이것을": "这 + 을",
+     "빨리": "快",
+     "배울": "배우다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "even 的位置",
+      "d": "even 作“甚至”时放在要强调的词前。",
+      "ex": [
+       {
+        "en": "Even a child can do it.",
+        "zh": "连小孩都能做到。",
+        "ko": "아이조차 할 수 있다."
+       },
+       {
+        "en": "He didn't even say thank you.",
+        "zh": "他连谢谢都没说。",
+        "ko": "그는 고맙다는 말조차 하지 않았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeo",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The floor is not even.",
+    "src": "",
+    "zh": "地板不平。",
+    "ko": "바닥이 평평하지 않다.",
+    "g": {
+     "floor": "n. 地板 | 바닥",
+     "even": "adj. 平坦的 | 평평한"
+    },
+    "kg": {
+     "바닥이": "地板 + 이",
+     "평평하지": "평평하다（平）+ 지",
+     "않다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "even number",
+    "zh": "偶数",
+    "ko": "짝수"
+   },
+   {
+    "en": "break even",
+    "zh": "不赔不赚",
+    "ko": "본전치기하다"
+   }
+  ]
+ },
+ {
+  "w": "odd",
+  "ipa": "/ɒd/",
+  "pos": "adj.",
+  "zh": "奇数的；奇怪的；零散的；单只的",
+  "ko": "홀수의；이상한；가끔의；짝이 안 맞는",
+  "kor": "holsu",
+  "mn": {
+   "r": "古诺尔斯语 oddi“三角；第三个”",
+   "d": "“多出来的第三个”→ 不成对的 → 奇数的、奇怪的。odd number 奇数；odd socks 不成对的袜子；the odd mistake 偶尔的错误；odds 可能性。",
+   "fam": [
+    "strange 奇怪的",
+    "unusual 不寻常的",
+    "even 偶数的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It's odd that he hasn't replied; he usually answers emails immediately.",
+    "src": "雅思风格",
+    "zh": "奇怪的是他还没回复，他通常会立刻回邮件。",
+    "ko": "그가 답장을 안 한 게 이상하다. 그는 보통 이메일에 바로 답한다.",
+    "g": {
+     "odd": "adj. 奇怪的 | 이상한",
+     "replied": "v. 回复（过去分词）| 답장했다",
+     "usually": "adv. 通常 | 보통",
+     "answers": "v. 回复 | 답하다",
+     "emails": "n. 邮件（复数）| 이메일",
+     "immediately": "adv. 立刻 | 바로"
+    },
+    "kg": {
+     "그가": "他 + 가",
+     "답장을": "回信 + 을",
+     "안": "不",
+     "한": "하다 + ㄴ",
+     "게": "것이",
+     "이상하다": "奇怪",
+     "그는": "他 + 는",
+     "보통": "通常",
+     "이메일에": "邮件 + 에",
+     "바로": "马上",
+     "답한다": "답하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "It is + adj. + that…",
+      "d": "it 作形式主语，真正主语是 that 从句：It is odd/strange/clear that…",
+      "ex": [
+       {
+        "en": "It's strange that she left.",
+        "zh": "她离开了，真奇怪。",
+        "ko": "그녀가 떠난 것이 이상하다."
+       },
+       {
+        "en": "It is clear that we need help.",
+        "zh": "显然我们需要帮助。",
+        "ko": "우리가 도움이 필요한 것은 분명하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "an_mot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Three is an odd number.",
+    "src": "",
+    "zh": "三是奇数。",
+    "ko": "3은 홀수다.",
+    "g": {
+     "three": "num. 三 | 3",
+     "odd": "adj. 奇数的 | 홀",
+     "number": "n. 数 | 수"
+    },
+    "kg": {
+     "3은": "三 + 은",
+     "홀수다": "奇数 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "odd number",
+    "zh": "奇数",
+    "ko": "홀수"
+   },
+   {
+    "en": "odd jobs",
+    "zh": "零活",
+    "ko": "잡일"
+   }
+  ]
+ },
+ {
+  "w": "mean",
+  "ipa": "/miːn/",
+  "pos": "v./adj./n.",
+  "zh": "意思是；打算；吝啬的；刻薄的；平均数",
+  "ko": "의미하다；의도하다；인색한；못된；평균",
+  "kor": "pyeonggyun",
+  "mn": {
+   "r": "古英语 mænan“意指”；另源“普通的；中间的”",
+   "d": "动词“意思是”（meaning 意义）；形容词“小气、刻薄”；数学“平均值”（means 手段）。mean to do 打算；the mean average 平均数。",
+   "fam": [
+    "signify 意味",
+    "stingy 吝啬的",
+    "average 平均数"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The mean score was 6.5, which means most students did quite well.",
+    "src": "雅思风格",
+    "zh": "平均分是 6.5，这意味着大多数学生考得相当好。",
+    "ko": "평균 점수는 6.5점이었고 이는 대부분의 학생들이 꽤 잘했다는 뜻이다.",
+    "g": {
+     "mean": "adj. 平均的 | 평균",
+     "score": "n. 分数 | 점수",
+     "which": "pron. 这（指前句）| 이는",
+     "means": "v. 意味着 | 뜻이다",
+     "most": "adj. 大多数 | 대부분",
+     "students": "n. 学生（复数）| 학생들",
+     "did": "v. 做（do 过去式）| 했다",
+     "quite": "adv. 相当 | 꽤",
+     "well": "adv. 好 | 잘"
+    },
+    "kg": {
+     "평균": "平均",
+     "점수는": "分数 + 는",
+     "6.5점이었고": "6.5 分 + 이었고",
+     "이는": "这 + 는",
+     "대부분의": "大部分 + 의",
+     "학생들이": "学生们 + 이",
+     "꽤": "相当",
+     "잘했다는": "잘하다 过去 + 다는",
+     "뜻이다": "意思 + 이다"
+    },
+    "gram": [
+     {
+      "t": "mean doing 与 mean to do",
+      "d": "mean doing = 意味着；mean to do = 打算做。",
+      "ex": [
+       {
+        "en": "Missing the bus means walking.",
+        "zh": "错过公交就意味着得走路。",
+        "ko": "버스를 놓치면 걸어야 한다."
+       },
+       {
+        "en": "I didn't mean to hurt you.",
+        "zh": "我不是故意伤害你的。",
+        "ko": "너를 다치게 할 생각은 없었어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't be so mean to your sister.",
+    "src": "",
+    "zh": "别对你妹妹那么刻薄。",
+    "ko": "여동생한테 그렇게 못되게 굴지 마.",
+    "g": {
+     "mean": "adj. 刻薄的 | 못된",
+     "your": "pron. 你的 | 너의",
+     "sister": "n. 妹妹 | 여동생"
+    },
+    "kg": {
+     "여동생한테": "妹妹 + 한테",
+     "그렇게": "那样",
+     "못되게": "못되다（坏）+ 게",
+     "굴지": "굴다 + 지",
+     "마": "말다（别）"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether",
+     "ge",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mean to do",
+    "zh": "打算做",
+    "ko": "~할 작정이다"
+   },
+   {
+    "en": "the mean",
+    "zh": "平均值",
+    "ko": "평균"
+   }
+  ]
+ },
+ {
+  "w": "double",
+  "ipa": "/ˈdʌbl/",
+  "pos": "adj./v./n.",
+  "zh": "两倍的；双的；使加倍；两倍；替身",
+  "ko": "두 배의；이중의；두 배로 되다；대역",
+  "kor": "du bae",
+  "mn": {
+   "r": "拉丁语 duplus“双倍”",
+   "d": "du＝二（dual 双重的、duet 二重唱）。double room 双人房；double the amount 两倍数量；prices doubled 价格翻倍。雅思图表题常用。",
+   "fam": [
+    "twice 两倍",
+    "dual 双重的",
+    "single 单一的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The number of students learning Korean doubled between 2015 and 2020.",
+    "src": "雅思风格",
+    "zh": "2015 年至 2020 年间，学习韩语的学生人数翻了一番。",
+    "ko": "2015년에서 2020년 사이에 한국어를 배우는 학생 수가 두 배로 늘었다.",
+    "g": {
+     "number": "n. 数量 | 수",
+     "students": "n. 学生（复数）| 학생",
+     "learning": "v. 学习（现在分词）| 배우는",
+     "korean": "n. 韩语 | 한국어",
+     "doubled": "v. 翻倍（过去式）| 두 배로 늘었다",
+     "between": "prep. 在……之间 | ~사이에"
+    },
+    "kg": {
+     "2015년에서": "2015 年 + 에서",
+     "2020년": "2020 年",
+     "사이에": "之间 + 에",
+     "한국어를": "韩国语 + 를",
+     "배우는": "배우다 + 는",
+     "학생": "学生",
+     "수가": "数 + 가",
+     "두": "两",
+     "배로": "倍 + 로",
+     "늘었다": "늘다 过去式"
+    },
+    "gram": [
+     {
+      "t": "倍数表达",
+      "d": "double = 增加到两倍；triple = 三倍；“A 是 B 的 n 倍”：A is n times as big as B / n times bigger than B。",
+      "ex": [
+       {
+        "en": "Prices have doubled.",
+        "zh": "价格翻了一番。",
+        "ko": "가격이 두 배가 되었다."
+       },
+       {
+        "en": "This room is three times as big as that one.",
+        "zh": "这个房间是那个的三倍大。",
+        "ko": "이 방은 저 방보다 세 배 크다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I'd like a double room.",
+    "src": "",
+    "zh": "我想要一间双人房。",
+    "ko": "더블 룸으로 주세요.",
+    "g": {
+     "like": "v. 想要（would like）| 원하다",
+     "double": "adj. 双人的 | 더블",
+     "room": "n. 房间 | 룸"
+    },
+    "kg": {
+     "더블": "双人",
+     "룸으로": "房间 + 으로",
+     "주세요": "주다 + 세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "double room",
+    "zh": "双人房",
+    "ko": "더블 룸"
+   },
+   {
+    "en": "double the number",
+    "zh": "数量翻倍",
+    "ko": "수를 두 배로"
+   }
+  ]
+ },
+ {
+  "w": "triple",
+  "ipa": "/ˈtrɪpl/",
+  "pos": "adj./v.",
+  "zh": "三倍的；三重的；增至三倍",
+  "ko": "세 배의；삼중의；세 배가 되다",
+  "kor": "se bae",
+  "mn": {
+   "r": "tri(三) + -ple(倍)",
+   "d": "tri＝三（triangle 三角形、tricycle 三轮车）。triple jump 三级跳远；triple the cost 费用增至三倍。",
+   "fam": [
+    "threefold 三倍的",
+    "double 两倍的",
+    "quadruple 四倍的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Since the new metro line opened, the number of visitors to the museum has tripled.",
+    "src": "雅思风格",
+    "zh": "自从新地铁线开通以来，博物馆的游客数量增加到了三倍。",
+    "ko": "새 지하철 노선이 개통된 이후 박물관 방문객 수가 세 배로 늘었다.",
+    "g": {
+     "since": "conj. 自从 | ~이후",
+     "new": "adj. 新的 | 새",
+     "metro": "n. 地铁 | 지하철",
+     "line": "n. 线路 | 노선",
+     "opened": "v. 开通（过去式）| 개통되었다",
+     "number": "n. 数量 | 수",
+     "visitors": "n. 游客（复数）| 방문객",
+     "museum": "n. 博物馆 | 박물관",
+     "tripled": "v. 增至三倍（过去分词）| 세 배로 늘었다"
+    },
+    "kg": {
+     "새": "新",
+     "지하철": "地下铁",
+     "노선이": "路线 + 이",
+     "개통된": "개통되다 + ㄴ",
+     "이후": "以后",
+     "박물관": "博物馆",
+     "방문객": "访问客",
+     "수가": "数 + 가",
+     "세": "三",
+     "배로": "倍 + 로",
+     "늘었다": "늘다 过去式"
+    },
+    "gram": [
+     {
+      "t": "since + 过去时，主句完成时",
+      "d": "since + 过去时间点/过去时从句，主句用现在完成时。",
+      "ex": [
+       {
+        "en": "I have known her since 2010.",
+        "zh": "我从 2010 年就认识她了。",
+        "ko": "나는 2010년부터 그녀를 알았다."
+       },
+       {
+        "en": "He has lived here since he was born.",
+        "zh": "他从出生起就住在这里。",
+        "ko": "그는 태어난 이후로 여기서 살았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She won the triple jump.",
+    "src": "",
+    "zh": "她赢了三级跳远。",
+    "ko": "그녀는 세단뛰기에서 우승했다.",
+    "g": {
+     "won": "v. 赢（win 过去式）| 우승했다",
+     "triple": "adj. 三重的 | 세단",
+     "jump": "n. 跳 | 뛰기"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "세단뛰기에서": "三级跳 + 에서",
+     "우승했다": "우승하다（优胜）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "triple jump",
+    "zh": "三级跳远",
+    "ko": "세단뛰기"
+   }
+  ]
+ },
+ {
+  "w": "quadruple",
+  "ipa": "/ˈkwɒdrʊpl/",
+  "pos": "adj./v.",
+  "zh": "四倍的；四重的；增至四倍",
+  "ko": "네 배의；네 배가 되다",
+  "kor": "ne bae",
+  "mn": {
+   "r": "quadr(四) + -uple(倍)",
+   "d": "quadr＝四（quarter 四分之一、square 正方形原自 ex-quadra）。quadruple 增加到四倍。同类：single, double, triple, quadruple。",
+   "fam": [
+    "fourfold 四倍的",
+    "triple 三倍的",
+    "multiply 成倍增加"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Online sales quadrupled over the decade while sales in shops fell.",
+    "src": "雅思风格",
+    "zh": "在这十年间，网上销售额增至四倍，而实体店的销售额下降了。",
+    "ko": "지난 10년 동안 온라인 판매는 네 배로 늘어난 반면 매장 판매는 감소했다.",
+    "g": {
+     "online": "adj. 在线的 | 온라인",
+     "sales": "n. 销售额（复数）| 판매",
+     "quadrupled": "v. 增至四倍（过去式）| 네 배로 늘었다",
+     "over": "prep. 在……期间 | ~동안",
+     "decade": "n. 十年 | 10년",
+     "while": "conj. 而 | ~반면",
+     "shops": "n. 商店（复数）| 매장",
+     "fell": "v. 下降（fall 过去式）| 감소했다"
+    },
+    "kg": {
+     "지난": "过去的",
+     "10년": "十年",
+     "동안": "期间",
+     "온라인": "在线",
+     "판매는": "销售 + 는",
+     "네": "四",
+     "배로": "倍 + 로",
+     "늘어난": "늘어나다 + ㄴ",
+     "반면": "反面（而）",
+     "매장": "卖场",
+     "감소했다": "감소하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "while 表对比",
+      "d": "while 可表示对比“而”，连接两个相反的情况（雅思图表题常用）。",
+      "ex": [
+       {
+        "en": "I like tea, while my wife likes coffee.",
+        "zh": "我喜欢茶，而我妻子喜欢咖啡。",
+        "ko": "나는 차를 좋아하는 반면 아내는 커피를 좋아한다."
+       },
+       {
+        "en": "Sales rose in May, while profits fell.",
+        "zh": "五月销量上升，而利润下降。",
+        "ko": "5월에 판매는 늘었지만 이익은 줄었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "banmyeon",
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The price has quadrupled.",
+    "src": "",
+    "zh": "价格涨到了原来的四倍。",
+    "ko": "가격이 네 배가 되었다.",
+    "g": {
+     "price": "n. 价格 | 가격",
+     "quadrupled": "v. 增至四倍（过去分词）| 네 배가 되었다"
+    },
+    "kg": {
+     "가격이": "价格 + 이",
+     "네": "四",
+     "배가": "倍 + 가",
+     "되었다": "되다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "quadruple in size",
+    "zh": "扩大至四倍",
+    "ko": "크기가 네 배로 되다"
+   }
+  ]
+ },
+ {
+  "w": "multiple",
+  "ipa": "/ˈmʌltɪpl/",
+  "pos": "adj./n.",
+  "zh": "多个的；多种的；倍数",
+  "ko": "다수의；다양한；배수",
+  "kor": "dasuui",
+  "mn": {
+   "r": "multi(多) + -ple(倍)",
+   "d": "multiple choice 多项选择题；multiple injuries 多处受伤；数学中 10 is a multiple of 5（10 是 5 的倍数）。multiply v. 乘。",
+   "fam": [
+    "many 许多",
+    "numerous 众多的",
+    "single 单一的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The test consists of forty multiple-choice questions and one short essay.",
+    "src": "雅思风格",
+    "zh": "这次考试由四十道多项选择题和一篇短文组成。",
+    "ko": "그 시험은 객관식 문제 40개와 짧은 에세이 하나로 구성되어 있다.",
+    "g": {
+     "test": "n. 考试 | 시험",
+     "consists": "v. 由……组成（consist of）| 구성되어 있다",
+     "forty": "num. 四十 | 40",
+     "multiple-choice": "adj. 多项选择的 | 객관식",
+     "questions": "n. 题目（复数）| 문제",
+     "one": "num. 一 | 하나",
+     "short": "adj. 短的 | 짧은",
+     "essay": "n. 短文 | 에세이"
+    },
+    "kg": {
+     "그": "那个",
+     "시험은": "考试 + 은",
+     "객관식": "客观式",
+     "문제": "问题",
+     "40개와": "40 个 + 와",
+     "짧은": "短的",
+     "에세이": "论文",
+     "하나로": "一个 + 로",
+     "구성되어": "구성되다 + 어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "consist of",
+      "d": "consist of = 由……组成（不用被动、不用进行时）；= be made up of。",
+      "ex": [
+       {
+        "en": "The team consists of five people.",
+        "zh": "这个团队由五个人组成。",
+        "ko": "그 팀은 다섯 명으로 구성된다."
+       },
+       {
+        "en": "The class is made up of 20 students.",
+        "zh": "这个班由 20 名学生组成。",
+        "ko": "그 반은 20명의 학생으로 이루어져 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Twelve is a multiple of three.",
+    "src": "",
+    "zh": "十二是三的倍数。",
+    "ko": "12는 3의 배수다.",
+    "g": {
+     "twelve": "num. 十二 | 12",
+     "multiple": "n. 倍数 | 배수",
+     "three": "num. 三 | 3"
+    },
+    "kg": {
+     "12는": "十二 + 는",
+     "3의": "三 + 의",
+     "배수다": "倍数 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "multiple choice",
+    "zh": "多项选择",
+    "ko": "객관식"
+   }
+  ]
+ },
+ {
+  "w": "maximum",
+  "ipa": "/ˈmæksɪməm/",
+  "pos": "n./adj.",
+  "zh": "最大量；最大限度；最大的",
+  "ko": "최대；최고；최대의",
+  "kor": "choedae",
+  "mn": {
+   "r": "拉丁语 maximus“最大的”",
+   "d": "max＝最大（magnus 大的最高级）。复数 maxima 或 maximums。a maximum of 最多……；maximum temperature 最高气温；maximise v. 使最大化。",
+   "fam": [
+    "most 最多",
+    "peak 顶峰",
+    "minimum 最小值"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Each class has a maximum of twenty students, so teachers can give individual attention.",
+    "src": "雅思风格",
+    "zh": "每个班最多二十名学生，所以老师能给予个别关注。",
+    "ko": "각 학급은 최대 20명의 학생으로 구성되어 교사가 개별적인 관심을 기울일 수 있다.",
+    "g": {
+     "each": "det. 每个 | 각",
+     "class": "n. 班级 | 학급",
+     "maximum": "n. 最大量 | 최대",
+     "twenty": "num. 二十 | 20",
+     "students": "n. 学生（复数）| 학생",
+     "teachers": "n. 老师（复数）| 교사",
+     "give": "v. 给予 | 기울이다",
+     "individual": "adj. 个别的 | 개별적인",
+     "attention": "n. 关注 | 관심"
+    },
+    "kg": {
+     "각": "各",
+     "학급은": "学级 + 은",
+     "최대": "最大",
+     "20명의": "20 名 + 의",
+     "학생으로": "学生 + 으로",
+     "구성되어": "구성되다 + 어",
+     "교사가": "教师 + 가",
+     "개별적인": "个别的",
+     "관심을": "关心 + 을",
+     "기울일": "기울이다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "a maximum / minimum of",
+      "d": "a maximum of = 最多；a minimum of = 至少。",
+      "ex": [
+       {
+        "en": "You can take a maximum of 2 bags.",
+        "zh": "你最多可以带两个包。",
+        "ko": "가방은 최대 2개까지 가져갈 수 있다."
+       },
+       {
+        "en": "It takes a minimum of three days.",
+        "zh": "至少需要三天。",
+        "ko": "최소 3일이 걸린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Turn the heat to maximum.",
+    "src": "",
+    "zh": "把火力开到最大。",
+    "ko": "불을 최대로 올려라.",
+    "g": {
+     "turn": "v. 调 | 올리다",
+     "heat": "n. 热度 | 불",
+     "maximum": "n. 最大 | 최대"
+    },
+    "kg": {
+     "불을": "火 + 을",
+     "최대로": "最大 + 로",
+     "올려라": "올리다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a maximum of",
+    "zh": "最多",
+    "ko": "최대"
+   },
+   {
+    "en": "maximum speed",
+    "zh": "最高速度",
+    "ko": "최고 속도"
+   }
+  ]
+ },
+ {
+  "w": "minimum",
+  "ipa": "/ˈmɪnɪməm/",
+  "pos": "n./adj.",
+  "zh": "最小量；最低限度；最小的",
+  "ko": "최소；최저；최소의",
+  "kor": "choeso",
+  "mn": {
+   "r": "拉丁语 minimus“最小的”",
+   "d": "min＝小。minimum wage 最低工资；keep… to a minimum 把……减到最低；minimal adj. 极少的；minimise v. 使最小化。",
+   "fam": [
+    "least 最少",
+    "lowest 最低的",
+    "maximum 最大值"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Applicants need a minimum score of 6.5 in IELTS to enter the course.",
+    "src": "雅思风格",
+    "zh": "申请者雅思至少需要 6.5 分才能入读该课程。",
+    "ko": "지원자는 그 과정에 입학하려면 IELTS 최소 6.5점이 필요하다.",
+    "g": {
+     "applicants": "n. 申请者（复数）| 지원자",
+     "need": "v. 需要 | 필요하다",
+     "minimum": "adj. 最低的 | 최소",
+     "score": "n. 分数 | 점",
+     "ielts": "n. 雅思 | IELTS",
+     "enter": "v. 进入 | 입학하다",
+     "course": "n. 课程 | 과정"
+    },
+    "kg": {
+     "지원자는": "志愿者（申请人）+ 는",
+     "그": "那个",
+     "과정에": "课程 + 에",
+     "입학하려면": "입학하다 + 려면",
+     "IELTS": "雅思",
+     "최소": "最少",
+     "6.5점이": "6.5 分 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "keep sth to a minimum",
+      "d": "keep sth to a minimum = 把……控制在最低限度。",
+      "ex": [
+       {
+        "en": "Keep noise to a minimum.",
+        "zh": "请尽量保持安静。",
+        "ko": "소음을 최소한으로 해 주세요."
+       },
+       {
+        "en": "We kept costs to a minimum.",
+        "zh": "我们把成本降到了最低。",
+        "ko": "우리는 비용을 최소화했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeomyeon",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The minimum wage has gone up.",
+    "src": "",
+    "zh": "最低工资上调了。",
+    "ko": "최저 임금이 올랐다.",
+    "g": {
+     "minimum": "adj. 最低的 | 최저",
+     "wage": "n. 工资 | 임금",
+     "gone": "v. 上涨（go up）| 올랐다"
+    },
+    "kg": {
+     "최저": "最低",
+     "임금이": "工资 + 이",
+     "올랐다": "오르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "minimum wage",
+    "zh": "最低工资",
+    "ko": "최저 임금"
+   },
+   {
+    "en": "keep to a minimum",
+    "zh": "减到最低",
+    "ko": "최소한으로 하다"
+   }
+  ]
+ },
+ {
+  "w": "approximately",
+  "ipa": "/əˈprɒksɪmətli/",
+  "pos": "adv.",
+  "zh": "大约；近似地",
+  "ko": "대략；약",
+  "kor": "daeryak",
+  "mn": {
+   "r": "ap(向) + proxim(接近) + -ate + -ly",
+   "d": "proxim＝接近（proximity 邻近）。“接近于某个数”＝大约。approximate adj. 近似的；雅思图表题替换 about/around 的高分词。",
+   "fam": [
+    "about 大约",
+    "roughly 粗略地",
+    "exactly 精确地"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Approximately sixty per cent of graduates find a job within six months.",
+    "src": "雅思风格",
+    "zh": "大约百分之六十的毕业生在六个月内找到工作。",
+    "ko": "졸업생의 약 60퍼센트가 6개월 이내에 일자리를 구한다.",
+    "g": {
+     "approximately": "adv. 大约 | 약",
+     "sixty": "num. 六十 | 60",
+     "per": "prep. 每（per cent 百分之）| 퍼",
+     "cent": "n. 百（per cent）| 센트",
+     "graduates": "n. 毕业生（复数）| 졸업생",
+     "find": "v. 找到 | 구하다",
+     "job": "n. 工作 | 일자리",
+     "within": "prep. 在……之内 | ~이내에",
+     "six": "num. 六 | 6",
+     "months": "n. 月（复数）| 개월"
+    },
+    "kg": {
+     "졸업생의": "毕业生 + 의",
+     "약": "约",
+     "60퍼센트가": "60% + 가",
+     "6개월": "六个月",
+     "이내에": "以内 + 에",
+     "일자리를": "工作 + 를",
+     "구한다": "구하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "百分比作主语的谓语",
+      "d": "percentage/per cent of + 名词：谓语数与 of 后名词一致。",
+      "ex": [
+       {
+        "en": "60% of the students are girls.",
+        "zh": "60% 的学生是女生。",
+        "ko": "학생의 60%가 여학생이다."
+       },
+       {
+        "en": "30% of the land is forest.",
+        "zh": "30% 的土地是森林。",
+        "ko": "국토의 30%가 숲이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It takes approximately two hours.",
+    "src": "",
+    "zh": "大约需要两个小时。",
+    "ko": "대략 두 시간이 걸린다.",
+    "g": {
+     "takes": "v. 花费 | 걸리다",
+     "approximately": "adv. 大约 | 대략",
+     "two": "num. 二 | 두",
+     "hours": "n. 小时（复数）| 시간"
+    },
+    "kg": {
+     "대략": "大略",
+     "두": "两",
+     "시간이": "时间 + 이",
+     "걸린다": "걸리다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "approximately equal",
+    "zh": "近似相等",
+    "ko": "거의 같은"
+   }
+  ]
+ },
+ {
+  "w": "chart",
+  "ipa": "/tʃɑːt/",
+  "pos": "n./v.",
+  "zh": "图表；航海图；排行榜；绘制图表；记录",
+  "ko": "도표；차트；해도；순위표；기록하다",
+  "kor": "dopyo",
+  "mn": {
+   "r": "拉丁语 charta“纸”",
+   "d": "与 card（卡片）同源：“画在纸上的图”＝图表。pie chart 饼图；bar chart 柱状图；flow chart 流程图；top the charts 登上排行榜榜首。雅思小作文核心词。",
+   "fam": [
+    "graph 图表",
+    "diagram 图解",
+    "table 表格"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The pie chart shows how students spend their money each month.",
+    "src": "雅思风格",
+    "zh": "这张饼图显示了学生每月如何花钱。",
+    "ko": "그 원그래프는 학생들이 매달 돈을 어떻게 쓰는지 보여 준다.",
+    "g": {
+     "pie": "n. 馅饼（pie chart 饼图）| 원",
+     "chart": "n. 图表 | 그래프",
+     "shows": "v. 显示 | 보여 주다",
+     "how": "adv. 如何 | 어떻게",
+     "students": "n. 学生（复数）| 학생들",
+     "spend": "v. 花费 | 쓰다",
+     "their": "pron. 他们的 | 그들의",
+     "money": "n. 钱 | 돈",
+     "each": "det. 每个 | 매",
+     "month": "n. 月 | 달"
+    },
+    "kg": {
+     "그": "那个",
+     "원그래프는": "圆形图 + 는",
+     "학생들이": "学生们 + 이",
+     "매달": "每月",
+     "돈을": "钱 + 을",
+     "어떻게": "怎样",
+     "쓰는지": "쓰다 + 는지",
+     "보여": "보이다 + 어",
+     "준다": "주다 现在时"
+    },
+    "gram": [
+     {
+      "t": "雅思小作文开头",
+      "d": "The chart/graph/table shows/illustrates/compares… 是小作文的标准开头句型。",
+      "ex": [
+       {
+        "en": "The graph illustrates changes in population.",
+        "zh": "这张图展示了人口的变化。",
+        "ko": "그 그래프는 인구 변화를 보여 준다."
+       },
+       {
+        "en": "The table compares prices in three cities.",
+        "zh": "这张表比较了三个城市的价格。",
+        "ko": "그 표는 세 도시의 가격을 비교한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "ji_whether",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The song topped the charts.",
+    "src": "",
+    "zh": "这首歌登上了排行榜榜首。",
+    "ko": "그 노래는 차트 1위에 올랐다.",
+    "g": {
+     "song": "n. 歌曲 | 노래",
+     "topped": "v. 位居榜首（过去式）| 1위에 올랐다",
+     "charts": "n. 排行榜（复数）| 차트"
+    },
+    "kg": {
+     "그": "那个",
+     "노래는": "歌 + 는",
+     "차트": "排行榜",
+     "1위에": "第一位 + 에",
+     "올랐다": "오르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pie chart",
+    "zh": "饼图",
+    "ko": "원그래프"
+   },
+   {
+    "en": "bar chart",
+    "zh": "柱状图",
+    "ko": "막대그래프"
+   }
+  ]
+ },
+ {
+  "w": "graph",
+  "ipa": "/ɡrɑːf/",
+  "pos": "n.",
+  "zh": "曲线图；图表",
+  "ko": "그래프；도표",
+  "kor": "geuraepeu",
+  "mn": {
+   "r": "graphic formula 的缩写",
+   "d": "graph＝写、画（photograph 照片、autograph 签名）。line graph 线形图；the graph rises steadily 曲线稳步上升；graphic adj. 图形的；生动的。",
+   "fam": [
+    "chart 图表",
+    "diagram 图解",
+    "curve 曲线"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The line graph shows a steady rise in the number of people learning online.",
+    "src": "雅思风格",
+    "zh": "线形图显示在线学习的人数稳步上升。",
+    "ko": "그 선 그래프는 온라인으로 공부하는 사람의 수가 꾸준히 증가했음을 보여 준다.",
+    "g": {
+     "line": "n. 线 | 선",
+     "graph": "n. 图表 | 그래프",
+     "shows": "v. 显示 | 보여 주다",
+     "steady": "adj. 稳步的 | 꾸준한",
+     "rise": "n. 上升 | 증가",
+     "number": "n. 数量 | 수",
+     "people": "n. 人们 | 사람",
+     "learning": "v. 学习（现在分词）| 공부하는",
+     "online": "adv. 在线 | 온라인으로"
+    },
+    "kg": {
+     "그": "那个",
+     "선": "线",
+     "그래프는": "图表 + 는",
+     "온라인으로": "在线 + 으로",
+     "공부하는": "공부하다 + 는",
+     "사람의": "人 + 의",
+     "수가": "数 + 가",
+     "꾸준히": "持续地",
+     "증가했음을": "증가하다 过去 + 음 + 을",
+     "보여": "보이다 + 어",
+     "준다": "주다 现在时"
+    },
+    "gram": [
+     {
+      "t": "a rise/fall in sth",
+      "d": "a rise/increase/fall/drop in + 名词 = ……的上升/下降（注意用 in）。",
+      "ex": [
+       {
+        "en": "There was a sharp fall in sales.",
+        "zh": "销量急剧下降。",
+        "ko": "판매량이 급격히 감소했다."
+       },
+       {
+        "en": "a slight increase in price",
+        "zh": "价格小幅上涨",
+        "ko": "가격의 소폭 상승"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Draw a graph of the results.",
+    "src": "",
+    "zh": "把结果画成曲线图。",
+    "ko": "결과를 그래프로 그려라.",
+    "g": {
+     "draw": "v. 画 | 그리다",
+     "graph": "n. 图表 | 그래프",
+     "results": "n. 结果（复数）| 결과"
+    },
+    "kg": {
+     "결과를": "结果 + 를",
+     "그래프로": "图表 + 로",
+     "그려라": "그리다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "line graph",
+    "zh": "线形图",
+    "ko": "선 그래프"
+   }
+  ]
+ }
+]
