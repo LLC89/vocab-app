@@ -1,0 +1,2871 @@
+[
+ {
+  "w": "descendant",
+  "ipa": "/dɪˈsendənt/",
+  "pos": "n.",
+  "zh": "后代；后裔；派生物",
+  "ko": "후손；자손",
+  "kor": "huson",
+  "mn": {
+   "r": "de(向下) + scend(爬) + -ant",
+   "d": "scend＝攀爬：ascend 上升、descend 下降。家谱往“下”延伸的人＝后代。反义 ancestor 祖先。",
+   "fam": [
+    "descend 下降；传下",
+    "offspring 子女",
+    "ancestor 祖先"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some people in the village claim to be direct descendants of the famous poet.",
+    "src": "雅思风格",
+    "zh": "村里有些人声称自己是那位著名诗人的直系后代。",
+    "ko": "그 마을의 몇몇 사람들은 자신들이 그 유명한 시인의 직계 후손이라고 주장한다.",
+    "g": {
+     "some": "adj. 一些 | 몇몇",
+     "people": "n. 人们 | 사람들",
+     "village": "n. 村庄 | 마을",
+     "claim": "v. 声称 | 주장하다",
+     "direct": "adj. 直系的 | 직계",
+     "descendants": "n. 后代（复数）| 후손",
+     "famous": "adj. 著名的 | 유명한",
+     "poet": "n. 诗人 | 시인"
+    },
+    "kg": {
+     "그": "那个",
+     "마을의": "村 + 의",
+     "몇몇": "几个",
+     "사람들은": "人们 + 은",
+     "자신들이": "自身们 + 이",
+     "유명한": "有名的",
+     "시인의": "诗人 + 의",
+     "직계": "直系",
+     "후손이라고": "后孙 + 이라고（引用）",
+     "주장한다": "주장하다（主张）现在时"
+    },
+    "gram": [
+     {
+      "t": "claim to do",
+      "d": "claim to do / claim that … = 声称；常暗示说话者未必相信。",
+      "ex": [
+       {
+        "en": "He claims to know the president.",
+        "zh": "他声称认识总统。",
+        "ko": "그는 대통령을 안다고 주장한다."
+       },
+       {
+        "en": "She claimed that she was innocent.",
+        "zh": "她声称自己是无辜的。",
+        "ko": "그녀는 자신이 결백하다고 주장했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They are descendants of farmers.",
+    "src": "",
+    "zh": "他们是农民的后代。",
+    "ko": "그들은 농부의 후손이다.",
+    "g": {
+     "they": "pron. 他们 | 그들",
+     "descendants": "n. 后代（复数）| 후손",
+     "farmers": "n. 农民（复数）| 농부"
+    },
+    "kg": {
+     "그들은": "그들 + 은",
+     "농부의": "农夫 + 의",
+     "후손이다": "后孙 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "direct descendant",
+    "zh": "直系后代",
+    "ko": "직계 후손"
+   }
+  ]
+ },
+ {
+  "w": "offspring",
+  "ipa": "/ˈɒfsprɪŋ/",
+  "pos": "n.",
+  "zh": "后代；子女；（动物的）幼崽",
+  "ko": "자식；새끼；자손",
+  "kor": "saekki",
+  "mn": {
+   "r": "off(离开) + spring(跳出；涌出)",
+   "d": "从父母身上“跳出来(spring off)”的＝后代。单复数同形：one offspring / many offspring。",
+   "fam": [
+    "descendant 后代",
+    "young 幼崽",
+    "children 子女"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A female rabbit can produce dozens of offspring in a single year.",
+    "src": "雅思风格",
+    "zh": "一只母兔一年能生几十只幼崽。",
+    "ko": "암컷 토끼 한 마리는 1년에 수십 마리의 새끼를 낳을 수 있다.",
+    "g": {
+     "female": "adj. 雌性的 | 암컷",
+     "rabbit": "n. 兔子 | 토끼",
+     "produce": "v. 生育 | 낳다",
+     "dozens": "n. 几十 | 수십",
+     "offspring": "n. 幼崽 | 새끼",
+     "single": "adj. 单个的 | 한",
+     "year": "n. 年 | 해"
+    },
+    "kg": {
+     "암컷": "雌性",
+     "토끼": "兔子",
+     "한": "一",
+     "마리는": "只 + 는",
+     "1년에": "1年 + 에",
+     "수십": "数十",
+     "마리의": "只 + 의",
+     "새끼를": "새끼（幼崽）+ 를",
+     "낳을": "낳다（生）+ 을",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "dozens of",
+      "d": "a dozen = 十二个；dozens of = 几十个、许多（不定数）。有具体数字时：two dozen eggs（不加 s 和 of）。",
+      "ex": [
+       {
+        "en": "I've told you dozens of times!",
+        "zh": "我跟你说了几十遍了！",
+        "ko": "내가 수십 번 말했잖아!"
+       },
+       {
+        "en": "She bought two dozen eggs.",
+        "zh": "她买了两打鸡蛋。",
+        "ko": "그녀는 달걀 두 다스를 샀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Parents protect their offspring.",
+    "src": "",
+    "zh": "父母保护他们的孩子。",
+    "ko": "부모는 자식을 보호한다.",
+    "g": {
+     "parents": "n. 父母（复数）| 부모",
+     "protect": "v. 保护 | 보호하다",
+     "their": "pron. 他们的 | 그들의",
+     "offspring": "n. 子女 | 자식"
+    },
+    "kg": {
+     "부모는": "父母 + 는",
+     "자식을": "子息 + 을",
+     "보호한다": "보호하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "produce offspring",
+    "zh": "繁殖后代",
+    "ko": "새끼를 낳다"
+   }
+  ]
+ },
+ {
+  "w": "subgroup",
+  "ipa": "/ˈsʌbɡruːp/",
+  "pos": "n.",
+  "zh": "小组；子群；亚群",
+  "ko": "하위 집단；소집단",
+  "kor": "hawi jipdan",
+  "mn": {
+   "r": "sub(下面) + group(组)",
+   "d": "sub＝在下面：subway 地铁、submarine 潜艇、subtitle 字幕。subgroup 大组下面的小组；同类：subspecies 亚种、subcategory 子类。",
+   "fam": [
+    "group 组",
+    "subspecies 亚种",
+    "category 类别"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The researchers divided the patients into three subgroups according to their age.",
+    "src": "雅思风格",
+    "zh": "研究人员按年龄把病人分成了三个小组。",
+    "ko": "연구자들은 환자들을 나이에 따라 세 개의 하위 집단으로 나누었다.",
+    "g": {
+     "researchers": "n. 研究人员（复数）| 연구자들",
+     "divided": "v. 划分（过去式）| 나누었다",
+     "patients": "n. 病人（复数）| 환자들",
+     "into": "prep. 成为 | ~으로",
+     "three": "num. 三 | 세",
+     "subgroups": "n. 小组（复数）| 하위 집단",
+     "according": "adv. 根据（according to）| ~에 따라",
+     "their": "pron. 他们的 | 그들의"
+    },
+    "kg": {
+     "연구자들은": "研究者们 + 은",
+     "환자들을": "患者们 + 을",
+     "나이에": "나이（年龄）+ 에",
+     "따라": "따르다 + 아（根据）",
+     "세": "三",
+     "개의": "个 + 의",
+     "하위": "下位",
+     "집단으로": "集团 + 으로",
+     "나누었다": "나누다（分）过去式"
+    },
+    "gram": [
+     {
+      "t": "divide … into …",
+      "d": "divide A into B = 把 A 分成 B；被动 be divided into。",
+      "ex": [
+       {
+        "en": "Divide the cake into eight pieces.",
+        "zh": "把蛋糕切成八块。",
+        "ko": "케이크를 여덟 조각으로 나눠라."
+       },
+       {
+        "en": "The book is divided into five parts.",
+        "zh": "这本书分为五部分。",
+        "ko": "이 책은 다섯 부분으로 나뉘어 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttara",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Each subgroup has a leader.",
+    "src": "",
+    "zh": "每个小组都有一个组长。",
+    "ko": "각 소집단에는 리더가 있다.",
+    "g": {
+     "each": "adj. 每个 | 각",
+     "subgroup": "n. 小组 | 소집단",
+     "leader": "n. 组长 | 리더"
+    },
+    "kg": {
+     "각": "各",
+     "소집단에는": "小集团 + 에 + 는",
+     "리더가": "리더 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ethnic subgroup",
+    "zh": "族群分支",
+    "ko": "민족 하위 집단"
+   }
+  ]
+ },
+ {
+  "w": "feed",
+  "ipa": "/fiːd/",
+  "pos": "v./n.",
+  "zh": "喂养；进食；饲料；（网络）信息流",
+  "ko": "먹이다；먹이；피드",
+  "kor": "meogida",
+  "mn": {
+   "r": "feed ↔ food",
+   "d": "food 食物 → feed 喂（元音变化，像 blood/bleed）。feed on 以……为食；fed up 受够了；news feed 信息流。过去式 fed。",
+   "fam": [
+    "food 食物",
+    "nourish 滋养",
+    "fed up 厌烦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Pandas feed almost entirely on bamboo, eating for up to fourteen hours a day.",
+    "src": "雅思风格",
+    "zh": "大熊猫几乎完全以竹子为食，一天进食长达十四个小时。",
+    "ko": "판다는 거의 대나무만 먹고 살며 하루에 최대 14시간 동안 먹는다.",
+    "g": {
+     "pandas": "n. 熊猫（复数）| 판다",
+     "feed": "v. 进食（feed on 以……为食）| 먹고 살다",
+     "almost": "adv. 几乎 | 거의",
+     "entirely": "adv. 完全地 | 전적으로",
+     "bamboo": "n. 竹子 | 대나무",
+     "eating": "v. 吃（现在分词）| 먹는",
+     "fourteen": "num. 十四 | 14",
+     "hours": "n. 小时（复数）| 시간"
+    },
+    "kg": {
+     "판다는": "熊猫 + 는",
+     "거의": "几乎",
+     "대나무만": "竹子 + 만",
+     "먹고": "먹다 + 고",
+     "살며": "살다 + 며",
+     "하루에": "一天 + 에",
+     "최대": "最大",
+     "14시간": "14小时",
+     "동안": "期间",
+     "먹는다": "먹다 现在时"
+    },
+    "gram": [
+     {
+      "t": "feed on 与 feed sb",
+      "d": "feed on sth = （动物）以……为食；feed sb/sth = 喂养；feed A to B = 把 A 喂给 B。",
+      "ex": [
+       {
+        "en": "Owls feed on mice.",
+        "zh": "猫头鹰以老鼠为食。",
+        "ko": "부엉이는 쥐를 먹고 산다."
+       },
+       {
+        "en": "Don't forget to feed the cat.",
+        "zh": "别忘了喂猫。",
+        "ko": "고양이 밥 주는 거 잊지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "go",
+     "myeo",
+     "daneun"
+    ]
+   },
+   {
+    "en": "I feed my dog twice a day.",
+    "src": "",
+    "zh": "我每天喂狗两次。",
+    "ko": "나는 하루에 두 번 개에게 밥을 준다.",
+    "g": {
+     "feed": "v. 喂 | 먹이다",
+     "twice": "adv. 两次 | 두 번",
+     "day": "n. 天 | 하루"
+    },
+    "kg": {
+     "나는": "나 + 는",
+     "하루에": "一天 + 에",
+     "두": "两",
+     "번": "次",
+     "개에게": "狗 + 에게",
+     "밥을": "饭 + 을",
+     "준다": "주다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "feed on",
+    "zh": "以……为食",
+    "ko": "~을 먹고 살다"
+   },
+   {
+    "en": "be fed up with",
+    "zh": "受够了",
+    "ko": "~에 질리다"
+   }
+  ]
+ },
+ {
+  "w": "breed",
+  "ipa": "/briːd/",
+  "pos": "v./n.",
+  "zh": "繁殖；饲养；培育；品种",
+  "ko": "번식하다；사육하다；품종",
+  "kor": "beonsikhada",
+  "mn": {
+   "r": "breed ↔ brood",
+   "d": "brood 一窝 → breed 繁殖（元音变化）。breed dogs 培育狗；a rare breed 稀有品种；breeding season 繁殖季。过去式 bred。",
+   "fam": [
+    "reproduce 繁殖",
+    "raise 饲养",
+    "species 物种"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many seabirds return to the same island every spring to breed.",
+    "src": "雅思风格",
+    "zh": "许多海鸟每年春天都回到同一座岛上繁殖。",
+    "ko": "많은 바닷새들은 번식하기 위해 매년 봄 같은 섬으로 돌아온다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "seabirds": "n. 海鸟（复数）| 바닷새들",
+     "return": "v. 返回 | 돌아오다",
+     "same": "adj. 同一的 | 같은",
+     "island": "n. 岛 | 섬",
+     "every": "adj. 每个 | 매년",
+     "spring": "n. 春天 | 봄",
+     "breed": "v. 繁殖 | 번식하다"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "바닷새들은": "海鸟们 + 은",
+     "번식하기": "번식하다（繁殖）+ 기",
+     "위해": "为了",
+     "매년": "每年",
+     "봄": "春",
+     "같은": "같다（相同）+ 은",
+     "섬으로": "섬 + 으로",
+     "돌아온다": "돌아오다 现在时"
+    },
+    "gram": [
+     {
+      "t": "the same … (as)",
+      "d": "the same + 名词 = 同一个；the same as … = 和……一样。same 前必须加 the。",
+      "ex": [
+       {
+        "en": "We go to the same school.",
+        "zh": "我们上同一所学校。",
+        "ko": "우리는 같은 학교에 다닌다."
+       },
+       {
+        "en": "My bag is the same as yours.",
+        "zh": "我的包和你的一样。",
+        "ko": "내 가방은 네 것과 똑같다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "What breed is your dog?",
+    "src": "",
+    "zh": "你的狗是什么品种？",
+    "ko": "네 개는 무슨 품종이야?",
+    "g": {
+     "what": "pron. 什么 | 무슨",
+     "breed": "n. 品种 | 품종",
+     "your": "pron. 你的 | 네"
+    },
+    "kg": {
+     "네": "你的",
+     "개는": "狗 + 는",
+     "무슨": "什么",
+     "품종이야": "品种 + 이야"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "breeding season",
+    "zh": "繁殖季节",
+    "ko": "번식기"
+   },
+   {
+    "en": "a rare breed",
+    "zh": "稀有品种",
+    "ko": "희귀 품종"
+   }
+  ]
+ },
+ {
+  "w": "interbreed",
+  "ipa": "/ˌɪntəˈbriːd/",
+  "pos": "v.",
+  "zh": "（不同品种）杂交；混种繁殖",
+  "ko": "이종 교배하다",
+  "kor": "ijong gyobaehada",
+  "mn": {
+   "r": "inter(相互之间) + breed(繁殖)",
+   "d": "inter＝之间：international 国际的、internet 互联网。不同种群“之间”繁殖＝杂交。",
+   "fam": [
+    "crossbreed 杂交",
+    "hybridise 杂交",
+    "breed 繁殖"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Evidence suggests that early humans interbred with Neanderthals tens of thousands of years ago.",
+    "src": "雅思风格",
+    "zh": "证据表明，数万年前早期人类曾与尼安德特人杂交。",
+    "ko": "증거에 따르면 수만 년 전 초기 인류는 네안데르탈인과 이종 교배했다.",
+    "g": {
+     "evidence": "n. 证据 | 증거",
+     "suggests": "v. 表明 | 시사하다",
+     "early": "adj. 早期的 | 초기",
+     "humans": "n. 人类（复数）| 인류",
+     "interbred": "v. 杂交（过去式）| 이종 교배했다",
+     "with": "prep. 与 | ~과",
+     "neanderthals": "n. 尼安德特人（复数）| 네안데르탈인",
+     "tens": "n. 数十 | 수십",
+     "thousands": "n. 数千 | 수천",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "증거에": "证据 + 에",
+     "따르면": "据",
+     "수만": "数万",
+     "년": "年",
+     "전": "前",
+     "초기": "初期",
+     "인류는": "人类 + 는",
+     "네안데르탈인과": "尼安德特人 + 과",
+     "이종": "异种",
+     "교배했다": "교배하다（交配）过去式"
+    },
+    "gram": [
+     {
+      "t": "suggest 的两种含义",
+      "d": "suggest that + 陈述语气 = 表明；suggest that sb (should) do = 建议（虚拟语气）。",
+      "ex": [
+       {
+        "en": "The data suggests that sales are falling.",
+        "zh": "数据表明销量在下降。",
+        "ko": "데이터는 매출이 떨어지고 있음을 보여 준다."
+       },
+       {
+        "en": "I suggest that he see a doctor.",
+        "zh": "我建议他去看医生。",
+        "ko": "그가 병원에 가 보기를 권한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Lions and tigers can interbreed.",
+    "src": "",
+    "zh": "狮子和老虎可以杂交。",
+    "ko": "사자와 호랑이는 이종 교배할 수 있다.",
+    "g": {
+     "lions": "n. 狮子（复数）| 사자",
+     "tigers": "n. 老虎（复数）| 호랑이",
+     "interbreed": "v. 杂交 | 이종 교배하다"
+    },
+    "kg": {
+     "사자와": "狮子 + 와",
+     "호랑이는": "老虎 + 는",
+     "이종": "异种",
+     "교배할": "교배하다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_wa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "interbreed with",
+    "zh": "与……杂交",
+    "ko": "~과 교배하다"
+   }
+  ]
+ },
+ {
+  "w": "hybridise",
+  "ipa": "/ˈhaɪbrɪdaɪz/",
+  "pos": "v.",
+  "zh": "（使）杂交；（使）混合",
+  "ko": "잡종을 만들다；교배하다",
+  "kor": "japjong",
+  "mn": {
+   "r": "hybrid(混合) + -ise",
+   "d": "hybrid 杂交种、混合物：hybrid car 混合动力车。hybridise 使杂交；美式 hybridize。hybridisation n. 杂交。",
+   "fam": [
+    "hybrid 杂交种",
+    "cross 杂交",
+    "interbreed 杂交"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Farmers have hybridised different types of rice to create plants that resist disease.",
+    "src": "雅思风格",
+    "zh": "农民把不同品种的水稻杂交，培育出抗病的植株。",
+    "ko": "농부들은 병에 강한 식물을 만들기 위해 여러 종류의 벼를 교배했다.",
+    "g": {
+     "farmers": "n. 农民（复数）| 농부들",
+     "hybridised": "v. 杂交（过去分词）| 교배했다",
+     "different": "adj. 不同的 | 여러",
+     "types": "n. 品种（复数）| 종류",
+     "rice": "n. 水稻 | 벼",
+     "create": "v. 创造 | 만들다",
+     "plants": "n. 植物（复数）| 식물",
+     "that": "pron. 那（定语从句）| ~는",
+     "resist": "v. 抵抗 | 견디다",
+     "disease": "n. 疾病 | 병"
+    },
+    "kg": {
+     "농부들은": "农夫们 + 은",
+     "병에": "病 + 에",
+     "강한": "강하다（强）+ ㄴ",
+     "식물을": "植物 + 을",
+     "만들기": "만들다 + 기",
+     "위해": "为了",
+     "여러": "多种",
+     "종류의": "种类 + 의",
+     "벼를": "稻 + 를",
+     "교배했다": "교배하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "that 引导限定性定语从句",
+      "d": "that 可指人或物，在从句中作主语时不能省略：plants that resist disease。",
+      "ex": [
+       {
+        "en": "I need a phone that has a good camera.",
+        "zh": "我需要一部拍照好的手机。",
+        "ko": "카메라가 좋은 휴대폰이 필요하다."
+       },
+       {
+        "en": "The man that lives next door is a doctor.",
+        "zh": "住隔壁的男人是医生。",
+        "ko": "옆집에 사는 남자는 의사이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "These flowers hybridise easily.",
+    "src": "",
+    "zh": "这些花很容易杂交。",
+    "ko": "이 꽃들은 쉽게 교배된다.",
+    "g": {
+     "these": "pron. 这些 | 이",
+     "flowers": "n. 花（复数）| 꽃들",
+     "hybridise": "v. 杂交 | 교배되다",
+     "easily": "adv. 容易地 | 쉽게"
+    },
+    "kg": {
+     "이": "这",
+     "꽃들은": "花们 + 은",
+     "쉽게": "쉽다 + 게",
+     "교배된다": "교배되다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "ge",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hybrid car",
+    "zh": "混合动力车",
+    "ko": "하이브리드 자동차"
+   }
+  ]
+ },
+ {
+  "w": "proliferate",
+  "ipa": "/prəˈlɪfəreɪt/",
+  "pos": "v.",
+  "zh": "激增；迅速繁殖；扩散",
+  "ko": "급증하다；증식하다；확산되다",
+  "kor": "geupjeunghada",
+  "mn": {
+   "r": "proli(后代) + fer(带来) + -ate",
+   "d": "proles 后代 + fer 带来：“不断带来后代”＝激增、增殖。proliferation n. 扩散（nuclear proliferation 核扩散）。",
+   "fam": [
+    "multiply 倍增",
+    "spread 扩散",
+    "increase 增加"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Small coffee shops have proliferated in the city centre over the past five years.",
+    "src": "雅思风格",
+    "zh": "过去五年里，市中心的小咖啡店数量激增。",
+    "ko": "지난 5년 동안 도심에 작은 커피숍들이 급증했다.",
+    "g": {
+     "small": "adj. 小的 | 작은",
+     "coffee": "n. 咖啡 | 커피",
+     "shops": "n. 店（复数）| 숍",
+     "proliferated": "v. 激增（过去分词）| 급증했다",
+     "city": "n. 城市 | 도시",
+     "centre": "n. 中心 | 도심",
+     "over": "prep. 在……期间 | ~동안",
+     "past": "adj. 过去的 | 지난",
+     "five": "num. 五 | 5",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "지난": "过去的",
+     "5년": "5年",
+     "동안": "期间",
+     "도심에": "都心 + 에",
+     "작은": "작다 + 은",
+     "커피숍들이": "咖啡店们 + 이",
+     "급증했다": "급증하다（急增）过去式"
+    },
+    "gram": [
+     {
+      "t": "over the past + 时间 → 现在完成时",
+      "d": "over/in the past few years, since … 等时间状语常与现在完成时连用。",
+      "ex": [
+       {
+        "en": "Prices have risen over the past year.",
+        "zh": "过去一年物价上涨了。",
+        "ko": "지난 1년 동안 물가가 올랐다."
+       },
+       {
+        "en": "I have lived here since 2020.",
+        "zh": "我从 2020 年起就住在这里。",
+        "ko": "나는 2020년부터 여기 살고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Bacteria proliferate in warm water.",
+    "src": "",
+    "zh": "细菌在温水中迅速繁殖。",
+    "ko": "세균은 따뜻한 물에서 증식한다.",
+    "g": {
+     "bacteria": "n. 细菌 | 세균",
+     "proliferate": "v. 繁殖 | 증식하다",
+     "warm": "adj. 温暖的 | 따뜻한",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "세균은": "细菌 + 은",
+     "따뜻한": "温暖的",
+     "물에서": "물 + 에서",
+     "증식한다": "증식하다（增殖）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "nuclear proliferation",
+    "zh": "核扩散",
+    "ko": "핵 확산"
+   }
+  ]
+ },
+ {
+  "w": "sterility",
+  "ipa": "/stəˈrɪləti/",
+  "pos": "n.",
+  "zh": "不育；无菌；贫瘠；枯燥",
+  "ko": "불임；무균；불모",
+  "kor": "burim",
+  "mn": {
+   "r": "sterile(不育的；无菌的) + -ity",
+   "d": "sterile 不能生育的、无菌的、贫瘠的：sterile soil 贫瘠的土壤。sterilise 消毒；sterility 不育症、无菌状态。",
+   "fam": [
+    "sterile 无菌的",
+    "infertility 不育",
+    "sterilise 消毒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Mules are the offspring of horses and donkeys, and almost all of them suffer from sterility.",
+    "src": "雅思风格",
+    "zh": "骡子是马和驴的后代，几乎都不能生育。",
+    "ko": "노새는 말과 당나귀의 새끼이며 거의 모두 불임이다.",
+    "g": {
+     "mules": "n. 骡子（复数）| 노새",
+     "offspring": "n. 后代 | 새끼",
+     "horses": "n. 马（复数）| 말",
+     "donkeys": "n. 驴（复数）| 당나귀",
+     "almost": "adv. 几乎 | 거의",
+     "them": "pron. 它们 | 그것들",
+     "suffer": "v. 患有 | 겪다",
+     "from": "prep. 来自 | ~으로",
+     "sterility": "n. 不育 | 불임"
+    },
+    "kg": {
+     "노새는": "骡子 + 는",
+     "말과": "马 + 과",
+     "당나귀의": "驴 + 의",
+     "새끼이며": "새끼 + 이며",
+     "거의": "几乎",
+     "모두": "都",
+     "불임이다": "不妊 + 이다"
+    },
+    "gram": [
+     {
+      "t": "suffer from",
+      "d": "suffer from + 疾病/问题 = 患有、受……之苦；suffer + 损失（suffer losses）不加 from。",
+      "ex": [
+       {
+        "en": "He suffers from headaches.",
+        "zh": "他常头痛。",
+        "ko": "그는 두통에 시달린다."
+       },
+       {
+        "en": "The company suffered heavy losses.",
+        "zh": "公司遭受了严重亏损。",
+        "ko": "그 회사는 큰 손실을 입었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "p_topic",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "Hospitals require complete sterility.",
+    "src": "",
+    "zh": "医院要求完全无菌。",
+    "ko": "병원은 완전한 무균 상태를 요구한다.",
+    "g": {
+     "hospitals": "n. 医院（复数）| 병원",
+     "require": "v. 要求 | 요구하다",
+     "complete": "adj. 完全的 | 완전한",
+     "sterility": "n. 无菌 | 무균"
+    },
+    "kg": {
+     "병원은": "医院 + 은",
+     "완전한": "完全的",
+     "무균": "无菌",
+     "상태를": "状态 + 를",
+     "요구한다": "요구하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sterile environment",
+    "zh": "无菌环境",
+    "ko": "무균 환경"
+   }
+  ]
+ },
+ {
+  "w": "mate",
+  "ipa": "/meɪt/",
+  "pos": "n./v.",
+  "zh": "配偶；伙伴；朋友；交配",
+  "ko": "짝；친구；짝짓기하다",
+  "kor": "jjak",
+  "mn": {
+   "r": "mate ≈ “美特”",
+   "d": "英式口语 mate＝朋友（Hi, mate!）；classmate 同学、roommate 室友。动物的“伴侣”＝配偶；v. 交配：mating season 交配季。",
+   "fam": [
+    "partner 伴侣",
+    "companion 同伴",
+    "classmate 同学"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Male peacocks spread their colourful tails to attract a mate.",
+    "src": "雅思风格",
+    "zh": "雄孔雀展开色彩斑斓的尾巴来吸引配偶。",
+    "ko": "수컷 공작은 짝을 유혹하기 위해 화려한 꼬리를 펼친다.",
+    "g": {
+     "male": "adj. 雄性的 | 수컷",
+     "peacocks": "n. 孔雀（复数）| 공작",
+     "spread": "v. 展开 | 펼치다",
+     "their": "pron. 它们的 | 그것들의",
+     "colourful": "adj. 色彩丰富的 | 화려한",
+     "tails": "n. 尾巴（复数）| 꼬리",
+     "attract": "v. 吸引 | 유혹하다",
+     "mate": "n. 配偶 | 짝"
+    },
+    "kg": {
+     "수컷": "雄性",
+     "공작은": "孔雀 + 은",
+     "짝을": "짝（伴）+ 을",
+     "유혹하기": "유혹하다（诱惑）+ 기",
+     "위해": "为了",
+     "화려한": "华丽的",
+     "꼬리를": "꼬리（尾巴）+ 를",
+     "펼친다": "펼치다（展开）现在时"
+    },
+    "gram": [
+     {
+      "t": "male / female",
+      "d": "male 雄性的、男性的；female 雌性的、女性的；可作形容词或名词。",
+      "ex": [
+       {
+        "en": "The female lion does most of the hunting.",
+        "zh": "母狮承担大部分捕猎。",
+        "ko": "암사자가 사냥의 대부분을 한다."
+       },
+       {
+        "en": "Most of the workers are male.",
+        "zh": "大多数工人是男性。",
+        "ko": "노동자 대부분이 남성이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "He went out with his mates.",
+    "src": "",
+    "zh": "他和朋友们出去了。",
+    "ko": "그는 친구들과 함께 나갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 나갔다",
+     "with": "prep. 和 | ~과",
+     "mates": "n. 朋友（复数）| 친구들"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "친구들과": "朋友们 + 과",
+     "함께": "一起",
+     "나갔다": "나가다（出去）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mating season",
+    "zh": "交配季节",
+    "ko": "짝짓기 철"
+   },
+   {
+    "en": "find a mate",
+    "zh": "寻找配偶",
+    "ko": "짝을 찾다"
+   }
+  ]
+ },
+ {
+  "w": "courtship",
+  "ipa": "/ˈkɔːtʃɪp/",
+  "pos": "n.",
+  "zh": "求偶；求爱；追求期",
+  "ko": "구애；구혼 기간",
+  "kor": "guae",
+  "mn": {
+   "r": "court(宫廷；求爱) + -ship",
+   "d": "court 宫廷、法庭，也作动词“追求、献殷勤”（宫廷里讲究礼节）。courtship 求偶期；courtship display 求偶炫耀。",
+   "fam": [
+    "court 追求",
+    "romance 恋爱",
+    "dating 约会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "During courtship, the male bird performs a complicated dance in front of the female.",
+    "src": "雅思风格",
+    "zh": "求偶期间，雄鸟会在雌鸟面前表演一段复杂的舞蹈。",
+    "ko": "구애하는 동안 수컷 새는 암컷 앞에서 복잡한 춤을 춘다.",
+    "g": {
+     "during": "prep. 在……期间 | ~동안",
+     "courtship": "n. 求偶 | 구애",
+     "male": "adj. 雄性的 | 수컷",
+     "bird": "n. 鸟 | 새",
+     "performs": "v. 表演 | 추다",
+     "complicated": "adj. 复杂的 | 복잡한",
+     "dance": "n. 舞蹈 | 춤",
+     "front": "n. 前面（in front of 在……前面）| 앞",
+     "female": "n. 雌性 | 암컷"
+    },
+    "kg": {
+     "구애하는": "구애하다（求爱）+ 는",
+     "동안": "期间",
+     "수컷": "雄性",
+     "새는": "새 + 는",
+     "암컷": "雌性",
+     "앞에서": "앞 + 에서",
+     "복잡한": "复杂的",
+     "춤을": "춤（舞）+ 을",
+     "춘다": "추다（跳舞）现在时"
+    },
+    "gram": [
+     {
+      "t": "during 与 for",
+      "d": "during + 事件/时期名词（during the war）表“在……期间”；for + 时间长度（for three days）。",
+      "ex": [
+       {
+        "en": "I fell asleep during the film.",
+        "zh": "我看电影时睡着了。",
+        "ko": "나는 영화를 보다가 잠들었다."
+       },
+       {
+        "en": "We stayed there for a week.",
+        "zh": "我们在那里待了一周。",
+        "ko": "우리는 거기서 일주일 동안 머물렀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Their courtship lasted two years.",
+    "src": "",
+    "zh": "他们恋爱了两年。",
+    "ko": "그들의 연애는 2년 동안 이어졌다.",
+    "g": {
+     "their": "pron. 他们的 | 그들의",
+     "courtship": "n. 恋爱期 | 연애",
+     "lasted": "v. 持续（过去式）| 이어졌다",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "그들의": "그들 + 의",
+     "연애는": "恋爱 + 는",
+     "2년": "2年",
+     "동안": "期间",
+     "이어졌다": "이어지다（持续）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "courtship display",
+    "zh": "求偶炫耀",
+    "ko": "구애 행동"
+   }
+  ]
+ },
+ {
+  "w": "lay",
+  "ipa": "/leɪ/",
+  "pos": "v.",
+  "zh": "放置；产（卵）；铺设",
+  "ko": "놓다；(알을) 낳다；깔다",
+  "kor": "nakda",
+  "mn": {
+   "r": "lay ≈ “雷”",
+   "d": "易混词：lay（放置/下蛋）- laid - laid，及物；lie（躺）- lay - lain。lay eggs 下蛋；lay the table 摆餐具；lay off 解雇。",
+   "fam": [
+    "place 放置",
+    "put 放",
+    "lie 躺"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sea turtles crawl onto the beach at night to lay their eggs in the warm sand.",
+    "src": "雅思风格",
+    "zh": "海龟夜里爬上海滩，在温暖的沙子里产卵。",
+    "ko": "바다거북은 밤에 해변으로 기어 올라와 따뜻한 모래 속에 알을 낳는다.",
+    "g": {
+     "turtles": "n. 海龟（复数）| 거북",
+     "crawl": "v. 爬 | 기다",
+     "onto": "prep. 到……上 | ~으로",
+     "beach": "n. 海滩 | 해변",
+     "night": "n. 夜晚 | 밤",
+     "lay": "v. 产（卵）| 낳다",
+     "their": "pron. 它们的 | 그것들의",
+     "eggs": "n. 卵（复数）| 알",
+     "warm": "adj. 温暖的 | 따뜻한",
+     "sand": "n. 沙子 | 모래"
+    },
+    "kg": {
+     "바다거북은": "海龟 + 은",
+     "밤에": "夜 + 에",
+     "해변으로": "海边 + 으로",
+     "기어": "기다（爬）+ 어",
+     "올라와": "올라오다 + 아",
+     "따뜻한": "温暖的",
+     "모래": "沙",
+     "속에": "속（里）+ 에",
+     "알을": "알（卵）+ 을",
+     "낳는다": "낳다 现在时"
+    },
+    "gram": [
+     {
+      "t": "不定式表目的 to do",
+      "d": "句末 to do 说明前面动作的目的：crawl onto the beach to lay eggs。",
+      "ex": [
+       {
+        "en": "He went to the shop to buy milk.",
+        "zh": "他去商店买牛奶。",
+        "ko": "그는 우유를 사러 가게에 갔다."
+       },
+       {
+        "en": "Birds fly south to escape the cold.",
+        "zh": "鸟儿南飞以躲避寒冷。",
+        "ko": "새들은 추위를 피하려고 남쪽으로 날아간다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She laid the baby on the bed.",
+    "src": "",
+    "zh": "她把婴儿放在床上。",
+    "ko": "그녀는 아기를 침대에 눕혔다.",
+    "g": {
+     "laid": "v. 放置（过去式）| 눕혔다",
+     "baby": "n. 婴儿 | 아기",
+     "bed": "n. 床 | 침대"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "아기를": "아기 + 를",
+     "침대에": "寝台 + 에",
+     "눕혔다": "눕히다（使躺下）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lay eggs",
+    "zh": "下蛋",
+    "ko": "알을 낳다"
+   },
+   {
+    "en": "lay off",
+    "zh": "解雇",
+    "ko": "해고하다"
+   }
+  ]
+ },
+ {
+  "w": "hatch",
+  "ipa": "/hætʃ/",
+  "pos": "v./n.",
+  "zh": "孵化；策划；舱口",
+  "ko": "부화하다；꾸미다；해치",
+  "kor": "buhwahada",
+  "mn": {
+   "r": "hatch ≈ “哈奇”",
+   "d": "蛋壳“咔嚓”裂开，小鸡孵出＝hatch。hatch a plan 策划阴谋；n. 舱口（escape hatch 逃生口）。Don't count your chickens before they hatch 别高兴得太早。",
+   "fam": [
+    "incubate 孵化",
+    "emerge 出现",
+    "plot 密谋"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After about three weeks, the chicks begin to hatch and break out of their shells.",
+    "src": "雅思风格",
+    "zh": "大约三周后，小鸡开始孵化，破壳而出。",
+    "ko": "약 3주 후에 병아리들이 부화하기 시작해 껍데기를 깨고 나온다.",
+    "g": {
+     "after": "prep. 在……之后 | ~후에",
+     "about": "adv. 大约 | 약",
+     "three": "num. 三 | 3",
+     "weeks": "n. 周（复数）| 주",
+     "chicks": "n. 小鸡（复数）| 병아리들",
+     "begin": "v. 开始 | 시작하다",
+     "hatch": "v. 孵化 | 부화하다",
+     "break": "v. 打破 | 깨다",
+     "their": "pron. 它们的 | 그것들의",
+     "shells": "n. 壳（复数）| 껍데기"
+    },
+    "kg": {
+     "약": "约",
+     "3주": "3周",
+     "후에": "之后",
+     "병아리들이": "小鸡们 + 이",
+     "부화하기": "부화하다（孵化）+ 기",
+     "시작해": "시작하다 + 여",
+     "껍데기를": "壳 + 를",
+     "깨고": "깨다（打破）+ 고",
+     "나온다": "나오다（出来）现在时"
+    },
+    "gram": [
+     {
+      "t": "begin to do / begin doing",
+      "d": "begin / start 后接 to do 或 doing 意思基本相同；进行时 beginning 后多用 to do。",
+      "ex": [
+       {
+        "en": "It began to rain.",
+        "zh": "开始下雨了。",
+        "ko": "비가 오기 시작했다."
+       },
+       {
+        "en": "She started learning Korean last year.",
+        "zh": "她去年开始学韩语。",
+        "ko": "그녀는 작년에 한국어를 배우기 시작했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_sijak",
+     "go",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The eggs will hatch soon.",
+    "src": "",
+    "zh": "这些蛋很快就会孵化。",
+    "ko": "알들이 곧 부화할 것이다.",
+    "g": {
+     "eggs": "n. 蛋（复数）| 알들",
+     "will": "modal. 将 | ~것이다",
+     "hatch": "v. 孵化 | 부화하다",
+     "soon": "adv. 很快 | 곧"
+    },
+    "kg": {
+     "알들이": "卵们 + 이",
+     "곧": "马上",
+     "부화할": "부화하다 + ㄹ",
+     "것이다": "것 + 이다（将）"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_subj",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hatch a plan",
+    "zh": "策划",
+    "ko": "계획을 꾸미다"
+   },
+   {
+    "en": "escape hatch",
+    "zh": "逃生口",
+    "ko": "비상 탈출구"
+   }
+  ]
+ },
+ {
+  "w": "brood",
+  "ipa": "/bruːd/",
+  "pos": "n./v.",
+  "zh": "一窝（幼鸟）；孵蛋；沉思；忧思",
+  "ko": "한 배 새끼；알을 품다；곰곰이 생각하다",
+  "kor": "hanbae saekki",
+  "mn": {
+   "r": "brood ↔ breed",
+   "d": "同源：breed 繁殖，brood 一窝雏鸟、孵蛋。母鸡伏在蛋上“闷闷不乐”的样子→ brood over 沉思、闷闷不乐地想。",
+   "fam": [
+    "breed 繁殖",
+    "litter 一窝（兽）",
+    "ponder 沉思"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The mother bird stayed on the nest for days to protect her brood from the cold rain.",
+    "src": "雅思风格",
+    "zh": "鸟妈妈一连几天守在巢里，保护它的雏鸟免受冷雨侵袭。",
+    "ko": "어미 새는 차가운 비로부터 새끼들을 지키기 위해 며칠 동안 둥지에 머물렀다.",
+    "g": {
+     "mother": "n. 母亲 | 어미",
+     "bird": "n. 鸟 | 새",
+     "stayed": "v. 停留（过去式）| 머물렀다",
+     "nest": "n. 巢 | 둥지",
+     "days": "n. 天（复数）| 며칠",
+     "protect": "v. 保护 | 지키다",
+     "brood": "n. 一窝雏鸟 | 새끼들",
+     "from": "prep. 免受 | ~로부터",
+     "cold": "adj. 冷的 | 차가운",
+     "rain": "n. 雨 | 비"
+    },
+    "kg": {
+     "어미": "母（动物）",
+     "새는": "새 + 는",
+     "차가운": "차갑다（冷）+ ㄴ（ㅂ 不规则）",
+     "비로부터": "비 + 로부터（从）",
+     "새끼들을": "幼崽们 + 을",
+     "지키기": "지키다（守护）+ 기",
+     "위해": "为了",
+     "며칠": "几天",
+     "동안": "期间",
+     "둥지에": "巢 + 에",
+     "머물렀다": "머무르다（停留）过去式"
+    },
+    "gram": [
+     {
+      "t": "protect A from B",
+      "d": "protect A from/against B = 保护 A 免受 B 侵害；类似：prevent A from doing、stop A from doing。",
+      "ex": [
+       {
+        "en": "Sunscreen protects your skin from the sun.",
+        "zh": "防晒霜保护皮肤免受阳光伤害。",
+        "ko": "선크림은 햇빛으로부터 피부를 보호한다."
+       },
+       {
+        "en": "The wall protects the town against floods.",
+        "zh": "这道墙保护城镇不受洪水侵袭。",
+        "ko": "그 벽은 홍수로부터 마을을 지킨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "dongan",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Stop brooding over the past.",
+    "src": "",
+    "zh": "别再为过去的事闷闷不乐了。",
+    "ko": "지난 일을 곱씹지 마.",
+    "g": {
+     "stop": "v. 停止 | 그만두다",
+     "brooding": "v. 沉思（动名词）| 곱씹다",
+     "over": "prep. 关于 | ~에 대해",
+     "past": "n. 过去 | 지난 일"
+    },
+    "kg": {
+     "지난": "过去的",
+     "일을": "일（事）+ 을",
+     "곱씹지": "곱씹다（反复回想）+ 지",
+     "마": "말다（-지 마 别）"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "brood over",
+    "zh": "沉思；忧思",
+    "ko": "곰곰이 생각하다"
+   }
+  ]
+ },
+ {
+  "w": "spawn",
+  "ipa": "/spɔːn/",
+  "pos": "v./n.",
+  "zh": "（鱼、蛙）产卵；引发；卵",
+  "ko": "알을 낳다；낳다；알",
+  "kor": "areul nata",
+  "mn": {
+   "r": "spawn ≈ “撒泡”",
+   "d": "鱼一下“撒”出一“泡”卵＝spawn。比喻“大量产生”：The film spawned two sequels 这部电影催生了两部续集。游戏中“刷新出生点”也叫 spawn。",
+   "fam": [
+    "lay eggs 产卵",
+    "generate 产生",
+    "give rise to 引起"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Salmon swim hundreds of kilometres upstream to spawn in the rivers where they were born.",
+    "src": "雅思风格",
+    "zh": "鲑鱼逆流游几百公里，回到它们出生的河里产卵。",
+    "ko": "연어는 자신이 태어난 강에서 알을 낳기 위해 수백 킬로미터를 거슬러 헤엄친다.",
+    "g": {
+     "salmon": "n. 鲑鱼 | 연어",
+     "swim": "v. 游 | 헤엄치다",
+     "hundreds": "n. 数百 | 수백",
+     "kilometres": "n. 公里（复数）| 킬로미터",
+     "upstream": "adv. 逆流 | 거슬러",
+     "spawn": "v. 产卵 | 알을 낳다",
+     "rivers": "n. 河（复数）| 강",
+     "where": "adv. 在那里 | ~곳",
+     "they": "pron. 它们 | 그것들",
+     "were": "v. 被（过去式）| ~었다",
+     "born": "v. 出生（bear 过去分词）| 태어난"
+    },
+    "kg": {
+     "연어는": "鲑鱼 + 는",
+     "자신이": "自身 + 이",
+     "태어난": "태어나다（出生）+ ㄴ",
+     "강에서": "江 + 에서",
+     "알을": "卵 + 을",
+     "낳기": "낳다 + 기",
+     "위해": "为了",
+     "수백": "数百",
+     "킬로미터를": "公里 + 를",
+     "거슬러": "거스르다（逆）+ 어",
+     "헤엄친다": "헤엄치다（游泳）现在时"
+    },
+    "gram": [
+     {
+      "t": "be born",
+      "d": "“出生”用被动形式 be born：I was born in 2000. 不能说 I born。",
+      "ex": [
+       {
+        "en": "Where were you born?",
+        "zh": "你出生在哪里？",
+        "ko": "어디서 태어났어요?"
+       },
+       {
+        "en": "She was born in Seoul.",
+        "zh": "她出生在首尔。",
+        "ko": "그녀는 서울에서 태어났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The book spawned a popular film.",
+    "src": "",
+    "zh": "这本书催生了一部热门电影。",
+    "ko": "그 책은 인기 영화를 낳았다.",
+    "g": {
+     "book": "n. 书 | 책",
+     "spawned": "v. 催生（过去式）| 낳았다",
+     "popular": "adj. 受欢迎的 | 인기",
+     "film": "n. 电影 | 영화"
+    },
+    "kg": {
+     "그": "那个",
+     "책은": "책 + 은",
+     "인기": "人气",
+     "영화를": "电影 + 를",
+     "낳았다": "낳다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "frog spawn",
+    "zh": "蛙卵",
+    "ko": "개구리 알"
+   }
+  ]
+ },
+ {
+  "w": "mature",
+  "ipa": "/məˈtʃʊə(r)/",
+  "pos": "adj./v.",
+  "zh": "成熟的；成年的；成熟；到期",
+  "ko": "성숙한；다 자란；성숙하다",
+  "kor": "seongsukhan",
+  "mn": {
+   "r": "mature ≈ “妈去了”",
+   "d": "妈妈不在身边，孩子只好成熟起来。mature 成熟的（身体/心智）；v. 成熟；maturity n. 成熟；反义 immature 不成熟的。",
+   "fam": [
+    "adult 成年的",
+    "grown-up 成年的",
+    "immature 幼稚的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Young elephants take about fifteen years to become fully mature.",
+    "src": "雅思风格",
+    "zh": "幼象大约需要十五年才能完全成熟。",
+    "ko": "어린 코끼리가 완전히 성숙하는 데는 약 15년이 걸린다.",
+    "g": {
+     "young": "adj. 年幼的 | 어린",
+     "elephants": "n. 大象（复数）| 코끼리",
+     "take": "v. 花费 | 걸리다",
+     "about": "adv. 大约 | 약",
+     "fifteen": "num. 十五 | 15",
+     "years": "n. 年（复数）| 년",
+     "become": "v. 变得 | 되다",
+     "fully": "adv. 完全地 | 완전히",
+     "mature": "adj. 成熟的 | 성숙한"
+    },
+    "kg": {
+     "어린": "어리다（幼小）+ ㄴ",
+     "코끼리가": "大象 + 가",
+     "완전히": "完全地",
+     "성숙하는": "성숙하다（成熟）+ 는",
+     "데는": "데 + 는",
+     "약": "约",
+     "15년이": "15年 + 이",
+     "걸린다": "걸리다（花费）现在时"
+    },
+    "gram": [
+     {
+      "t": "sth takes + 时间 + to do",
+      "d": "主语为人或物：Elephants take 15 years to mature = It takes elephants 15 years to mature。",
+      "ex": [
+       {
+        "en": "The cake takes an hour to bake.",
+        "zh": "这个蛋糕要烤一个小时。",
+        "ko": "그 케이크는 굽는 데 한 시간이 걸린다."
+       },
+       {
+        "en": "Wounds take time to heal.",
+        "zh": "伤口需要时间愈合。",
+        "ko": "상처가 아무는 데는 시간이 걸린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is very mature for her age.",
+    "src": "",
+    "zh": "就她的年龄来说，她很成熟。",
+    "ko": "그녀는 나이에 비해 매우 성숙하다.",
+    "g": {
+     "very": "adv. 非常 | 매우",
+     "mature": "adj. 成熟的 | 성숙한",
+     "for": "prep. 就……而言 | ~에 비해",
+     "age": "n. 年龄 | 나이"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "나이에": "나이 + 에",
+     "비해": "비하다（比）+ 여",
+     "매우": "非常",
+     "성숙하다": "成熟"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mature student",
+    "zh": "成年学生",
+    "ko": "만학도"
+   },
+   {
+    "en": "emotionally mature",
+    "zh": "情感成熟",
+    "ko": "정서적으로 성숙한"
+   }
+  ]
+ },
+ {
+  "w": "skin",
+  "ipa": "/skɪn/",
+  "pos": "n./v.",
+  "zh": "皮肤；兽皮；外皮；剥皮",
+  "ko": "피부；가죽；껍질",
+  "kor": "pibu",
+  "mn": {
+   "r": "skin = 皮",
+   "d": "熟词新义：animal skins 兽皮；banana skin 香蕉皮；skin a rabbit 剥兔皮。by the skin of one's teeth 九死一生；skincare 护肤。",
+   "fam": [
+    "hide 兽皮",
+    "peel 果皮",
+    "leather 皮革"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some frogs can absorb water and oxygen directly through their skin.",
+    "src": "雅思风格",
+    "zh": "有些青蛙可以直接通过皮肤吸收水分和氧气。",
+    "ko": "어떤 개구리들은 피부를 통해 물과 산소를 직접 흡수할 수 있다.",
+    "g": {
+     "some": "adj. 有些 | 어떤",
+     "frogs": "n. 青蛙（复数）| 개구리들",
+     "absorb": "v. 吸收 | 흡수하다",
+     "water": "n. 水 | 물",
+     "oxygen": "n. 氧气 | 산소",
+     "directly": "adv. 直接地 | 직접",
+     "through": "prep. 通过 | ~을 통해",
+     "their": "pron. 它们的 | 그것들의",
+     "skin": "n. 皮肤 | 피부"
+    },
+    "kg": {
+     "어떤": "某些",
+     "개구리들은": "青蛙们 + 은",
+     "피부를": "皮肤 + 를",
+     "통해": "통하다（通过）+ 여",
+     "물과": "물 + 과",
+     "산소를": "酸素（氧）+ 를",
+     "직접": "直接",
+     "흡수할": "흡수하다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "through 表示“通过；穿过”",
+      "d": "through 可表示空间“穿过”，也可表示手段“通过”。",
+      "ex": [
+       {
+        "en": "We walked through the forest.",
+        "zh": "我们穿过了森林。",
+        "ko": "우리는 숲을 지나 걸었다."
+       },
+       {
+        "en": "I got the job through a friend.",
+        "zh": "我通过朋友得到这份工作。",
+        "ko": "나는 친구를 통해 그 일자리를 얻었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "She has very soft skin.",
+    "src": "",
+    "zh": "她的皮肤非常柔软。",
+    "ko": "그녀는 피부가 매우 부드럽다.",
+    "g": {
+     "very": "adv. 非常 | 매우",
+     "soft": "adj. 柔软的 | 부드러운",
+     "skin": "n. 皮肤 | 피부"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "피부가": "皮肤 + 가",
+     "매우": "非常",
+     "부드럽다": "柔软"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "skin care",
+    "zh": "护肤",
+    "ko": "피부 관리"
+   },
+   {
+    "en": "by the skin of one's teeth",
+    "zh": "九死一生",
+    "ko": "간신히"
+   }
+  ]
+ },
+ {
+  "w": "claw",
+  "ipa": "/klɔː/",
+  "pos": "n./v.",
+  "zh": "爪；钳；用爪抓",
+  "ko": "발톱；집게발；할퀴다",
+  "kor": "baltop",
+  "mn": {
+   "r": "claw ≈ “抠”",
+   "d": "猫用爪子“抠”沙发。claw 指鸟兽尖而弯的爪；蟹、虾的大钳也叫 claw。claw back 艰难地夺回。",
+   "fam": [
+    "paw 爪子（脚掌）",
+    "talon 猛禽利爪",
+    "scratch 抓"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The eagle caught the fish with its sharp claws and carried it back to its nest.",
+    "src": "雅思风格",
+    "zh": "老鹰用锋利的爪子抓住鱼，把它带回了巢里。",
+    "ko": "독수리는 날카로운 발톱으로 물고기를 잡아 둥지로 가져갔다.",
+    "g": {
+     "eagle": "n. 鹰 | 독수리",
+     "caught": "v. 抓住（catch 过去式）| 잡았다",
+     "fish": "n. 鱼 | 물고기",
+     "with": "prep. 用 | ~으로",
+     "sharp": "adj. 锋利的 | 날카로운",
+     "claws": "n. 爪（复数）| 발톱",
+     "carried": "v. 携带（过去式）| 가져갔다",
+     "back": "adv. 回 | 다시",
+     "nest": "n. 巢 | 둥지"
+    },
+    "kg": {
+     "독수리는": "鹰 + 는",
+     "날카로운": "날카롭다（锋利）+ ㄴ（ㅂ 不规则）",
+     "발톱으로": "爪 + 으로",
+     "물고기를": "鱼 + 를",
+     "잡아": "잡다 + 아",
+     "둥지로": "巢 + 로",
+     "가져갔다": "가져가다（带走）过去式"
+    },
+    "gram": [
+     {
+      "t": "with 表示工具",
+      "d": "with + 工具 = 用……（cut it with a knife）；by + 交通/方式 = 通过……（by bus）。",
+      "ex": [
+       {
+        "en": "Eat soup with a spoon.",
+        "zh": "用勺子喝汤。",
+        "ko": "숟가락으로 국을 먹어라."
+       },
+       {
+        "en": "She goes to work by bus.",
+        "zh": "她坐公交上班。",
+        "ko": "그녀는 버스로 출근한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The cat clawed the sofa.",
+    "src": "",
+    "zh": "猫抓了沙发。",
+    "ko": "고양이가 소파를 할퀴었다.",
+    "g": {
+     "cat": "n. 猫 | 고양이",
+     "clawed": "v. 抓（过去式）| 할퀴었다",
+     "sofa": "n. 沙发 | 소파"
+    },
+    "kg": {
+     "고양이가": "猫 + 가",
+     "소파를": "沙发 + 를",
+     "할퀴었다": "할퀴다（抓挠）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sharp claws",
+    "zh": "锋利的爪子",
+    "ko": "날카로운 발톱"
+   },
+   {
+    "en": "claw back",
+    "zh": "艰难夺回",
+    "ko": "되찾다"
+   }
+  ]
+ },
+ {
+  "w": "paw",
+  "ipa": "/pɔː/",
+  "pos": "n./v.",
+  "zh": "（动物的）爪子；脚掌；用爪子抓",
+  "ko": "(동물의) 발；발로 긁다",
+  "kor": "bal",
+  "mn": {
+   "r": "paw ≈ “爬”",
+   "d": "小狗用肉乎乎的 paw“爬”过来。paw 指猫狗等有肉垫的脚掌；claw 是脚掌上的尖爪。",
+   "fam": [
+    "claw 爪",
+    "foot 脚",
+    "hoof 蹄"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The dog left muddy paw prints all over the clean kitchen floor.",
+    "src": "雅思风格",
+    "zh": "狗在干净的厨房地板上到处留下泥爪印。",
+    "ko": "개가 깨끗한 부엌 바닥 곳곳에 진흙 발자국을 남겼다.",
+    "g": {
+     "left": "v. 留下（leave 过去式）| 남겼다",
+     "muddy": "adj. 泥泞的 | 진흙",
+     "paw": "n. 爪子 | 발",
+     "prints": "n. 印迹（复数）| 자국",
+     "over": "prep. 遍及 | 곳곳에",
+     "clean": "adj. 干净的 | 깨끗한",
+     "kitchen": "n. 厨房 | 부엌",
+     "floor": "n. 地板 | 바닥"
+    },
+    "kg": {
+     "개가": "狗 + 가",
+     "깨끗한": "干净的",
+     "부엌": "厨房",
+     "바닥": "地板",
+     "곳곳에": "到处 + 에",
+     "진흙": "泥",
+     "발자국을": "脚印 + 을",
+     "남겼다": "남기다（留下）过去式"
+    },
+    "gram": [
+     {
+      "t": "all over 表示“遍布”",
+      "d": "all over + 地点 = 到处、遍及；all over the world 全世界。",
+      "ex": [
+       {
+        "en": "There were toys all over the floor.",
+        "zh": "地上到处是玩具。",
+        "ko": "바닥에 장난감이 온통 널려 있었다."
+       },
+       {
+        "en": "People all over the world love music.",
+        "zh": "全世界的人都爱音乐。",
+        "ko": "전 세계 사람들이 음악을 사랑한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The kitten licked its paw.",
+    "src": "",
+    "zh": "小猫舔了舔爪子。",
+    "ko": "새끼 고양이가 자기 발을 핥았다.",
+    "g": {
+     "kitten": "n. 小猫 | 새끼 고양이",
+     "licked": "v. 舔（过去式）| 핥았다",
+     "paw": "n. 爪子 | 발"
+    },
+    "kg": {
+     "새끼": "幼崽",
+     "고양이가": "猫 + 가",
+     "자기": "自己",
+     "발을": "발（脚）+ 을",
+     "핥았다": "핥다（舔）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "paw prints",
+    "zh": "爪印",
+    "ko": "발자국"
+   }
+  ]
+ },
+ {
+  "w": "beak",
+  "ipa": "/biːk/",
+  "pos": "n.",
+  "zh": "鸟嘴；喙",
+  "ko": "부리",
+  "kor": "buri",
+  "mn": {
+   "r": "beak ≈ “鼻壳”",
+   "d": "鸟的“鼻子”外面一层硬“壳”＝喙。beak 多指猛禽弯钩状的嘴；bill 多指鸭子等扁平的嘴。",
+   "fam": [
+    "bill 鸟嘴（扁平）",
+    "peck 啄",
+    "mouth 嘴"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Woodpeckers use their strong beaks to make holes in trees and find insects inside.",
+    "src": "雅思风格",
+    "zh": "啄木鸟用坚硬的喙在树上啄洞，寻找里面的昆虫。",
+    "ko": "딱따구리는 튼튼한 부리로 나무에 구멍을 뚫어 안에 있는 곤충을 찾는다.",
+    "g": {
+     "woodpeckers": "n. 啄木鸟（复数）| 딱따구리",
+     "their": "pron. 它们的 | 그것들의",
+     "strong": "adj. 坚硬的 | 튼튼한",
+     "beaks": "n. 喙（复数）| 부리",
+     "make": "v. 制造 | 뚫다",
+     "holes": "n. 洞（复数）| 구멍",
+     "trees": "n. 树（复数）| 나무",
+     "find": "v. 寻找 | 찾다",
+     "insects": "n. 昆虫（复数）| 곤충",
+     "inside": "adv. 在里面 | 안에"
+    },
+    "kg": {
+     "딱따구리는": "啄木鸟 + 는",
+     "튼튼한": "结实的",
+     "부리로": "喙 + 로",
+     "나무에": "树 + 에",
+     "구멍을": "洞 + 을",
+     "뚫어": "뚫다（钻）+ 어",
+     "안에": "里面 + 에",
+     "있는": "있다 + 는",
+     "곤충을": "昆虫 + 을",
+     "찾는다": "찾다 现在时"
+    },
+    "gram": [
+     {
+      "t": "use sth to do",
+      "d": "use + 工具 + to do = 用……来做……；被动 be used to do 被用来做。",
+      "ex": [
+       {
+        "en": "We use computers to store data.",
+        "zh": "我们用电脑存储数据。",
+        "ko": "우리는 데이터를 저장하기 위해 컴퓨터를 사용한다."
+       },
+       {
+        "en": "Salt is used to preserve food.",
+        "zh": "盐被用来保存食物。",
+        "ko": "소금은 음식을 보존하는 데 쓰인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The parrot has a curved beak.",
+    "src": "",
+    "zh": "鹦鹉有弯曲的喙。",
+    "ko": "앵무새는 굽은 부리를 가지고 있다.",
+    "g": {
+     "parrot": "n. 鹦鹉 | 앵무새",
+     "curved": "adj. 弯曲的 | 굽은",
+     "beak": "n. 喙 | 부리"
+    },
+    "kg": {
+     "앵무새는": "鹦鹉 + 는",
+     "굽은": "굽다（弯）+ 은",
+     "부리를": "喙 + 를",
+     "가지고": "가지다 + 고",
+     "있다": "有（-고 있다）"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sharp beak",
+    "zh": "尖喙",
+    "ko": "날카로운 부리"
+   }
+  ]
+ },
+ {
+  "w": "fin",
+  "ipa": "/fɪn/",
+  "pos": "n.",
+  "zh": "鳍；（飞机的）垂直尾翼；鳍状物",
+  "ko": "지느러미",
+  "kor": "jineureomi",
+  "mn": {
+   "r": "fin ≈ “飞”",
+   "d": "鱼靠 fin 在水中“飞”行。shark fin 鱼翅；dorsal fin 背鳍；潜水用的脚蹼叫 flippers / fins。",
+   "fam": [
+    "flipper 鳍状肢",
+    "scale 鳞",
+    "tail 尾巴"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Swimmers panicked when they saw a large grey fin moving through the water.",
+    "src": "雅思风格",
+    "zh": "游泳的人看到一个巨大的灰色鳍在水中移动，顿时惊慌失措。",
+    "ko": "수영하던 사람들은 커다란 회색 지느러미가 물속에서 움직이는 것을 보고 겁에 질렸다.",
+    "g": {
+     "swimmers": "n. 游泳者（复数）| 수영하던 사람들",
+     "panicked": "v. 惊慌（过去式）| 겁에 질렸다",
+     "when": "conj. 当……时 | ~때",
+     "they": "pron. 他们 | 그들",
+     "large": "adj. 大的 | 커다란",
+     "grey": "adj. 灰色的 | 회색",
+     "fin": "n. 鳍 | 지느러미",
+     "moving": "v. 移动（现在分词）| 움직이는",
+     "through": "prep. 穿过 | ~속에서",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "수영하던": "수영하다 + 던（正在……的）",
+     "사람들은": "人们 + 은",
+     "커다란": "巨大的",
+     "회색": "灰色",
+     "지느러미가": "鳍 + 가",
+     "물속에서": "水中 + 에서",
+     "움직이는": "움직이다（移动）+ 는",
+     "것을": "것 + 을",
+     "보고": "보다 + 고",
+     "겁에": "怯 + 에",
+     "질렸다": "질리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "see sb/sth doing",
+      "d": "see + 宾语 + doing（看到正在进行）；see + 宾语 + do（看到全过程）。",
+      "ex": [
+       {
+        "en": "I saw him crossing the road.",
+        "zh": "我看见他正在过马路。",
+        "ko": "나는 그가 길을 건너는 것을 봤다."
+       },
+       {
+        "en": "I saw her leave the building.",
+        "zh": "我看见她离开了大楼。",
+        "ko": "나는 그녀가 건물을 나가는 것을 봤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "deon",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Fish use fins to swim.",
+    "src": "",
+    "zh": "鱼用鳍游泳。",
+    "ko": "물고기는 지느러미로 헤엄친다.",
+    "g": {
+     "fish": "n. 鱼 | 물고기",
+     "fins": "n. 鳍（复数）| 지느러미",
+     "swim": "v. 游泳 | 헤엄치다"
+    },
+    "kg": {
+     "물고기는": "鱼 + 는",
+     "지느러미로": "鳍 + 로",
+     "헤엄친다": "헤엄치다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "shark fin",
+    "zh": "鱼翅",
+    "ko": "상어 지느러미"
+   },
+   {
+    "en": "dorsal fin",
+    "zh": "背鳍",
+    "ko": "등지느러미"
+   }
+  ]
+ },
+ {
+  "w": "wing",
+  "ipa": "/wɪŋ/",
+  "pos": "n.",
+  "zh": "翅膀；机翼；（建筑的）侧翼；（政党的）派别",
+  "ko": "날개；(건물의) 동；파",
+  "kor": "nalgae",
+  "mn": {
+   "r": "wing ≈ “嗡”",
+   "d": "翅膀扇动“嗡嗡”响。熟词新义：the east wing 东翼楼；left wing 左翼；take sb under one's wing 庇护某人。",
+   "fam": [
+    "feather 羽毛",
+    "fly 飞",
+    "flap 拍打"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A hummingbird can beat its wings up to eighty times per second.",
+    "src": "雅思风格",
+    "zh": "蜂鸟每秒能扇动翅膀多达八十次。",
+    "ko": "벌새는 1초에 최대 80번까지 날개를 퍼덕일 수 있다.",
+    "g": {
+     "hummingbird": "n. 蜂鸟 | 벌새",
+     "beat": "v. 拍打 | 퍼덕이다",
+     "wings": "n. 翅膀（复数）| 날개",
+     "eighty": "num. 八十 | 80",
+     "times": "n. 次（复数）| 번",
+     "second": "n. 秒 | 초"
+    },
+    "kg": {
+     "벌새는": "蜂鸟 + 는",
+     "1초에": "1秒 + 에",
+     "최대": "最大",
+     "80번까지": "80次 + 까지",
+     "날개를": "翅膀 + 를",
+     "퍼덕일": "퍼덕이다（扑腾）+ ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "per 表示“每”",
+      "d": "per + 单数名词（不加冠词）= 每：per second, per person, per hour；口语常用 a：twice a day。",
+      "ex": [
+       {
+        "en": "The room costs £80 per night.",
+        "zh": "房间每晚 80 英镑。",
+        "ko": "그 방은 1박에 80파운드이다."
+       },
+       {
+        "en": "He drives at 100 km per hour.",
+        "zh": "他以每小时 100 公里的速度行驶。",
+        "ko": "그는 시속 100킬로미터로 운전한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The bird hurt its wing.",
+    "src": "",
+    "zh": "鸟弄伤了翅膀。",
+    "ko": "그 새는 날개를 다쳤다.",
+    "g": {
+     "bird": "n. 鸟 | 새",
+     "hurt": "v. 弄伤（过去式）| 다쳤다",
+     "wing": "n. 翅膀 | 날개"
+    },
+    "kg": {
+     "그": "那个",
+     "새는": "새 + 는",
+     "날개를": "翅膀 + 를",
+     "다쳤다": "다치다（受伤）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "spread its wings",
+    "zh": "展翅",
+    "ko": "날개를 펴다"
+   },
+   {
+    "en": "left wing",
+    "zh": "左翼",
+    "ko": "좌파"
+   }
+  ]
+ },
+ {
+  "w": "plume",
+  "ipa": "/pluːm/",
+  "pos": "n.",
+  "zh": "羽毛（大而华丽的）；（烟、尘）一缕；羽状物",
+  "ko": "깃털；(연기의) 기둥",
+  "kor": "gitteol",
+  "mn": {
+   "r": "plume ≈ “扑噜”",
+   "d": "帽子上插着华丽的大羽毛 plume；一缕烟像羽毛般升起：a plume of smoke 一股烟柱。同根：plumage 鸟的全身羽毛。",
+   "fam": [
+    "feather 羽毛",
+    "plumage 羽衣",
+    "column 柱"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A huge plume of smoke rose from the volcano and could be seen from fifty kilometres away.",
+    "src": "雅思风格",
+    "zh": "火山升起一股巨大的烟柱，五十公里外都能看见。",
+    "ko": "화산에서 거대한 연기 기둥이 솟아올라 50킬로미터 밖에서도 보였다.",
+    "g": {
+     "huge": "adj. 巨大的 | 거대한",
+     "plume": "n. 一缕；烟柱 | 기둥",
+     "smoke": "n. 烟 | 연기",
+     "rose": "v. 升起（rise 过去式）| 솟아올랐다",
+     "from": "prep. 从 | ~에서",
+     "volcano": "n. 火山 | 화산",
+     "could": "modal. 能 | ~수 있었다",
+     "seen": "v. 看见（see 过去分词）| 보였다",
+     "fifty": "num. 五十 | 50",
+     "kilometres": "n. 公里（复数）| 킬로미터",
+     "away": "adv. 远处 | 밖"
+    },
+    "kg": {
+     "화산에서": "火山 + 에서",
+     "거대한": "巨大的",
+     "연기": "烟气",
+     "기둥이": "柱子 + 이",
+     "솟아올라": "솟아오르다（升起）+ 아",
+     "50킬로미터": "50公里",
+     "밖에서도": "밖 + 에서 + 도",
+     "보였다": "보이다（被看见）过去式"
+    },
+    "gram": [
+     {
+      "t": "情态动词的被动 can be done",
+      "d": "情态动词 + be + 过去分词：can be seen 能被看见；must be done 必须被完成。",
+      "ex": [
+       {
+        "en": "The stars can be seen clearly tonight.",
+        "zh": "今晚星星清晰可见。",
+        "ko": "오늘 밤에는 별이 선명하게 보인다."
+       },
+       {
+        "en": "This form must be signed.",
+        "zh": "这张表格必须签字。",
+        "ko": "이 서류에는 반드시 서명해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The hat had a white plume.",
+    "src": "",
+    "zh": "帽子上插着一根白色羽毛。",
+    "ko": "그 모자에는 흰 깃털이 달려 있었다.",
+    "g": {
+     "hat": "n. 帽子 | 모자",
+     "white": "adj. 白色的 | 흰",
+     "plume": "n. 羽毛 | 깃털"
+    },
+    "kg": {
+     "그": "那个",
+     "모자에는": "帽子 + 에 + 는",
+     "흰": "白的",
+     "깃털이": "羽毛 + 이",
+     "달려": "달리다（挂着）+ 어",
+     "있었다": "있다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a plume of smoke",
+    "zh": "一股烟柱",
+    "ko": "연기 기둥"
+   }
+  ]
+ },
+ {
+  "w": "feather",
+  "ipa": "/ˈfeðə(r)/",
+  "pos": "n.",
+  "zh": "羽毛",
+  "ko": "깃털",
+  "kor": "gitteol",
+  "mn": {
+   "r": "feather ≈ “飞着”",
+   "d": "鸟有了 feather 才能“飞着”。as light as a feather 轻如鸿毛；Birds of a feather flock together 物以类聚。",
+   "fam": [
+    "plume 大羽毛",
+    "down 绒毛",
+    "wing 翅膀"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists have found that some dinosaurs were covered in feathers, just like modern birds.",
+    "src": "雅思风格",
+    "zh": "科学家发现，有些恐龙身上覆盖着羽毛，就像现代的鸟一样。",
+    "ko": "과학자들은 일부 공룡이 현대의 새처럼 깃털로 덮여 있었다는 것을 발견했다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "found": "v. 发现（过去分词）| 발견했다",
+     "some": "adj. 一些 | 일부",
+     "dinosaurs": "n. 恐龙（复数）| 공룡",
+     "were": "v. 被（过去式）| ~었다",
+     "covered": "v. 覆盖（过去分词）| 덮인",
+     "feathers": "n. 羽毛（复数）| 깃털",
+     "just": "adv. 正 | 꼭",
+     "like": "prep. 像 | ~처럼",
+     "modern": "adj. 现代的 | 현대의",
+     "birds": "n. 鸟（复数）| 새"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "일부": "一部分",
+     "공룡이": "恐龙 + 이",
+     "현대의": "现代 + 의",
+     "새처럼": "새 + 처럼（像）",
+     "깃털로": "羽毛 + 로",
+     "덮여": "덮이다（被覆盖）+ 어",
+     "있었다는": "있다 过去 + 다는",
+     "것을": "것 + 을",
+     "발견했다": "발견하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be covered in / with",
+      "d": "be covered in/with + 名词 = 被……覆盖。",
+      "ex": [
+       {
+        "en": "The mountains are covered in snow.",
+        "zh": "群山被白雪覆盖。",
+        "ko": "산들이 눈으로 덮여 있다."
+       },
+       {
+        "en": "His shoes were covered with mud.",
+        "zh": "他的鞋上全是泥。",
+        "ko": "그의 신발은 진흙투성이였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "neun_geot",
+     "cheoreom",
+     "daneun"
+    ]
+   },
+   {
+    "en": "The pillow is filled with feathers.",
+    "src": "",
+    "zh": "枕头里填满了羽毛。",
+    "ko": "그 베개는 깃털로 채워져 있다.",
+    "g": {
+     "pillow": "n. 枕头 | 베개",
+     "filled": "v. 填满（过去分词）| 채워진",
+     "with": "prep. 用 | ~로",
+     "feathers": "n. 羽毛（复数）| 깃털"
+    },
+    "kg": {
+     "그": "那个",
+     "베개는": "枕头 + 는",
+     "깃털로": "羽毛 + 로",
+     "채워져": "채워지다（被填满）+ 어",
+     "있다": "在（-어 있다 状态）"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "as light as a feather",
+    "zh": "轻如鸿毛",
+    "ko": "깃털처럼 가벼운"
+   },
+   {
+    "en": "birds of a feather",
+    "zh": "一丘之貉；同类",
+    "ko": "유유상종"
+   }
+  ]
+ },
+ {
+  "w": "fur",
+  "ipa": "/fɜː(r)/",
+  "pos": "n.",
+  "zh": "（动物的）软毛；毛皮；裘皮",
+  "ko": "털；모피",
+  "kor": "teol",
+  "mn": {
+   "r": "fur ≈ “富”",
+   "d": "穿 fur coat 裘皮大衣的人看起来很“富”。fur 指哺乳动物浓密的软毛；furry 毛茸茸的。",
+   "fam": [
+    "hair 毛发",
+    "wool 羊毛",
+    "furry 毛茸茸的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Polar bears have thick fur and a layer of fat that keep them warm in freezing temperatures.",
+    "src": "雅思风格",
+    "zh": "北极熊有厚厚的皮毛和一层脂肪，使它们在冰冻的气温下保持温暖。",
+    "ko": "북극곰은 두꺼운 털과 지방층이 있어 영하의 기온에서도 몸을 따뜻하게 유지한다.",
+    "g": {
+     "polar": "adj. 极地的 | 북극",
+     "bears": "n. 熊（复数）| 곰",
+     "have": "v. 有 | 있다",
+     "thick": "adj. 厚的 | 두꺼운",
+     "fur": "n. 皮毛 | 털",
+     "layer": "n. 层 | 층",
+     "that": "pron. 那（定语从句）| ~는",
+     "keep": "v. 使保持 | 유지하다",
+     "them": "pron. 它们 | 그것들",
+     "warm": "adj. 温暖的 | 따뜻한",
+     "freezing": "adj. 冰冻的 | 영하의",
+     "temperatures": "n. 气温（复数）| 기온"
+    },
+    "kg": {
+     "북극곰은": "北极熊 + 은",
+     "두꺼운": "두껍다（厚）+ ㄴ（ㅂ 不规则）",
+     "털과": "毛 + 과",
+     "지방층이": "脂肪层 + 이",
+     "있어": "있다 + 어",
+     "영하의": "零下 + 의",
+     "기온에서도": "气温 + 에서 + 도",
+     "몸을": "몸 + 을",
+     "따뜻하게": "따뜻하다 + 게",
+     "유지한다": "유지하다（维持）现在时"
+    },
+    "gram": [
+     {
+      "t": "keep + 宾语 + 形容词",
+      "d": "keep sb/sth + adj. = 使……保持某种状态：keep the room clean。",
+      "ex": [
+       {
+        "en": "Keep the door closed.",
+        "zh": "让门关着。",
+        "ko": "문을 닫아 두어라."
+       },
+       {
+        "en": "This coat keeps me warm.",
+        "zh": "这件外套让我很暖和。",
+        "ko": "이 코트는 나를 따뜻하게 해 준다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The cat has soft fur.",
+    "src": "",
+    "zh": "这只猫的毛很软。",
+    "ko": "그 고양이는 털이 부드럽다.",
+    "g": {
+     "cat": "n. 猫 | 고양이",
+     "soft": "adj. 柔软的 | 부드러운",
+     "fur": "n. 毛 | 털"
+    },
+    "kg": {
+     "그": "那个",
+     "고양이는": "猫 + 는",
+     "털이": "毛 + 이",
+     "부드럽다": "柔软"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fur coat",
+    "zh": "裘皮大衣",
+    "ko": "모피 코트"
+   }
+  ]
+ },
+ {
+  "w": "bristle",
+  "ipa": "/ˈbrɪsl/",
+  "pos": "n./v.",
+  "zh": "鬃毛；刷毛；（毛发）竖起；发怒",
+  "ko": "뻣뻣한 털；(털이) 곤두서다",
+  "kor": "ppeotppeothan teol",
+  "mn": {
+   "r": "brist ≈ brush(刷子)",
+   "d": "猪背上又粗又硬的毛＝bristle，可以做刷子 brush。v. 毛发竖起；比喻发怒：bristle with anger 气得毛发直竖。",
+   "fam": [
+    "brush 刷子",
+    "hair 毛发",
+    "stiff 僵硬的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The hair on the cat's back bristled when the strange dog came near.",
+    "src": "雅思风格",
+    "zh": "陌生的狗靠近时，猫背上的毛都竖了起来。",
+    "ko": "낯선 개가 가까이 오자 고양이의 등 털이 곤두섰다.",
+    "g": {
+     "hair": "n. 毛 | 털",
+     "cat's": "n. 猫的 | 고양이의",
+     "back": "n. 背 | 등",
+     "bristled": "v. 竖起（过去式）| 곤두섰다",
+     "when": "conj. 当……时 | ~자",
+     "strange": "adj. 陌生的 | 낯선",
+     "came": "v. 来（过去式）| 왔다",
+     "near": "adv. 靠近 | 가까이"
+    },
+    "kg": {
+     "낯선": "陌生的",
+     "개가": "狗 + 가",
+     "가까이": "靠近",
+     "오자": "오다 + 자（一……就）",
+     "고양이의": "猫 + 의",
+     "등": "背",
+     "털이": "毛 + 이",
+     "곤두섰다": "곤두서다（竖起）过去式"
+    },
+    "gram": [
+     {
+      "t": "名词所有格 ’s",
+      "d": "人或动物名词加 ’s 表所属：the cat's back；以 s 结尾的复数只加 ’：the students' books。",
+      "ex": [
+       {
+        "en": "This is my brother's room.",
+        "zh": "这是我哥哥的房间。",
+        "ko": "여기는 우리 형의 방이다."
+       },
+       {
+        "en": "The teachers' office is upstairs.",
+        "zh": "教师办公室在楼上。",
+        "ko": "교무실은 위층에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ja",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "This brush has hard bristles.",
+    "src": "",
+    "zh": "这把刷子的毛很硬。",
+    "ko": "이 솔은 털이 뻣뻣하다.",
+    "g": {
+     "this": "pron. 这 | 이",
+     "brush": "n. 刷子 | 솔",
+     "hard": "adj. 硬的 | 뻣뻣한",
+     "bristles": "n. 刷毛（复数）| 털"
+    },
+    "kg": {
+     "이": "这",
+     "솔은": "刷子 + 은",
+     "털이": "毛 + 이",
+     "뻣뻣하다": "硬"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bristle with anger",
+    "zh": "怒发冲冠",
+    "ko": "화가 나서 곤두서다"
+   }
+  ]
+ },
+ {
+  "w": "cud",
+  "ipa": "/kʌd/",
+  "pos": "n.",
+  "zh": "反刍的食物；倒嚼",
+  "ko": "되새김질하는 먹이",
+  "kor": "doesaegimjil",
+  "mn": {
+   "r": "cud ≈ “嚼的”",
+   "d": "牛把胃里的食物返回嘴里再“嚼的”东西＝cud。chew the cud 反刍；比喻反复思考。",
+   "fam": [
+    "chew 咀嚼",
+    "ruminate 反刍；沉思",
+    "cattle 牛"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Cows spend up to eight hours a day lying down and chewing the cud.",
+    "src": "雅思风格",
+    "zh": "奶牛每天要花多达八个小时躺着反刍。",
+    "ko": "소는 하루에 최대 8시간을 누워서 되새김질하며 보낸다.",
+    "g": {
+     "cows": "n. 奶牛（复数）| 소",
+     "spend": "v. 花费 | 보내다",
+     "eight": "num. 八 | 8",
+     "hours": "n. 小时（复数）| 시간",
+     "lying": "v. 躺（现在分词）| 누워서",
+     "down": "adv. 向下 | 아래로",
+     "chewing": "v. 咀嚼（现在分词）| 씹는",
+     "cud": "n. 反刍物 | 되새김질"
+    },
+    "kg": {
+     "소는": "牛 + 는",
+     "하루에": "一天 + 에",
+     "최대": "最大",
+     "8시간을": "8小时 + 을",
+     "누워서": "눕다 + 어서（ㅂ 不规则）",
+     "되새김질하며": "되새김질하다（反刍）+ 며",
+     "보낸다": "보내다（度过）现在时"
+    },
+    "gram": [
+     {
+      "t": "spend + 时间 + doing",
+      "d": "spend 后的动作用 V-ing：spend hours lying and chewing。",
+      "ex": [
+       {
+        "en": "He spends weekends playing football.",
+        "zh": "他周末都在踢足球。",
+        "ko": "그는 주말을 축구하며 보낸다."
+       },
+       {
+        "en": "We spent the afternoon shopping.",
+        "zh": "我们下午都在购物。",
+        "ko": "우리는 오후 내내 쇼핑했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "myeo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The sheep are chewing the cud.",
+    "src": "",
+    "zh": "羊正在反刍。",
+    "ko": "양들이 되새김질을 하고 있다.",
+    "g": {
+     "sheep": "n. 羊 | 양",
+     "chewing": "v. 咀嚼（现在分词）| 씹다",
+     "cud": "n. 反刍物 | 되새김질"
+    },
+    "kg": {
+     "양들이": "羊们 + 이",
+     "되새김질을": "反刍 + 을",
+     "하고": "하다 + 고",
+     "있다": "在（-고 있다 进行）"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "chew the cud",
+    "zh": "反刍；反复思考",
+    "ko": "되새김질하다"
+   }
+  ]
+ },
+ {
+  "w": "curl",
+  "ipa": "/kɜːl/",
+  "pos": "v./n.",
+  "zh": "（使）卷曲；蜷缩；卷发；螺旋状物",
+  "ko": "말다；웅크리다；곱슬머리",
+  "kor": "ungkeurida",
+  "mn": {
+   "r": "curl ≈ “卷儿”",
+   "d": "发音像“卷儿”。curl up 蜷缩成一团；curly hair 卷发；a curl of smoke 一缕螺旋烟。",
+   "fam": [
+    "coil 盘绕",
+    "twist 扭",
+    "curly 卷曲的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "When it feels threatened, the hedgehog curls up into a tight ball of spines.",
+    "src": "雅思风格",
+    "zh": "刺猬感到受威胁时，会蜷成一个紧紧的刺球。",
+    "ko": "고슴도치는 위협을 느끼면 가시투성이의 단단한 공처럼 몸을 웅크린다.",
+    "g": {
+     "when": "conj. 当……时 | ~면",
+     "feels": "v. 感到 | 느끼다",
+     "threatened": "adj. 受威胁的 | 위협받는",
+     "hedgehog": "n. 刺猬 | 고슴도치",
+     "curls": "v. 蜷缩 | 웅크리다",
+     "into": "prep. 成为 | ~처럼",
+     "tight": "adj. 紧的 | 단단한",
+     "ball": "n. 球 | 공",
+     "spines": "n. 刺（复数）| 가시"
+    },
+    "kg": {
+     "고슴도치는": "刺猬 + 는",
+     "위협을": "威胁 + 을",
+     "느끼면": "느끼다 + 면",
+     "가시투성이의": "满是刺 + 의",
+     "단단한": "紧实的",
+     "공처럼": "공 + 처럼",
+     "몸을": "몸 + 을",
+     "웅크린다": "웅크리다（蜷缩）现在时"
+    },
+    "gram": [
+     {
+      "t": "feel + 形容词",
+      "d": "feel 作系动词 + 形容词：feel tired / feel threatened / feel happy。",
+      "ex": [
+       {
+        "en": "I feel much better today.",
+        "zh": "我今天感觉好多了。",
+        "ko": "오늘은 훨씬 나아졌다."
+       },
+       {
+        "en": "She felt nervous before the exam.",
+        "zh": "她考试前很紧张。",
+        "ko": "그녀는 시험 전에 긴장했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "cheoreom",
+     "myeon",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She has naturally curly hair.",
+    "src": "",
+    "zh": "她天生卷发。",
+    "ko": "그녀는 타고난 곱슬머리이다.",
+    "g": {
+     "naturally": "adv. 天生地 | 타고난",
+     "curly": "adj. 卷曲的 | 곱슬",
+     "hair": "n. 头发 | 머리"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "타고난": "타고나다（天生）+ ㄴ",
+     "곱슬머리이다": "卷发 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "curl up",
+    "zh": "蜷缩",
+    "ko": "몸을 웅크리다"
+   },
+   {
+    "en": "curly hair",
+    "zh": "卷发",
+    "ko": "곱슬머리"
+   }
+  ]
+ }
+]
