@@ -1,0 +1,2730 @@
+[
+ {
+  "w": "potential",
+  "ipa": "/pəˈtenʃl/",
+  "pos": "adj./n.",
+  "zh": "潜在的；可能的；潜力；可能性",
+  "ko": "잠재적인；가능성；잠재력",
+  "kor": "jamjaejeogin",
+  "mn": {
+   "r": "potent(有力的) + -ial",
+   "d": "pot＝能力：potent 强有力的、possible 可能的。“有能力但还没发挥出来的”＝潜在的、潜力。reach one's full potential 充分发挥潜能。",
+   "fam": [
+    "possible 可能的",
+    "capacity 能力",
+    "latent 潜伏的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Teachers should help every student reach their full potential, not just the brightest ones.",
+    "src": "雅思风格",
+    "zh": "老师应该帮助每个学生充分发挥潜力，而不只是最聪明的那些。",
+    "ko": "교사는 가장 똑똑한 학생만이 아니라 모든 학생이 잠재력을 최대한 발휘하도록 도와야 한다.",
+    "g": {
+     "teachers": "n. 老师（复数）| 교사",
+     "should": "modal. 应该 | ~해야 한다",
+     "help": "v. 帮助 | 돕다",
+     "every": "adj. 每个 | 모든",
+     "student": "n. 学生 | 학생",
+     "reach": "v. 达到 | 발휘하다",
+     "their": "pron. 他们的 | 그들의",
+     "full": "adj. 完全的 | 최대한",
+     "potential": "n. 潜力 | 잠재력",
+     "just": "adv. 只 | ~만",
+     "brightest": "adj. 最聪明的 | 가장 똑똑한",
+     "ones": "pron. 那些人 | 학생"
+    },
+    "kg": {
+     "교사는": "教师 + 는",
+     "가장": "最",
+     "똑똑한": "聪明的",
+     "학생만이": "学生 + 만 + 이",
+     "아니라": "不是……而是",
+     "모든": "所有",
+     "학생이": "学生 + 이",
+     "잠재력을": "潜在力 + 을",
+     "최대한": "最大限度",
+     "발휘하도록": "발휘하다（发挥）+ 도록",
+     "도와야": "돕다 + 아야（ㅂ 不规则）",
+     "한다": "하다（-아야 한다 必须）"
+    },
+    "gram": [
+     {
+      "t": "not just A (but also B)",
+      "d": "not just / not only A but (also) B = 不仅 A 而且 B；省略后半句时意为“而不只是……”。",
+      "ex": [
+       {
+        "en": "She is not just smart but also kind.",
+        "zh": "她不仅聪明而且善良。",
+        "ko": "그녀는 똑똑할 뿐만 아니라 친절하다."
+       },
+       {
+        "en": "This is for everyone, not just experts.",
+        "zh": "这是给所有人的，不只是专家。",
+        "ko": "이것은 전문가뿐 아니라 모두를 위한 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "doro",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We must consider the potential risks.",
+    "src": "",
+    "zh": "我们必须考虑潜在的风险。",
+    "ko": "우리는 잠재적인 위험을 고려해야 한다.",
+    "g": {
+     "must": "modal. 必须 | ~해야 한다",
+     "consider": "v. 考虑 | 고려하다",
+     "potential": "adj. 潜在的 | 잠재적인",
+     "risks": "n. 风险（复数）| 위험"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "잠재적인": "潜在的",
+     "위험을": "危险 + 을",
+     "고려해야": "고려하다 + 여야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reach one's full potential",
+    "zh": "充分发挥潜力",
+    "ko": "잠재력을 최대한 발휘하다"
+   },
+   {
+    "en": "potential customers",
+    "zh": "潜在顾客",
+    "ko": "잠재 고객"
+   }
+  ]
+ },
+ {
+  "w": "intelligence",
+  "ipa": "/ɪnˈtelɪdʒəns/",
+  "pos": "n.",
+  "zh": "智力；智慧；情报；情报机构",
+  "ko": "지능；지성；정보",
+  "kor": "jineung",
+  "mn": {
+   "r": "intel(在……之间) + lig(选择) + -ence",
+   "d": "lig/lect＝选择：select、collect。“能在众多中选出正确的”＝智力。artificial intelligence (AI) 人工智能；intelligence agency 情报机构。",
+   "fam": [
+    "wisdom 智慧",
+    "intellect 智力",
+    "IQ 智商"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Dolphins are known for their high intelligence and can even recognise themselves in a mirror.",
+    "src": "雅思风格",
+    "zh": "海豚以高智商闻名，甚至能在镜子里认出自己。",
+    "ko": "돌고래는 높은 지능으로 유명하며 거울 속의 자신을 알아볼 수도 있다.",
+    "g": {
+     "dolphins": "n. 海豚（复数）| 돌고래",
+     "known": "adj. 出名的 | 알려진",
+     "their": "pron. 它们的 | 그것들의",
+     "high": "adj. 高的 | 높은",
+     "intelligence": "n. 智力 | 지능",
+     "even": "adv. 甚至 | ~도",
+     "recognise": "v. 认出 | 알아보다",
+     "themselves": "pron. 它们自己 | 자신",
+     "mirror": "n. 镜子 | 거울"
+    },
+    "kg": {
+     "돌고래는": "海豚 + 는",
+     "높은": "높다 + 은",
+     "지능으로": "智能 + 으로",
+     "유명하며": "유명하다 + 며",
+     "거울": "镜子",
+     "속의": "里 + 의",
+     "자신을": "自身 + 을",
+     "알아볼": "알아보다 + ㄹ",
+     "수도": "수 + 도",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "反身代词",
+      "d": "myself, yourself, himself, themselves…：主语和宾语是同一人/物时使用。",
+      "ex": [
+       {
+        "en": "He looked at himself in the mirror.",
+        "zh": "他照镜子看自己。",
+        "ko": "그는 거울 속의 자신을 보았다."
+       },
+       {
+        "en": "Help yourself to some cake.",
+        "zh": "随便吃点蛋糕。",
+        "ko": "케이크 마음껏 드세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "sudo_itda",
+     "myeo",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Artificial intelligence is changing the world.",
+    "src": "",
+    "zh": "人工智能正在改变世界。",
+    "ko": "인공지능이 세상을 바꾸고 있다.",
+    "g": {
+     "artificial": "adj. 人工的 | 인공",
+     "intelligence": "n. 智能 | 지능",
+     "changing": "v. 改变（现在分词）| 바꾸고 있다",
+     "world": "n. 世界 | 세상"
+    },
+    "kg": {
+     "인공지능이": "人工智能 + 이",
+     "세상을": "世上 + 을",
+     "바꾸고": "바꾸다 + 고",
+     "있다": "在（-고 있다）"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "artificial intelligence",
+    "zh": "人工智能",
+    "ko": "인공지능"
+   },
+   {
+    "en": "emotional intelligence",
+    "zh": "情商",
+    "ko": "감성 지능"
+   }
+  ]
+ },
+ {
+  "w": "functional",
+  "ipa": "/ˈfʌŋkʃənl/",
+  "pos": "adj.",
+  "zh": "功能的；实用的；正常运转的",
+  "ko": "기능적인；실용적인；작동하는",
+  "kor": "gineungjeogin",
+  "mn": {
+   "r": "function(功能) + -al",
+   "d": "function 功能、运作。functional 注重实用的（functional design 实用设计）、能正常运作的（fully functional 完全可用）。dysfunctional 功能失调的。",
+   "fam": [
+    "practical 实用的",
+    "useful 有用的",
+    "operational 运转的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The furniture in the office is simple and functional rather than beautiful.",
+    "src": "雅思风格",
+    "zh": "办公室的家具简单实用，而不是追求美观。",
+    "ko": "그 사무실의 가구는 아름답기보다는 단순하고 실용적이다.",
+    "g": {
+     "furniture": "n. 家具 | 가구",
+     "office": "n. 办公室 | 사무실",
+     "simple": "adj. 简单的 | 단순한",
+     "functional": "adj. 实用的 | 실용적인",
+     "rather": "adv. 而不是（rather than）| ~보다는",
+     "than": "conj. 比 | ~보다",
+     "beautiful": "adj. 美观的 | 아름다운"
+    },
+    "kg": {
+     "그": "那个",
+     "사무실의": "事务室 + 의",
+     "가구는": "家具 + 는",
+     "아름답기보다는": "아름답다 + 기 + 보다는",
+     "단순하고": "단순하다 + 고",
+     "실용적이다": "实用的 + 이다"
+    },
+    "gram": [
+     {
+      "t": "rather than",
+      "d": "A rather than B = 是 A 而不是 B；连接成分要对等（形容词对形容词等）。",
+      "ex": [
+       {
+        "en": "I'd like tea rather than coffee.",
+        "zh": "我想要茶而不是咖啡。",
+        "ko": "나는 커피보다는 차를 마시고 싶다."
+       },
+       {
+        "en": "He decided to walk rather than drive.",
+        "zh": "他决定步行而不是开车。",
+        "ko": "그는 운전하기보다는 걷기로 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "daneun",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The lift is fully functional again.",
+    "src": "",
+    "zh": "电梯又能完全正常运行了。",
+    "ko": "엘리베이터가 다시 정상 작동한다.",
+    "g": {
+     "lift": "n. 电梯 | 엘리베이터",
+     "fully": "adv. 完全地 | 완전히",
+     "functional": "adj. 正常运转的 | 작동하는",
+     "again": "adv. 又 | 다시"
+    },
+    "kg": {
+     "엘리베이터가": "电梯 + 가",
+     "다시": "再",
+     "정상": "正常",
+     "작동한다": "작동하다（运转）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fully functional",
+    "zh": "功能齐全的",
+    "ko": "완전히 작동하는"
+   }
+  ]
+ },
+ {
+  "w": "sensitive",
+  "ipa": "/ˈsensətɪv/",
+  "pos": "adj.",
+  "zh": "敏感的；灵敏的；体贴的；机密的",
+  "ko": "민감한；예민한；세심한",
+  "kor": "mingamhan",
+  "mn": {
+   "r": "sens(感觉) + -itive",
+   "d": "sens＝感觉：sense 感觉、sensor 传感器。sensitive skin 敏感皮肤；sensitive information 敏感信息；be sensitive to 对……敏感/体贴。注意 sensible 是“明智的”。",
+   "fam": [
+    "sensible 明智的",
+    "delicate 脆弱的",
+    "sensor 传感器"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Dogs have an extremely sensitive sense of smell, which is why they are used to detect drugs.",
+    "src": "雅思风格",
+    "zh": "狗的嗅觉极其灵敏，所以它们被用来缉毒。",
+    "ko": "개는 후각이 매우 예민해서 마약을 탐지하는 데 사용된다.",
+    "g": {
+     "dogs": "n. 狗（复数）| 개",
+     "extremely": "adv. 极其 | 매우",
+     "sensitive": "adj. 灵敏的 | 예민한",
+     "sense": "n. 感觉 | 감각",
+     "smell": "n. 嗅觉 | 후각",
+     "which": "pron. 这（非限定从句）| ~어서",
+     "they": "pron. 它们 | 그것들",
+     "used": "v. 使用（过去分词）| 사용되다",
+     "detect": "v. 探测 | 탐지하다",
+     "drugs": "n. 毒品（复数）| 마약"
+    },
+    "kg": {
+     "개는": "狗 + 는",
+     "후각이": "嗅觉 + 이",
+     "매우": "非常",
+     "예민해서": "예민하다（锐敏）+ 여서",
+     "마약을": "麻药 + 을",
+     "탐지하는": "탐지하다 + 는",
+     "데": "（用于）",
+     "사용된다": "사용되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "which is why …",
+      "d": ", which is why … = 这就是为什么……（非限定从句中 which 指代前句）。",
+      "ex": [
+       {
+        "en": "I missed the bus, which is why I was late.",
+        "zh": "我错过了公交，所以迟到了。",
+        "ko": "버스를 놓쳐서 늦었다."
+       },
+       {
+        "en": "He's honest, which is why I trust him.",
+        "zh": "他很诚实，所以我信任他。",
+        "ko": "그는 정직해서 나는 그를 믿는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "eoseo",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "This is a sensitive topic.",
+    "src": "",
+    "zh": "这是个敏感话题。",
+    "ko": "이것은 민감한 주제이다.",
+    "g": {
+     "this": "pron. 这 | 이것",
+     "sensitive": "adj. 敏感的 | 민감한",
+     "topic": "n. 话题 | 주제"
+    },
+    "kg": {
+     "이것은": "这个 + 은",
+     "민감한": "敏感的",
+     "주제이다": "主题 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sensitive skin",
+    "zh": "敏感肌",
+    "ko": "민감성 피부"
+   },
+   {
+    "en": "be sensitive to",
+    "zh": "对……敏感",
+    "ko": "~에 민감하다"
+   }
+  ]
+ },
+ {
+  "w": "flexible",
+  "ipa": "/ˈfleksəbl/",
+  "pos": "adj.",
+  "zh": "灵活的；可弯曲的；柔韧的",
+  "ko": "유연한；융통성 있는；잘 휘는",
+  "kor": "yuyeonhan",
+  "mn": {
+   "r": "flex(弯曲) + -ible(能)",
+   "d": "flex＝弯曲：reflex 反射、flex your muscles 秀肌肉。“能弯曲的”＝柔韧的、灵活的。flexible working hours 弹性工作时间；flexibility n. 灵活性。",
+   "fam": [
+    "adaptable 适应性强的",
+    "elastic 有弹性的",
+    "rigid 僵硬的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many companies now offer flexible working hours so that parents can pick up their children from school.",
+    "src": "雅思风格",
+    "zh": "许多公司现在提供弹性工作时间，以便家长能去学校接孩子。",
+    "ko": "많은 회사들이 이제 부모가 학교에서 아이를 데려올 수 있도록 유연 근무제를 제공한다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "companies": "n. 公司（复数）| 회사들",
+     "offer": "v. 提供 | 제공하다",
+     "flexible": "adj. 灵活的 | 유연한",
+     "working": "adj. 工作的 | 근무",
+     "hours": "n. 时间（复数）| 시간",
+     "that": "conj. 以便（so that）| ~도록",
+     "parents": "n. 父母（复数）| 부모",
+     "pick": "v. 接（pick up）| 데려오다",
+     "their": "pron. 他们的 | 그들의",
+     "children": "n. 孩子（复数）| 아이",
+     "from": "prep. 从 | ~에서",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "회사들이": "公司们 + 이",
+     "이제": "现在",
+     "부모가": "父母 + 가",
+     "학교에서": "学校 + 에서",
+     "아이를": "孩子 + 를",
+     "데려올": "데려오다 + ㄹ",
+     "수": "可能",
+     "있도록": "있다 + 도록",
+     "유연": "柔软",
+     "근무제를": "勤务制 + 를",
+     "제공한다": "제공하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "pick up 的多义",
+      "d": "pick up = 接人；捡起；（偶然）学会：pick up a language。",
+      "ex": [
+       {
+        "en": "I'll pick you up at six.",
+        "zh": "我六点来接你。",
+        "ko": "6시에 데리러 갈게."
+       },
+       {
+        "en": "She picked up some Korean in Seoul.",
+        "zh": "她在首尔学了点韩语。",
+        "ko": "그녀는 서울에서 한국어를 조금 익혔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "doro",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Rubber is very flexible.",
+    "src": "",
+    "zh": "橡胶非常有弹性。",
+    "ko": "고무는 아주 잘 휜다.",
+    "g": {
+     "rubber": "n. 橡胶 | 고무",
+     "very": "adv. 非常 | 아주",
+     "flexible": "adj. 柔韧的 | 잘 휘는"
+    },
+    "kg": {
+     "고무는": "橡胶 + 는",
+     "아주": "非常",
+     "잘": "好",
+     "휜다": "휘다（弯曲）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "flexible working hours",
+    "zh": "弹性工作时间",
+    "ko": "유연 근무제"
+   }
+  ]
+ },
+ {
+  "w": "acoustic",
+  "ipa": "/əˈkuːstɪk/",
+  "pos": "adj.",
+  "zh": "声音的；听觉的；原声的（非电声）",
+  "ko": "음향의；청각의；어쿠스틱",
+  "kor": "eumhyangui",
+  "mn": {
+   "r": "acous(听) + -tic",
+   "d": "希腊语 akouein“听”。acoustic guitar 原声吉他（不插电）；acoustics n. 音响效果、声学。",
+   "fam": [
+    "sound 声音",
+    "audio 音频的",
+    "acoustics 音响效果"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Bats use acoustic signals to find their way and catch insects in complete darkness.",
+    "src": "雅思风格",
+    "zh": "蝙蝠利用声波信号在完全黑暗中辨别方向、捕捉昆虫。",
+    "ko": "박쥐는 완전한 어둠 속에서 음향 신호를 이용해 길을 찾고 곤충을 잡는다.",
+    "g": {
+     "bats": "n. 蝙蝠（复数）| 박쥐",
+     "acoustic": "adj. 声音的 | 음향",
+     "signals": "n. 信号（复数）| 신호",
+     "find": "v. 找到 | 찾다",
+     "their": "pron. 它们的 | 그것들의",
+     "catch": "v. 捕捉 | 잡다",
+     "insects": "n. 昆虫（复数）| 곤충",
+     "complete": "adj. 完全的 | 완전한",
+     "darkness": "n. 黑暗 | 어둠"
+    },
+    "kg": {
+     "박쥐는": "蝙蝠 + 는",
+     "완전한": "完全的",
+     "어둠": "黑暗",
+     "속에서": "里 + 에서",
+     "음향": "音响",
+     "신호를": "信号 + 를",
+     "이용해": "이용하다 + 여",
+     "길을": "路 + 을",
+     "찾고": "찾다 + 고",
+     "곤충을": "昆虫 + 을",
+     "잡는다": "잡다 现在时"
+    },
+    "gram": [
+     {
+      "t": "find one's way",
+      "d": "find one's way = 找到路、设法到达；make one's way = 前往。",
+      "ex": [
+       {
+        "en": "Can you find your way home?",
+        "zh": "你能找到回家的路吗？",
+        "ko": "집에 가는 길을 찾을 수 있겠어?"
+       },
+       {
+        "en": "We made our way to the station.",
+        "zh": "我们前往车站。",
+        "ko": "우리는 역으로 향했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He plays the acoustic guitar.",
+    "src": "",
+    "zh": "他弹原声吉他。",
+    "ko": "그는 어쿠스틱 기타를 친다.",
+    "g": {
+     "plays": "v. 弹奏 | 치다",
+     "acoustic": "adj. 原声的 | 어쿠스틱",
+     "guitar": "n. 吉他 | 기타"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "어쿠스틱": "原声",
+     "기타를": "吉他 + 를",
+     "친다": "치다（弹）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "acoustic guitar",
+    "zh": "原声吉他",
+    "ko": "어쿠스틱 기타"
+   },
+   {
+    "en": "good acoustics",
+    "zh": "音响效果好",
+    "ko": "좋은 음향"
+   }
+  ]
+ },
+ {
+  "w": "optical",
+  "ipa": "/ˈɒptɪkl/",
+  "pos": "adj.",
+  "zh": "光学的；视觉的；眼睛的",
+  "ko": "광학의；시각의",
+  "kor": "gwanghagui",
+  "mn": {
+   "r": "opt(看) + -ical",
+   "d": "opt＝看、眼睛：optician 眼镜商、optometrist 验光师。optical illusion 视错觉；optical fibre 光纤。",
+   "fam": [
+    "visual 视觉的",
+    "optic 眼睛的",
+    "lens 镜片"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In this famous optical illusion, two lines of equal length appear to be different sizes.",
+    "src": "雅思风格",
+    "zh": "在这个著名的视错觉中，两条等长的线看起来长短不一。",
+    "ko": "이 유명한 착시 현상에서는 길이가 같은 두 선이 서로 다른 크기로 보인다.",
+    "g": {
+     "this": "pron. 这 | 이",
+     "famous": "adj. 著名的 | 유명한",
+     "optical": "adj. 视觉的 | 시각적",
+     "illusion": "n. 错觉 | 착시",
+     "lines": "n. 线（复数）| 선",
+     "equal": "adj. 相等的 | 같은",
+     "length": "n. 长度 | 길이",
+     "appear": "v. 看起来 | 보이다",
+     "different": "adj. 不同的 | 다른",
+     "sizes": "n. 尺寸（复数）| 크기"
+    },
+    "kg": {
+     "이": "这",
+     "유명한": "有名的",
+     "착시": "错视",
+     "현상에서는": "现象 + 에서 + 는",
+     "길이가": "长度 + 가",
+     "같은": "같다 + 은",
+     "두": "两",
+     "선이": "线 + 이",
+     "서로": "互相",
+     "다른": "不同的",
+     "크기로": "大小 + 로",
+     "보인다": "보이다（看起来）现在时"
+    },
+    "gram": [
+     {
+      "t": "appear to be / seem to be",
+      "d": "appear / seem + to be + adj./n. = 看起来……（主观印象）。",
+      "ex": [
+       {
+        "en": "She appears to be happy.",
+        "zh": "她看起来很开心。",
+        "ko": "그녀는 행복해 보인다."
+       },
+       {
+        "en": "The problem seems to be serious.",
+        "zh": "问题似乎很严重。",
+        "ko": "문제가 심각한 것 같다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Optical fibres carry data.",
+    "src": "",
+    "zh": "光纤传输数据。",
+    "ko": "광섬유는 데이터를 전송한다.",
+    "g": {
+     "optical": "adj. 光学的 | 광",
+     "fibres": "n. 纤维（复数）| 섬유",
+     "carry": "v. 传输 | 전송하다",
+     "data": "n. 数据 | 데이터"
+    },
+    "kg": {
+     "광섬유는": "光纤维 + 는",
+     "데이터를": "数据 + 를",
+     "전송한다": "전송하다（传送）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "optical illusion",
+    "zh": "视错觉",
+    "ko": "착시"
+   },
+   {
+    "en": "optical fibre",
+    "zh": "光纤",
+    "ko": "광섬유"
+   }
+  ]
+ },
+ {
+  "w": "nocturnal",
+  "ipa": "/nɒkˈtɜːnl/",
+  "pos": "adj.",
+  "zh": "夜间活动的；夜行的；夜间的",
+  "ko": "야행성의；밤의",
+  "kor": "yahaengseongui",
+  "mn": {
+   "r": "noct(夜) + urn + -al",
+   "d": "noct/nox＝夜：nocturne 夜曲、equinox 昼夜平分点。nocturnal animals 夜行动物（owl, bat）；反义 diurnal 昼行的。",
+   "fam": [
+    "night 夜晚",
+    "diurnal 昼行的",
+    "owl 猫头鹰"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most owls are nocturnal, hunting at night and sleeping during the day.",
+    "src": "雅思风格",
+    "zh": "大多数猫头鹰都是夜行的，夜里捕猎、白天睡觉。",
+    "ko": "대부분의 올빼미는 야행성이어서 밤에 사냥하고 낮에 잔다.",
+    "g": {
+     "most": "adj. 大多数 | 대부분",
+     "owls": "n. 猫头鹰（复数）| 올빼미",
+     "nocturnal": "adj. 夜行的 | 야행성의",
+     "hunting": "v. 捕猎（现在分词）| 사냥하다",
+     "night": "n. 夜晚 | 밤",
+     "sleeping": "v. 睡觉（现在分词）| 자다",
+     "during": "prep. 在……期间 | ~동안",
+     "day": "n. 白天 | 낮"
+    },
+    "kg": {
+     "대부분의": "大部分 + 의",
+     "올빼미는": "猫头鹰 + 는",
+     "야행성이어서": "夜行性 + 이어서",
+     "밤에": "夜 + 에",
+     "사냥하고": "사냥하다 + 고",
+     "낮에": "白天 + 에",
+     "잔다": "자다 现在时"
+    },
+    "gram": [
+     {
+      "t": "现在分词短语作伴随状语",
+      "d": "句末 , doing … 补充说明主语的伴随动作或状态。",
+      "ex": [
+       {
+        "en": "He sat there, reading a book.",
+        "zh": "他坐在那儿看书。",
+        "ko": "그는 책을 읽으며 거기 앉아 있었다."
+       },
+       {
+        "en": "She left the room, crying.",
+        "zh": "她哭着离开了房间。",
+        "ko": "그녀는 울면서 방을 나갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Bats are nocturnal animals.",
+    "src": "",
+    "zh": "蝙蝠是夜行动物。",
+    "ko": "박쥐는 야행성 동물이다.",
+    "g": {
+     "bats": "n. 蝙蝠（复数）| 박쥐",
+     "nocturnal": "adj. 夜行的 | 야행성",
+     "animals": "n. 动物（复数）| 동물"
+    },
+    "kg": {
+     "박쥐는": "蝙蝠 + 는",
+     "야행성": "夜行性",
+     "동물이다": "动物 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "nocturnal animals",
+    "zh": "夜行动物",
+    "ko": "야행성 동물"
+   }
+  ]
+ },
+ {
+  "w": "dormant",
+  "ipa": "/ˈdɔːmənt/",
+  "pos": "adj.",
+  "zh": "休眠的；蛰伏的；暂停活动的",
+  "ko": "휴면 중인；잠복한；활동을 멈춘",
+  "kor": "hyumyeon",
+  "mn": {
+   "r": "dorm(睡) + -ant",
+   "d": "dorm＝睡：dormitory 宿舍（睡觉的地方）。dormant 处于“睡眠”状态＝休眠的。dormant volcano 休眠火山；lie dormant 处于潜伏状态。",
+   "fam": [
+    "inactive 不活跃的",
+    "asleep 睡着的",
+    "latent 潜伏的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The volcano had been dormant for over two hundred years before it suddenly erupted last spring.",
+    "src": "雅思风格",
+    "zh": "这座火山已休眠两百多年，去年春天突然喷发。",
+    "ko": "그 화산은 200년 넘게 휴면 상태였다가 지난봄 갑자기 분화했다.",
+    "g": {
+     "volcano": "n. 火山 | 화산",
+     "had": "aux. 已经（过去完成）| ~었었다",
+     "been": "v. 是（过去分词）| ~였다",
+     "dormant": "adj. 休眠的 | 휴면",
+     "over": "prep. 超过 | 넘게",
+     "hundred": "num. 百 | 백",
+     "years": "n. 年（复数）| 년",
+     "before": "conj. 在……之前 | ~다가",
+     "suddenly": "adv. 突然 | 갑자기",
+     "erupted": "v. 喷发（过去式）| 분화했다",
+     "last": "adj. 上一个 | 지난",
+     "spring": "n. 春天 | 봄"
+    },
+    "kg": {
+     "그": "那个",
+     "화산은": "火山 + 은",
+     "200년": "200年",
+     "넘게": "넘다 + 게",
+     "휴면": "休眠",
+     "상태였다가": "状态 + 였다가（之后转变）",
+     "지난봄": "去年春天",
+     "갑자기": "突然",
+     "분화했다": "분화하다（喷火）过去式"
+    },
+    "gram": [
+     {
+      "t": "过去完成时 had done",
+      "d": "had + 过去分词 表示“过去的过去”：在过去某个时间点之前已经发生或持续的动作。",
+      "ex": [
+       {
+        "en": "When I arrived, the film had already started.",
+        "zh": "我到的时候电影已经开始了。",
+        "ko": "내가 도착했을 때 영화는 이미 시작했었다."
+       },
+       {
+        "en": "She had lived there for ten years before she moved.",
+        "zh": "她搬走前已在那儿住了十年。",
+        "ko": "그녀는 이사하기 전에 거기서 10년을 살았었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "daga",
+     "ge",
+     "past"
+    ]
+   },
+   {
+    "en": "The seeds remain dormant in winter.",
+    "src": "",
+    "zh": "种子在冬天保持休眠。",
+    "ko": "씨앗은 겨울에 휴면 상태로 있다.",
+    "g": {
+     "seeds": "n. 种子（复数）| 씨앗",
+     "remain": "v. 保持 | 남아 있다",
+     "dormant": "adj. 休眠的 | 휴면",
+     "winter": "n. 冬天 | 겨울"
+    },
+    "kg": {
+     "씨앗은": "种子 + 은",
+     "겨울에": "冬天 + 에",
+     "휴면": "休眠",
+     "상태로": "状态 + 로",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "myeon",
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dormant volcano",
+    "zh": "休眠火山",
+    "ko": "휴화산"
+   },
+   {
+    "en": "lie dormant",
+    "zh": "处于休眠状态",
+    "ko": "잠복해 있다"
+   }
+  ]
+ },
+ {
+  "w": "hibernation",
+  "ipa": "/ˌhaɪbəˈneɪʃn/",
+  "pos": "n.",
+  "zh": "冬眠；蛰伏",
+  "ko": "동면；겨울잠",
+  "kor": "dongmyeon",
+  "mn": {
+   "r": "hibern(冬天) + -ation",
+   "d": "拉丁语 hibernus“冬天的”。hibernate v. 冬眠；go into hibernation 进入冬眠。电脑的“休眠”模式也叫 hibernate。",
+   "fam": [
+    "dormant 休眠的",
+    "sleep 睡眠",
+    "hibernate 冬眠"
+   ]
+  },
+  "ex": [
+   {
+    "en": "During hibernation, a bear's heart rate can drop from forty beats a minute to just eight.",
+    "src": "雅思风格",
+    "zh": "冬眠期间，熊的心率可以从每分钟四十次降到只有八次。",
+    "ko": "겨울잠을 자는 동안 곰의 심박수는 1분에 40회에서 8회까지 떨어질 수 있다.",
+    "g": {
+     "during": "prep. 在……期间 | ~동안",
+     "hibernation": "n. 冬眠 | 겨울잠",
+     "bear's": "n. 熊的 | 곰의",
+     "heart": "n. 心脏 | 심장",
+     "rate": "n. 速率 | 수",
+     "drop": "v. 下降 | 떨어지다",
+     "from": "prep. 从 | ~에서",
+     "forty": "num. 四十 | 40",
+     "beats": "n. 跳动（复数）| 회",
+     "minute": "n. 分钟 | 분",
+     "just": "adv. 只 | ~까지",
+     "eight": "num. 八 | 8"
+    },
+    "kg": {
+     "겨울잠을": "冬眠 + 을",
+     "자는": "자다 + 는",
+     "동안": "期间",
+     "곰의": "熊 + 의",
+     "심박수는": "心搏数 + 는",
+     "1분에": "1分钟 + 에",
+     "40회에서": "40次 + 에서",
+     "8회까지": "8次 + 까지",
+     "떨어질": "떨어지다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "from … to … 表变化范围",
+      "d": "drop/rise/increase from A to B = 从 A 降/升到 B（雅思图表题高频）。",
+      "ex": [
+       {
+        "en": "Sales rose from 200 to 500.",
+        "zh": "销量从 200 升至 500。",
+        "ko": "판매량이 200에서 500으로 늘었다."
+       },
+       {
+        "en": "The temperature fell from 20°C to 5°C.",
+        "zh": "气温从 20 度降到 5 度。",
+        "ko": "기온이 20도에서 5도로 떨어졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "dongan",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Some animals go into hibernation in winter.",
+    "src": "",
+    "zh": "有些动物冬天会进入冬眠。",
+    "ko": "어떤 동물들은 겨울에 동면에 들어간다.",
+    "g": {
+     "some": "adj. 一些 | 어떤",
+     "animals": "n. 动物（复数）| 동물들",
+     "hibernation": "n. 冬眠 | 동면",
+     "winter": "n. 冬天 | 겨울"
+    },
+    "kg": {
+     "어떤": "某些",
+     "동물들은": "动物们 + 은",
+     "겨울에": "冬天 + 에",
+     "동면에": "冬眠 + 에",
+     "들어간다": "들어가다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go into hibernation",
+    "zh": "进入冬眠",
+    "ko": "동면에 들어가다"
+   }
+  ]
+ },
+ {
+  "w": "rack",
+  "ipa": "/ræk/",
+  "pos": "n./v.",
+  "zh": "架子；搁物架；折磨；使痛苦",
+  "ko": "선반；걸이；괴롭히다",
+  "kor": "seonban",
+  "mn": {
+   "r": "rack ≈ “拉克”",
+   "d": "本义：架子（luggage rack 行李架、bike rack 自行车架）。古代刑具“拷问台”也叫 rack → 引申为折磨：racked with pain 疼痛难忍；rack one's brains 绞尽脑汁。",
+   "fam": [
+    "shelf 搁板",
+    "stand 架子",
+    "torture 折磨"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I racked my brains for hours, but I still couldn't remember where I had left my keys.",
+    "src": "雅思风格",
+    "zh": "我绞尽脑汁想了几个小时，还是想不起钥匙放哪儿了。",
+    "ko": "몇 시간 동안 머리를 쥐어짰지만 열쇠를 어디에 두었는지 여전히 기억나지 않았다.",
+    "g": {
+     "racked": "v. 绞尽（脑汁）（过去式）| 쥐어짰다",
+     "brains": "n. 脑子（复数）| 머리",
+     "hours": "n. 小时（复数）| 시간",
+     "still": "adv. 仍然 | 여전히",
+     "couldn't": "modal. 不能 | ~지 않았다",
+     "remember": "v. 记得 | 기억나다",
+     "where": "adv. 哪里 | 어디에",
+     "left": "v. 留下（leave 过去分词）| 두었다",
+     "keys": "n. 钥匙（复数）| 열쇠"
+    },
+    "kg": {
+     "몇": "几",
+     "시간": "时间",
+     "동안": "期间",
+     "머리를": "头 + 를",
+     "쥐어짰지만": "쥐어짜다（绞）过去 + 지만",
+     "열쇠를": "钥匙 + 를",
+     "어디에": "哪里 + 에",
+     "두었는지": "두다 过去 + 는지",
+     "여전히": "依然",
+     "기억나지": "기억나다（想起）+ 지",
+     "않았다": "않다 过去式"
+    },
+    "gram": [
+     {
+      "t": "rack one's brains",
+      "d": "rack one's brains = 绞尽脑汁；类似 think hard。",
+      "ex": [
+       {
+        "en": "I racked my brains, but I couldn't think of her name.",
+        "zh": "我绞尽脑汁也想不起她的名字。",
+        "ko": "머리를 쥐어짜도 그녀의 이름이 생각나지 않았다."
+       },
+       {
+        "en": "Let me think hard about it.",
+        "zh": "让我好好想想。",
+        "ko": "잘 생각해 볼게."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "ji_whether",
+     "dongan",
+     "jiman"
+    ]
+   },
+   {
+    "en": "Put your bag on the luggage rack.",
+    "src": "",
+    "zh": "把包放在行李架上。",
+    "ko": "가방을 짐칸에 올려놓으세요.",
+    "g": {
+     "bag": "n. 包 | 가방",
+     "luggage": "n. 行李 | 짐",
+     "rack": "n. 架子 | 칸"
+    },
+    "kg": {
+     "가방을": "包 + 을",
+     "짐칸에": "行李架 + 에",
+     "올려놓으세요": "올려놓다（放上）+ 으세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rack one's brains",
+    "zh": "绞尽脑汁",
+    "ko": "머리를 쥐어짜다"
+   },
+   {
+    "en": "luggage rack",
+    "zh": "行李架",
+    "ko": "짐칸"
+   }
+  ]
+ },
+ {
+  "w": "trace",
+  "ipa": "/treɪs/",
+  "pos": "n./v.",
+  "zh": "痕迹；微量；追踪；追溯；描摹",
+  "ko": "흔적；미량；추적하다；거슬러 올라가다",
+  "kor": "heunjeok",
+  "mn": {
+   "r": "trace ≈ track(足迹)",
+   "d": "tract＝拉：拉出一道“痕迹”。without trace 无影无踪；a trace of 一点点；trace back to 追溯到；trace a call 追踪电话。",
+   "fam": [
+    "track 足迹",
+    "mark 痕迹",
+    "evidence 证据"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists traced the origin of the disease back to a single village in central Africa.",
+    "src": "雅思风格",
+    "zh": "科学家把这种疾病的源头追溯到了非洲中部的一个村庄。",
+    "ko": "과학자들은 그 질병의 기원을 아프리카 중부의 한 마을까지 거슬러 추적했다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "traced": "v. 追溯（过去式）| 추적했다",
+     "origin": "n. 起源 | 기원",
+     "disease": "n. 疾病 | 질병",
+     "back": "adv. 往回 | 거슬러",
+     "single": "adj. 单个的 | 한",
+     "village": "n. 村庄 | 마을",
+     "central": "adj. 中部的 | 중부",
+     "africa": "n. 非洲 | 아프리카"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "그": "那个",
+     "질병의": "疾病 + 의",
+     "기원을": "起源 + 을",
+     "아프리카": "非洲",
+     "중부의": "中部 + 의",
+     "한": "一",
+     "마을까지": "村 + 까지",
+     "거슬러": "거스르다 + 어（逆）",
+     "추적했다": "추적하다（追迹）过去式"
+    },
+    "gram": [
+     {
+      "t": "trace … back to",
+      "d": "trace sth back to … = 把……追溯到……；date back to = 追溯到（某年代）。",
+      "ex": [
+       {
+        "en": "The custom can be traced back to the 15th century.",
+        "zh": "这个习俗可追溯到 15 世纪。",
+        "ko": "그 관습은 15세기까지 거슬러 올라간다."
+       },
+       {
+        "en": "The castle dates back to 1200.",
+        "zh": "这座城堡建于 1200 年。",
+        "ko": "그 성은 1200년에 지어졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The ship vanished without trace.",
+    "src": "",
+    "zh": "那艘船消失得无影无踪。",
+    "ko": "그 배는 흔적도 없이 사라졌다.",
+    "g": {
+     "ship": "n. 船 | 배",
+     "vanished": "v. 消失（过去式）| 사라졌다",
+     "without": "prep. 没有 | ~없이",
+     "trace": "n. 痕迹 | 흔적"
+    },
+    "kg": {
+     "그": "那个",
+     "배는": "船 + 는",
+     "흔적도": "痕迹 + 도",
+     "없이": "没有",
+     "사라졌다": "사라지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "without trace",
+    "zh": "无影无踪",
+    "ko": "흔적도 없이"
+   },
+   {
+    "en": "trace elements",
+    "zh": "微量元素",
+    "ko": "미량 원소"
+   }
+  ]
+ },
+ {
+  "w": "alternate",
+  "ipa": "/ɔːlˈtɜːnət/ adj. /ˈɔːltəneɪt/ v.",
+  "pos": "adj./v.",
+  "zh": "交替的；间隔的；轮流；交替",
+  "ko": "번갈아 하는；격~；교대하다",
+  "kor": "beongara",
+  "mn": {
+   "r": "alter(另一个) + -nate",
+   "d": "alter＝其他：alternative 可选择的、alter 改变。alternate days 隔天；alternate between A and B 在 A 和 B 之间交替。美式 alternate 也可表“替代的”。",
+   "fam": [
+    "alternative 替代的",
+    "rotate 轮流",
+    "switch 切换"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many desert animals alternate between periods of activity at night and rest during the hot day.",
+    "src": "雅思风格",
+    "zh": "许多沙漠动物在夜间活动和白天炎热时休息之间交替。",
+    "ko": "많은 사막 동물들은 밤에 활동하고 더운 낮에는 쉬는 것을 번갈아 한다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "desert": "n. 沙漠 | 사막",
+     "animals": "n. 动物（复数）| 동물들",
+     "alternate": "v. 交替 | 번갈아 하다",
+     "between": "prep. 在……之间 | ~사이",
+     "periods": "n. 时期（复数）| 기간",
+     "activity": "n. 活动 | 활동",
+     "night": "n. 夜晚 | 밤",
+     "rest": "n. 休息 | 쉼",
+     "during": "prep. 在……期间 | ~동안",
+     "hot": "adj. 炎热的 | 더운",
+     "day": "n. 白天 | 낮"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "사막": "沙漠",
+     "동물들은": "动物们 + 은",
+     "밤에": "夜 + 에",
+     "활동하고": "활동하다 + 고",
+     "더운": "덥다 + ㄴ（ㅂ 不规则）",
+     "낮에는": "白天 + 에 + 는",
+     "쉬는": "쉬다 + 는",
+     "것을": "것 + 을",
+     "번갈아": "轮流",
+     "한다": "하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "alternate / alternative 辨析",
+      "d": "alternate 交替的、隔一个的（alternate weeks）；alternative 可供选择的、替代的（alternative energy）。",
+      "ex": [
+       {
+        "en": "We meet on alternate Mondays.",
+        "zh": "我们隔周一见一次。",
+        "ko": "우리는 격주 월요일에 만난다."
+       },
+       {
+        "en": "Solar power is an alternative energy source.",
+        "zh": "太阳能是一种替代能源。",
+        "ko": "태양광은 대체 에너지원이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He works on alternate days.",
+    "src": "",
+    "zh": "他隔天上一次班。",
+    "ko": "그는 격일로 일한다.",
+    "g": {
+     "works": "v. 工作 | 일하다",
+     "alternate": "adj. 间隔的 | 격",
+     "days": "n. 天（复数）| 일"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "격일로": "隔日 + 로",
+     "일한다": "일하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on alternate days",
+    "zh": "隔天",
+    "ko": "격일로"
+   },
+   {
+    "en": "alternate between",
+    "zh": "在……之间交替",
+    "ko": "~을 번갈아 하다"
+   }
+  ]
+ },
+ {
+  "w": "predator",
+  "ipa": "/ˈpredətə(r)/",
+  "pos": "n.",
+  "zh": "捕食者；食肉动物；掠夺者",
+  "ko": "포식자；약탈자",
+  "kor": "posikja",
+  "mn": {
+   "r": "pred(掠夺) + -ator",
+   "d": "拉丁语 praeda“猎物、战利品”：prey 猎物同源。predator 捕食者，与 prey 猎物相对；predatory adj. 掠夺性的。top predator 顶级捕食者。",
+   "fam": [
+    "prey 猎物",
+    "hunter 猎人",
+    "carnivore 食肉动物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sharks are top predators, so a fall in their numbers can upset the whole marine ecosystem.",
+    "src": "雅思风格",
+    "zh": "鲨鱼是顶级捕食者，所以它们数量减少会扰乱整个海洋生态系统。",
+    "ko": "상어는 최상위 포식자이기 때문에 그 수가 줄면 해양 생태계 전체가 흔들릴 수 있다.",
+    "g": {
+     "sharks": "n. 鲨鱼（复数）| 상어",
+     "top": "adj. 顶级的 | 최상위",
+     "predators": "n. 捕食者（复数）| 포식자",
+     "fall": "n. 下降 | 감소",
+     "their": "pron. 它们的 | 그것들의",
+     "numbers": "n. 数量（复数）| 수",
+     "upset": "v. 扰乱 | 흔들다",
+     "whole": "adj. 整个的 | 전체",
+     "marine": "adj. 海洋的 | 해양",
+     "ecosystem": "n. 生态系统 | 생태계"
+    },
+    "kg": {
+     "상어는": "鲨鱼 + 는",
+     "최상위": "最上位",
+     "포식자이기": "捕食者 + 이기",
+     "때문에": "因为",
+     "그": "那个",
+     "수가": "数 + 가",
+     "줄면": "줄다 + 면",
+     "해양": "海洋",
+     "생태계": "生态系",
+     "전체가": "全体 + 가",
+     "흔들릴": "흔들리다（动摇）+ ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "名词 fall / rise / increase / decrease",
+      "d": "这些词可作名词：a fall in + 名词 = ……的下降；a rise in = ……的上升（in 不可省）。",
+      "ex": [
+       {
+        "en": "There was a sharp rise in prices.",
+        "zh": "物价急剧上涨。",
+        "ko": "물가가 급격히 올랐다."
+       },
+       {
+        "en": "We saw a decrease in crime.",
+        "zh": "犯罪率下降了。",
+        "ko": "범죄가 감소했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ttaemune",
+     "myeon",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The lion is a powerful predator.",
+    "src": "",
+    "zh": "狮子是强大的捕食者。",
+    "ko": "사자는 강력한 포식자이다.",
+    "g": {
+     "lion": "n. 狮子 | 사자",
+     "powerful": "adj. 强大的 | 강력한",
+     "predator": "n. 捕食者 | 포식자"
+    },
+    "kg": {
+     "사자는": "狮子 + 는",
+     "강력한": "强力的",
+     "포식자이다": "捕食者 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "top predator",
+    "zh": "顶级捕食者",
+    "ko": "최상위 포식자"
+   },
+   {
+    "en": "predator and prey",
+    "zh": "捕食者与猎物",
+    "ko": "포식자와 먹이"
+   }
+  ]
+ },
+ {
+  "w": "victim",
+  "ipa": "/ˈvɪktɪm/",
+  "pos": "n.",
+  "zh": "受害者；牺牲品；遇难者",
+  "ko": "피해자；희생자",
+  "kor": "pihaeja",
+  "mn": {
+   "r": "victim ≈ “为客挺”",
+   "d": "原指祭祀用的“牺牲”（祭品）→ 受害者。fall victim to 成为……的牺牲品；victim of crime 犯罪受害者；victimise v. 使受害。",
+   "fam": [
+    "casualty 伤亡者",
+    "sufferer 受害者",
+    "prey 猎物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many small birds fall victim to pet cats every year.",
+    "src": "雅思风格",
+    "zh": "每年都有许多小鸟成为宠物猫的猎物。",
+    "ko": "매년 많은 작은 새들이 애완 고양이의 희생양이 된다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "small": "adj. 小的 | 작은",
+     "birds": "n. 鸟（复数）| 새들",
+     "fall": "v. 成为（fall victim to）| 되다",
+     "victim": "n. 牺牲品 | 희생양",
+     "pet": "adj. 宠物的 | 애완",
+     "cats": "n. 猫（复数）| 고양이",
+     "every": "adj. 每个 | 매",
+     "year": "n. 年 | 년"
+    },
+    "kg": {
+     "매년": "每年",
+     "많은": "많다 + 은",
+     "작은": "작다 + 은",
+     "새들이": "鸟们 + 이",
+     "애완": "爱玩（宠物）",
+     "고양이의": "猫 + 의",
+     "희생양이": "牺牲羊 + 이",
+     "된다": "되다 现在时"
+    },
+    "gram": [
+     {
+      "t": "fall + 形容词/名词",
+      "d": "fall 作系动词：fall asleep 睡着、fall ill 生病、fall silent 沉默、fall victim to 成为……的受害者。",
+      "ex": [
+       {
+        "en": "He fell asleep on the sofa.",
+        "zh": "他在沙发上睡着了。",
+        "ko": "그는 소파에서 잠들었다."
+       },
+       {
+        "en": "She fell ill last week.",
+        "zh": "她上周病了。",
+        "ko": "그녀는 지난주에 병이 났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The police spoke to the victim.",
+    "src": "",
+    "zh": "警察和受害者谈了话。",
+    "ko": "경찰은 피해자와 이야기를 나눴다.",
+    "g": {
+     "police": "n. 警察 | 경찰",
+     "spoke": "v. 说话（speak 过去式）| 이야기했다",
+     "victim": "n. 受害者 | 피해자"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "피해자와": "被害者 + 와",
+     "이야기를": "话 + 를",
+     "나눴다": "나누다（分享）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fall victim to",
+    "zh": "成为……的牺牲品",
+    "ko": "~의 희생양이 되다"
+   }
+  ]
+ },
+ {
+  "w": "captive",
+  "ipa": "/ˈkæptɪv/",
+  "pos": "adj./n.",
+  "zh": "被俘的；被圈养的；俘虏",
+  "ko": "사로잡힌；포로",
+  "kor": "sarojapin",
+  "mn": {
+   "r": "capt(抓) + -ive",
+   "d": "capt＝抓：capture 捕获、captain 船长。“被抓住的”＝被俘的、圈养的。in captivity 在圈养中；captive audience 不得不听的听众。",
+   "fam": [
+    "prisoner 囚犯",
+    "captivity 囚禁",
+    "capture 捕获"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some argue that captive breeding is the only way to save certain species from extinction.",
+    "src": "雅思风格",
+    "zh": "有人认为圈养繁殖是拯救某些物种免于灭绝的唯一方法。",
+    "ko": "어떤 사람들은 사육 번식이 특정 종을 멸종으로부터 구할 유일한 방법이라고 주장한다.",
+    "g": {
+     "some": "pron. 一些人 | 어떤 사람들",
+     "argue": "v. 认为 | 주장하다",
+     "captive": "adj. 圈养的 | 사육",
+     "breeding": "n. 繁殖 | 번식",
+     "only": "adj. 唯一的 | 유일한",
+     "save": "v. 拯救 | 구하다",
+     "certain": "adj. 某些 | 특정",
+     "species": "n. 物种 | 종",
+     "from": "prep. 免于 | ~으로부터",
+     "extinction": "n. 灭绝 | 멸종"
+    },
+    "kg": {
+     "어떤": "某些",
+     "사람들은": "人们 + 은",
+     "사육": "饲育",
+     "번식이": "繁殖 + 이",
+     "특정": "特定",
+     "종을": "种 + 을",
+     "멸종으로부터": "灭种 + 으로부터",
+     "구할": "구하다（救）+ ㄹ",
+     "유일한": "唯一的",
+     "방법이라고": "方法 + 이라고",
+     "주장한다": "주장하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "the only way to do",
+      "d": "the only / best / easiest way + to do = ……的唯一/最好/最简单的方法。",
+      "ex": [
+       {
+        "en": "The best way to learn is to practise.",
+        "zh": "最好的学习方法是练习。",
+        "ko": "가장 좋은 학습 방법은 연습하는 것이다."
+       },
+       {
+        "en": "This is the only way to get there.",
+        "zh": "这是去那儿的唯一路。",
+        "ko": "이것이 거기에 가는 유일한 길이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The soldiers were taken captive.",
+    "src": "",
+    "zh": "士兵们被俘了。",
+    "ko": "병사들은 포로로 잡혔다.",
+    "g": {
+     "soldiers": "n. 士兵（复数）| 병사들",
+     "taken": "v. 带走（take 过去分词）| 잡혔다",
+     "captive": "n. 俘虏 | 포로"
+    },
+    "kg": {
+     "병사들은": "兵士们 + 은",
+     "포로로": "俘虏 + 로",
+     "잡혔다": "잡히다（被抓）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in captivity",
+    "zh": "在圈养中",
+    "ko": "사육 상태에서"
+   },
+   {
+    "en": "captive breeding",
+    "zh": "圈养繁殖",
+    "ko": "사육 번식"
+   }
+  ]
+ },
+ {
+  "w": "defensive",
+  "ipa": "/dɪˈfensɪv/",
+  "pos": "adj.",
+  "zh": "防御的；防守的；戒备的；自卫的",
+  "ko": "방어의；수비의；방어적인",
+  "kor": "bangeojeogin",
+  "mn": {
+   "r": "defend(防御) + -sive",
+   "d": "defend 防守 → defence 防御 → defensive 防御性的。get defensive 急于辩护、有防备心；defensive player 防守球员；反义 offensive 进攻的。",
+   "fam": [
+    "protective 保护的",
+    "defence 防御",
+    "offensive 进攻的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "When threatened, the porcupine raises its sharp spines in a defensive posture.",
+    "src": "雅思风格",
+    "zh": "豪猪受到威胁时，会竖起锋利的刺摆出防御姿态。",
+    "ko": "호저는 위협을 받으면 방어 자세로 날카로운 가시를 세운다.",
+    "g": {
+     "when": "conj. 当……时 | ~면",
+     "threatened": "v. 威胁（过去分词）| 위협을 받다",
+     "porcupine": "n. 豪猪 | 호저",
+     "raises": "v. 竖起 | 세우다",
+     "sharp": "adj. 锋利的 | 날카로운",
+     "spines": "n. 刺（复数）| 가시",
+     "defensive": "adj. 防御的 | 방어",
+     "posture": "n. 姿态 | 자세"
+    },
+    "kg": {
+     "호저는": "豪猪 + 는",
+     "위협을": "威胁 + 을",
+     "받으면": "받다 + 으면",
+     "방어": "防御",
+     "자세로": "姿势 + 로",
+     "날카로운": "锋利的",
+     "가시를": "刺 + 를",
+     "세운다": "세우다（竖立）现在时"
+    },
+    "gram": [
+     {
+      "t": "when + 过去分词 省略",
+      "d": "从句主语与主句一致且为被动时可省略为 when + done：When (it is) threatened, …",
+      "ex": [
+       {
+        "en": "When asked, he refused to answer.",
+        "zh": "被问到时他拒绝回答。",
+        "ko": "질문을 받자 그는 대답을 거부했다."
+       },
+       {
+        "en": "If heated, ice turns into water.",
+        "zh": "冰受热会变成水。",
+        "ko": "얼음은 가열하면 물이 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't be so defensive!",
+    "src": "",
+    "zh": "别那么急着为自己辩护！",
+    "ko": "그렇게 방어적으로 굴지 마!",
+    "g": {
+     "don't": "aux. 不要 | ~지 마",
+     "defensive": "adj. 戒备的 | 방어적인"
+    },
+    "kg": {
+     "그렇게": "那样",
+     "방어적으로": "防御的 + 으로",
+     "굴지": "굴다（表现）+ 지",
+     "마": "말다（别）"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "get defensive",
+    "zh": "急于辩护",
+    "ko": "방어적으로 되다"
+   },
+   {
+    "en": "defensive measures",
+    "zh": "防御措施",
+    "ko": "방어 조치"
+   }
+  ]
+ },
+ {
+  "w": "undergo",
+  "ipa": "/ˌʌndəˈɡəʊ/",
+  "pos": "v.",
+  "zh": "经历；经受；接受（治疗、检查等）",
+  "ko": "겪다；받다",
+  "kor": "gyeokda",
+  "mn": {
+   "r": "under(在下面) + go(走)",
+   "d": "从下面“走过去”＝经历（不愉快或重大的变化）。undergo surgery 接受手术；undergo changes 经历变化。过去式 underwent，过去分词 undergone。",
+   "fam": [
+    "experience 经历",
+    "go through 经历",
+    "endure 忍受"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A caterpillar undergoes a complete transformation before it becomes a butterfly.",
+    "src": "雅思风格",
+    "zh": "毛毛虫变成蝴蝶之前要经历一次彻底的蜕变。",
+    "ko": "애벌레는 나비가 되기 전에 완전한 변태를 겪는다.",
+    "g": {
+     "caterpillar": "n. 毛毛虫 | 애벌레",
+     "undergoes": "v. 经历 | 겪다",
+     "complete": "adj. 完全的 | 완전한",
+     "transformation": "n. 变形；蜕变 | 변태",
+     "before": "conj. 在……之前 | ~전에",
+     "becomes": "v. 变成 | 되다",
+     "butterfly": "n. 蝴蝶 | 나비"
+    },
+    "kg": {
+     "애벌레는": "幼虫 + 는",
+     "나비가": "蝴蝶 + 가",
+     "되기": "되다 + 기",
+     "전에": "之前",
+     "완전한": "完全的",
+     "변태를": "变态 + 를",
+     "겪는다": "겪다（经历）现在时"
+    },
+    "gram": [
+     {
+      "t": "undergo 常见搭配",
+      "d": "undergo surgery / treatment / tests / changes / training = 接受手术/治疗/检查；经历变化；接受培训。",
+      "ex": [
+       {
+        "en": "She underwent surgery on her knee.",
+        "zh": "她做了膝盖手术。",
+        "ko": "그녀는 무릎 수술을 받았다."
+       },
+       {
+        "en": "The city has undergone huge changes.",
+        "zh": "这座城市经历了巨大变化。",
+        "ko": "그 도시는 엄청난 변화를 겪었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "He will undergo tests tomorrow.",
+    "src": "",
+    "zh": "他明天要接受检查。",
+    "ko": "그는 내일 검사를 받을 것이다.",
+    "g": {
+     "will": "modal. 将 | ~것이다",
+     "undergo": "v. 接受 | 받다",
+     "tests": "n. 检查（复数）| 검사",
+     "tomorrow": "adv. 明天 | 내일"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "내일": "明天",
+     "검사를": "检查 + 를",
+     "받을": "받다 + 을",
+     "것이다": "것 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "undergo surgery",
+    "zh": "接受手术",
+    "ko": "수술을 받다"
+   },
+   {
+    "en": "undergo changes",
+    "zh": "经历变化",
+    "ko": "변화를 겪다"
+   }
+  ]
+ },
+ {
+  "w": "suffer",
+  "ipa": "/ˈsʌfə(r)/",
+  "pos": "v.",
+  "zh": "受苦；遭受；患病；变差",
+  "ko": "고통받다；겪다；앓다",
+  "kor": "gotongbatda",
+  "mn": {
+   "r": "suf(在下面) + fer(承受)",
+   "d": "fer＝承载：transfer、offer。“在下面承受着”＝受苦。suffer from 患（病）、受……之苦；suffer losses 遭受损失；suffering n. 痛苦。",
+   "fam": [
+    "endure 忍受",
+    "undergo 经历",
+    "suffering 苦难"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Coral reefs around the world are suffering from rising sea temperatures.",
+    "src": "雅思风格",
+    "zh": "世界各地的珊瑚礁正深受海水温度上升之害。",
+    "ko": "전 세계의 산호초가 해수 온도 상승으로 고통받고 있다.",
+    "g": {
+     "coral": "n. 珊瑚 | 산호",
+     "reefs": "n. 礁（复数）| 초",
+     "around": "prep. 遍及 | 전",
+     "world": "n. 世界 | 세계",
+     "suffering": "v. 受苦（现在分词）| 고통받고 있다",
+     "from": "prep. 由于 | ~으로",
+     "rising": "adj. 上升的 | 상승",
+     "temperatures": "n. 温度（复数）| 온도"
+    },
+    "kg": {
+     "전": "全",
+     "세계의": "世界 + 의",
+     "산호초가": "珊瑚礁 + 가",
+     "해수": "海水",
+     "온도": "温度",
+     "상승으로": "上升 + 으로",
+     "고통받고": "고통받다（受苦）+ 고",
+     "있다": "在（-고 있다）"
+    },
+    "gram": [
+     {
+      "t": "around the world",
+      "d": "around/all over/across the world = 全世界、世界各地。",
+      "ex": [
+       {
+        "en": "People around the world love football.",
+        "zh": "全世界的人都爱足球。",
+        "ko": "전 세계 사람들이 축구를 사랑한다."
+       },
+       {
+        "en": "She has travelled all over the world.",
+        "zh": "她走遍了世界。",
+        "ko": "그녀는 전 세계를 여행했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "He suffers from back pain.",
+    "src": "",
+    "zh": "他患有背痛。",
+    "ko": "그는 허리 통증을 앓고 있다.",
+    "g": {
+     "suffers": "v. 患有 | 앓다",
+     "from": "prep. 来自 | ~을",
+     "back": "n. 背 | 허리",
+     "pain": "n. 疼痛 | 통증"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "허리": "腰",
+     "통증을": "痛症 + 을",
+     "앓고": "앓다（患）+ 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "suffer from",
+    "zh": "患有；受……之苦",
+    "ko": "~으로 고통받다"
+   },
+   {
+    "en": "suffer losses",
+    "zh": "遭受损失",
+    "ko": "손실을 입다"
+   }
+  ]
+ },
+ {
+  "w": "vulnerable",
+  "ipa": "/ˈvʌlnərəbl/",
+  "pos": "adj.",
+  "zh": "易受伤害的；脆弱的；易受攻击的",
+  "ko": "취약한；연약한；상처받기 쉬운",
+  "kor": "chwiyakan",
+  "mn": {
+   "r": "vulner(伤口) + -able(能)",
+   "d": "拉丁语 vulnus“伤口”：“能被弄伤的”＝脆弱的。be vulnerable to 易受……影响；vulnerable groups 弱势群体；vulnerability n. 脆弱性。",
+   "fam": [
+    "weak 虚弱的",
+    "fragile 易碎的",
+    "defenceless 无防御的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Young animals are especially vulnerable to predators during their first few weeks of life.",
+    "src": "雅思风格",
+    "zh": "幼小的动物在出生后的头几周特别容易受到捕食者的伤害。",
+    "ko": "어린 동물들은 태어난 후 처음 몇 주 동안 특히 포식자에게 취약하다.",
+    "g": {
+     "young": "adj. 年幼的 | 어린",
+     "animals": "n. 动物（复数）| 동물들",
+     "especially": "adv. 特别 | 특히",
+     "vulnerable": "adj. 易受伤害的 | 취약한",
+     "predators": "n. 捕食者（复数）| 포식자",
+     "during": "prep. 在……期间 | ~동안",
+     "their": "pron. 它们的 | 그것들의",
+     "first": "adj. 最初的 | 처음",
+     "weeks": "n. 周（复数）| 주",
+     "life": "n. 生命 | 삶"
+    },
+    "kg": {
+     "어린": "어리다 + ㄴ",
+     "동물들은": "动物们 + 은",
+     "태어난": "태어나다 + ㄴ",
+     "후": "之后",
+     "처음": "最初",
+     "몇": "几",
+     "주": "周",
+     "동안": "期间",
+     "특히": "特别",
+     "포식자에게": "捕食者 + 에게",
+     "취약하다": "脆弱"
+    },
+    "gram": [
+     {
+      "t": "be vulnerable to",
+      "d": "be vulnerable to + 名词 = 易受……的伤害/影响；类似 be prone to、be susceptible to。",
+      "ex": [
+       {
+        "en": "Old people are vulnerable to the flu.",
+        "zh": "老年人容易得流感。",
+        "ko": "노인들은 독감에 취약하다."
+       },
+       {
+        "en": "This area is prone to flooding.",
+        "zh": "这个地区容易发洪水。",
+        "ko": "이 지역은 홍수가 나기 쉽다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "dongan",
+     "p_topic",
+     "p_ege"
+    ]
+   },
+   {
+    "en": "She felt lonely and vulnerable.",
+    "src": "",
+    "zh": "她感到孤独又脆弱。",
+    "ko": "그녀는 외롭고 연약하게 느껴졌다.",
+    "g": {
+     "felt": "v. 感到（feel 过去式）| 느꼈다",
+     "lonely": "adj. 孤独的 | 외로운",
+     "vulnerable": "adj. 脆弱的 | 연약한"
+    },
+    "kg": {
+     "그녀는": "그녀 + 는",
+     "외롭고": "외롭다 + 고",
+     "연약하게": "연약하다（软弱）+ 게",
+     "느껴졌다": "느껴지다（被感到）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "ge",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "vulnerable groups",
+    "zh": "弱势群体",
+    "ko": "취약 계층"
+   },
+   {
+    "en": "be vulnerable to",
+    "zh": "易受……影响",
+    "ko": "~에 취약하다"
+   }
+  ]
+ },
+ {
+  "w": "subsistence",
+  "ipa": "/səbˈsɪstəns/",
+  "pos": "n.",
+  "zh": "生计；勉强维持生活；生存",
+  "ko": "생계；최저 생활",
+  "kor": "saenggye",
+  "mn": {
+   "r": "sub(在下面) + sist(站) + -ence",
+   "d": "sist＝站：exist 存在、resist 抵抗。“在底线下面站住”＝勉强维持生存。subsistence farming 自给农业（只够自家吃）；subsist v. 维持生活。",
+   "fam": [
+    "survival 生存",
+    "livelihood 生计",
+    "subsist 维持生活"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In many rural areas, families still depend on subsistence farming, growing only enough food to feed themselves.",
+    "src": "雅思风格",
+    "zh": "在许多农村地区，家庭仍依赖自给农业，种的粮食只够自己吃。",
+    "ko": "많은 농촌 지역에서 가족들은 여전히 자급 농업에 의존하며 스스로 먹을 만큼만 식량을 기른다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "rural": "adj. 农村的 | 농촌",
+     "areas": "n. 地区（复数）| 지역",
+     "families": "n. 家庭（复数）| 가족들",
+     "still": "adv. 仍然 | 여전히",
+     "depend": "v. 依赖（depend on）| 의존하다",
+     "subsistence": "n. 生计；自给 | 자급",
+     "farming": "n. 农业 | 농업",
+     "growing": "v. 种植（现在分词）| 기르다",
+     "only": "adv. 只 | ~만",
+     "enough": "adj. 足够的 | 만큼",
+     "food": "n. 粮食 | 식량",
+     "feed": "v. 养活 | 먹이다",
+     "themselves": "pron. 他们自己 | 스스로"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "농촌": "农村",
+     "지역에서": "地域 + 에서",
+     "가족들은": "家族们 + 은",
+     "여전히": "依然",
+     "자급": "自给",
+     "농업에": "农业 + 에",
+     "의존하며": "의존하다 + 며",
+     "스스로": "自己",
+     "먹을": "먹다 + 을",
+     "만큼만": "程度 + 만",
+     "식량을": "粮食 + 을",
+     "기른다": "기르다 现在时"
+    },
+    "gram": [
+     {
+      "t": "enough + 名词 + to do",
+      "d": "enough + 名词 + to do / adj. + enough + to do = 足够……去做……；注意 enough 修饰形容词时后置。",
+      "ex": [
+       {
+        "en": "We have enough time to finish.",
+        "zh": "我们有足够的时间完成。",
+        "ko": "우리는 끝낼 시간이 충분하다."
+       },
+       {
+        "en": "She is old enough to drive.",
+        "zh": "她到了可以开车的年龄。",
+        "ko": "그녀는 운전할 수 있는 나이가 되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They live at subsistence level.",
+    "src": "",
+    "zh": "他们过着勉强糊口的生活。",
+    "ko": "그들은 최저 생활 수준으로 산다.",
+    "g": {
+     "they": "pron. 他们 | 그들",
+     "live": "v. 生活 | 살다",
+     "subsistence": "n. 勉强维持 | 최저 생활",
+     "level": "n. 水平 | 수준"
+    },
+    "kg": {
+     "그들은": "그들 + 은",
+     "최저": "最低",
+     "생활": "生活",
+     "수준으로": "水准 + 으로",
+     "산다": "살다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "subsistence farming",
+    "zh": "自给农业",
+    "ko": "자급 농업"
+   }
+  ]
+ },
+ {
+  "w": "exist",
+  "ipa": "/ɪɡˈzɪst/",
+  "pos": "v.",
+  "zh": "存在；生存；生活",
+  "ko": "존재하다；생존하다",
+  "kor": "jonjaehada",
+  "mn": {
+   "r": "ex(出) + sist(站)",
+   "d": "“站出来”＝存在。existence n. 存在；existing adj. 现存的；coexist 共存。exist on 靠……维持生活。",
+   "fam": [
+    "be 是；存在",
+    "live 生活",
+    "existence 存在"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Life could not exist on Earth without liquid water.",
+    "src": "雅思风格",
+    "zh": "没有液态水，地球上就不可能存在生命。",
+    "ko": "액체 상태의 물이 없다면 지구에 생명체는 존재할 수 없을 것이다.",
+    "g": {
+     "life": "n. 生命 | 생명체",
+     "could": "modal. 能（虚拟）| ~것이다",
+     "exist": "v. 存在 | 존재하다",
+     "earth": "n. 地球 | 지구",
+     "without": "prep. 没有 | ~없다면",
+     "liquid": "adj. 液态的 | 액체",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "액체": "液体",
+     "상태의": "状态 + 의",
+     "물이": "물 + 이",
+     "없다면": "없다 + 다면（如果）",
+     "지구에": "地球 + 에",
+     "생명체는": "生命体 + 는",
+     "존재할": "존재하다 + ㄹ",
+     "수": "可能",
+     "없을": "없다 + 을",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "without 引导的含蓄虚拟",
+      "d": "without + 名词 可代替 if 条件句，主句用 would/could + 动词原形：Without water, we would die.",
+      "ex": [
+       {
+        "en": "Without your help, I would have failed.",
+        "zh": "没有你的帮助我就失败了。",
+        "ko": "네 도움이 없었다면 나는 실패했을 것이다."
+       },
+       {
+        "en": "Without phones, life would be very different.",
+        "zh": "没有手机，生活会大不一样。",
+        "ko": "휴대폰이 없다면 삶은 아주 다를 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "geot_ida",
+     "myeon",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Do ghosts really exist?",
+    "src": "",
+    "zh": "鬼真的存在吗？",
+    "ko": "유령이 정말 존재할까?",
+    "g": {
+     "ghosts": "n. 鬼（复数）| 유령",
+     "really": "adv. 真的 | 정말",
+     "exist": "v. 存在 | 존재하다"
+    },
+    "kg": {
+     "유령이": "幽灵 + 이",
+     "정말": "真的",
+     "존재할까": "존재하다 + ㄹ까（吗）"
+    },
+    "gram": [],
+    "kgr": [
+     "kka",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "coexist with",
+    "zh": "与……共存",
+    "ko": "~와 공존하다"
+   }
+  ]
+ },
+ {
+  "w": "exterminate",
+  "ipa": "/ɪkˈstɜːmɪneɪt/",
+  "pos": "v.",
+  "zh": "消灭；根除；灭绝",
+  "ko": "박멸하다；몰살하다",
+  "kor": "bangmyeolhada",
+  "mn": {
+   "r": "ex(出) + termin(边界；终点) + -ate",
+   "d": "termin＝界限、终点：terminal 终点站、terminate 终止。“赶出边界、彻底终结”＝消灭（害虫、病害或种群）。extermination n. 灭绝。",
+   "fam": [
+    "eliminate 消除",
+    "wipe out 彻底消灭",
+    "eradicate 根除"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the past, wolves were almost completely exterminated in many parts of Europe.",
+    "src": "雅思风格",
+    "zh": "过去，狼在欧洲许多地区几乎被完全消灭。",
+    "ko": "과거에 유럽의 많은 지역에서 늑대는 거의 완전히 몰살당했다.",
+    "g": {
+     "past": "n. 过去 | 과거",
+     "wolves": "n. 狼（复数）| 늑대",
+     "were": "v. 被（过去式）| ~당했다",
+     "almost": "adv. 几乎 | 거의",
+     "completely": "adv. 完全地 | 완전히",
+     "exterminated": "v. 消灭（过去分词）| 몰살당했다",
+     "many": "adj. 许多 | 많은",
+     "parts": "n. 地区（复数）| 지역",
+     "europe": "n. 欧洲 | 유럽"
+    },
+    "kg": {
+     "과거에": "过去 + 에",
+     "유럽의": "欧洲 + 의",
+     "많은": "많다 + 은",
+     "지역에서": "地域 + 에서",
+     "늑대는": "狼 + 는",
+     "거의": "几乎",
+     "완전히": "完全地",
+     "몰살당했다": "몰살당하다（被杀光）过去式"
+    },
+    "gram": [
+     {
+      "t": "副词修饰过去分词",
+      "d": "程度副词放在过去分词前：almost completely destroyed, badly damaged, well known。",
+      "ex": [
+       {
+        "en": "The house was badly damaged.",
+        "zh": "房子损毁严重。",
+        "ko": "그 집은 심하게 손상되었다."
+       },
+       {
+        "en": "He is a well-known writer.",
+        "zh": "他是位著名作家。",
+        "ko": "그는 잘 알려진 작가이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We need to exterminate the rats.",
+    "src": "",
+    "zh": "我们需要消灭老鼠。",
+    "ko": "우리는 쥐를 박멸해야 한다.",
+    "g": {
+     "need": "v. 需要 | ~해야 한다",
+     "exterminate": "v. 消灭 | 박멸하다",
+     "rats": "n. 老鼠（复数）| 쥐"
+    },
+    "kg": {
+     "우리는": "우리 + 는",
+     "쥐를": "鼠 + 를",
+     "박멸해야": "박멸하다（扑灭）+ 여야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "exterminate pests",
+    "zh": "消灭害虫",
+    "ko": "해충을 박멸하다"
+   }
+  ]
+ },
+ {
+  "w": "tame",
+  "ipa": "/teɪm/",
+  "pos": "adj./v.",
+  "zh": "驯服的；温顺的；乏味的；驯服",
+  "ko": "길들여진；순한；길들이다",
+  "kor": "gildeuryeojin",
+  "mn": {
+   "r": "tame ≈ “他们”",
+   "d": "被“他们”养熟了的动物＝驯服的。反义 wild 野生的。tame a horse 驯马；tame 也可指“平淡无味的”（The film was rather tame）。",
+   "fam": [
+    "domestic 家养的",
+    "wild 野生的",
+    "docile 温顺的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Wolves were probably the first wild animals that humans managed to tame.",
+    "src": "雅思风格",
+    "zh": "狼可能是人类最早成功驯化的野生动物。",
+    "ko": "늑대는 아마도 인간이 처음으로 길들이는 데 성공한 야생 동물일 것이다.",
+    "g": {
+     "wolves": "n. 狼（复数）| 늑대",
+     "were": "v. 是（过去式）| ~였다",
+     "probably": "adv. 可能 | 아마도",
+     "first": "adj. 第一的 | 처음",
+     "wild": "adj. 野生的 | 야생",
+     "animals": "n. 动物（复数）| 동물",
+     "that": "pron. 那（定语从句）| ~한",
+     "humans": "n. 人类（复数）| 인간",
+     "managed": "v. 设法做到（过去式）| 성공했다",
+     "tame": "v. 驯服 | 길들이다"
+    },
+    "kg": {
+     "늑대는": "狼 + 는",
+     "아마도": "也许",
+     "인간이": "人间 + 이",
+     "처음으로": "最初 + 으로",
+     "길들이는": "길들이다（驯服）+ 는",
+     "데": "（在……上）",
+     "성공한": "성공하다 + ㄴ",
+     "야생": "野生",
+     "동물일": "动物 + 이다 + ㄹ",
+     "것이다": "것 + 이다（推测）"
+    },
+    "gram": [
+     {
+      "t": "manage to do",
+      "d": "manage to do = 设法做成了（强调克服困难后成功）；try to do 只是尝试。",
+      "ex": [
+       {
+        "en": "I managed to finish on time.",
+        "zh": "我设法按时完成了。",
+        "ko": "나는 간신히 제시간에 끝냈다."
+       },
+       {
+        "en": "He tried to open the door but failed.",
+        "zh": "他试着开门但没打开。",
+        "ko": "그는 문을 열려고 했지만 실패했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "neun_de_space",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The deer here are quite tame.",
+    "src": "",
+    "zh": "这里的鹿很温顺。",
+    "ko": "여기 사슴들은 꽤 순하다.",
+    "g": {
+     "deer": "n. 鹿 | 사슴",
+     "here": "adv. 这里 | 여기",
+     "quite": "adv. 相当 | 꽤",
+     "tame": "adj. 温顺的 | 순한"
+    },
+    "kg": {
+     "여기": "这里",
+     "사슴들은": "鹿们 + 은",
+     "꽤": "相当",
+     "순하다": "温顺"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tame animals",
+    "zh": "驯服的动物",
+    "ko": "길들여진 동물"
+   }
+  ]
+ },
+ {
+  "w": "keeper",
+  "ipa": "/ˈkiːpə(r)/",
+  "pos": "n.",
+  "zh": "饲养员；看守人；管理人；守门员",
+  "ko": "사육사；관리인；골키퍼",
+  "kor": "sayuksa",
+  "mn": {
+   "r": "keep(保持；看管) + -er",
+   "d": "“看管……的人”：zookeeper 动物园饲养员、goalkeeper 守门员、bookkeeper 簿记员、shopkeeper 店主。",
+   "fam": [
+    "guard 看守",
+    "caretaker 管理员",
+    "goalkeeper 守门员"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The zoo keeper knows each of the gorillas by name and can tell when one of them is unwell.",
+    "src": "雅思风格",
+    "zh": "动物园饲养员能叫出每只大猩猩的名字，还能看出哪只不舒服。",
+    "ko": "동물원 사육사는 고릴라 한 마리 한 마리의 이름을 알고 있으며 그중 누가 아픈지 알아챌 수 있다.",
+    "g": {
+     "zoo": "n. 动物园 | 동물원",
+     "keeper": "n. 饲养员 | 사육사",
+     "knows": "v. 认识 | 알다",
+     "each": "pron. 每个 | 한 마리 한 마리",
+     "gorillas": "n. 大猩猩（复数）| 고릴라",
+     "name": "n. 名字 | 이름",
+     "tell": "v. 看出 | 알아채다",
+     "when": "conj. 何时 | ~지",
+     "them": "pron. 它们 | 그것들",
+     "unwell": "adj. 不舒服的 | 아픈"
+    },
+    "kg": {
+     "동물원": "动物园",
+     "사육사는": "饲育师 + 는",
+     "고릴라": "大猩猩",
+     "한": "一",
+     "마리": "只",
+     "이름을": "名字 + 을",
+     "알고": "알다 + 고",
+     "있으며": "있다 + 으며",
+     "그중": "其中",
+     "누가": "谁",
+     "아픈지": "아프다 + ㄴ지",
+     "알아챌": "알아채다（察觉）+ ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "tell 表示“分辨；看出”",
+      "d": "can tell (that/when/if …) = 看得出；tell A from B = 区分 A 和 B。",
+      "ex": [
+       {
+        "en": "I can tell you're tired.",
+        "zh": "我看得出你累了。",
+        "ko": "네가 피곤한 게 보인다."
+       },
+       {
+        "en": "Can you tell the twins apart?",
+        "zh": "你能分清这对双胞胎吗？",
+        "ko": "쌍둥이를 구별할 수 있어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "go_itda",
+     "myeo",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He is the team's goalkeeper.",
+    "src": "",
+    "zh": "他是球队的守门员。",
+    "ko": "그는 팀의 골키퍼이다.",
+    "g": {
+     "team's": "n. 球队的 | 팀의",
+     "goalkeeper": "n. 守门员 | 골키퍼"
+    },
+    "kg": {
+     "그는": "그 + 는",
+     "팀의": "队 + 의",
+     "골키퍼이다": "守门员 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "zookeeper",
+    "zh": "动物园饲养员",
+    "ko": "동물원 사육사"
+   },
+   {
+    "en": "shopkeeper",
+    "zh": "店主",
+    "ko": "가게 주인"
+   }
+  ]
+ },
+ {
+  "w": "shepherd",
+  "ipa": "/ˈʃepəd/",
+  "pos": "n./v.",
+  "zh": "牧羊人；引导；带领",
+  "ko": "양치기；목자；인도하다",
+  "kor": "yangchigi",
+  "mn": {
+   "r": "sheep(羊) + herd(放牧者)",
+   "d": "sheep + herd → shepherd（发音 /ˈʃepəd/，h 不发音）。v. 像牧羊人一样引导：shepherd the children into the hall 领着孩子们进礼堂。German shepherd 德国牧羊犬。",
+   "fam": [
+    "herd 兽群",
+    "sheep 绵羊",
+    "guide 引导"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The shepherd used his dog to guide the sheep safely back down the mountain.",
+    "src": "雅思风格",
+    "zh": "牧羊人靠他的狗把羊群安全地赶下山。",
+    "ko": "양치기는 개를 이용해 양들을 산 아래로 안전하게 데리고 내려왔다.",
+    "g": {
+     "shepherd": "n. 牧羊人 | 양치기",
+     "used": "v. 利用（过去式）| 이용했다",
+     "dog": "n. 狗 | 개",
+     "guide": "v. 引导 | 데리고 가다",
+     "sheep": "n. 羊 | 양",
+     "safely": "adv. 安全地 | 안전하게",
+     "back": "adv. 回 | 다시",
+     "down": "prep. 向下 | 아래로",
+     "mountain": "n. 山 | 산"
+    },
+    "kg": {
+     "양치기는": "牧羊人 + 는",
+     "개를": "狗 + 를",
+     "이용해": "이용하다 + 여",
+     "양들을": "羊们 + 을",
+     "산": "山",
+     "아래로": "下 + 로",
+     "안전하게": "안전하다 + 게",
+     "데리고": "데리다（带）+ 고",
+     "내려왔다": "내려오다（下来）过去式"
+    },
+    "gram": [
+     {
+      "t": "sheep / deer / fish 单复数同形",
+      "d": "sheep, deer, fish, species, aircraft 单复数同形：one sheep, ten sheep。",
+      "ex": [
+       {
+        "en": "There are fifty sheep on the farm.",
+        "zh": "农场里有五十只羊。",
+        "ko": "농장에 양이 50마리 있다."
+       },
+       {
+        "en": "We saw three deer in the forest.",
+        "zh": "我们在森林里看到三只鹿。",
+        "ko": "우리는 숲에서 사슴 세 마리를 봤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "ge",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The teacher shepherded the children inside.",
+    "src": "",
+    "zh": "老师把孩子们领进了屋。",
+    "ko": "선생님이 아이들을 안으로 인도했다.",
+    "g": {
+     "teacher": "n. 老师 | 선생님",
+     "shepherded": "v. 带领（过去式）| 인도했다",
+     "children": "n. 孩子（复数）| 아이들",
+     "inside": "adv. 到里面 | 안으로"
+    },
+    "kg": {
+     "선생님이": "老师 + 이",
+     "아이들을": "孩子们 + 을",
+     "안으로": "里面 + 으로",
+     "인도했다": "인도하다（引导）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "German shepherd",
+    "zh": "德国牧羊犬",
+    "ko": "저먼 셰퍼드"
+   }
+  ]
+ }
+]
