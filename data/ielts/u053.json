@@ -1,0 +1,2792 @@
+[
+ {
+  "w": "leap",
+  "ipa": "/liːp/",
+  "pos": "v./n.",
+  "zh": "跳跃；猛冲；激增；跳跃；飞跃；剧增",
+  "ko": "뛰어오르다；급등하다；도약；비약",
+  "kor": "doyak",
+  "mn": {
+   "r": "古英语 hlēapan",
+   "d": "leapt/leaped。比 jump 更远更有力。a leap forward 跃进；by leaps and bounds 突飞猛进；leap year 闰年；leap at the chance 抓住机会；Look before you leap. 三思而后行。",
+   "fam": [
+    "jump 跳",
+    "bound 跳跃",
+    "surge 激增"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Her English has improved by leaps and bounds since she moved to London.",
+    "src": "雅思风格",
+    "zh": "自从搬到伦敦，她的英语突飞猛进。",
+    "ko": "런던으로 이사한 후 그녀의 영어 실력은 비약적으로 향상되었다.",
+    "g": {
+     "her": "pron. 她的 | 그녀의",
+     "english": "n. 英语 | 영어",
+     "improved": "v. 提高（过去分词）| 향상되었다",
+     "leaps": "n. 跳跃（复数）| 비약적으로",
+     "bounds": "n. 跳跃（复数）| 비약적으로",
+     "since": "conj. 自从 | ~후",
+     "moved": "v. 搬家（过去式）| 이사하다",
+     "london": "n. 伦敦 | 런던"
+    },
+    "kg": {
+     "런던으로": "伦敦 + 으로",
+     "이사한": "移徙（搬家）+ 한",
+     "후": "后",
+     "그녀의": "她 + 의",
+     "영어": "英语",
+     "실력은": "实力 + 은",
+     "비약적으로": "飞跃的 + 으로",
+     "향상되었다": "向上 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "since + 过去时，主句完成时",
+      "d": "since + 过去时间点/从句（过去式），主句用现在完成时。",
+      "ex": [
+       {
+        "en": "I have known him since 2010.",
+        "zh": "我从 2010 年就认识他。",
+        "ko": "2010년부터 그를 알고 지냈다."
+       },
+       {
+        "en": "She has lived here since she was born.",
+        "zh": "她生来就住这儿。",
+        "ko": "그녀는 태어날 때부터 여기 살았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Look before you leap.",
+    "src": "",
+    "zh": "三思而后行。",
+    "ko": "돌다리도 두들겨 보고 건너라.",
+    "g": {
+     "look": "v. 看 | 두들겨 보다",
+     "before": "conj. 在……之前 | ~고",
+     "leap": "v. 跳 | 건너다"
+    },
+    "kg": {
+     "돌다리도": "石桥 + 도",
+     "두들겨": "두들기다 + 어",
+     "보고": "보다 + 고",
+     "건너라": "건너다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "p_do"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "by leaps and bounds",
+    "zh": "突飞猛进",
+    "ko": "비약적으로"
+   },
+   {
+    "en": "a leap forward",
+    "zh": "飞跃",
+    "ko": "큰 도약"
+   }
+  ]
+ },
+ {
+  "w": "plunge",
+  "ipa": "/plʌndʒ/",
+  "pos": "v./n.",
+  "zh": "（价格等）暴跌；猛冲；跳入；使陷入；暴跌；跳水",
+  "ko": "폭락하다；뛰어들다；빠뜨리다；급락",
+  "kor": "geullak",
+  "mn": {
+   "r": "古法语 plungier“投入水中”",
+   "d": "源自拉丁语 plumbum“铅”（铅锤落下）。Sales plunged by 40%. 销量暴跌 40%；plunge into the water 跳入水中；be plunged into darkness 陷入黑暗；take the plunge 冒险一试。",
+   "fam": [
+    "tumble 暴跌",
+    "dive 跳水",
+    "soar 猛涨"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city was plunged into darkness when the power station failed.",
+    "src": "雅思风格",
+    "zh": "发电站出故障时，整座城市陷入一片黑暗。",
+    "ko": "발전소가 고장 나자 도시는 어둠에 휩싸였다.",
+    "g": {
+     "city": "n. 城市 | 도시",
+     "plunged": "v. 使陷入（过去分词）| 휩싸였다",
+     "darkness": "n. 黑暗 | 어둠",
+     "when": "conj. 当……时 | ~자",
+     "power": "n. 电力 | 발전",
+     "station": "n. 站 | 소",
+     "failed": "v. 出故障（过去式）| 고장 나다"
+    },
+    "kg": {
+     "발전소가": "发电所 + 가",
+     "고장": "故障",
+     "나자": "나다 + 자",
+     "도시는": "都市 + 는",
+     "어둠에": "黑暗 + 에",
+     "휩싸였다": "휩싸이다 过去式"
+    },
+    "gram": [
+     {
+      "t": "take the plunge",
+      "d": "take the plunge = 下定决心冒险一试。",
+      "ex": [
+       {
+        "en": "They finally took the plunge and got married.",
+        "zh": "他们终于下决心结婚了。",
+        "ko": "그들은 마침내 결심하고 결혼했다."
+       },
+       {
+        "en": "I took the plunge and quit my job.",
+        "zh": "我豁出去辞了职。",
+        "ko": "나는 과감히 회사를 그만뒀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "si",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Share prices plunged yesterday.",
+    "src": "",
+    "zh": "股价昨天暴跌。",
+    "ko": "어제 주가가 폭락했다.",
+    "g": {
+     "share": "n. 股票 | 주",
+     "prices": "n. 价格（复数）| 가",
+     "plunged": "v. 暴跌（过去式）| 폭락했다",
+     "yesterday": "adv. 昨天 | 어제"
+    },
+    "kg": {
+     "어제": "昨天",
+     "주가가": "股价 + 가",
+     "폭락했다": "暴落 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take the plunge",
+    "zh": "冒险一试",
+    "ko": "과감히 시도하다"
+   }
+  ]
+ },
+ {
+  "w": "hop",
+  "ipa": "/hɒp/",
+  "pos": "v./n.",
+  "zh": "单脚跳；（鸟/兔）蹦跳；跳上（车）；短途旅行",
+  "ko": "깡충 뛰다；한 발로 뛰다；올라타다；짧은 여행",
+  "kor": "kkangchung ttwida",
+  "mn": {
+   "r": "古英语 hoppian",
+   "d": "hop on/off a bus 跳上/跳下公交；hop-on hop-off bus 随上随下观光巴士；a short hop 短途飞行；hip-hop 嘻哈。",
+   "fam": [
+    "jump 跳",
+    "skip 跳着走",
+    "bounce 弹跳"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Tourists can hop on and off the bus at any of the twenty stops.",
+    "src": "雅思风格",
+    "zh": "游客可以在二十个站点中的任何一站随时上下车。",
+    "ko": "관광객들은 20개 정류장 중 어디서든 버스를 타고 내릴 수 있다.",
+    "g": {
+     "tourists": "n. 游客（复数）| 관광객들",
+     "hop": "v. 跳（上/下）| 타고 내리다",
+     "off": "adv. 下（车）| 내리다",
+     "bus": "n. 公交车 | 버스",
+     "any": "pron. 任何一个 | 어디서든",
+     "twenty": "num. 二十 | 20",
+     "stops": "n. 站点（复数）| 정류장"
+    },
+    "kg": {
+     "관광객들은": "观光客们 + 은",
+     "20개": "二十个",
+     "정류장": "停留场（车站）",
+     "중": "中",
+     "어디서든": "无论哪里",
+     "버스를": "公交 + 를",
+     "타고": "타다 + 고",
+     "내릴": "내리다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "hop on / hop in",
+      "d": "hop on (a bus/bike) / hop in (a car) = 跳上（交通工具）（口语）。",
+      "ex": [
+       {
+        "en": "Hop in, I'll drive you home.",
+        "zh": "上车，我送你回家。",
+        "ko": "타, 집까지 태워 줄게."
+       },
+       {
+        "en": "He hopped on his bike.",
+        "zh": "他跳上自行车。",
+        "ko": "그는 자전거에 올라탔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "go",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The rabbit hopped across the field.",
+    "src": "",
+    "zh": "兔子蹦蹦跳跳穿过田野。",
+    "ko": "토끼가 들판을 깡충깡충 뛰어갔다.",
+    "g": {
+     "rabbit": "n. 兔子 | 토끼",
+     "hopped": "v. 蹦跳（过去式）| 뛰어갔다",
+     "across": "prep. 穿过 | ~을",
+     "field": "n. 田野 | 들판"
+    },
+    "kg": {
+     "토끼가": "兔子 + 가",
+     "들판을": "田野 + 을",
+     "깡충깡충": "蹦蹦跳跳",
+     "뛰어갔다": "뛰어가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hop on",
+    "zh": "跳上（车）",
+    "ko": "올라타다"
+   }
+  ]
+ },
+ {
+  "w": "bounce",
+  "ipa": "/baʊns/",
+  "pos": "v./n.",
+  "zh": "弹起；反弹；蹦跳；（支票）被拒付；弹性；活力",
+  "ko": "튀다；튀어 오르다；반등하다；부도나다；탄력",
+  "kor": "twida",
+  "mn": {
+   "r": "中古英语 bunsen“重击”",
+   "d": "bounce a ball 拍球；bounce back 恢复、反弹（经济/情绪）；a bounced cheque 空头支票；bouncy adj. 有弹性的；活泼的。",
+   "fam": [
+    "rebound 反弹",
+    "spring 弹",
+    "recover 恢复"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The economy bounced back quickly after the recession.",
+    "src": "雅思风格",
+    "zh": "经济衰退后，经济迅速反弹。",
+    "ko": "경기 침체 이후 경제는 빠르게 회복되었다.",
+    "g": {
+     "economy": "n. 经济 | 경제",
+     "bounced": "v. 反弹（过去式）| 회복되었다",
+     "back": "adv. 回来 | 회복",
+     "quickly": "adv. 迅速地 | 빠르게",
+     "after": "prep. 在……之后 | 이후",
+     "recession": "n. 经济衰退 | 경기 침체"
+    },
+    "kg": {
+     "경기": "景气",
+     "침체": "沉滞",
+     "이후": "以后",
+     "경제는": "经济 + 는",
+     "빠르게": "快速地",
+     "회복되었다": "恢复 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "bounce back",
+      "d": "bounce back (from) = （从挫折中）恢复、反弹。",
+      "ex": [
+       {
+        "en": "She bounced back from her illness.",
+        "zh": "她病后很快恢复了。",
+        "ko": "그녀는 병에서 금방 회복했다."
+       },
+       {
+        "en": "Sales bounced back in spring.",
+        "zh": "春季销量回升。",
+        "ko": "봄에 매출이 반등했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The ball bounced off the wall.",
+    "src": "",
+    "zh": "球从墙上弹了回来。",
+    "ko": "공이 벽에 맞고 튀었다.",
+    "g": {
+     "ball": "n. 球 | 공",
+     "bounced": "v. 弹起（过去式）| 튀었다",
+     "off": "prep. 离开 | 맞고",
+     "wall": "n. 墙 | 벽"
+    },
+    "kg": {
+     "공이": "球 + 이",
+     "벽에": "墙 + 에",
+     "맞고": "맞다 + 고",
+     "튀었다": "튀다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bounce back",
+    "zh": "恢复；反弹",
+    "ko": "회복하다"
+   }
+  ]
+ },
+ {
+  "w": "tent",
+  "ipa": "/tent/",
+  "pos": "n.",
+  "zh": "帐篷",
+  "ko": "텐트；천막",
+  "kor": "tenteu",
+  "mn": {
+   "r": "拉丁语 tendere“伸展”",
+   "d": "tend/tens＝伸展（extend、tension）：“撑开的布”＝帐篷。pitch/put up a tent 搭帐篷；take down a tent 拆帐篷。",
+   "fam": [
+    "shelter 遮蔽处",
+    "marquee 大帐篷",
+    "canvas 帆布"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took us an hour to put up the tent because it was so windy.",
+    "src": "雅思风格",
+    "zh": "风太大了，我们花了一个小时才搭好帐篷。",
+    "ko": "바람이 너무 많이 불어서 텐트를 치는 데 한 시간이 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "hour": "n. 小时 | 시간",
+     "put": "v. 搭（put up）| 치다",
+     "up": "adv. 起来 | 치다",
+     "tent": "n. 帐篷 | 텐트",
+     "because": "conj. 因为 | ~서",
+     "windy": "adj. 有风的 | 바람이 불다"
+    },
+    "kg": {
+     "바람이": "风 + 이",
+     "너무": "太",
+     "많이": "多",
+     "불어서": "불다 + 어서",
+     "텐트를": "帐篷 + 를",
+     "치는": "치다 + 는",
+     "데": "在……上",
+     "한": "一",
+     "시간이": "小时 + 이",
+     "걸렸다": "걸리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "put up",
+      "d": "put up a tent/sign/shelf = 搭建/竖立；put sb up = 留某人住宿。",
+      "ex": [
+       {
+        "en": "They put up a sign.",
+        "zh": "他们立了个牌子。",
+        "ko": "그들은 표지판을 세웠다."
+       },
+       {
+        "en": "Can you put me up tonight?",
+        "zh": "今晚能让我借宿吗？",
+        "ko": "오늘 밤 재워 줄 수 있어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "eoseo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We slept in a tent by the river.",
+    "src": "",
+    "zh": "我们在河边的帐篷里过夜。",
+    "ko": "우리는 강가의 텐트에서 잤다.",
+    "g": {
+     "slept": "v. 睡（sleep 过去式）| 잤다",
+     "tent": "n. 帐篷 | 텐트",
+     "river": "n. 河 | 강가"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "강가의": "河边 + 의",
+     "텐트에서": "帐篷 + 에서",
+     "잤다": "자다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "put up a tent",
+    "zh": "搭帐篷",
+    "ko": "텐트를 치다"
+   }
+  ]
+ },
+ {
+  "w": "camp",
+  "ipa": "/kæmp/",
+  "pos": "n./v.",
+  "zh": "营地；野营；（观点相同的）阵营；露营",
+  "ko": "캠프；야영지；진영；캠핑하다",
+  "kor": "kaempeu",
+  "mn": {
+   "r": "拉丁语 campus“田野”",
+   "d": "campus（校园）同源。go camping 去露营；summer camp 夏令营；refugee camp 难民营；the opposing camp 对立阵营；campsite 营地。",
+   "fam": [
+    "campsite 营地",
+    "base 基地",
+    "faction 派别"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Thousands of refugees are living in camps near the border.",
+    "src": "雅思风格",
+    "zh": "数千名难民住在边境附近的难民营里。",
+    "ko": "수천 명의 난민이 국경 근처 난민 캠프에서 생활하고 있다.",
+    "g": {
+     "thousands": "n. 数千 | 수천",
+     "refugees": "n. 难民（复数）| 난민",
+     "living": "v. 生活（现在分词）| 생활하고 있다",
+     "camps": "n. 营地（复数）| 캠프",
+     "near": "prep. 在……附近 | 근처",
+     "border": "n. 边境 | 국경"
+    },
+    "kg": {
+     "수천": "数千",
+     "명의": "名 + 의",
+     "난민이": "难民 + 이",
+     "국경": "国境",
+     "근처": "近处",
+     "난민": "难民",
+     "캠프에서": "营地 + 에서",
+     "생활하고": "生活 + 하고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "go camping",
+      "d": "go camping/hiking/fishing = 去露营/徒步/钓鱼。",
+      "ex": [
+       {
+        "en": "We go camping every summer.",
+        "zh": "我们每年夏天去露营。",
+        "ko": "우리는 매년 여름 캠핑을 간다."
+       },
+       {
+        "en": "They went hiking in the mountains.",
+        "zh": "他们去山里徒步了。",
+        "ko": "그들은 산으로 등산을 갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "The kids went to summer camp.",
+    "src": "",
+    "zh": "孩子们去参加夏令营了。",
+    "ko": "아이들은 여름 캠프에 갔다.",
+    "g": {
+     "kids": "n. 孩子们 | 아이들",
+     "went": "v. 去（go 过去式）| 갔다",
+     "summer": "n. 夏天 | 여름",
+     "camp": "n. 营 | 캠프"
+    },
+    "kg": {
+     "아이들은": "孩子们 + 은",
+     "여름": "夏天",
+     "캠프에": "营 + 에",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go camping",
+    "zh": "去露营",
+    "ko": "캠핑을 가다"
+   },
+   {
+    "en": "refugee camp",
+    "zh": "难民营",
+    "ko": "난민 캠프"
+   }
+  ]
+ },
+ {
+  "w": "picnic",
+  "ipa": "/ˈpɪknɪk/",
+  "pos": "n./v.",
+  "zh": "野餐；轻松的事；去野餐",
+  "ko": "소풍；피크닉；쉬운 일；소풍 가다",
+  "kor": "sopung",
+  "mn": {
+   "r": "法语 pique-nique",
+   "d": "过去式 picnicked（加 k）。have a picnic 野餐；picnic basket 野餐篮；It's no picnic. 这可不是件轻松事。",
+   "fam": [
+    "outing 出游",
+    "barbecue 烧烤",
+    "feast 宴会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "We had a picnic by the Han River and watched the sunset.",
+    "src": "雅思风格",
+    "zh": "我们在汉江边野餐，看了日落。",
+    "ko": "우리는 한강 변에서 소풍을 즐기며 노을을 봤다.",
+    "g": {
+     "had": "v. 进行（have 过去式）| 즐기다",
+     "picnic": "n. 野餐 | 소풍",
+     "han": "n. 汉（江）| 한",
+     "river": "n. 江 | 강",
+     "watched": "v. 观看（过去式）| 봤다",
+     "sunset": "n. 日落 | 노을"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "한강": "汉江",
+     "변에서": "边 + 에서",
+     "소풍을": "逍风（郊游）+ 을",
+     "즐기며": "즐기다 + 며",
+     "노을을": "晚霞 + 을",
+     "봤다": "보다 过去式"
+    },
+    "gram": [
+     {
+      "t": "It's no picnic",
+      "d": "It's no picnic = 这可不轻松（口语）。",
+      "ex": [
+       {
+        "en": "Raising three kids is no picnic.",
+        "zh": "养三个孩子可不轻松。",
+        "ko": "아이 셋 키우기는 쉬운 일이 아니다."
+       },
+       {
+        "en": "Moving house is no picnic.",
+        "zh": "搬家可不是件容易的事。",
+        "ko": "이사는 쉬운 일이 아니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's go for a picnic on Sunday.",
+    "src": "",
+    "zh": "星期天我们去野餐吧。",
+    "ko": "일요일에 소풍 가자.",
+    "g": {
+     "let's": "v. 让我们 | ~자",
+     "go": "v. 去 | 가다",
+     "picnic": "n. 野餐 | 소풍",
+     "sunday": "n. 星期天 | 일요일"
+    },
+    "kg": {
+     "일요일에": "星期日 + 에",
+     "소풍": "郊游",
+     "가자": "가다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have a picnic",
+    "zh": "野餐",
+    "ko": "소풍을 가다"
+   }
+  ]
+ },
+ {
+  "w": "hunt",
+  "ipa": "/hʌnt/",
+  "pos": "v./n.",
+  "zh": "打猎；猎取；搜寻；狩猎；寻找",
+  "ko": "사냥하다；찾다；사냥；수색",
+  "kor": "sanyanghada",
+  "mn": {
+   "r": "古英语 huntian",
+   "d": "hunt for 寻找（hunt for a job/flat 找工作/房子）；job hunting 求职；hunter n. 猎人；treasure hunt 寻宝游戏；witch hunt 政治迫害。",
+   "fam": [
+    "chase 追逐",
+    "search 搜寻",
+    "track 追踪"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many graduates spend months hunting for their first job.",
+    "src": "雅思风格",
+    "zh": "许多毕业生花几个月时间找第一份工作。",
+    "ko": "많은 졸업생들이 첫 직장을 구하는 데 몇 달을 보낸다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "graduates": "n. 毕业生（复数）| 졸업생들",
+     "spend": "v. 花费 | 보내다",
+     "months": "n. 月（复数）| 달",
+     "hunting": "v. 搜寻（现在分词）| 구하다",
+     "their": "pron. 他们的 | 그들의",
+     "first": "adj. 第一的 | 첫",
+     "job": "n. 工作 | 직장"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "졸업생들이": "毕业生们 + 이",
+     "첫": "第一",
+     "직장을": "职场 + 을",
+     "구하는": "구하다 + 는",
+     "데": "在……上",
+     "몇": "几",
+     "달을": "月 + 을",
+     "보낸다": "보내다 现在时"
+    },
+    "gram": [
+     {
+      "t": "hunt for",
+      "d": "hunt/search/look for = 寻找（hunt 强调费力）。",
+      "ex": [
+       {
+        "en": "Police are hunting for the thief.",
+        "zh": "警方正在搜捕小偷。",
+        "ko": "경찰이 도둑을 쫓고 있다."
+       },
+       {
+        "en": "I'm looking for my keys.",
+        "zh": "我在找钥匙。",
+        "ko": "열쇠를 찾고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Lions hunt in groups.",
+    "src": "",
+    "zh": "狮子成群狩猎。",
+    "ko": "사자는 무리를 지어 사냥한다.",
+    "g": {
+     "lions": "n. 狮子（复数）| 사자",
+     "hunt": "v. 狩猎 | 사냥하다",
+     "groups": "n. 群（复数）| 무리"
+    },
+    "kg": {
+     "사자는": "狮子 + 는",
+     "무리를": "群 + 를",
+     "지어": "짓다 + 어",
+     "사냥한다": "사냥하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "job hunting",
+    "zh": "求职",
+    "ko": "구직"
+   },
+   {
+    "en": "hunt for",
+    "zh": "寻找",
+    "ko": "~을 찾다"
+   }
+  ]
+ },
+ {
+  "w": "race",
+  "ipa": "/reɪs/",
+  "pos": "n./v.",
+  "zh": "赛跑；竞赛；种族；比赛；疾走",
+  "ko": "경주；경쟁；인종；경주하다；질주하다",
+  "kor": "gyeongju",
+  "mn": {
+   "r": "“赛跑”源自北欧语 rás；“种族”源自意大利语 razza",
+   "d": "两个不同来源。a race against time 与时间赛跑；the arms race 军备竞赛；the human race 人类；racial adj. 种族的；racism n. 种族歧视。",
+   "fam": [
+    "competition 竞赛",
+    "contest 比赛",
+    "ethnicity 种族"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists are in a race against time to develop a vaccine.",
+    "src": "雅思风格",
+    "zh": "科学家们正在与时间赛跑研发疫苗。",
+    "ko": "과학자들은 백신을 개발하기 위해 시간과의 싸움을 벌이고 있다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "race": "n. 赛跑 | 싸움",
+     "against": "prep. 对抗 | ~과의",
+     "time": "n. 时间 | 시간",
+     "develop": "v. 研发 | 개발하다",
+     "vaccine": "n. 疫苗 | 백신"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "백신을": "疫苗 + 을",
+     "개발하기": "开发 + 하기",
+     "위해": "为了",
+     "시간과의": "时间 + 과 + 의",
+     "싸움을": "战斗 + 을",
+     "벌이고": "벌이다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "race against time",
+      "d": "a race against time/the clock = 与时间赛跑。",
+      "ex": [
+       {
+        "en": "It was a race against the clock.",
+        "zh": "那是一场与时间的赛跑。",
+        "ko": "그것은 시간과의 싸움이었다."
+       },
+       {
+        "en": "We raced to finish on time.",
+        "zh": "我们赶着按时完成。",
+        "ko": "우리는 제시간에 끝내려고 서둘렀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Discrimination based on race is illegal.",
+    "src": "",
+    "zh": "基于种族的歧视是违法的。",
+    "ko": "인종에 따른 차별은 불법이다.",
+    "g": {
+     "discrimination": "n. 歧视 | 차별",
+     "based": "v. 基于（based on）| ~에 따른",
+     "race": "n. 种族 | 인종",
+     "illegal": "adj. 违法的 | 불법"
+    },
+    "kg": {
+     "인종에": "人种 + 에",
+     "따른": "따르다 + ㄴ",
+     "차별은": "差别 + 은",
+     "불법이다": "不法 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a race against time",
+    "zh": "与时间赛跑",
+    "ko": "시간과의 싸움"
+   },
+   {
+    "en": "the human race",
+    "zh": "人类",
+    "ko": "인류"
+   }
+  ]
+ },
+ {
+  "w": "marathon",
+  "ipa": "/ˈmærəθən/",
+  "pos": "n./adj.",
+  "zh": "马拉松；耗时长的活动；马拉松式的",
+  "ko": "마라톤；장시간의 일",
+  "kor": "maraton",
+  "mn": {
+   "r": "希腊地名 Marathon",
+   "d": "传说士兵从马拉松跑约 42 公里到雅典报捷。run a marathon 跑马拉松；half marathon 半马；a marathon meeting 马拉松式会议。",
+   "fam": [
+    "race 赛跑",
+    "endurance 耐力",
+    "sprint 短跑"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She trained for six months before running her first marathon.",
+    "src": "雅思风格",
+    "zh": "她训练了六个月才跑了人生第一个马拉松。",
+    "ko": "그녀는 첫 마라톤을 뛰기 전에 6개월 동안 훈련했다.",
+    "g": {
+     "trained": "v. 训练（过去式）| 훈련했다",
+     "six": "num. 六 | 6",
+     "months": "n. 月（复数）| 개월",
+     "before": "prep. 在……之前 | ~기 전에",
+     "running": "v. 跑（动名词）| 뛰다",
+     "her": "pron. 她的 | 그녀의",
+     "first": "adj. 第一的 | 첫",
+     "marathon": "n. 马拉松 | 마라톤"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "첫": "第一",
+     "마라톤을": "马拉松 + 을",
+     "뛰기": "뛰다 + 기",
+     "전에": "前 + 에",
+     "6개월": "六个月",
+     "동안": "期间",
+     "훈련했다": "训练 + 했다"
+    },
+    "gram": [
+     {
+      "t": "before doing",
+      "d": "before/after + V-ing = 在做……之前/之后（主语一致时）。",
+      "ex": [
+       {
+        "en": "Wash your hands before eating.",
+        "zh": "饭前洗手。",
+        "ko": "먹기 전에 손을 씻어라."
+       },
+       {
+        "en": "After finishing, he left.",
+        "zh": "完成后他离开了。",
+        "ko": "끝낸 후 그는 떠났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "dongan",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "It was a marathon meeting.",
+    "src": "",
+    "zh": "那是一场马拉松式的会议。",
+    "ko": "그건 끝없이 긴 회의였다.",
+    "g": {
+     "marathon": "adj. 马拉松式的 | 끝없이 긴",
+     "meeting": "n. 会议 | 회의"
+    },
+    "kg": {
+     "그건": "那个 + 은",
+     "끝없이": "没完地",
+     "긴": "길다 + ㄴ",
+     "회의였다": "会议 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "run a marathon",
+    "zh": "跑马拉松",
+    "ko": "마라톤을 뛰다"
+   }
+  ]
+ },
+ {
+  "w": "pedestrian",
+  "ipa": "/pəˈdestriən/",
+  "pos": "n./adj.",
+  "zh": "行人；步行者；行人的；平淡乏味的",
+  "ko": "보행자；보행자의；평범한",
+  "kor": "bohaengja",
+  "mn": {
+   "r": "拉丁语 pes/pedis“脚”",
+   "d": "ped＝脚（pedal 踏板、centipede 蜈蚣）。pedestrian crossing 人行横道；pedestrian zone 步行街；a pedestrian style 平淡的风格。",
+   "fam": [
+    "walker 步行者",
+    "motorist 驾车者",
+    "driver 司机"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city centre has become a pedestrian zone, so cars are no longer allowed.",
+    "src": "雅思风格",
+    "zh": "市中心已成为步行区，汽车不再允许进入。",
+    "ko": "도심이 보행자 전용 구역이 되어 더 이상 차량이 들어올 수 없다.",
+    "g": {
+     "city": "n. 城市 | 도",
+     "centre": "n. 中心 | 심",
+     "become": "v. 成为（过去分词）| 되다",
+     "pedestrian": "adj. 行人的 | 보행자",
+     "zone": "n. 区域 | 구역",
+     "cars": "n. 汽车（复数）| 차량",
+     "longer": "adv. 不再（no longer）| 더 이상",
+     "allowed": "v. 允许（过去分词）| ~ㄹ 수 없다"
+    },
+    "kg": {
+     "도심이": "都心 + 이",
+     "보행자": "步行者",
+     "전용": "专用",
+     "구역이": "区域 + 이",
+     "되어": "되다 + 어",
+     "더": "更",
+     "이상": "以上",
+     "차량이": "车辆 + 이",
+     "들어올": "들어오다 + ㄹ",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "no longer",
+      "d": "no longer = not … any longer = 不再（放在实义动词前、be 后）。",
+      "ex": [
+       {
+        "en": "He no longer lives here.",
+        "zh": "他不住这儿了。",
+        "ko": "그는 더 이상 여기 살지 않는다."
+       },
+       {
+        "en": "I can't wait any longer.",
+        "zh": "我等不了了。",
+        "ko": "더 이상 기다릴 수 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Drivers must stop for pedestrians.",
+    "src": "",
+    "zh": "司机必须为行人停车。",
+    "ko": "운전자는 보행자를 위해 멈춰야 한다.",
+    "g": {
+     "drivers": "n. 司机（复数）| 운전자",
+     "must": "modal. 必须 | ~야 한다",
+     "stop": "v. 停 | 멈추다",
+     "pedestrians": "n. 行人（复数）| 보행자"
+    },
+    "kg": {
+     "운전자는": "运转者（司机）+ 는",
+     "보행자를": "步行者 + 를",
+     "위해": "为了",
+     "멈춰야": "멈추다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pedestrian crossing",
+    "zh": "人行横道",
+    "ko": "횡단보도"
+   },
+   {
+    "en": "pedestrian zone",
+    "zh": "步行区",
+    "ko": "보행자 전용 구역"
+   }
+  ]
+ },
+ {
+  "w": "pace",
+  "ipa": "/peɪs/",
+  "pos": "n./v.",
+  "zh": "速度；节奏；步伐；踱步；为……定速",
+  "ko": "속도；페이스；걸음；서성거리다",
+  "kor": "sokdo",
+  "mn": {
+   "r": "拉丁语 passus“步”",
+   "d": "pass（经过）同源。at a fast/slow pace 快/慢节奏；keep pace with 跟上；the pace of life 生活节奏；pace up and down 来回踱步。",
+   "fam": [
+    "speed 速度",
+    "rate 速率",
+    "tempo 节奏"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The pace of life in big cities is much faster than in the countryside.",
+    "src": "雅思风格",
+    "zh": "大城市的生活节奏比乡村快得多。",
+    "ko": "대도시의 생활 속도는 시골보다 훨씬 빠르다.",
+    "g": {
+     "pace": "n. 节奏 | 속도",
+     "life": "n. 生活 | 생활",
+     "big": "adj. 大的 | 대",
+     "cities": "n. 城市（复数）| 도시",
+     "much": "adv. 得多 | 훨씬",
+     "faster": "adj. 更快的 | 빠르다",
+     "than": "conj. 比 | ~보다",
+     "countryside": "n. 乡村 | 시골"
+    },
+    "kg": {
+     "대도시의": "大都市 + 의",
+     "생활": "生活",
+     "속도는": "速度 + 는",
+     "시골보다": "乡下 + 보다",
+     "훨씬": "得多",
+     "빠르다": "快"
+    },
+    "gram": [
+     {
+      "t": "keep pace with",
+      "d": "keep pace with = 与……同步、跟上。",
+      "ex": [
+       {
+        "en": "Wages have not kept pace with prices.",
+        "zh": "工资没跟上物价。",
+        "ko": "임금이 물가를 따라가지 못했다."
+       },
+       {
+        "en": "It's hard to keep pace with technology.",
+        "zh": "很难跟上技术发展。",
+        "ko": "기술 발전을 따라가기 어렵다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "He paced up and down nervously.",
+    "src": "",
+    "zh": "他紧张地来回踱步。",
+    "ko": "그는 초조하게 왔다 갔다 했다.",
+    "g": {
+     "paced": "v. 踱步（过去式）| 왔다 갔다 했다",
+     "up": "adv. 来 | 왔다",
+     "down": "adv. 回 | 갔다",
+     "nervously": "adv. 紧张地 | 초조하게"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "초조하게": "焦躁地",
+     "왔다": "오다 过去式",
+     "갔다": "가다 过去式",
+     "했다": "하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the pace of life",
+    "zh": "生活节奏",
+    "ko": "생활 속도"
+   },
+   {
+    "en": "keep pace with",
+    "zh": "跟上",
+    "ko": "~와 보조를 맞추다"
+   }
+  ]
+ },
+ {
+  "w": "step",
+  "ipa": "/step/",
+  "pos": "n./v.",
+  "zh": "步；台阶；步骤；措施；迈步；踩",
+  "ko": "걸음；계단；단계；조치；발을 내딛다；밟다",
+  "kor": "dangye",
+  "mn": {
+   "r": "古英语 stæppan",
+   "d": "take steps to do 采取措施；step by step 一步步；a step forward 进步；step down 辞职；step up 加紧；watch your step 小心脚下。",
+   "fam": [
+    "stage 阶段",
+    "measure 措施",
+    "pace 步伐"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government must take urgent steps to reduce air pollution.",
+    "src": "雅思风格",
+    "zh": "政府必须采取紧急措施减少空气污染。",
+    "ko": "정부는 대기 오염을 줄이기 위해 긴급 조치를 취해야 한다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "must": "modal. 必须 | ~해야 한다",
+     "take": "v. 采取 | 취하다",
+     "urgent": "adj. 紧急的 | 긴급",
+     "steps": "n. 措施（复数）| 조치",
+     "reduce": "v. 减少 | 줄이다",
+     "air": "n. 空气 | 대기",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "대기": "大气",
+     "오염을": "污染 + 을",
+     "줄이기": "줄이다 + 기",
+     "위해": "为了",
+     "긴급": "紧急",
+     "조치를": "措置 + 를",
+     "취해야": "取 + 해야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "take steps/measures to do",
+      "d": "take steps/measures/action to do = 采取措施做……（作文高频）。",
+      "ex": [
+       {
+        "en": "We must take action to protect wildlife.",
+        "zh": "我们必须行动保护野生动物。",
+        "ko": "야생 동물을 보호하기 위해 조치를 취해야 한다."
+       },
+       {
+        "en": "Measures were taken to cut costs.",
+        "zh": "采取了措施削减成本。",
+        "ko": "비용 절감을 위한 조치가 취해졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Watch your step!",
+    "src": "",
+    "zh": "小心脚下！",
+    "ko": "발밑 조심하세요!",
+    "g": {
+     "watch": "v. 注意 | 조심하다",
+     "your": "pron. 你的 | 너의",
+     "step": "n. 脚步 | 발밑"
+    },
+    "kg": {
+     "발밑": "脚下",
+     "조심하세요": "操心 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take steps",
+    "zh": "采取措施",
+    "ko": "조치를 취하다"
+   },
+   {
+    "en": "step by step",
+    "zh": "一步步",
+    "ko": "한 걸음씩"
+   }
+  ]
+ },
+ {
+  "w": "excursion",
+  "ipa": "/ɪkˈskɜːʃn/",
+  "pos": "n.",
+  "zh": "远足；短途旅行；游览",
+  "ko": "소풍；짧은 여행；견학",
+  "kor": "gyeonhak",
+  "mn": {
+   "r": "ex(出) + curs(跑) + -ion",
+   "d": "curs/cur＝跑（current、course）：“跑出去”＝出游。school excursion 学校郊游；go on an excursion 去远足；a day excursion 一日游。",
+   "fam": [
+    "trip 旅行",
+    "outing 出游",
+    "tour 游览"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The school organised an excursion to the National Museum.",
+    "src": "雅思风格",
+    "zh": "学校组织了一次参观国家博物馆的出游。",
+    "ko": "학교는 국립 박물관 견학을 마련했다.",
+    "g": {
+     "school": "n. 学校 | 학교",
+     "organised": "v. 组织（过去式）| 마련했다",
+     "excursion": "n. 出游 | 견학",
+     "national": "adj. 国家的 | 국립",
+     "museum": "n. 博物馆 | 박물관"
+    },
+    "kg": {
+     "학교는": "学校 + 는",
+     "국립": "国立",
+     "박물관": "博物馆",
+     "견학을": "见学（参观）+ 을",
+     "마련했다": "마련하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "go on an excursion/trip",
+      "d": "go on an excursion/a trip/a tour = 去远足/旅行/观光。",
+      "ex": [
+       {
+        "en": "We went on a trip to Busan.",
+        "zh": "我们去釜山旅行了。",
+        "ko": "우리는 부산으로 여행을 갔다."
+       },
+       {
+        "en": "They went on a guided tour.",
+        "zh": "他们参加了导游团。",
+        "ko": "그들은 가이드 투어를 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We went on a day excursion.",
+    "src": "",
+    "zh": "我们去了一日游。",
+    "ko": "우리는 당일 여행을 갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 갔다",
+     "day": "n. 一天 | 당일",
+     "excursion": "n. 短途旅行 | 여행"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "당일": "当日",
+     "여행을": "旅行 + 을",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "school excursion",
+    "zh": "学校郊游",
+    "ko": "학교 견학"
+   }
+  ]
+ },
+ {
+  "w": "cruise",
+  "ipa": "/kruːz/",
+  "pos": "n./v.",
+  "zh": "乘船游览；邮轮旅行；巡航；（车/船）匀速行驶",
+  "ko": "크루즈 여행；유람；순항하다",
+  "kor": "keurujeu",
+  "mn": {
+   "r": "荷兰语 kruisen“交叉穿行”",
+   "d": "go on a cruise 去坐邮轮；cruise ship 邮轮；cruise along the coast 沿海岸巡游；cruise to victory 轻松获胜。",
+   "fam": [
+    "voyage 航行",
+    "sail 航行",
+    "trip 旅行"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Cruise ships bring thousands of tourists to the island but also cause pollution.",
+    "src": "雅思风格",
+    "zh": "邮轮给这个岛带来了成千上万的游客，但也造成了污染。",
+    "ko": "크루즈선은 섬에 수천 명의 관광객을 데려오지만 오염도 일으킨다.",
+    "g": {
+     "cruise": "n. 邮轮 | 크루즈",
+     "ships": "n. 船（复数）| 선",
+     "bring": "v. 带来 | 데려오다",
+     "thousands": "n. 数千 | 수천",
+     "tourists": "n. 游客（复数）| 관광객",
+     "island": "n. 岛 | 섬",
+     "also": "adv. 也 | ~도",
+     "cause": "v. 造成 | 일으키다",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "크루즈선은": "邮轮 + 은",
+     "섬에": "岛 + 에",
+     "수천": "数千",
+     "명의": "名 + 의",
+     "관광객을": "观光客 + 을",
+     "데려오지만": "데려오다 + 지만",
+     "오염도": "污染 + 도",
+     "일으킨다": "일으키다 现在时"
+    },
+    "gram": [
+     {
+      "t": "bring vs take",
+      "d": "bring 带来（到说话者处）；take 带走（离开说话者）。",
+      "ex": [
+       {
+        "en": "Bring your book tomorrow.",
+        "zh": "明天把书带来。",
+        "ko": "내일 책 가져와."
+       },
+       {
+        "en": "Take an umbrella with you.",
+        "zh": "带把伞去。",
+        "ko": "우산 가져가."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They went on a Mediterranean cruise.",
+    "src": "",
+    "zh": "他们去地中海坐邮轮旅行了。",
+    "ko": "그들은 지중해 크루즈 여행을 갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 갔다",
+     "mediterranean": "adj. 地中海的 | 지중해",
+     "cruise": "n. 邮轮旅行 | 크루즈 여행"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "지중해": "地中海",
+     "크루즈": "邮轮",
+     "여행을": "旅行 + 을",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cruise ship",
+    "zh": "邮轮",
+    "ko": "크루즈선"
+   }
+  ]
+ },
+ {
+  "w": "trip",
+  "ipa": "/trɪp/",
+  "pos": "n./v.",
+  "zh": "旅行；出行；绊倒；失误",
+  "ko": "여행；이동；걸려 넘어지다；실수하다",
+  "kor": "yeohaeng",
+  "mn": {
+   "r": "古法语 triper“跳跃”",
+   "d": "business trip 出差；day trip 一日游；round trip 往返；trip over 被……绊倒；trip up 犯错。trip 指短途往返，journey 指（长途）旅程本身，travel 多作动词或不可数。",
+   "fam": [
+    "journey 旅程",
+    "tour 游览",
+    "stumble 绊倒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He tripped over a cable and broke his wrist.",
+    "src": "雅思风格",
+    "zh": "他被电线绊倒，摔断了手腕。",
+    "ko": "그는 전선에 걸려 넘어져 손목이 부러졌다.",
+    "g": {
+     "tripped": "v. 绊倒（过去式）| 걸려 넘어지다",
+     "over": "prep. 在……上 | ~에",
+     "cable": "n. 电线 | 전선",
+     "broke": "v. 弄断（break 过去式）| 부러졌다",
+     "his": "pron. 他的 | 그의",
+     "wrist": "n. 手腕 | 손목"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "전선에": "电线 + 에",
+     "걸려": "걸리다 + 어",
+     "넘어져": "넘어지다 + 어",
+     "손목이": "手腕 + 이",
+     "부러졌다": "부러지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "trip / journey / travel",
+      "d": "a trip（往返短途）；a journey（旅程）；travel（不可数/动词）。",
+      "ex": [
+       {
+        "en": "How was your trip?",
+        "zh": "旅行怎么样？",
+        "ko": "여행은 어땠어?"
+       },
+       {
+        "en": "Air travel is expensive.",
+        "zh": "航空旅行很贵。",
+        "ko": "항공 여행은 비싸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I'm going on a business trip to Tokyo.",
+    "src": "",
+    "zh": "我要去东京出差。",
+    "ko": "나는 도쿄로 출장을 간다.",
+    "g": {
+     "going": "v. 去（现在分词）| 간다",
+     "business": "n. 公务 | 출장",
+     "trip": "n. 出行 | 출장",
+     "tokyo": "n. 东京 | 도쿄"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "도쿄로": "东京 + 로",
+     "출장을": "出张（出差）+ 을",
+     "간다": "가다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "business trip",
+    "zh": "出差",
+    "ko": "출장"
+   },
+   {
+    "en": "day trip",
+    "zh": "一日游",
+    "ko": "당일 여행"
+   }
+  ]
+ },
+ {
+  "w": "vacation",
+  "ipa": "/vəˈkeɪʃn/",
+  "pos": "n./v.",
+  "zh": "假期；休假（美式）；度假",
+  "ko": "휴가；방학；휴가를 보내다",
+  "kor": "hyuga",
+  "mn": {
+   "r": "拉丁语 vacare“空”",
+   "d": "vac＝空（vacant 空的、vacuum 真空）：“空闲的时间”。美 vacation = 英 holiday。on vacation 在度假；summer vacation 暑假。",
+   "fam": [
+    "holiday 假期",
+    "break 休息",
+    "leave 假"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Americans usually get fewer paid vacation days than Europeans.",
+    "src": "雅思风格",
+    "zh": "美国人的带薪假期通常比欧洲人少。",
+    "ko": "미국인은 보통 유럽인보다 유급 휴가 일수가 적다.",
+    "g": {
+     "americans": "n. 美国人（复数）| 미국인",
+     "usually": "adv. 通常 | 보통",
+     "get": "v. 得到 | 있다",
+     "fewer": "adj. 更少的 | 적다",
+     "paid": "adj. 带薪的 | 유급",
+     "vacation": "n. 假期 | 휴가",
+     "days": "n. 天（复数）| 일수",
+     "than": "conj. 比 | ~보다",
+     "europeans": "n. 欧洲人（复数）| 유럽인"
+    },
+    "kg": {
+     "미국인은": "美国人 + 은",
+     "보통": "普通（通常）",
+     "유럽인보다": "欧洲人 + 보다",
+     "유급": "有给（带薪）",
+     "휴가": "休暇",
+     "일수가": "日数 + 가",
+     "적다": "少"
+    },
+    "gram": [
+     {
+      "t": "fewer vs less",
+      "d": "fewer + 可数复数；less + 不可数。",
+      "ex": [
+       {
+        "en": "Fewer people came this year.",
+        "zh": "今年来的人少了。",
+        "ko": "올해는 사람이 덜 왔다."
+       },
+       {
+        "en": "I have less time now.",
+        "zh": "我现在时间少了。",
+        "ko": "지금은 시간이 적다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We're on vacation in Hawaii.",
+    "src": "",
+    "zh": "我们在夏威夷度假。",
+    "ko": "우리는 하와이에서 휴가 중이다.",
+    "g": {
+     "vacation": "n. 度假 | 휴가",
+     "hawaii": "n. 夏威夷 | 하와이"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "하와이에서": "夏威夷 + 에서",
+     "휴가": "休假",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on vacation",
+    "zh": "在度假",
+    "ko": "휴가 중"
+   },
+   {
+    "en": "summer vacation",
+    "zh": "暑假",
+    "ko": "여름 방학"
+   }
+  ]
+ },
+ {
+  "w": "jog",
+  "ipa": "/dʒɒɡ/",
+  "pos": "v./n.",
+  "zh": "慢跑；轻推；唤起（记忆）；慢跑",
+  "ko": "조깅하다；살짝 밀다；되살리다；조깅",
+  "kor": "joging",
+  "mn": {
+   "r": "中古英语 shog“摇动”",
+   "d": "go jogging 去慢跑；jogger n. 慢跑者；jog sb's memory 唤起某人的记忆。",
+   "fam": [
+    "run 跑",
+    "trot 小跑",
+    "sprint 冲刺"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Looking at old photos can help jog your memory.",
+    "src": "雅思风格",
+    "zh": "看老照片有助于唤起你的记忆。",
+    "ko": "오래된 사진을 보면 기억을 되살리는 데 도움이 될 수 있다.",
+    "g": {
+     "looking": "v. 看（动名词）| 보면",
+     "old": "adj. 旧的 | 오래된",
+     "photos": "n. 照片（复数）| 사진",
+     "help": "v. 有助于 | 도움이 되다",
+     "jog": "v. 唤起 | 되살리다",
+     "your": "pron. 你的 | 너의",
+     "memory": "n. 记忆 | 기억"
+    },
+    "kg": {
+     "오래된": "旧的",
+     "사진을": "写真 + 을",
+     "보면": "보다 + 면",
+     "기억을": "记忆 + 을",
+     "되살리는": "되살리다 + 는",
+     "데": "在……方面",
+     "도움이": "帮助 + 이",
+     "될": "되다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "jog sb's memory",
+      "d": "jog/refresh sb's memory = 唤起/刷新某人的记忆。",
+      "ex": [
+       {
+        "en": "Let me refresh your memory.",
+        "zh": "让我帮你回忆一下。",
+        "ko": "기억을 되살려 줄게."
+       },
+       {
+        "en": "This might jog his memory.",
+        "zh": "这可能唤起他的记忆。",
+        "ko": "이게 그의 기억을 되살릴지도 모른다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_de_space",
+     "myeon",
+     "doeda"
+    ]
+   },
+   {
+    "en": "I go jogging every morning.",
+    "src": "",
+    "zh": "我每天早上去慢跑。",
+    "ko": "나는 매일 아침 조깅을 한다.",
+    "g": {
+     "go": "v. 去 | 하다",
+     "jogging": "n. 慢跑 | 조깅",
+     "every": "det. 每 | 매일",
+     "morning": "n. 早上 | 아침"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "매일": "每日",
+     "아침": "早上",
+     "조깅을": "慢跑 + 을",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go jogging",
+    "zh": "去慢跑",
+    "ko": "조깅하러 가다"
+   }
+  ]
+ },
+ {
+  "w": "stride",
+  "ipa": "/straɪd/",
+  "pos": "n./v.",
+  "zh": "大步；步幅；进展；大步走",
+  "ko": "큰 걸음；보폭；진전；성큼성큼 걷다",
+  "kor": "seongkeum georeum",
+  "mn": {
+   "r": "古英语 strīdan",
+   "d": "strode, stridden。make great strides 取得长足进步；take sth in one's stride 从容应对；get into one's stride 进入状态。",
+   "fam": [
+    "step 步",
+    "progress 进展",
+    "march 行进"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The country has made great strides in reducing poverty over the past decade.",
+    "src": "雅思风格",
+    "zh": "过去十年，该国在减少贫困方面取得了长足进步。",
+    "ko": "그 나라는 지난 10년 동안 빈곤 감소에 큰 진전을 이루었다.",
+    "g": {
+     "country": "n. 国家 | 나라",
+     "made": "v. 取得（make 过去分词）| 이루었다",
+     "great": "adj. 巨大的 | 큰",
+     "strides": "n. 进展（复数）| 진전",
+     "reducing": "v. 减少（动名词）| 감소",
+     "poverty": "n. 贫困 | 빈곤",
+     "over": "prep. 在……期间 | 동안",
+     "past": "adj. 过去的 | 지난",
+     "decade": "n. 十年 | 10년"
+    },
+    "kg": {
+     "그": "那个",
+     "나라는": "国家 + 는",
+     "지난": "过去的",
+     "10년": "十年",
+     "동안": "期间",
+     "빈곤": "贫困",
+     "감소에": "减少 + 에",
+     "큰": "大的",
+     "진전을": "进展 + 을",
+     "이루었다": "이루다 过去式"
+    },
+    "gram": [
+     {
+      "t": "make strides/progress in",
+      "d": "make great strides/progress in (doing) sth = 在……方面取得长足进步。",
+      "ex": [
+       {
+        "en": "Medicine has made huge progress.",
+        "zh": "医学取得了巨大进步。",
+        "ko": "의학은 엄청난 발전을 이루었다."
+       },
+       {
+        "en": "She made strides in her English.",
+        "zh": "她的英语进步很大。",
+        "ko": "그녀의 영어 실력이 크게 늘었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He strode into the room.",
+    "src": "",
+    "zh": "他大步走进房间。",
+    "ko": "그는 방으로 성큼성큼 걸어 들어갔다.",
+    "g": {
+     "strode": "v. 大步走（stride 过去式）| 성큼성큼 걸어 들어갔다",
+     "room": "n. 房间 | 방"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "방으로": "房间 + 으로",
+     "성큼성큼": "大步地",
+     "걸어": "걷다 + 어",
+     "들어갔다": "들어가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make great strides",
+    "zh": "取得长足进步",
+    "ko": "큰 진전을 이루다"
+   }
+  ]
+ },
+ {
+  "w": "wander",
+  "ipa": "/ˈwɒndə(r)/",
+  "pos": "v./n.",
+  "zh": "漫步；闲逛；偏离；走神；闲逛",
+  "ko": "거닐다；돌아다니다；벗어나다；산만해지다",
+  "kor": "georilda",
+  "mn": {
+   "r": "古英语 wandrian",
+   "d": "与 wonder（想知道）不同。wander around the city 在城里闲逛；My mind wandered. 我走神了；wander off 走失；wanderer n. 流浪者。",
+   "fam": [
+    "roam 漫游",
+    "stroll 散步",
+    "drift 漂泊"
+   ]
+  },
+  "ex": [
+   {
+    "en": "We spent the afternoon wandering around the old streets of Insadong.",
+    "src": "雅思风格",
+    "zh": "我们下午在仁寺洞的老街闲逛。",
+    "ko": "우리는 오후 내내 인사동의 옛 거리를 거닐었다.",
+    "g": {
+     "spent": "v. 度过（spend 过去式）| 내내",
+     "afternoon": "n. 下午 | 오후",
+     "wandering": "v. 闲逛（现在分词）| 거닐었다",
+     "around": "prep. 在……各处 | ~을",
+     "old": "adj. 古老的 | 옛",
+     "streets": "n. 街道（复数）| 거리",
+     "insadong": "n. 仁寺洞 | 인사동"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "오후": "午后（下午）",
+     "내내": "一直",
+     "인사동의": "仁寺洞 + 의",
+     "옛": "旧的",
+     "거리를": "街道 + 를",
+     "거닐었다": "거닐다 过去式"
+    },
+    "gram": [
+     {
+      "t": "wander vs wonder",
+      "d": "wander /ɒ/ 漫步；wonder /ʌ/ 想知道、惊奇。",
+      "ex": [
+       {
+        "en": "I wonder why he left.",
+        "zh": "我想知道他为什么走。",
+        "ko": "그가 왜 떠났는지 궁금하다."
+       },
+       {
+        "en": "Don't wander off.",
+        "zh": "别走丢了。",
+        "ko": "멀리 가지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "My mind began to wander.",
+    "src": "",
+    "zh": "我开始走神了。",
+    "ko": "정신이 산만해지기 시작했다.",
+    "g": {
+     "mind": "n. 思绪 | 정신",
+     "began": "v. 开始（begin 过去式）| 시작했다",
+     "wander": "v. 走神 | 산만해지다"
+    },
+    "kg": {
+     "정신이": "精神 + 이",
+     "산만해지기": "散漫 + 해지기",
+     "시작했다": "开始 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_sijak",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "wander around",
+    "zh": "闲逛",
+    "ko": "돌아다니다"
+   }
+  ]
+ },
+ {
+  "w": "linger",
+  "ipa": "/ˈlɪŋɡə(r)/",
+  "pos": "v.",
+  "zh": "逗留；徘徊；（气味/感觉）挥之不去；苟延残喘",
+  "ko": "머무르다；꾸물거리다；오래 남다",
+  "kor": "meomureuda",
+  "mn": {
+   "r": "古英语 lengan“延长”",
+   "d": "long（长）同源。linger over coffee 慢慢喝咖啡；The smell lingered. 气味久久不散；lingering doubts 挥之不去的疑虑。",
+   "fam": [
+    "stay 停留",
+    "remain 留下",
+    "leave 离开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The smell of smoke lingered in the house for days after the fire.",
+    "src": "雅思风格",
+    "zh": "火灾后，烟味在屋里好几天都没散。",
+    "ko": "화재 후 며칠 동안 집 안에 연기 냄새가 남아 있었다.",
+    "g": {
+     "smell": "n. 气味 | 냄새",
+     "smoke": "n. 烟 | 연기",
+     "lingered": "v. 挥之不去（过去式）| 남아 있었다",
+     "house": "n. 房子 | 집",
+     "days": "n. 天（复数）| 며칠",
+     "after": "prep. 在……之后 | 후",
+     "fire": "n. 火灾 | 화재"
+    },
+    "kg": {
+     "화재": "火灾",
+     "후": "后",
+     "며칠": "几天",
+     "동안": "期间",
+     "집": "家",
+     "안에": "里面 + 에",
+     "연기": "烟气",
+     "냄새가": "气味 + 가",
+     "남아": "남다 + 아",
+     "있었다": "있다 过去式"
+    },
+    "gram": [
+     {
+      "t": "lingering",
+      "d": "lingering adj. = 挥之不去的：lingering doubts/pain/fears。",
+      "ex": [
+       {
+        "en": "He had lingering doubts.",
+        "zh": "他心存疑虑。",
+        "ko": "그는 의심을 떨치지 못했다."
+       },
+       {
+        "en": "a lingering illness",
+        "zh": "久治不愈的病",
+        "ko": "오래 끄는 병"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "dongan",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We lingered over dinner.",
+    "src": "",
+    "zh": "我们慢悠悠地吃晚饭。",
+    "ko": "우리는 저녁을 천천히 먹으며 머물렀다.",
+    "g": {
+     "lingered": "v. 逗留（过去式）| 머물렀다",
+     "over": "prep. 在……期间 | ~며",
+     "dinner": "n. 晚饭 | 저녁"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "저녁을": "晚饭 + 을",
+     "천천히": "慢慢地",
+     "먹으며": "먹다 + 으며",
+     "머물렀다": "머무르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lingering doubts",
+    "zh": "挥之不去的疑虑",
+    "ko": "떨치지 못한 의심"
+   }
+  ]
+ },
+ {
+  "w": "hike",
+  "ipa": "/haɪk/",
+  "pos": "v./n.",
+  "zh": "远足；徒步旅行；（大幅）提高；远足；涨价",
+  "ko": "하이킹하다；등산하다；인상하다；도보 여행；인상",
+  "kor": "deungsan",
+  "mn": {
+   "r": "19 世纪英国方言",
+   "d": "go hiking 去徒步；hiking trail 徒步路线；a price hike 涨价；hike interest rates 上调利率。",
+   "fam": [
+    "trek 跋涉",
+    "walk 步行",
+    "increase 提高"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government announced a sharp hike in electricity prices.",
+    "src": "雅思风格",
+    "zh": "政府宣布大幅上调电价。",
+    "ko": "정부는 전기 요금의 대폭 인상을 발표했다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "announced": "v. 宣布（过去式）| 발표했다",
+     "sharp": "adj. 急剧的 | 대폭",
+     "hike": "n. 涨价 | 인상",
+     "electricity": "n. 电 | 전기",
+     "prices": "n. 价格（复数）| 요금"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "전기": "电气",
+     "요금의": "料金（费用）+ 의",
+     "대폭": "大幅",
+     "인상을": "引上（上调）+ 을",
+     "발표했다": "发表 + 했다"
+    },
+    "gram": [
+     {
+      "t": "a sharp rise/hike",
+      "d": "a sharp/steep rise/hike/increase = 急剧上涨。",
+      "ex": [
+       {
+        "en": "There was a steep rise in rents.",
+        "zh": "房租急剧上涨。",
+        "ko": "임대료가 급격히 올랐다."
+       },
+       {
+        "en": "Prices rose sharply.",
+        "zh": "价格急剧上涨。",
+        "ko": "가격이 급등했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We went hiking in Seoraksan.",
+    "src": "",
+    "zh": "我们去雪岳山徒步了。",
+    "ko": "우리는 설악산으로 등산을 갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 갔다",
+     "hiking": "n. 徒步 | 등산",
+     "seoraksan": "n. 雪岳山 | 설악산"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "설악산으로": "雪岳山 + 으로",
+     "등산을": "登山 + 을",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go hiking",
+    "zh": "去徒步",
+    "ko": "등산을 가다"
+   },
+   {
+    "en": "price hike",
+    "zh": "涨价",
+    "ko": "가격 인상"
+   }
+  ]
+ },
+ {
+  "w": "lag",
+  "ipa": "/læɡ/",
+  "pos": "v./n.",
+  "zh": "落后；滞后；时间间隔；滞后",
+  "ko": "뒤처지다；뒤떨어지다；지연；시차",
+  "kor": "dwicheojida",
+  "mn": {
+   "r": "16 世纪英语",
+   "d": "lag behind 落后于；time lag 时间差；jet lag 时差反应（倒时差）。",
+   "fam": [
+    "fall behind 落后",
+    "delay 延迟",
+    "lead 领先"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Rural areas still lag behind cities in access to high-speed internet.",
+    "src": "雅思风格",
+    "zh": "农村地区在高速网络接入方面仍落后于城市。",
+    "ko": "농촌 지역은 초고속 인터넷 이용에서 여전히 도시에 뒤처져 있다.",
+    "g": {
+     "rural": "adj. 农村的 | 농촌",
+     "areas": "n. 地区（复数）| 지역",
+     "still": "adv. 仍然 | 여전히",
+     "lag": "v. 落后 | 뒤처지다",
+     "behind": "prep. 在……后面 | 뒤",
+     "cities": "n. 城市（复数）| 도시",
+     "access": "n. 接入 | 이용",
+     "high-speed": "adj. 高速的 | 초고속",
+     "internet": "n. 互联网 | 인터넷"
+    },
+    "kg": {
+     "농촌": "农村",
+     "지역은": "地域 + 은",
+     "초고속": "超高速",
+     "인터넷": "互联网",
+     "이용에서": "利用 + 에서",
+     "여전히": "依然",
+     "도시에": "都市 + 에",
+     "뒤처져": "뒤처지다 + 어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "lag/fall behind",
+      "d": "lag/fall behind (sb/sth) = 落后于……",
+      "ex": [
+       {
+        "en": "He fell behind with his work.",
+        "zh": "他工作落后了。",
+        "ko": "그는 일이 밀렸다."
+       },
+       {
+        "en": "Don't fall behind the group.",
+        "zh": "别掉队。",
+        "ko": "무리에서 뒤처지지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "I'm still suffering from jet lag.",
+    "src": "",
+    "zh": "我还在倒时差。",
+    "ko": "아직 시차 적응이 안 된다.",
+    "g": {
+     "still": "adv. 仍然 | 아직",
+     "suffering": "v. 受苦（现在分词）| 안 된다",
+     "jet": "n. 喷气式飞机 | 시차",
+     "lag": "n. 滞后 | 적응"
+    },
+    "kg": {
+     "아직": "还",
+     "시차": "时差",
+     "적응이": "适应 + 이",
+     "안": "不",
+     "된다": "되다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "an_mot",
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "jet lag",
+    "zh": "时差反应",
+    "ko": "시차증"
+   },
+   {
+    "en": "lag behind",
+    "zh": "落后",
+    "ko": "뒤처지다"
+   }
+  ]
+ },
+ {
+  "w": "climb",
+  "ipa": "/klaɪm/",
+  "pos": "v./n.",
+  "zh": "攀登；爬；上升；攀升；攀登",
+  "ko": "오르다；등반하다；상승하다；등반；상승",
+  "kor": "oreuda",
+  "mn": {
+   "r": "古英语 climban",
+   "d": "b 不发音。climb a mountain 爬山；climb the career ladder 职位晋升；Prices climbed steadily. 价格稳步攀升；climber n. 登山者。",
+   "fam": [
+    "ascend 上升",
+    "scale 攀登",
+    "descend 下降"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Unemployment climbed to its highest level in ten years.",
+    "src": "雅思风格",
+    "zh": "失业率攀升至十年来的最高水平。",
+    "ko": "실업률이 10년 만에 최고 수준으로 상승했다.",
+    "g": {
+     "unemployment": "n. 失业 | 실업률",
+     "climbed": "v. 攀升（过去式）| 상승했다",
+     "its": "pron. 它的 | 그",
+     "highest": "adj. 最高的 | 최고",
+     "level": "n. 水平 | 수준",
+     "ten": "num. 十 | 10",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "실업률이": "失业率 + 이",
+     "10년": "十年",
+     "만에": "之后",
+     "최고": "最高",
+     "수준으로": "水准 + 으로",
+     "상승했다": "上升 + 했다"
+    },
+    "gram": [
+     {
+      "t": "climb to + 数值",
+      "d": "climb/rise/increase to + 数值/水平 = 升至……",
+      "ex": [
+       {
+        "en": "The temperature climbed to 35°C.",
+        "zh": "气温升至 35 摄氏度。",
+        "ko": "기온이 35도까지 올랐다."
+       },
+       {
+        "en": "Sales rose to a peak of 900.",
+        "zh": "销量升至 900 的峰值。",
+        "ko": "매출이 최고치인 900까지 증가했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We climbed Hallasan last spring.",
+    "src": "",
+    "zh": "我们去年春天爬了汉拿山。",
+    "ko": "우리는 작년 봄에 한라산을 올랐다.",
+    "g": {
+     "climbed": "v. 攀登（过去式）| 올랐다",
+     "hallasan": "n. 汉拿山 | 한라산",
+     "last": "adj. 上一个 | 작년",
+     "spring": "n. 春天 | 봄"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "작년": "昨年（去年）",
+     "봄에": "春天 + 에",
+     "한라산을": "汉拿山 + 을",
+     "올랐다": "오르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "climb a mountain",
+    "zh": "爬山",
+    "ko": "산에 오르다"
+   }
+  ]
+ },
+ {
+  "w": "pull",
+  "ipa": "/pʊl/",
+  "pos": "v./n.",
+  "zh": "拉；拖；拔；吸引；拉力；吸引力",
+  "ko": "당기다；끌다；뽑다；끌어당김；매력",
+  "kor": "danggida",
+  "mn": {
+   "r": "古英语 pullian",
+   "d": "pull the door 拉门；pull a tooth 拔牙；pull out 退出；pull over 靠边停车；pull together 齐心协力；the pull of the city 城市的吸引力。",
+   "fam": [
+    "drag 拖",
+    "tug 拽",
+    "push 推"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The police officer asked the driver to pull over to the side of the road.",
+    "src": "雅思风格",
+    "zh": "警察让司机靠边停车。",
+    "ko": "경찰관은 운전자에게 길가에 차를 세우라고 했다.",
+    "g": {
+     "police": "n. 警察 | 경찰",
+     "officer": "n. 警官 | 관",
+     "asked": "v. 要求（过去式）| ~라고 했다",
+     "driver": "n. 司机 | 운전자",
+     "pull": "v. 拉（pull over 靠边停车）| 차를 세우다",
+     "over": "adv. 靠边 | 세우다",
+     "side": "n. 边 | 가",
+     "road": "n. 路 | 길"
+    },
+    "kg": {
+     "경찰관은": "警察官 + 은",
+     "운전자에게": "运转者 + 에게",
+     "길가에": "路边 + 에",
+     "차를": "车 + 를",
+     "세우라고": "세우다 + 라고",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "pull 短语动词",
+      "d": "pull over 靠边停车；pull out 退出；pull through 渡过难关。",
+      "ex": [
+       {
+        "en": "The company pulled out of the deal.",
+        "zh": "公司退出了交易。",
+        "ko": "그 회사는 거래에서 손을 뗐다."
+       },
+       {
+        "en": "She pulled through after surgery.",
+        "zh": "她手术后挺过来了。",
+        "ko": "그녀는 수술 후 고비를 넘겼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Pull the door, don't push it.",
+    "src": "",
+    "zh": "拉门，别推。",
+    "ko": "문을 밀지 말고 당겨라.",
+    "g": {
+     "pull": "v. 拉 | 당기다",
+     "door": "n. 门 | 문",
+     "push": "v. 推 | 밀다"
+    },
+    "kg": {
+     "문을": "门 + 을",
+     "밀지": "밀다 + 지",
+     "말고": "말다 + 고",
+     "당겨라": "당기다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether",
+     "go",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pull over",
+    "zh": "靠边停车",
+    "ko": "차를 세우다"
+   },
+   {
+    "en": "pull out",
+    "zh": "退出",
+    "ko": "손을 떼다"
+   }
+  ]
+ },
+ {
+  "w": "drag",
+  "ipa": "/dræɡ/",
+  "pos": "v./n.",
+  "zh": "拖；拉；拖累；拖延；累赘；无聊的事",
+  "ko": "끌다；끌고 가다；질질 끌다；지루한 것",
+  "kor": "kkeulda",
+  "mn": {
+   "r": "古英语 dragan",
+   "d": "draw（拉）同源。drag and drop 拖放；drag on 拖得很久；drag one's feet 拖拖拉拉；What a drag! 真烦人！",
+   "fam": [
+    "pull 拉",
+    "haul 拖拉",
+    "push 推"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The meeting dragged on for three hours without reaching any decision.",
+    "src": "雅思风格",
+    "zh": "会议拖了三个小时，却没做出任何决定。",
+    "ko": "회의는 아무 결정도 내리지 못한 채 세 시간이나 질질 끌었다.",
+    "g": {
+     "meeting": "n. 会议 | 회의",
+     "dragged": "v. 拖（过去式，drag on 拖延）| 질질 끌었다",
+     "three": "num. 三 | 세",
+     "hours": "n. 小时（复数）| 시간",
+     "without": "prep. 没有 | ~지 못한 채",
+     "reaching": "v. 达成（动名词）| 내리다",
+     "any": "det. 任何 | 아무",
+     "decision": "n. 决定 | 결정"
+    },
+    "kg": {
+     "회의는": "会议 + 는",
+     "아무": "任何",
+     "결정도": "决定 + 도",
+     "내리지": "내리다 + 지",
+     "못한": "못하다 + ㄴ",
+     "채": "……着",
+     "세": "三",
+     "시간이나": "小时 + 이나",
+     "질질": "拖拖拉拉",
+     "끌었다": "끌다 过去式"
+    },
+    "gram": [
+     {
+      "t": "drag one's feet",
+      "d": "drag one's feet = 拖拖拉拉、故意拖延。",
+      "ex": [
+       {
+        "en": "The council is dragging its feet.",
+        "zh": "市议会在拖延。",
+        "ko": "시의회가 미적거리고 있다."
+       },
+       {
+        "en": "Stop dragging your feet!",
+        "zh": "别磨蹭了！",
+        "ko": "그만 꾸물거려!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Drag the file into the folder.",
+    "src": "",
+    "zh": "把文件拖进文件夹。",
+    "ko": "파일을 폴더로 끌어다 놓아라.",
+    "g": {
+     "drag": "v. 拖 | 끌다",
+     "file": "n. 文件 | 파일",
+     "folder": "n. 文件夹 | 폴더"
+    },
+    "kg": {
+     "파일을": "文件 + 을",
+     "폴더로": "文件夹 + 로",
+     "끌어다": "끌다 + 어다",
+     "놓아라": "놓다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drag on",
+    "zh": "拖延",
+    "ko": "질질 끌다"
+   },
+   {
+    "en": "drag and drop",
+    "zh": "拖放",
+    "ko": "끌어다 놓기"
+   }
+  ]
+ },
+ {
+  "w": "bend",
+  "ipa": "/bend/",
+  "pos": "v./n.",
+  "zh": "弯曲；弯腰；使屈服；转弯处；弯道",
+  "ko": "구부리다；굽히다；굽다；커브；굽은 곳",
+  "kor": "gubureda",
+  "mn": {
+   "r": "古英语 bendan",
+   "d": "bent, bent。bend down 弯腰；bend the rules 变通规则；a sharp bend in the road 急转弯；round the bend 发疯（口语）。",
+   "fam": [
+    "curve 弯曲",
+    "fold 折",
+    "straighten 弄直"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Bend your knees when you lift heavy objects to protect your back.",
+    "src": "雅思风格",
+    "zh": "搬重物时要弯曲膝盖，以保护背部。",
+    "ko": "무거운 물건을 들 때는 허리를 보호하기 위해 무릎을 굽혀라.",
+    "g": {
+     "bend": "v. 弯曲 | 굽히다",
+     "your": "pron. 你的 | 너의",
+     "knees": "n. 膝盖（复数）| 무릎",
+     "when": "conj. 当……时 | ~ㄹ 때",
+     "lift": "v. 举起 | 들다",
+     "heavy": "adj. 重的 | 무거운",
+     "objects": "n. 物体（复数）| 물건",
+     "protect": "v. 保护 | 보호하다",
+     "back": "n. 背部 | 허리"
+    },
+    "kg": {
+     "무거운": "重的",
+     "물건을": "物件 + 을",
+     "들": "들다 + ㄹ",
+     "때는": "时 + 는",
+     "허리를": "腰 + 를",
+     "보호하기": "保护 + 하기",
+     "위해": "为了",
+     "무릎을": "膝盖 + 을",
+     "굽혀라": "굽히다 命令"
+    },
+    "gram": [
+     {
+      "t": "bend the rules",
+      "d": "bend the rules = 变通规则；break the rules = 违反规则。",
+      "ex": [
+       {
+        "en": "Can't you bend the rules a little?",
+        "zh": "不能稍微通融一下吗？",
+        "ko": "규칙을 조금 봐줄 수 없어?"
+       },
+       {
+        "en": "He never breaks the rules.",
+        "zh": "他从不违规。",
+        "ko": "그는 절대 규칙을 어기지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "ttae",
+     "ga_ra",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "There is a sharp bend ahead.",
+    "src": "",
+    "zh": "前方有急转弯。",
+    "ko": "앞에 급커브가 있다.",
+    "g": {
+     "sharp": "adj. 急的 | 급",
+     "bend": "n. 弯道 | 커브",
+     "ahead": "adv. 在前方 | 앞에"
+    },
+    "kg": {
+     "앞에": "前面 + 에",
+     "급커브가": "急弯 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bend the rules",
+    "zh": "变通规则",
+    "ko": "규칙을 융통성 있게 적용하다"
+   }
+  ]
+ },
+ {
+  "w": "bow",
+  "ipa": "/baʊ/ (v./n. 鞠躬) /bəʊ/ (n. 弓)",
+  "pos": "v./n.",
+  "zh": "鞠躬；低头；屈服；鞠躬；弓；蝴蝶结；船头",
+  "ko": "절하다；고개를 숙이다；굴복하다；절；활；나비 리본",
+  "kor": "jeolhada",
+  "mn": {
+   "r": "古英语 būgan“弯曲”",
+   "d": "读 /baʊ/：鞠躬、屈服、船头（bow to pressure 屈服于压力）；读 /bəʊ/：弓、蝴蝶结（bow and arrow 弓箭；tie a bow 打蝴蝶结）。",
+   "fam": [
+    "nod 点头",
+    "kneel 跪",
+    "yield 屈服"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In Korea, people bow to show respect when they greet their elders.",
+    "src": "雅思风格",
+    "zh": "在韩国，人们问候长辈时会鞠躬表示尊敬。",
+    "ko": "한국에서는 어른께 인사할 때 존경을 표하기 위해 절을 한다.",
+    "g": {
+     "korea": "n. 韩国 | 한국",
+     "people": "n. 人们 | 사람들",
+     "bow": "v. 鞠躬 | 절을 하다",
+     "show": "v. 表示 | 표하다",
+     "respect": "n. 尊敬 | 존경",
+     "when": "conj. 当……时 | ~ㄹ 때",
+     "greet": "v. 问候 | 인사하다",
+     "their": "pron. 他们的 | 그들의",
+     "elders": "n. 长辈（复数）| 어른"
+    },
+    "kg": {
+     "한국에서는": "韩国 + 에서 + 는",
+     "어른께": "长辈 + 께",
+     "인사할": "人事（问候）+ 할",
+     "때": "时",
+     "존경을": "尊敬 + 을",
+     "표하기": "表 + 하기",
+     "위해": "为了",
+     "절을": "鞠躬 + 을",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "bow to pressure",
+      "d": "bow to pressure/demands = 屈服于压力/要求。",
+      "ex": [
+       {
+        "en": "The government bowed to public pressure.",
+        "zh": "政府屈服于公众压力。",
+        "ko": "정부는 여론의 압력에 굴복했다."
+       },
+       {
+        "en": "They refused to bow to threats.",
+        "zh": "他们拒绝向威胁低头。",
+        "ko": "그들은 위협에 굴복하기를 거부했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "ttae",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She tied a bow in her hair.",
+    "src": "",
+    "zh": "她在头发上系了个蝴蝶结。",
+    "ko": "그녀는 머리에 리본을 묶었다.",
+    "g": {
+     "tied": "v. 系（过去式）| 묶었다",
+     "bow": "n. 蝴蝶结 | 리본",
+     "her": "pron. 她的 | 그녀의",
+     "hair": "n. 头发 | 머리"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "머리에": "头发 + 에",
+     "리본을": "缎带 + 을",
+     "묶었다": "묶다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bow to pressure",
+    "zh": "屈服于压力",
+    "ko": "압력에 굴복하다"
+   },
+   {
+    "en": "bow and arrow",
+    "zh": "弓箭",
+    "ko": "활과 화살"
+   }
+  ]
+ }
+]
