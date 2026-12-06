@@ -11,25 +11,38 @@ function load() {
   s = s || {};
   s.prog = s.prog || {};
   s.log = s.log || {};
-  s.set = Object.assign({ daily: 20, rate: 0.9, enLang: 'en-US', enVoice: '', koVoice: '', auto: true, days: [] }, s.set || {});
+  s.set = Object.assign({ daily: 20, rate: 0.9, enLang: 'en-US', enVoice: '', koVoice: '', auto: true, days: [], book: 'ielts', daysBy: {} }, s.set || {});
+  if (s.set.days.length && !s.set.daysBy.ky) s.set.daysBy.ky = s.set.days; // 兼容旧版本
   return s;
 }
+/* ========== 书架 ========== */
+const BOOKS = {
+  ielts: { name: '雅思词汇真经', short: '雅思真经', base: 'data/ielts/' },
+  ky: { name: '考研 · 单词之间', short: '单词之间', base: 'data/' },
+};
+const bookId = () => BOOKS[S.set.book] ? S.set.book : 'ielts';
+const BOOK = () => BOOKS[bookId()];
+function selDays() { const b = bookId(); return S.set.daysBy[b] = S.set.daysBy[b] || []; }
+function unitLabel(d) { return d.label || `Day ${String(d.d).padStart(2, '0')}`; }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('无法保存进度（浏览器存储不可用）'); } }
 const today = () => new Date().toLocaleDateString('sv');
 function logInc(k) { const t = today(); S.log[t] = S.log[t] || { n: 0, r: 0 }; S.log[t][k]++; }
 
 /* ========== 数据 ========== */
-let IDX = null; const DATA = {};
+let IDX = null; let DATA = {};
 async function loadIndex() {
-  const r = await fetch('data/index.json'); IDX = await r.json();
+  const r = await fetch(BOOK().base + 'index.json'); IDX = await r.json(); DATA = {};
   IDX.byWord = {}; IDX.order = [];
   for (const d of IDX.days) for (const w of d.words) { IDX.order.push(w); }
   for (const [w, v] of Object.entries(IDX.dict)) IDX.byWord[w.toLowerCase()] = w;
-  if (!S.set.days.length) S.set.days = IDX.days.filter(d => d.ok).map(d => d.d).slice(0, 1);
+  const sd = selDays();
+  if (!sd.length) sd.push(...IDX.days.filter(d => d.ok).map(d => d.d).slice(0, 1));
 }
+async function switchBook(b) { if (!BOOKS[b] || b === bookId()) return; S.set.book = b; save(); await loadIndex(); }
 async function loadDay(d) {
   if (DATA[d]) return DATA[d];
-  const r = await fetch(`data/d${String(d).padStart(2, '0')}.json`);
+  const it = IDX.days.find(x => x.d === d);
+  const r = await fetch(BOOK().base + (it && it.f ? it.f : `d${String(d).padStart(2, '0')}.json`));
   const arr = await r.json(); DATA[d] = {};
   for (const x of arr) DATA[d][x.w] = x;
   return DATA[d];
@@ -88,7 +101,7 @@ function newList() {
   const left = Math.max(0, S.set.daily - done);
   const out = [];
   for (const d of IDX.days) {
-    if (!d.ok || !S.set.days.includes(d.d)) continue;
+    if (!d.ok || !selDays().includes(d.d)) continue;
     for (const w of d.words) { if (!S.prog[w] && IDX.dict[w]) out.push(w); if (out.length >= left) return out; }
   }
   return out;
@@ -106,21 +119,23 @@ function grade(w, g) { // g: 2认识 1模糊 0不认识
 
 /* ========== 视图：首页 ========== */
 async function home() {
-  setTitle('单词之间', false);
+  setTitle(BOOK().short, false);
   const due = dueList().length, nw = newList().length;
   const learned = Object.keys(S.prog).length, mast = Object.values(S.prog).filter(p => p.s >= MASTER).length;
   const lg = S.log[today()] || { n: 0, r: 0 };
   const total = IDX.order.length, ready = Object.keys(IDX.dict).length;
-  let html = `<div class="card"><div class="stats">
+  let html = `<div class="books">${Object.entries(BOOKS).map(([k, b]) => `<button data-book="${k}" class="${k === bookId() ? 'on' : ''}">${esc(b.name)}</button>`).join('')}</div><div class="card"><div class="stats">
     <div><b>${lg.n}</b><span>今日新学</span></div><div><b>${lg.r}</b><span>今日复习</span></div><div><b>${mast}</b><span>已掌握 / ${learned}</span></div></div>
     <button class="btn" id="goLearn" ${nw + due ? '' : 'disabled'}>开始背单词 · 新词 ${nw} · 复习 ${due}</button>
     <div class="row"><button class="btn ghost" id="goList">单词本</button><button class="btn ghost" id="goSearch">查词</button></div></div>
-    <h2>选择要学的 Day（可多选）</h2><div class="days">`;
+    <h2>选择要学的${IDX.days[0] && IDX.days[0].label ? '单元' : ' Day'}（可多选）</h2><div class="days">`;
+  let lastCh = null;
   for (const d of IDX.days) {
     const n = d.words.length, l = d.words.filter(w => S.prog[w]).length;
-    html += `<button class="day ${S.set.days.includes(d.d) ? 'on' : ''} ${d.ok ? '' : 'off'}" data-day="${d.d}">Day ${String(d.d).padStart(2, '0')}<small>${d.ok ? `${l}/${n}` : '准备中'}</small><div class="bar"><i style="width:${n ? l / n * 100 : 0}%"></i></div></button>`;
+    if (d.ch && d.ch !== lastCh) { lastCh = d.ch; html += `<div class="chap">${esc(d.ch)}</div>`; }
+    html += `<button class="day ${selDays().includes(d.d) ? 'on' : ''} ${d.ok ? '' : 'off'}" data-day="${d.d}">${esc(unitLabel(d))}<small>${d.ok ? `${l}/${n}` : '准备中'}</small><div class="bar"><i style="width:${n ? l / n * 100 : 0}%"></i></div></button>`;
   }
-  html += `</div><p class="muted">共 ${total} 个核心词，已生成详细内容 ${ready} 个。进度保存在本设备上。</p>`;
+  html += `</div><p class="muted">《${esc(BOOK().name)}》共 ${total} 个词，已生成详细内容 ${ready} 个。进度保存在本设备上。</p>`;
   $('#view').innerHTML = html;
   $('#goLearn').onclick = () => go('#/learn');
   $('#goList').onclick = () => go('#/list');
@@ -128,8 +143,9 @@ async function home() {
   document.querySelectorAll('.day').forEach(b => b.onclick = () => {
     const d = +b.dataset.day, it = IDX.days.find(x => x.d === d);
     if (!it.ok) { toast('这一天的内容还在生成中'); return; }
-    const i = S.set.days.indexOf(d); i >= 0 ? S.set.days.splice(i, 1) : S.set.days.push(d); save(); home();
+    const sd = selDays(), i = sd.indexOf(d); i >= 0 ? sd.splice(i, 1) : sd.push(d); save(); home();
   });
+  document.querySelectorAll('[data-book]').forEach(b => b.onclick = async () => { await switchBook(b.dataset.book); home(); });
 }
 
 /* ========== 词卡渲染 ========== */
@@ -146,7 +162,8 @@ function tokensKo(s, ei) {
 function stemOf(w) { w = w.toLowerCase(); return w.length > 5 ? w.slice(0, w.length - 2) : w.length > 3 ? w.slice(0, w.length - 1) : w; }
 function wordHead(x, info, hide) {
   const st = stageOf(x.w);
-  return `<div class="card"><span class="freq">真题 ${info ? info[5] : ''} 次${st >= 0 ? ' · ' + ['', '生词', '生词', '学习中', '学习中', '熟悉', '熟悉', '掌握', '掌握'][st + 1] : ''}</span>
+  const tag = info && info[6] ? info[6] : `真题 ${info ? info[5] : ''} 次`;
+  return `<div class="card"><span class="freq">${esc(tag)}${st >= 0 ? ' · ' + ['', '生词', '生词', '学习中', '学习中', '熟悉', '熟悉', '掌握', '掌握'][st + 1] : ''}</span>
     <div class="word">${esc(x.w)}</div>
     <div class="ipa">${esc(x.ipa)} ${sayBtn(x.w, 'en')} ${sayBtn(x.w, 'en', '🐢')}</div>
     <div class="${hide ? 'blur' : ''}" id="meanBox">
@@ -155,7 +172,7 @@ function wordHead(x, info, hide) {
     </div></div>`;
 }
 function exBlock(e, i, stem, hideTrans) {
-  let h = `<div class="ex">${e.src ? `<span class="src">真题 · ${esc(e.src)}</span>` : `<span class="src" style="background:none;padding:0">例句</span>`}
+  let h = `<div class="ex">${e.src ? `<span class="src">${e.src === '雅思风格' ? '雅思例句' : '真题 · ' + esc(e.src)}</span>` : `<span class="src" style="background:none;padding:0">例句</span>`}
     <div class="sent">${tokensEn(e.en, i, stem)} ${sayBtn(e.en, 'en')}</div>
     <div class="${hideTrans ? 'blur' : ''} trans">
     <div class="zh">${esc(e.zh)}</div>
@@ -169,7 +186,9 @@ function exBlock(e, i, stem, hideTrans) {
 }
 function wordBody(x, hide) {
   const stem = stemOf(x.w);
-  let h = `<div class="card">`;
+  let h = '';
+  if (!hide && x.mn) h += `<div class="card mn"><b>💡 助记</b>${x.mn.r ? `<div class="mn-r">${esc(x.mn.r)}</div>` : ''}<p>${esc(x.mn.d)}</p>${(x.mn.fam || []).length ? `<div class="mn-f">${x.mn.fam.map(f => `<span class="t2" data-say="${esc(f.split(' ')[0])}" data-lang="en">${esc(f)}</span>`).join('')}</div>` : ''}</div>`;
+  h += `<div class="card">`;
   x.ex.forEach((e, i) => h += exBlock(e, i, stem, hide));
   h += `</div>`;
   if (!hide && x.phr && x.phr.length) {
@@ -324,6 +343,8 @@ async function route() {
   if (h.startsWith('#/list')) return list(h.includes('q=1'));
   if (h.startsWith('#/w/')) return wordPage(decodeURIComponent(h.slice(4)));
   if (h.startsWith('#/set')) return settings();
+  const m = h.match(/book=(\w+)/);
+  if (m && BOOKS[m[1]]) { await switchBook(m[1]); const u = h.match(/u=(\d+)/); if (u) { const sd = selDays(); if (!sd.includes(+u[1])) sd.push(+u[1]); save(); } history.replaceState(null, '', '#/'); }
   curWord = null; return home();
 }
 document.addEventListener('click', e => {
