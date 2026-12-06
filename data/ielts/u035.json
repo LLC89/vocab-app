@@ -1,0 +1,2835 @@
+[
+ {
+  "w": "elicit",
+  "ipa": "/ɪˈlɪsɪt/",
+  "pos": "v.",
+  "zh": "引出；诱出（回答、反应）；探出",
+  "ko": "끌어내다；이끌어 내다",
+  "kor": "kkeureonaeda",
+  "mn": {
+   "r": "e(出) + licit(引诱)",
+   "d": "拉丁语 elicere“引诱出来”。elicit a response/information 引出回应/信息。注意别和 illicit（违法的）混淆。",
+   "fam": [
+    "draw out 引出",
+    "evoke 唤起",
+    "extract 套出"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The survey was designed to elicit honest opinions from young people.",
+    "src": "雅思风格",
+    "zh": "这项调查旨在引出年轻人的真实看法。",
+    "ko": "그 설문 조사는 젊은이들에게서 솔직한 의견을 끌어내도록 설계되었다.",
+    "g": {
+     "survey": "n. 调查 | 설문 조사",
+     "designed": "v. 设计（过去分词）| 설계되었다",
+     "elicit": "v. 引出 | 끌어내다",
+     "honest": "adj. 真实的 | 솔직한",
+     "opinions": "n. 看法（复数）| 의견",
+     "from": "prep. 从 | ~에게서",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人们 | 이들"
+    },
+    "kg": {
+     "그": "那个",
+     "설문": "设问",
+     "조사는": "调查 + 는",
+     "젊은이들에게서": "年轻人们 + 에게서",
+     "솔직한": "率直的",
+     "의견을": "意见 + 을",
+     "끌어내도록": "끌어내다 + 도록",
+     "설계되었다": "设计 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "be designed to do",
+      "d": "be designed to do = 旨在、目的是……",
+      "ex": [
+       {
+        "en": "The rule is designed to protect children.",
+        "zh": "这条规定旨在保护儿童。",
+        "ko": "그 규칙은 아이들을 보호하기 위한 것이다."
+       },
+       {
+        "en": "This app is designed to help you sleep.",
+        "zh": "这个应用旨在帮你入睡。",
+        "ko": "이 앱은 수면을 돕도록 만들어졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "His question elicited no response.",
+    "src": "",
+    "zh": "他的问题没有得到任何回应。",
+    "ko": "그의 질문은 아무 반응도 끌어내지 못했다.",
+    "g": {
+     "question": "n. 问题 | 질문",
+     "elicited": "v. 引出（过去式）| 끌어냈다",
+     "response": "n. 回应 | 반응"
+    },
+    "kg": {
+     "그의": "他的",
+     "질문은": "质问 + 은",
+     "아무": "任何",
+     "반응도": "反应 + 도",
+     "끌어내지": "끌어내다 + 지",
+     "못했다": "못하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "elicit a response",
+    "zh": "引出回应",
+    "ko": "반응을 끌어내다"
+   }
+  ]
+ },
+ {
+  "w": "quote",
+  "ipa": "/kwəʊt/",
+  "pos": "v./n.",
+  "zh": "引用；引述；报价；引文；报价单",
+  "ko": "인용하다；견적을 내다；인용문；견적",
+  "kor": "inyonghada",
+  "mn": {
+   "r": "中古拉丁语 quotare“标上章节号”",
+   "d": "给书页标号以便引用 → 引用；给价格“标号”→ 报价。quote sb as saying 援引某人的话；get a quote 拿报价；quotation marks 引号。",
+   "fam": [
+    "cite 引用",
+    "repeat 复述",
+    "estimate 估价"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The newspaper quoted the minister as saying that taxes would not rise.",
+    "src": "雅思风格",
+    "zh": "报纸援引部长的话说，税收不会增加。",
+    "ko": "그 신문은 장관이 세금을 올리지 않을 것이라고 말했다고 인용했다.",
+    "g": {
+     "newspaper": "n. 报纸 | 신문",
+     "quoted": "v. 援引（过去式）| 인용했다",
+     "minister": "n. 部长 | 장관",
+     "saying": "v. 说（动名词）| 말했다",
+     "that": "conj. （引导从句）| ~고",
+     "taxes": "n. 税（复数）| 세금",
+     "would": "modal. 将会 | ~ㄹ 것이다",
+     "rise": "v. 上涨 | 올리다"
+    },
+    "kg": {
+     "그": "那个",
+     "신문은": "新闻（报纸）+ 은",
+     "장관이": "长官（部长）+ 이",
+     "세금을": "税金 + 을",
+     "올리지": "올리다 + 지",
+     "않을": "않다 + 을",
+     "것이라고": "것 + 이라고",
+     "말했다고": "말하다 过去 + 고",
+     "인용했다": "인용하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "quote sb as saying",
+      "d": "be quoted as saying (that) … = 被援引说……（新闻常用）。",
+      "ex": [
+       {
+        "en": "He was quoted as saying he would resign.",
+        "zh": "据援引，他说他将辞职。",
+        "ko": "그는 사임하겠다고 말한 것으로 전해졌다."
+       },
+       {
+        "en": "Don't quote me on that.",
+        "zh": "这话别说是我说的。",
+        "ko": "그건 내가 한 말이라고 하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "ji_anta",
+     "dago",
+     "past"
+    ]
+   },
+   {
+    "en": "The builder gave us a quote.",
+    "src": "",
+    "zh": "建筑商给了我们一个报价。",
+    "ko": "건축업자가 우리에게 견적을 줬다.",
+    "g": {
+     "builder": "n. 建筑商 | 건축업자",
+     "gave": "v. 给（give 过去式）| 줬다",
+     "quote": "n. 报价 | 견적"
+    },
+    "kg": {
+     "건축업자가": "建筑业者 + 가",
+     "우리에게": "我们 + 에게",
+     "견적을": "见积（报价）+ 을",
+     "줬다": "주다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "quotation marks",
+    "zh": "引号",
+    "ko": "인용 부호"
+   },
+   {
+    "en": "get a quote",
+    "zh": "拿报价",
+    "ko": "견적을 받다"
+   }
+  ]
+ },
+ {
+  "w": "extract",
+  "ipa": "/ɪkˈstrækt/ v.; /ˈekstrækt/ n.",
+  "pos": "v./n.",
+  "zh": "提取；提炼；摘录；拔出；摘录；提取物",
+  "ko": "추출하다；발췌하다；뽑다；발췌；추출물",
+  "kor": "chuchulhada",
+  "mn": {
+   "r": "ex(出) + tract(拉)",
+   "d": "“拉出来”＝提取、拔出、摘录。tract＝拉（tractor 拖拉机、attract 吸引）。extract oil from 从……提取油；an extract from a novel 小说节选；vanilla extract 香草精。",
+   "fam": [
+    "remove 移除",
+    "excerpt 摘录",
+    "obtain 获得"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Read the following extract from a scientific article and answer the questions.",
+    "src": "雅思风格",
+    "zh": "阅读下面这段科学文章节选并回答问题。",
+    "ko": "다음 과학 기사의 발췌문을 읽고 질문에 답하시오.",
+    "g": {
+     "read": "v. 阅读 | 읽다",
+     "following": "adj. 下面的 | 다음",
+     "extract": "n. 节选 | 발췌문",
+     "from": "prep. 来自 | ~의",
+     "scientific": "adj. 科学的 | 과학",
+     "article": "n. 文章 | 기사",
+     "answer": "v. 回答 | 답하다",
+     "questions": "n. 问题（复数）| 질문"
+    },
+    "kg": {
+     "다음": "下面",
+     "과학": "科学",
+     "기사의": "记事（文章）+ 의",
+     "발췌문을": "拔萃文 + 을",
+     "읽고": "읽다 + 고",
+     "질문에": "质问 + 에",
+     "답하시오": "답하다 + 시오"
+    },
+    "gram": [
+     {
+      "t": "extract A from B",
+      "d": "extract sth from sth = 从……中提取/拔出……",
+      "ex": [
+       {
+        "en": "Oil is extracted from olives.",
+        "zh": "油是从橄榄中提取的。",
+        "ko": "기름은 올리브에서 추출된다."
+       },
+       {
+        "en": "The dentist extracted two teeth.",
+        "zh": "牙医拔了两颗牙。",
+        "ko": "치과 의사가 이 두 개를 뽑았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "They extract salt from seawater.",
+    "src": "",
+    "zh": "他们从海水中提取盐。",
+    "ko": "그들은 바닷물에서 소금을 추출한다.",
+    "g": {
+     "extract": "v. 提取 | 추출하다",
+     "salt": "n. 盐 | 소금",
+     "from": "prep. 从 | ~에서",
+     "seawater": "n. 海水 | 바닷물"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "바닷물에서": "海水 + 에서",
+     "소금을": "盐 + 을",
+     "추출한다": "추출하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "extract from",
+    "zh": "从……提取",
+    "ko": "~에서 추출하다"
+   }
+  ]
+ },
+ {
+  "w": "abstract",
+  "ipa": "/ˈæbstrækt/",
+  "pos": "adj./n.",
+  "zh": "抽象的；理论上的；摘要；抽象派作品",
+  "ko": "추상적인；이론적인；초록；요약",
+  "kor": "chusangjeogin",
+  "mn": {
+   "r": "abs(离开) + tract(拉)",
+   "d": "“从具体事物中拉出来的”＝抽象的。论文开头的“提炼出来的内容”＝摘要。abstract art 抽象艺术；in the abstract 抽象地。反义 concrete 具体的。",
+   "fam": [
+    "theoretical 理论的",
+    "summary 摘要",
+    "concrete 具体的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Young children find abstract ideas such as time and justice difficult to understand.",
+    "src": "雅思风格",
+    "zh": "幼儿很难理解时间、公正这类抽象概念。",
+    "ko": "어린아이들은 시간이나 정의 같은 추상적인 개념을 이해하기 어려워한다.",
+    "g": {
+     "young": "adj. 年幼的 | 어린",
+     "children": "n. 孩子（复数）| 아이들",
+     "find": "v. 发现（觉得）| ~어려워하다",
+     "abstract": "adj. 抽象的 | 추상적인",
+     "ideas": "n. 概念（复数）| 개념",
+     "such": "adj. 例如（such as）| ~같은",
+     "time": "n. 时间 | 시간",
+     "justice": "n. 公正 | 정의",
+     "difficult": "adj. 困难的 | 어려운",
+     "understand": "v. 理解 | 이해하다"
+    },
+    "kg": {
+     "어린아이들은": "小孩子们 + 은",
+     "시간이나": "时间 + 이나",
+     "정의": "正义",
+     "같은": "像……的",
+     "추상적인": "抽象的",
+     "개념을": "概念 + 을",
+     "이해하기": "이해하다 + 기",
+     "어려워한다": "어렵다 + 어하다"
+    },
+    "gram": [
+     {
+      "t": "find + 宾语 + adj. + to do",
+      "d": "find sth difficult/easy to do = 觉得做某事难/容易。",
+      "ex": [
+       {
+        "en": "I find it hard to wake up early.",
+        "zh": "我觉得早起很难。",
+        "ko": "나는 일찍 일어나기가 힘들다."
+       },
+       {
+        "en": "She found the book easy to read.",
+        "zh": "她觉得这本书很好读。",
+        "ko": "그녀는 그 책이 읽기 쉽다고 느꼈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_swipda",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Read the abstract first.",
+    "src": "",
+    "zh": "先读摘要。",
+    "ko": "먼저 초록을 읽어라.",
+    "g": {
+     "read": "v. 阅读 | 읽다",
+     "abstract": "n. 摘要 | 초록",
+     "first": "adv. 首先 | 먼저"
+    },
+    "kg": {
+     "먼저": "首先",
+     "초록을": "抄录（摘要）+ 을",
+     "읽어라": "읽다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "abstract art",
+    "zh": "抽象艺术",
+    "ko": "추상 미술"
+   }
+  ]
+ },
+ {
+  "w": "summary",
+  "ipa": "/ˈsʌməri/",
+  "pos": "n./adj.",
+  "zh": "总结；摘要；概括；简要的；即决的",
+  "ko": "요약；개요；간략한；즉결의",
+  "kor": "yoyak",
+  "mn": {
+   "r": "sum(总和) + -ary",
+   "d": "“把总和说出来”＝总结、摘要。in summary 总之（作文结尾常用）；summarise v. 总结；summary completion 摘要填空（雅思阅读题型）。",
+   "fam": [
+    "outline 概要",
+    "abstract 摘要",
+    "résumé 概述"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Complete the summary below using no more than two words from the passage.",
+    "src": "雅思风格",
+    "zh": "用文章中不超过两个词完成下面的摘要。",
+    "ko": "지문에서 두 단어 이하를 사용하여 아래 요약문을 완성하시오.",
+    "g": {
+     "complete": "v. 完成 | 완성하다",
+     "summary": "n. 摘要 | 요약문",
+     "below": "adv. 在下面 | 아래",
+     "using": "v. 使用（现在分词）| 사용하여",
+     "more": "adj. 更多（no more than 不超过）| 이하",
+     "than": "conj. 比 | ~보다",
+     "two": "num. 二 | 두",
+     "words": "n. 单词（复数）| 단어",
+     "from": "prep. 从 | ~에서",
+     "passage": "n. 文章 | 지문"
+    },
+    "kg": {
+     "지문에서": "地文（阅读文章）+ 에서",
+     "두": "两",
+     "단어": "单词",
+     "이하를": "以下 + 를",
+     "사용하여": "사용하다 + 여",
+     "아래": "下面",
+     "요약문을": "要约文 + 을",
+     "완성하시오": "완성하다 + 시오"
+    },
+    "gram": [
+     {
+      "t": "no more than",
+      "d": "no more than + 数词 = 不超过、仅仅。",
+      "ex": [
+       {
+        "en": "Write no more than three words.",
+        "zh": "不超过三个词。",
+        "ko": "세 단어 이하로 쓰시오."
+       },
+       {
+        "en": "It costs no more than five dollars.",
+        "zh": "它不超过五美元。",
+        "ko": "그건 5달러밖에 안 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_obj",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "In summary, the results were positive.",
+    "src": "",
+    "zh": "总之，结果是积极的。",
+    "ko": "요약하자면 결과는 긍정적이었다.",
+    "g": {
+     "summary": "n. 总结（in summary 总之）| 요약",
+     "results": "n. 结果（复数）| 결과",
+     "positive": "adj. 积极的 | 긍정적인"
+    },
+    "kg": {
+     "요약하자면": "要约 + 하자면",
+     "결과는": "结果 + 는",
+     "긍정적이었다": "肯定的 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "myeon",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in summary",
+    "zh": "总之",
+    "ko": "요약하자면"
+   },
+   {
+    "en": "summary completion",
+    "zh": "摘要填空",
+    "ko": "요약문 완성"
+   }
+  ]
+ },
+ {
+  "w": "assume",
+  "ipa": "/əˈsjuːm/",
+  "pos": "v.",
+  "zh": "假定；认为；承担；呈现；装出",
+  "ko": "가정하다；추정하다；떠맡다；띠다",
+  "kor": "gajeonghada",
+  "mn": {
+   "r": "as(加强) + sume(拿)",
+   "d": "“拿过来”＝承担（assume responsibility）；“把想法拿来当真”＝假定、认为。assumption n. 假设；assume power 掌权；assume a new identity 换个身份。",
+   "fam": [
+    "suppose 假定",
+    "presume 推测",
+    "undertake 承担"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Don't assume that everyone understands your culture; explain things clearly.",
+    "src": "雅思风格",
+    "zh": "别以为每个人都了解你的文化，要把事情解释清楚。",
+    "ko": "모든 사람이 당신의 문화를 이해한다고 생각하지 말고 분명히 설명해라.",
+    "g": {
+     "assume": "v. 认为 | 생각하다",
+     "everyone": "pron. 每个人 | 모든 사람",
+     "understands": "v. 理解 | 이해하다",
+     "your": "pron. 你的 | 당신의",
+     "culture": "n. 文化 | 문화",
+     "explain": "v. 解释 | 설명하다",
+     "things": "n. 事情（复数）| 것",
+     "clearly": "adv. 清楚地 | 분명히"
+    },
+    "kg": {
+     "모든": "所有",
+     "사람이": "人 + 이",
+     "당신의": "你的",
+     "문화를": "文化 + 를",
+     "이해한다고": "이해하다 + ㄴ다고",
+     "생각하지": "생각하다 + 지",
+     "말고": "말다 + 고",
+     "분명히": "分明地",
+     "설명해라": "설명하다 + 여라"
+    },
+    "gram": [
+     {
+      "t": "assume responsibility/control",
+      "d": "assume responsibility for / control of = 承担……的责任/接管……",
+      "ex": [
+       {
+        "en": "She assumed responsibility for the project.",
+        "zh": "她承担了这个项目的责任。",
+        "ko": "그녀는 그 프로젝트의 책임을 맡았다."
+       },
+       {
+        "en": "The army assumed control.",
+        "zh": "军队接管了控制权。",
+        "ko": "군대가 통제권을 장악했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_mara",
+     "dago",
+     "ga_ra",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I assume you're hungry.",
+    "src": "",
+    "zh": "我猜你饿了。",
+    "ko": "배고플 거라고 생각해.",
+    "g": {
+     "assume": "v. 猜想 | 생각하다",
+     "hungry": "adj. 饿的 | 배고픈"
+    },
+    "kg": {
+     "배고플": "배고프다 + ㄹ",
+     "거라고": "것 + 이라고",
+     "생각해": "생각하다"
+    },
+    "gram": [],
+    "kgr": [
+     "dago"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "assume responsibility",
+    "zh": "承担责任",
+    "ko": "책임을 지다"
+   }
+  ]
+ },
+ {
+  "w": "presume",
+  "ipa": "/prɪˈzjuːm/",
+  "pos": "v.",
+  "zh": "推测；假定；认定；冒昧（做）",
+  "ko": "추정하다；간주하다；감히 ~하다",
+  "kor": "chujeonghada",
+  "mn": {
+   "r": "pre(预先) + sume(拿)",
+   "d": "“预先拿来当事实”＝推定、假定。presume innocent 推定无罪；presumably adv. 大概；presumption n. 推定。比 assume 更有依据。",
+   "fam": [
+    "assume 假定",
+    "suppose 猜想",
+    "infer 推断"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In law, a person is presumed innocent until they are proven guilty.",
+    "src": "雅思风格",
+    "zh": "在法律上，一个人在被证明有罪之前被推定为无罪。",
+    "ko": "법적으로 사람은 유죄가 입증될 때까지 무죄로 추정된다.",
+    "g": {
+     "law": "n. 法律 | 법",
+     "person": "n. 人 | 사람",
+     "presumed": "v. 推定（过去分词）| 추정된다",
+     "innocent": "adj. 无罪的 | 무죄",
+     "until": "conj. 直到 | ~때까지",
+     "proven": "v. 证明（过去分词）| 입증되다",
+     "guilty": "adj. 有罪的 | 유죄"
+    },
+    "kg": {
+     "법적으로": "法的 + 으로",
+     "사람은": "人 + 은",
+     "유죄가": "有罪 + 가",
+     "입증될": "立证 + 되다 + ㄹ",
+     "때까지": "时 + 까지",
+     "무죄로": "无罪 + 로",
+     "추정된다": "推定 + 된다"
+    },
+    "gram": [
+     {
+      "t": "be presumed + adj./to be",
+      "d": "be presumed (to be) dead/innocent = 被推定为……",
+      "ex": [
+       {
+        "en": "The sailors were presumed dead.",
+        "zh": "那些水手被推定已死亡。",
+        "ko": "선원들은 사망한 것으로 추정되었다."
+       },
+       {
+        "en": "He is presumed to be abroad.",
+        "zh": "据推测他在国外。",
+        "ko": "그는 해외에 있는 것으로 추정된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I presume you know why I'm here.",
+    "src": "",
+    "zh": "我想你知道我为什么来。",
+    "ko": "내가 왜 여기 왔는지 알 거라고 생각해.",
+    "g": {
+     "presume": "v. 推测 | 생각하다",
+     "know": "v. 知道 | 알다",
+     "here": "adv. 这里 | 여기"
+    },
+    "kg": {
+     "내가": "我 + 가",
+     "왜": "为什么",
+     "여기": "这里",
+     "왔는지": "오다 过去 + 는지",
+     "알": "알다 + ㄹ",
+     "거라고": "것 + 이라고",
+     "생각해": "생각하다"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_whether",
+     "dago",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "presumed innocent",
+    "zh": "推定无罪",
+    "ko": "무죄 추정"
+   }
+  ]
+ },
+ {
+  "w": "suppose",
+  "ipa": "/səˈpəʊz/",
+  "pos": "v.",
+  "zh": "猜想；认为；假定；（be supposed to）应该",
+  "ko": "생각하다；추측하다；가정하다；~하기로 되어 있다",
+  "kor": "gajeonghada",
+  "mn": {
+   "r": "sup(下) + pose(放)",
+   "d": "“放在下面作为基础”＝假定、猜想。I suppose so 我想是吧；Suppose … 假如……；be supposed to do 应该、被认为。",
+   "fam": [
+    "guess 猜测",
+    "assume 假定",
+    "imagine 想象"
+   ]
+  },
+  "ex": [
+   {
+    "en": "You're supposed to switch off your phone during the exam.",
+    "src": "雅思风格",
+    "zh": "考试期间你应该把手机关掉。",
+    "ko": "시험 중에는 휴대폰을 꺼야 하게 되어 있다.",
+    "g": {
+     "supposed": "v. 应该（be supposed to）| ~하게 되어 있다",
+     "switch": "v. 关（switch off）| 끄다",
+     "your": "pron. 你的 | 당신의",
+     "phone": "n. 手机 | 휴대폰",
+     "during": "prep. 在……期间 | ~중에",
+     "exam": "n. 考试 | 시험"
+    },
+    "kg": {
+     "시험": "考试",
+     "중에는": "中 + 에 + 는",
+     "휴대폰을": "手机 + 을",
+     "꺼야": "끄다 + 어야",
+     "하게": "하다 + 게",
+     "되어": "되다 + 어",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "be supposed to do",
+      "d": "be supposed to do = 应该（按规定/预期）；was supposed to = 本该（但没做）。",
+      "ex": [
+       {
+        "en": "The train was supposed to arrive at 9.",
+        "zh": "火车本该九点到。",
+        "ko": "기차는 9시에 도착하기로 되어 있었다."
+       },
+       {
+        "en": "You're not supposed to smoke here.",
+        "zh": "这里不准吸烟。",
+        "ko": "여기서 담배를 피우면 안 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "eo_itda",
+     "ge_doeda",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Suppose you won the lottery.",
+    "src": "",
+    "zh": "假如你中了彩票。",
+    "ko": "복권에 당첨됐다고 가정해 봐.",
+    "g": {
+     "suppose": "v. 假如 | 가정하다",
+     "won": "v. 赢（win 过去式）| 당첨됐다",
+     "lottery": "n. 彩票 | 복권"
+    },
+    "kg": {
+     "복권에": "福券（彩票）+ 에",
+     "당첨됐다고": "当签 + 됐다고",
+     "가정해": "가정하다 + 여",
+     "봐": "보다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "dago",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "I suppose so",
+    "zh": "我想是吧",
+    "ko": "아마 그렇겠지"
+   },
+   {
+    "en": "be supposed to",
+    "zh": "应该",
+    "ko": "~하기로 되어 있다"
+   }
+  ]
+ },
+ {
+  "w": "hypothesis",
+  "ipa": "/haɪˈpɒθəsɪs/",
+  "pos": "n.",
+  "zh": "假设；假说；猜测",
+  "ko": "가설；가정；추측",
+  "kor": "gaseol",
+  "mn": {
+   "r": "hypo(下) + thesis(放置)",
+   "d": "“放在下面作为基础的论点”＝假说（与 suppose 构词相同）。复数 hypotheses；test a hypothesis 检验假说；hypothetical adj. 假设的。",
+   "fam": [
+    "theory 理论",
+    "assumption 假设",
+    "fact 事实"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The scientists designed an experiment to test their hypothesis.",
+    "src": "雅思风格",
+    "zh": "科学家们设计了一个实验来检验他们的假说。",
+    "ko": "과학자들은 그들의 가설을 검증하기 위해 실험을 설계했다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "designed": "v. 设计（过去式）| 설계했다",
+     "experiment": "n. 实验 | 실험",
+     "test": "v. 检验 | 검증하다",
+     "their": "pron. 他们的 | 그들의",
+     "hypothesis": "n. 假说 | 가설"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "그들의": "他们的",
+     "가설을": "假说 + 을",
+     "검증하기": "검증하다 + 기",
+     "위해": "为了",
+     "실험을": "实验 + 을",
+     "설계했다": "설계하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "support / reject a hypothesis",
+      "d": "the evidence supports/rejects the hypothesis = 证据支持/否定假说。",
+      "ex": [
+       {
+        "en": "The data support this hypothesis.",
+        "zh": "数据支持这一假说。",
+        "ko": "데이터가 이 가설을 뒷받침한다."
+       },
+       {
+        "en": "The hypothesis was rejected.",
+        "zh": "该假说被否定了。",
+        "ko": "그 가설은 기각되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "That's just a hypothesis.",
+    "src": "",
+    "zh": "那只是个猜测。",
+    "ko": "그건 그냥 추측일 뿐이다.",
+    "g": {
+     "just": "adv. 只是 | 그냥",
+     "hypothesis": "n. 猜测 | 추측"
+    },
+    "kg": {
+     "그건": "那个 + 는",
+     "그냥": "只是",
+     "추측일": "推测 + 일",
+     "뿐이다": "而已"
+    },
+    "gram": [],
+    "kgr": [
+     "ppun",
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "test a hypothesis",
+    "zh": "检验假说",
+    "ko": "가설을 검증하다"
+   }
+  ]
+ },
+ {
+  "w": "postulate",
+  "ipa": "/ˈpɒstjuleɪt/",
+  "pos": "v./n.",
+  "zh": "假定；假设；以……为前提；假定，前提",
+  "ko": "가정하다；상정하다；가정；전제",
+  "kor": "sangjeonghada",
+  "mn": {
+   "r": "拉丁语 postulare“要求”",
+   "d": "“要求别人先承认”＝假定为前提。几何学的“公设”就是 postulate。比 suppose/assume 更学术。",
+   "fam": [
+    "propose 提出",
+    "hypothesise 假设",
+    "assume 假定"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some researchers postulate that dinosaurs died out because of a huge asteroid.",
+    "src": "雅思风格",
+    "zh": "一些研究者假定恐龙因一颗巨大的小行星而灭绝。",
+    "ko": "일부 연구자들은 거대한 소행성 때문에 공룡이 멸종했다고 상정한다.",
+    "g": {
+     "some": "det. 一些 | 일부",
+     "researchers": "n. 研究者（复数）| 연구자들",
+     "postulate": "v. 假定 | 상정하다",
+     "that": "conj. （引导从句）| ~고",
+     "dinosaurs": "n. 恐龙（复数）| 공룡",
+     "died": "v. 死（die out 灭绝）| 멸종했다",
+     "because": "prep. 因为（because of）| ~때문에",
+     "huge": "adj. 巨大的 | 거대한",
+     "asteroid": "n. 小行星 | 소행성"
+    },
+    "kg": {
+     "일부": "一部",
+     "연구자들은": "研究者们 + 은",
+     "거대한": "巨大的",
+     "소행성": "小行星",
+     "때문에": "因为",
+     "공룡이": "恐龙 + 이",
+     "멸종했다고": "灭种 + 했다고",
+     "상정한다": "상정하다（想定）现在时"
+    },
+    "gram": [
+     {
+      "t": "die out",
+      "d": "die out = 灭绝、消失（物种、习俗）。",
+      "ex": [
+       {
+        "en": "Many languages are dying out.",
+        "zh": "许多语言正在消失。",
+        "ko": "많은 언어가 사라지고 있다."
+       },
+       {
+        "en": "The custom died out long ago.",
+        "zh": "这个习俗早已消失。",
+        "ko": "그 풍습은 오래전에 사라졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "This theory rests on one postulate.",
+    "src": "",
+    "zh": "这个理论建立在一个前提之上。",
+    "ko": "이 이론은 하나의 전제에 기초한다.",
+    "g": {
+     "theory": "n. 理论 | 이론",
+     "rests": "v. 依靠（rest on）| 기초하다",
+     "postulate": "n. 前提 | 전제"
+    },
+    "kg": {
+     "이": "这",
+     "이론은": "理论 + 은",
+     "하나의": "一个 + 의",
+     "전제에": "前提 + 에",
+     "기초한다": "기초하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "postulate that",
+    "zh": "假定……",
+    "ko": "~라고 상정하다"
+   }
+  ]
+ },
+ {
+  "w": "speculate",
+  "ipa": "/ˈspekjuleɪt/",
+  "pos": "v.",
+  "zh": "推测；猜测；投机",
+  "ko": "추측하다；사색하다；투기하다",
+  "kor": "chucheukada",
+  "mn": {
+   "r": "拉丁语 specula“瞭望塔”",
+   "d": "spec＝看。站在瞭望塔上“远看”→ 推测未来；投机（赌未来价格）。speculate about/on 推测……；speculation n. 推测；投机。",
+   "fam": [
+    "guess 猜测",
+    "predict 预测",
+    "gamble 投机"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The media continue to speculate about the reasons for his sudden resignation.",
+    "src": "雅思风格",
+    "zh": "媒体还在猜测他突然辞职的原因。",
+    "ko": "언론은 그의 갑작스러운 사임 이유에 대해 계속 추측하고 있다.",
+    "g": {
+     "media": "n. 媒体 | 언론",
+     "continue": "v. 继续 | 계속하다",
+     "speculate": "v. 猜测 | 추측하다",
+     "about": "prep. 关于 | ~에 대해",
+     "reasons": "n. 原因（复数）| 이유",
+     "sudden": "adj. 突然的 | 갑작스러운",
+     "resignation": "n. 辞职 | 사임"
+    },
+    "kg": {
+     "언론은": "言论（媒体）+ 은",
+     "그의": "他的",
+     "갑작스러운": "突然的",
+     "사임": "辞任",
+     "이유에": "理由 + 에",
+     "대해": "关于",
+     "계속": "继续",
+     "추측하고": "추측하다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "the reason for",
+      "d": "the reason for sth / why … = ……的原因（不说 reason of）。",
+      "ex": [
+       {
+        "en": "What is the reason for the delay?",
+        "zh": "延误的原因是什么？",
+        "ko": "지연의 이유는 무엇입니까?"
+       },
+       {
+        "en": "That's the reason why I left.",
+        "zh": "这就是我离开的原因。",
+        "ko": "그게 내가 떠난 이유다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "e_daehan",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "He speculated on the stock market.",
+    "src": "",
+    "zh": "他在股市里投机。",
+    "ko": "그는 주식 시장에서 투기를 했다.",
+    "g": {
+     "speculated": "v. 投机（过去式）| 투기했다",
+     "stock": "n. 股票 | 주식",
+     "market": "n. 市场 | 시장"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "주식": "株式（股票）",
+     "시장에서": "市场 + 에서",
+     "투기를": "投机 + 를",
+     "했다": "하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "speculate about",
+    "zh": "推测……",
+    "ko": "~에 대해 추측하다"
+   }
+  ]
+ },
+ {
+  "w": "predict",
+  "ipa": "/prɪˈdɪkt/",
+  "pos": "v.",
+  "zh": "预言；预测；预料",
+  "ko": "예측하다；예언하다",
+  "kor": "yecheukada",
+  "mn": {
+   "r": "pre(预先) + dict(说)",
+   "d": "“提前说出来”＝预言、预测。prediction n.；predictable adj. 可预测的；unpredictable 不可预测的。图表作文：It is predicted that …",
+   "fam": [
+    "forecast 预报",
+    "foresee 预见",
+    "anticipate 预期"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Experts predict that electric cars will outsell petrol cars within ten years.",
+    "src": "雅思风格",
+    "zh": "专家预测，十年内电动汽车的销量将超过汽油车。",
+    "ko": "전문가들은 10년 안에 전기차가 휘발유 차보다 더 많이 팔릴 것이라고 예측한다.",
+    "g": {
+     "experts": "n. 专家（复数）| 전문가들",
+     "predict": "v. 预测 | 예측하다",
+     "electric": "adj. 电动的 | 전기",
+     "cars": "n. 汽车（复数）| 차",
+     "outsell": "v. 销量超过 | 더 많이 팔리다",
+     "petrol": "n. 汽油 | 휘발유",
+     "within": "prep. 在……之内 | ~안에",
+     "ten": "num. 十 | 10",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "전문가들은": "专门家们 + 은",
+     "10년": "十年",
+     "안에": "里面 + 에",
+     "전기차가": "电气车 + 가",
+     "휘발유": "挥发油（汽油）",
+     "차보다": "车 + 보다",
+     "더": "更",
+     "많이": "多地",
+     "팔릴": "팔리다 + ㄹ",
+     "것이라고": "것 + 이라고",
+     "예측한다": "예측하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "out- 前缀",
+      "d": "out- + v. = 在……方面超过：outsell 销量超过、outnumber 数量超过、outlive 活得比……长。",
+      "ex": [
+       {
+        "en": "Women outnumber men here.",
+        "zh": "这里女性比男性多。",
+        "ko": "이곳은 여성이 남성보다 많다."
+       },
+       {
+        "en": "She outlived her husband.",
+        "zh": "她比丈夫活得长。",
+        "ko": "그녀는 남편보다 오래 살았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Nobody could predict the result.",
+    "src": "",
+    "zh": "谁也无法预料结果。",
+    "ko": "아무도 결과를 예측할 수 없었다.",
+    "g": {
+     "nobody": "pron. 没有人 | 아무도",
+     "could": "modal. 能（过去）| ~할 수 있었다",
+     "predict": "v. 预料 | 예측하다",
+     "result": "n. 结果 | 결과"
+    },
+    "kg": {
+     "아무도": "谁也",
+     "결과를": "结果 + 를",
+     "예측할": "예측하다 + ㄹ",
+     "수": "可能",
+     "없었다": "없다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "predict the future",
+    "zh": "预测未来",
+    "ko": "미래를 예측하다"
+   }
+  ]
+ },
+ {
+  "w": "perceive",
+  "ipa": "/pəˈsiːv/",
+  "pos": "v.",
+  "zh": "察觉；感知；理解；把……视为",
+  "ko": "인식하다；지각하다；~로 여기다",
+  "kor": "insikada",
+  "mn": {
+   "r": "per(完全) + ceive(抓住)",
+   "d": "“完全抓住”＝察觉、理解。ceive＝拿（receive 收到、deceive 欺骗）。perceive A as B 把 A 看作 B；perception n. 感知；看法。",
+   "fam": [
+    "notice 注意到",
+    "regard 看待",
+    "sense 感觉"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Teachers are often perceived as role models by their students.",
+    "src": "雅思风格",
+    "zh": "老师常被学生视为榜样。",
+    "ko": "교사는 흔히 학생들에게 롤 모델로 여겨진다.",
+    "g": {
+     "teachers": "n. 老师（复数）| 교사",
+     "often": "adv. 常常 | 흔히",
+     "perceived": "v. 视为（过去分词）| 여겨진다",
+     "role": "n. 角色 | 롤",
+     "models": "n. 榜样（复数）| 모델",
+     "their": "pron. 他们的 | 그들의",
+     "students": "n. 学生（复数）| 학생들"
+    },
+    "kg": {
+     "교사는": "教师 + 는",
+     "흔히": "常常",
+     "학생들에게": "学生们 + 에게",
+     "롤": "role",
+     "모델로": "模范 + 로",
+     "여겨진다": "여기다 被动 现在时"
+    },
+    "gram": [
+     {
+      "t": "perceive/regard/see A as B",
+      "d": "perceive/regard/see/view A as B = 把 A 看作 B。",
+      "ex": [
+       {
+        "en": "I regard him as a friend.",
+        "zh": "我把他当朋友。",
+        "ko": "나는 그를 친구로 여긴다."
+       },
+       {
+        "en": "Money is seen as a measure of success.",
+        "zh": "金钱被看作成功的标准。",
+        "ko": "돈은 성공의 척도로 여겨진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Dogs perceive sounds we can't hear.",
+    "src": "",
+    "zh": "狗能察觉我们听不到的声音。",
+    "ko": "개는 우리가 들을 수 없는 소리를 감지한다.",
+    "g": {
+     "dogs": "n. 狗（复数）| 개",
+     "perceive": "v. 察觉 | 감지하다",
+     "sounds": "n. 声音（复数）| 소리",
+     "hear": "v. 听到 | 듣다"
+    },
+    "kg": {
+     "개는": "狗 + 는",
+     "우리가": "我们 + 가",
+     "들을": "듣다 + 을",
+     "수": "可能",
+     "없는": "없다 + 는",
+     "소리를": "声音 + 를",
+     "감지한다": "감지하다（感知）现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "perceive as",
+    "zh": "视为",
+    "ko": "~로 여기다"
+   }
+  ]
+ },
+ {
+  "w": "detect",
+  "ipa": "/dɪˈtekt/",
+  "pos": "v.",
+  "zh": "发现；察觉；查明；探测",
+  "ko": "감지하다；탐지하다；발견하다",
+  "kor": "gamjihada",
+  "mn": {
+   "r": "de(去掉) + tect(覆盖)",
+   "d": "“去掉覆盖物”＝揭露、发现。detective n. 侦探；detector n. 探测器（metal detector 金属探测器）；detection n. 察觉。",
+   "fam": [
+    "discover 发现",
+    "notice 注意到",
+    "sense 感觉到"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Early tests can detect the disease before any symptoms appear.",
+    "src": "雅思风格",
+    "zh": "早期检测能在任何症状出现之前发现这种疾病。",
+    "ko": "조기 검사는 증상이 나타나기 전에 그 병을 발견할 수 있다.",
+    "g": {
+     "early": "adj. 早期的 | 조기",
+     "tests": "n. 检测（复数）| 검사",
+     "detect": "v. 发现 | 발견하다",
+     "disease": "n. 疾病 | 병",
+     "before": "conj. 在……之前 | ~전에",
+     "symptoms": "n. 症状（复数）| 증상",
+     "appear": "v. 出现 | 나타나다"
+    },
+    "kg": {
+     "조기": "早期",
+     "검사는": "检查 + 는",
+     "증상이": "症状 + 이",
+     "나타나기": "나타나다 + 기",
+     "전에": "前 + 에",
+     "그": "那个",
+     "병을": "病 + 을",
+     "발견할": "발견하다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "before + 句子",
+      "d": "before 引导时间状语从句，用一般现在时表将来。",
+      "ex": [
+       {
+        "en": "Call me before you leave.",
+        "zh": "走之前给我打电话。",
+        "ko": "떠나기 전에 전화해."
+       },
+       {
+        "en": "Wash your hands before you eat.",
+        "zh": "饭前洗手。",
+        "ko": "먹기 전에 손을 씻어라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "gi_jeone",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I detected a note of anger in her voice.",
+    "src": "",
+    "zh": "我从她声音里听出了一丝愤怒。",
+    "ko": "나는 그녀의 목소리에서 분노를 감지했다.",
+    "g": {
+     "detected": "v. 察觉（过去式）| 감지했다",
+     "note": "n. 语气 | 기색",
+     "anger": "n. 愤怒 | 분노",
+     "voice": "n. 声音 | 목소리"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "그녀의": "她的",
+     "목소리에서": "嗓音 + 에서",
+     "분노를": "愤怒 + 를",
+     "감지했다": "감지하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "metal detector",
+    "zh": "金属探测器",
+    "ko": "금속 탐지기"
+   }
+  ]
+ },
+ {
+  "w": "discern",
+  "ipa": "/dɪˈsɜːn/",
+  "pos": "v.",
+  "zh": "辨别；看出；察觉",
+  "ko": "분별하다；알아차리다；식별하다",
+  "kor": "bunbyeolhada",
+  "mn": {
+   "r": "dis(分开) + cern(筛)",
+   "d": "“分开筛选”＝辨别。cern＝区分（concern 关心、certain 确定同源）。discern A from B 区分 A 与 B；discernible adj. 可辨别的。",
+   "fam": [
+    "distinguish 区分",
+    "detect 察觉",
+    "perceive 感知"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is often hard to discern the truth when news spreads so quickly online.",
+    "src": "雅思风格",
+    "zh": "新闻在网上传播得如此之快，真相往往很难辨别。",
+    "ko": "뉴스가 온라인에서 너무 빨리 퍼질 때는 진실을 분별하기 어려운 경우가 많다.",
+    "g": {
+     "often": "adv. 往往 | ~경우가 많다",
+     "hard": "adj. 困难的 | 어려운",
+     "discern": "v. 辨别 | 분별하다",
+     "truth": "n. 真相 | 진실",
+     "when": "conj. 当……时 | ~때",
+     "news": "n. 新闻 | 뉴스",
+     "spreads": "v. 传播 | 퍼지다",
+     "quickly": "adv. 快地 | 빨리",
+     "online": "adv. 在网上 | 온라인에서"
+    },
+    "kg": {
+     "뉴스가": "新闻 + 가",
+     "온라인에서": "在线 + 에서",
+     "너무": "太",
+     "빨리": "快",
+     "퍼질": "퍼지다 + ㄹ",
+     "때는": "时 + 는",
+     "진실을": "真实 + 을",
+     "분별하기": "분별하다 + 기",
+     "어려운": "어렵다 + ㄴ",
+     "경우가": "境遇（情况）+ 가",
+     "많다": "多"
+    },
+    "gram": [
+     {
+      "t": "discern / distinguish A from B",
+      "d": "discern/distinguish/tell A from B = 区分 A 和 B。",
+      "ex": [
+       {
+        "en": "Can you tell right from wrong?",
+        "zh": "你能分辨是非吗？",
+        "ko": "옳고 그름을 구별할 수 있니?"
+       },
+       {
+        "en": "It's hard to distinguish fact from opinion.",
+        "zh": "事实与观点很难区分。",
+        "ko": "사실과 의견을 구별하기 어렵다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "gi_swipda",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I could discern a shape in the fog.",
+    "src": "",
+    "zh": "我在雾中隐约看出一个形状。",
+    "ko": "안개 속에서 어떤 형체를 알아볼 수 있었다.",
+    "g": {
+     "could": "modal. 能（过去）| ~할 수 있었다",
+     "discern": "v. 看出 | 알아보다",
+     "shape": "n. 形状 | 형체",
+     "fog": "n. 雾 | 안개"
+    },
+    "kg": {
+     "안개": "雾",
+     "속에서": "里面 + 에서",
+     "어떤": "某个",
+     "형체를": "形体 + 를",
+     "알아볼": "알아보다 + ㄹ",
+     "수": "可能",
+     "있었다": "있다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "discern the truth",
+    "zh": "辨明真相",
+    "ko": "진실을 분별하다"
+   }
+  ]
+ },
+ {
+  "w": "recognise",
+  "ipa": "/ˈrekəɡnaɪz/",
+  "pos": "v.",
+  "zh": "认出；认可；承认；赏识",
+  "ko": "알아보다；인정하다；인식하다",
+  "kor": "arabonda",
+  "mn": {
+   "r": "re(再) + cogn(知道) + -ise",
+   "d": "“再次知道”＝认出；“正式知道”＝承认、认可。美式 recognize；recognition n. 识别；认可；recognised qualification 被认可的资格。",
+   "fam": [
+    "identify 识别",
+    "acknowledge 承认",
+    "admit 承认"
+   ]
+  },
+  "ex": [
+   {
+    "en": "IELTS is recognised by more than 11,000 organisations around the world.",
+    "src": "雅思风格",
+    "zh": "雅思被全球一万一千多家机构认可。",
+    "ko": "IELTS는 전 세계 11,000개 이상의 기관에서 인정받는다.",
+    "g": {
+     "ielts": "n. 雅思 | IELTS",
+     "recognised": "v. 认可（过去分词）| 인정받다",
+     "more": "adj. 更多（more than 超过）| 이상",
+     "than": "conj. 比 | ~보다",
+     "organisations": "n. 机构（复数）| 기관",
+     "around": "prep. 遍及 | 전",
+     "world": "n. 世界 | 세계"
+    },
+    "kg": {
+     "IELTS는": "雅思 + 는",
+     "11000개": "一万一千个",
+     "전": "全",
+     "세계": "世界",
+     "11,000개": "一万一千个",
+     "이상의": "以上 + 의",
+     "기관에서": "机关 + 에서",
+     "인정받는다": "认定 + 받다 现在时"
+    },
+    "gram": [
+     {
+      "t": "recognise sb/sth as",
+      "d": "be recognised as = 被公认为……",
+      "ex": [
+       {
+        "en": "She is recognised as an expert.",
+        "zh": "她被公认为专家。",
+        "ko": "그녀는 전문가로 인정받는다."
+       },
+       {
+        "en": "Korean is recognised as a hard language.",
+        "zh": "韩语被认为是一门难学的语言。",
+        "ko": "한국어는 어려운 언어로 인식된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I didn't recognise you!",
+    "src": "",
+    "zh": "我都没认出你来！",
+    "ko": "너를 못 알아봤어!",
+    "g": {
+     "recognise": "v. 认出 | 알아보다",
+     "you": "pron. 你 | 너"
+    },
+    "kg": {
+     "너를": "你 + 를",
+     "못": "没能",
+     "알아봤어": "알아보다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "an_mot",
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "internationally recognised",
+    "zh": "国际认可的",
+    "ko": "국제적으로 인정받는"
+   }
+  ]
+ },
+ {
+  "w": "conscious",
+  "ipa": "/ˈkɒnʃəs/",
+  "pos": "adj.",
+  "zh": "意识到的；有意识的；神志清醒的；刻意的",
+  "ko": "의식하는；자각하는；의식이 있는；의도적인",
+  "kor": "uisikaneun",
+  "mn": {
+   "r": "con(共同) + sci(知道) + -ous",
+   "d": "sci＝知道（science 科学）。be conscious of 意识到；make a conscious effort 刻意努力；health-conscious 注重健康的；consciousness n. 意识。",
+   "fam": [
+    "aware 意识到的",
+    "awake 醒着的",
+    "unconscious 无意识的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "More and more consumers are conscious of the environmental impact of plastic.",
+    "src": "雅思风格",
+    "zh": "越来越多的消费者意识到塑料对环境的影响。",
+    "ko": "점점 더 많은 소비자들이 플라스틱의 환경 영향을 의식하고 있다.",
+    "g": {
+     "more": "adj. 更多（more and more 越来越多）| 점점 더 많은",
+     "consumers": "n. 消费者（复数）| 소비자들",
+     "conscious": "adj. 意识到的 | 의식하는",
+     "environmental": "adj. 环境的 | 환경",
+     "impact": "n. 影响 | 영향",
+     "plastic": "n. 塑料 | 플라스틱"
+    },
+    "kg": {
+     "점점": "渐渐",
+     "더": "更",
+     "많은": "많다 + 은",
+     "소비자들이": "消费者们 + 이",
+     "플라스틱의": "塑料 + 의",
+     "환경": "环境",
+     "영향을": "影响 + 을",
+     "의식하고": "의식하다 + 고",
+     "있다": "在（进行）"
+    },
+    "gram": [
+     {
+      "t": "be conscious/aware of",
+      "d": "be conscious/aware of sth = 意识到……；-conscious 复合词 = 注重……的。",
+      "ex": [
+       {
+        "en": "I was aware of the danger.",
+        "zh": "我意识到了危险。",
+        "ko": "나는 그 위험을 알고 있었다."
+       },
+       {
+        "en": "She is very fashion-conscious.",
+        "zh": "她很注重时尚。",
+        "ko": "그녀는 패션에 매우 신경 쓴다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The patient is still conscious.",
+    "src": "",
+    "zh": "病人仍然神志清醒。",
+    "ko": "환자는 아직 의식이 있다.",
+    "g": {
+     "patient": "n. 病人 | 환자",
+     "still": "adv. 仍然 | 아직",
+     "conscious": "adj. 清醒的 | 의식이 있는"
+    },
+    "kg": {
+     "환자는": "患者 + 는",
+     "아직": "仍然",
+     "의식이": "意识 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "conscious effort",
+    "zh": "刻意的努力",
+    "ko": "의식적인 노력"
+   },
+   {
+    "en": "health-conscious",
+    "zh": "注重健康的",
+    "ko": "건강을 의식하는"
+   }
+  ]
+ },
+ {
+  "w": "reckon",
+  "ipa": "/ˈrekən/",
+  "pos": "v.",
+  "zh": "认为；估计；猜想；计算",
+  "ko": "생각하다；추정하다；계산하다",
+  "kor": "saenggakada",
+  "mn": {
+   "r": "古英语 gerecenian“清点、叙述”",
+   "d": "本义“清点、计算”→ 估计、认为（英式口语很常用）。I reckon … 我觉得……；be reckoned to be 被认为是；reckon on 指望。",
+   "fam": [
+    "think 认为",
+    "estimate 估计",
+    "calculate 计算"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I reckon it will take about two hours to get there by car.",
+    "src": "雅思风格",
+    "zh": "我估计开车去那里大约要两个小时。",
+    "ko": "차로 거기 가는 데 두 시간쯤 걸릴 것 같아.",
+    "g": {
+     "reckon": "v. 估计 | ~것 같다",
+     "take": "v. 花费（时间）| 걸리다",
+     "about": "adv. 大约 | ~쯤",
+     "two": "num. 二 | 두",
+     "hours": "n. 小时（复数）| 시간",
+     "there": "adv. 那里 | 거기",
+     "car": "n. 汽车 | 차"
+    },
+    "kg": {
+     "차로": "车 + 로",
+     "거기": "那里",
+     "가는": "가다 + 는",
+     "데": "在……方面",
+     "두": "两",
+     "시간쯤": "时间 + 쯤",
+     "걸릴": "걸리다 + ㄹ",
+     "것": "东西",
+     "같아": "같다（好像）"
+    },
+    "gram": [
+     {
+      "t": "It takes + 时间 + to do",
+      "d": "It takes (sb) + 时间 + to do sth = （某人）做某事花多少时间。",
+      "ex": [
+       {
+        "en": "It took me an hour to finish.",
+        "zh": "我花了一小时做完。",
+        "ko": "끝내는 데 한 시간 걸렸다."
+       },
+       {
+        "en": "How long does it take to walk?",
+        "zh": "走路要多久？",
+        "ko": "걸어서 얼마나 걸려?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_gatda",
+     "neun_de_space",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "He is reckoned to be the best.",
+    "src": "",
+    "zh": "他被认为是最棒的。",
+    "ko": "그는 최고로 꼽힌다.",
+    "g": {
+     "reckoned": "v. 认为（过去分词）| 꼽힌다",
+     "best": "adj. 最好的 | 최고"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "최고로": "最高 + 로",
+     "꼽힌다": "꼽다 被动 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "I reckon",
+    "zh": "我觉得",
+    "ko": "내 생각엔"
+   }
+  ]
+ },
+ {
+  "w": "deem",
+  "ipa": "/diːm/",
+  "pos": "v.",
+  "zh": "认为；视为；相信",
+  "ko": "여기다；간주하다",
+  "kor": "ganjuhada",
+  "mn": {
+   "r": "古英语 dēman“判决”",
+   "d": "doom（厄运、判决）同源 → 作出判断、认为。正式用语，常用被动：be deemed (to be) + adj./n.。",
+   "fam": [
+    "consider 认为",
+    "regard 看作",
+    "judge 判断"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The building was deemed unsafe after the earthquake and had to be closed.",
+    "src": "雅思风格",
+    "zh": "地震后这栋建筑被认定为不安全，不得不关闭。",
+    "ko": "그 건물은 지진 후 안전하지 않은 것으로 간주되어 폐쇄되어야 했다.",
+    "g": {
+     "building": "n. 建筑 | 건물",
+     "deemed": "v. 认为（过去分词）| 간주되다",
+     "unsafe": "adj. 不安全的 | 안전하지 않은",
+     "after": "prep. 在……之后 | ~후",
+     "earthquake": "n. 地震 | 지진",
+     "closed": "v. 关闭（过去分词）| 폐쇄되다"
+    },
+    "kg": {
+     "그": "那个",
+     "건물은": "建物 + 은",
+     "지진": "地震",
+     "후": "后",
+     "안전하지": "안전하다 + 지",
+     "않은": "않다 + 은",
+     "것으로": "것 + 으로",
+     "간주되어": "看做 + 되어",
+     "폐쇄되어야": "闭锁 + 되어야",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "deem/consider + 宾语 + adj.",
+      "d": "deem/consider sth (to be) + adj./n. = 认为……是……",
+      "ex": [
+       {
+        "en": "I consider it an honour.",
+        "zh": "我认为这是一种荣幸。",
+        "ko": "저는 그것을 영광으로 생각합니다."
+       },
+       {
+        "en": "Use whatever method you deem best.",
+        "zh": "用你认为最好的方法。",
+        "ko": "가장 좋다고 생각하는 방법을 써라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "n_hue",
+     "ji_anta",
+     "neun_geot"
+    ]
+   },
+   {
+    "en": "He was deemed a hero.",
+    "src": "",
+    "zh": "他被视为英雄。",
+    "ko": "그는 영웅으로 여겨졌다.",
+    "g": {
+     "deemed": "v. 视为（过去分词）| 여겨졌다",
+     "hero": "n. 英雄 | 영웅"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "영웅으로": "英雄 + 으로",
+     "여겨졌다": "여기다 被动 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "deem necessary",
+    "zh": "认为有必要",
+    "ko": "필요하다고 여기다"
+   }
+  ]
+ },
+ {
+  "w": "imply",
+  "ipa": "/ɪmˈplaɪ/",
+  "pos": "v.",
+  "zh": "暗示；意味着；必然包含",
+  "ko": "암시하다；의미하다；내포하다",
+  "kor": "amsihada",
+  "mn": {
+   "r": "im(向内) + ply(折叠)",
+   "d": "“把意思折叠在里面”＝暗示、隐含。implication n. 含义；影响。区分：speaker implies（说话人暗示），listener infers（听者推断）。雅思阅读“作者暗示”常用 imply。",
+   "fam": [
+    "suggest 暗示",
+    "indicate 表明",
+    "state 明说"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Are you implying that I made a mistake on purpose?",
+    "src": "雅思风格",
+    "zh": "你是在暗示我故意犯错吗？",
+    "ko": "내가 일부러 실수했다는 걸 암시하는 거야?",
+    "g": {
+     "implying": "v. 暗示（现在分词）| 암시하다",
+     "that": "conj. （引导从句）| ~는 걸",
+     "made": "v. 犯（make 过去式）| 했다",
+     "mistake": "n. 错误 | 실수",
+     "purpose": "n. 目的（on purpose 故意）| 일부러"
+    },
+    "kg": {
+     "내가": "我 + 가",
+     "일부러": "故意",
+     "실수했다는": "失手 + 했다는",
+     "걸": "것 + 을",
+     "암시하는": "암시하다 + 는",
+     "거야": "것 + 이야"
+    },
+    "gram": [
+     {
+      "t": "on purpose / by accident",
+      "d": "on purpose = 故意地；by accident/mistake = 偶然/错误地。",
+      "ex": [
+       {
+        "en": "He broke it on purpose.",
+        "zh": "他是故意打碎的。",
+        "ko": "그는 그것을 일부러 깼다."
+       },
+       {
+        "en": "I deleted the file by mistake.",
+        "zh": "我误删了文件。",
+        "ko": "나는 실수로 파일을 지웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Silence often implies agreement.",
+    "src": "",
+    "zh": "沉默往往意味着同意。",
+    "ko": "침묵은 종종 동의를 의미한다.",
+    "g": {
+     "silence": "n. 沉默 | 침묵",
+     "often": "adv. 往往 | 종종",
+     "implies": "v. 意味着 | 의미하다",
+     "agreement": "n. 同意 | 동의"
+    },
+    "kg": {
+     "침묵은": "沉默 + 은",
+     "종종": "往往",
+     "동의를": "同意 + 를",
+     "의미한다": "의미하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "imply that",
+    "zh": "暗示……",
+    "ko": "~를 암시하다"
+   }
+  ]
+ },
+ {
+  "w": "deliberate",
+  "ipa": "/dɪˈlɪbərət/ adj.; /dɪˈlɪbəreɪt/ v.",
+  "pos": "adj./v.",
+  "zh": "故意的；深思熟虑的；从容的；仔细考虑；商议",
+  "ko": "고의적인；신중한；숙고하다；심의하다",
+  "kor": "goeuijeogin",
+  "mn": {
+   "r": "de(加强) + liber(称量)",
+   "d": "拉丁语 libra“天平”（Libra 天秤座）：反复“称量”＝深思熟虑；想好了才做＝故意的。deliberately adv. 故意地；deliberation n. 审议。反义 accidental。",
+   "fam": [
+    "intentional 故意的",
+    "careful 谨慎的",
+    "accidental 意外的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The fire was not an accident; police believe it was a deliberate attack.",
+    "src": "雅思风格",
+    "zh": "这场火灾不是意外，警方认为是蓄意袭击。",
+    "ko": "그 화재는 사고가 아니었다. 경찰은 고의적인 공격이라고 본다.",
+    "g": {
+     "fire": "n. 火灾 | 화재",
+     "accident": "n. 意外 | 사고",
+     "police": "n. 警察 | 경찰",
+     "believe": "v. 认为 | 보다",
+     "deliberate": "adj. 故意的 | 고의적인",
+     "attack": "n. 袭击 | 공격"
+    },
+    "kg": {
+     "그": "那个",
+     "화재는": "火灾 + 는",
+     "사고가": "事故 + 가",
+     "아니었다": "不是 过去式",
+     "경찰은": "警察 + 은",
+     "고의적인": "故意的",
+     "공격이라고": "攻击 + 이라고",
+     "본다": "보다 现在时"
+    },
+    "gram": [
+     {
+      "t": "deliberately = on purpose",
+      "d": "deliberately/intentionally = 故意地；accidentally = 意外地。",
+      "ex": [
+       {
+        "en": "She deliberately ignored me.",
+        "zh": "她故意不理我。",
+        "ko": "그녀는 일부러 나를 무시했다."
+       },
+       {
+        "en": "I accidentally hit him.",
+        "zh": "我不小心碰到了他。",
+        "ko": "나는 실수로 그를 쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "past"
+    ]
+   },
+   {
+    "en": "The jury deliberated for two days.",
+    "src": "",
+    "zh": "陪审团商议了两天。",
+    "ko": "배심원단은 이틀 동안 심의했다.",
+    "g": {
+     "jury": "n. 陪审团 | 배심원단",
+     "deliberated": "v. 商议（过去式）| 심의했다",
+     "two": "num. 二 | 이틀",
+     "days": "n. 天（复数）| 동안"
+    },
+    "kg": {
+     "배심원단은": "陪审员团 + 은",
+     "이틀": "两天",
+     "동안": "期间",
+     "심의했다": "심의하다（审议）过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "deliberate attempt",
+    "zh": "蓄意的企图",
+    "ko": "고의적인 시도"
+   }
+  ]
+ },
+ {
+  "w": "represent",
+  "ipa": "/ˌreprɪˈzent/",
+  "pos": "v.",
+  "zh": "代表；表示；象征；描绘；相当于",
+  "ko": "대표하다；나타내다；상징하다；묘사하다",
+  "kor": "daepyohada",
+  "mn": {
+   "r": "re(再) + present(呈现)",
+   "d": "“再次呈现”＝代替出现＝代表；“再现”＝描绘、表示。representative n. 代表；representation n. 表现。图表作文：The red line represents … 红线表示……",
+   "fam": [
+    "stand for 代表",
+    "symbolise 象征",
+    "depict 描绘"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the graph, the blue bars represent the number of male students.",
+    "src": "雅思风格",
+    "zh": "图中蓝色柱条表示男生人数。",
+    "ko": "그래프에서 파란 막대는 남학생 수를 나타낸다.",
+    "g": {
+     "graph": "n. 图表 | 그래프",
+     "blue": "adj. 蓝色的 | 파란",
+     "bars": "n. 柱条（复数）| 막대",
+     "represent": "v. 表示 | 나타내다",
+     "number": "n. 数量 | 수",
+     "male": "adj. 男性的 | 남",
+     "students": "n. 学生（复数）| 학생"
+    },
+    "kg": {
+     "그래프에서": "图表 + 에서",
+     "파란": "蓝色的",
+     "막대는": "棒 + 는",
+     "남학생": "男学生",
+     "수를": "数 + 를",
+     "나타낸다": "나타내다（表示）现在时"
+    },
+    "gram": [
+     {
+      "t": "the number of / a number of",
+      "d": "the number of + 复数名词 = ……的数量（谓语单数）；a number of = 许多（谓语复数）。",
+      "ex": [
+       {
+        "en": "The number of cars is increasing.",
+        "zh": "汽车数量在增加。",
+        "ko": "자동차 수가 증가하고 있다."
+       },
+       {
+        "en": "A number of students were late.",
+        "zh": "许多学生迟到了。",
+        "ko": "많은 학생들이 지각했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She represented Korea at the Olympics.",
+    "src": "",
+    "zh": "她代表韩国参加了奥运会。",
+    "ko": "그녀는 올림픽에서 한국을 대표했다.",
+    "g": {
+     "represented": "v. 代表（过去式）| 대표했다",
+     "korea": "n. 韩国 | 한국",
+     "olympics": "n. 奥运会 | 올림픽"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "올림픽에서": "奥运会 + 에서",
+     "한국을": "韩国 + 을",
+     "대표했다": "대표하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "represent a country",
+    "zh": "代表国家",
+    "ko": "나라를 대표하다"
+   }
+  ]
+ },
+ {
+  "w": "insist",
+  "ipa": "/ɪnˈsɪst/",
+  "pos": "v.",
+  "zh": "坚持；坚决要求；坚称",
+  "ko": "고집하다；주장하다；강력히 요구하다",
+  "kor": "jujanghada",
+  "mn": {
+   "r": "in(在上) + sist(站)",
+   "d": "“站在上面不动”＝坚持。insist on (doing) sth 坚持（做）某事；insist that sb (should) do 坚决要求（虚拟语气）；insistence n.。",
+   "fam": [
+    "demand 要求",
+    "maintain 坚持认为",
+    "give up 放弃"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My parents insisted that I study medicine, but I wanted to be an artist.",
+    "src": "雅思风格",
+    "zh": "我父母坚持要我学医，但我想当艺术家。",
+    "ko": "부모님은 내가 의학을 공부해야 한다고 고집하셨지만 나는 예술가가 되고 싶었다.",
+    "g": {
+     "parents": "n. 父母（复数）| 부모님",
+     "insisted": "v. 坚持（过去式）| 고집하셨다",
+     "that": "conj. （引导从句）| ~고",
+     "study": "v. 学习 | 공부하다",
+     "medicine": "n. 医学 | 의학",
+     "wanted": "v. 想要（过去式）| 싶었다",
+     "artist": "n. 艺术家 | 예술가"
+    },
+    "kg": {
+     "부모님은": "父母 + 님 + 은",
+     "내가": "我 + 가",
+     "의학을": "医学 + 을",
+     "공부해야": "공부하다 + 여야",
+     "한다고": "하다 + ㄴ다고",
+     "고집하셨지만": "固执 + 하셨다 + 지만",
+     "나는": "我 + 는",
+     "예술가가": "艺术家 + 가",
+     "되고": "되다 + 고",
+     "싶었다": "싶다 过去式"
+    },
+    "gram": [
+     {
+      "t": "insist that + (should) do",
+      "d": "“坚决要求”时从句用虚拟语气（should）+ 动词原形：insist that he (should) go。",
+      "ex": [
+       {
+        "en": "She insisted that he leave.",
+        "zh": "她坚决要求他离开。",
+        "ko": "그녀는 그가 떠나야 한다고 고집했다."
+       },
+       {
+        "en": "He insisted on paying.",
+        "zh": "他坚持要付钱。",
+        "ko": "그는 자기가 내겠다고 고집했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "go_sipda",
+     "jiman",
+     "dago"
+    ]
+   },
+   {
+    "en": "He insists he is innocent.",
+    "src": "",
+    "zh": "他坚称自己是无辜的。",
+    "ko": "그는 자신이 결백하다고 주장한다.",
+    "g": {
+     "insists": "v. 坚称 | 주장하다",
+     "innocent": "adj. 无辜的 | 결백한"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "자신이": "自身 + 이",
+     "결백하다고": "洁白（无辜）+ 하다고",
+     "주장한다": "주장하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "insist on",
+    "zh": "坚持",
+    "ko": "~을 고집하다"
+   }
+  ]
+ },
+ {
+  "w": "persist",
+  "ipa": "/pəˈsɪst/",
+  "pos": "v.",
+  "zh": "坚持不懈；执意；持续存在",
+  "ko": "고집하다；끈질기게 계속하다；지속되다",
+  "kor": "jisokdoeda",
+  "mn": {
+   "r": "per(始终) + sist(站)",
+   "d": "“一直站着”＝坚持、持续。persist in (doing) sth 执意做；persistent adj. 坚持不懈的；持续的；persistence n. 毅力。",
+   "fam": [
+    "continue 继续",
+    "persevere 坚持",
+    "stop 停止"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If the pain persists for more than three days, see a doctor.",
+    "src": "雅思风格",
+    "zh": "如果疼痛持续三天以上，就去看医生。",
+    "ko": "통증이 3일 이상 지속되면 병원에 가라.",
+    "g": {
+     "pain": "n. 疼痛 | 통증",
+     "persists": "v. 持续 | 지속되다",
+     "more": "adj. 更多（more than 超过）| 이상",
+     "than": "conj. 比 | ~보다",
+     "three": "num. 三 | 3",
+     "days": "n. 天（复数）| 일",
+     "doctor": "n. 医生 | 병원"
+    },
+    "kg": {
+     "통증이": "痛症 + 이",
+     "3일": "三天",
+     "이상": "以上",
+     "지속되면": "持续 + 되면",
+     "병원에": "病院 + 에",
+     "가라": "가다 + 라"
+    },
+    "gram": [
+     {
+      "t": "persist in vs insist on",
+      "d": "persist in doing = 执意继续做（常含贬义）；insist on doing = 坚持要做。",
+      "ex": [
+       {
+        "en": "He persisted in lying.",
+        "zh": "他执意撒谎。",
+        "ko": "그는 계속 거짓말을 고집했다."
+       },
+       {
+        "en": "She insisted on coming.",
+        "zh": "她坚持要来。",
+        "ko": "그녀는 오겠다고 고집했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "ga_ra",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Keep trying and persist.",
+    "src": "",
+    "zh": "继续努力，坚持下去。",
+    "ko": "계속 노력하고 끈질기게 버텨라.",
+    "g": {
+     "keep": "v. 继续 | 계속",
+     "trying": "v. 努力（动名词）| 노력하다",
+     "persist": "v. 坚持 | 버티다"
+    },
+    "kg": {
+     "계속": "继续",
+     "노력하고": "努力 + 하고",
+     "끈질기게": "坚韧地",
+     "버텨라": "버티다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "p_wa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "persist in",
+    "zh": "坚持；执意",
+    "ko": "~을 고집하다"
+   }
+  ]
+ },
+ {
+  "w": "understand",
+  "ipa": "/ˌʌndəˈstænd/",
+  "pos": "v.",
+  "zh": "理解；明白；懂得；获悉",
+  "ko": "이해하다；알다；알아듣다",
+  "kor": "ihaehada",
+  "mn": {
+   "r": "under(在下) + stand(站)",
+   "d": "“站在下面（深入其中）”＝理解。understanding n. 理解；谅解；adj. 体谅的；misunderstand 误解。I understand that … 我听说……",
+   "fam": [
+    "comprehend 理解",
+    "grasp 领会",
+    "realise 意识到"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I don't understand why so many people waste food when others are starving.",
+    "src": "雅思风格",
+    "zh": "我不明白为什么在别人挨饿的时候，那么多人却浪费食物。",
+    "ko": "다른 사람들이 굶주리고 있는데 왜 그렇게 많은 사람들이 음식을 낭비하는지 이해할 수 없다.",
+    "g": {
+     "understand": "v. 理解 | 이해하다",
+     "many": "adj. 许多 | 많은",
+     "people": "n. 人们 | 사람들",
+     "waste": "v. 浪费 | 낭비하다",
+     "food": "n. 食物 | 음식",
+     "when": "conj. 当……时 | ~는데",
+     "others": "pron. 别人 | 다른 사람들",
+     "starving": "v. 挨饿（现在分词）| 굶주리다"
+    },
+    "kg": {
+     "다른": "其他的",
+     "사람들이": "人们 + 이",
+     "굶주리고": "굶주리다 + 고",
+     "있는데": "있다 + 는데",
+     "왜": "为什么",
+     "그렇게": "那样",
+     "많은": "많다 + 은",
+     "음식을": "饮食 + 을",
+     "낭비하는지": "浪费 + 하는지",
+     "이해할": "이해하다 + ㄹ",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "understand + 疑问词从句",
+      "d": "understand why/how/what … = 明白为什么/怎样/什么……（陈述语序）。",
+      "ex": [
+       {
+        "en": "I understand how you feel.",
+        "zh": "我理解你的感受。",
+        "ko": "네 기분 이해해."
+       },
+       {
+        "en": "Do you understand what I mean?",
+        "zh": "你明白我的意思吗？",
+        "ko": "내 말 무슨 뜻인지 알겠어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "go_itda",
+     "ji_whether",
+     "neunde"
+    ]
+   },
+   {
+    "en": "Sorry, I don't understand.",
+    "src": "",
+    "zh": "对不起，我没听懂。",
+    "ko": "죄송해요, 잘 모르겠어요.",
+    "g": {
+     "sorry": "adj. 抱歉的 | 죄송해요",
+     "understand": "v. 懂 | 알다"
+    },
+    "kg": {
+     "죄송해요": "罪悚（抱歉）",
+     "잘": "好",
+     "모르겠어요": "모르다 + 겠어요"
+    },
+    "gram": [],
+    "kgr": [
+     "gess",
+     "yo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make oneself understood",
+    "zh": "使别人理解自己",
+    "ko": "자기 말을 이해시키다"
+   }
+  ]
+ },
+ {
+  "w": "comprehend",
+  "ipa": "/ˌkɒmprɪˈhend/",
+  "pos": "v.",
+  "zh": "理解；领会；包含",
+  "ko": "이해하다；파악하다；포함하다",
+  "kor": "pahakada",
+  "mn": {
+   "r": "com(完全) + prehend(抓住)",
+   "d": "“完全抓住”＝领会、理解。comprehension n. 理解（reading comprehension 阅读理解）；comprehensive adj. 全面的；综合的。",
+   "fam": [
+    "understand 理解",
+    "grasp 领会",
+    "misunderstand 误解"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is difficult for us to comprehend the size of the universe.",
+    "src": "雅思风格",
+    "zh": "我们很难理解宇宙之大。",
+    "ko": "우리가 우주의 크기를 이해하기는 어렵다.",
+    "g": {
+     "difficult": "adj. 困难的 | 어려운",
+     "comprehend": "v. 理解 | 이해하다",
+     "size": "n. 大小 | 크기",
+     "universe": "n. 宇宙 | 우주"
+    },
+    "kg": {
+     "우리가": "我们 + 가",
+     "우주의": "宇宙 + 의",
+     "크기를": "大小 + 를",
+     "이해하기는": "이해하다 + 기 + 는",
+     "어렵다": "难"
+    },
+    "gram": [
+     {
+      "t": "It is + adj. + for sb + to do",
+      "d": "It is difficult/easy for sb to do sth = 对某人来说做某事难/容易。",
+      "ex": [
+       {
+        "en": "It's hard for me to say no.",
+        "zh": "我很难拒绝。",
+        "ko": "나는 거절하기 어렵다."
+       },
+       {
+        "en": "It's easy for kids to learn languages.",
+        "zh": "孩子学语言很容易。",
+        "ko": "아이들은 언어를 쉽게 배운다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He failed to comprehend the danger.",
+    "src": "",
+    "zh": "他没能领会到危险。",
+    "ko": "그는 위험을 파악하지 못했다.",
+    "g": {
+     "failed": "v. 未能（fail to）| 못했다",
+     "comprehend": "v. 领会 | 파악하다",
+     "danger": "n. 危险 | 위험"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "위험을": "危险 + 을",
+     "파악하지": "把握 + 하지",
+     "못했다": "못하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reading comprehension",
+    "zh": "阅读理解",
+    "ko": "독해"
+   }
+  ]
+ },
+ {
+  "w": "analyse",
+  "ipa": "/ˈænəlaɪz/",
+  "pos": "v.",
+  "zh": "分析；分解；研究",
+  "ko": "분석하다；검토하다",
+  "kor": "bunseokada",
+  "mn": {
+   "r": "ana(彻底) + lyse(松开)",
+   "d": "希腊语 analyein“彻底松开”＝分解、分析。美式 analyze；analysis n.（复数 analyses）；analyst n. 分析师；analytical adj. 分析的。",
+   "fam": [
+    "examine 检查",
+    "study 研究",
+    "evaluate 评估"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The researchers analysed data from over 5,000 patients.",
+    "src": "雅思风格",
+    "zh": "研究人员分析了五千多名患者的数据。",
+    "ko": "연구원들은 5,000명이 넘는 환자의 데이터를 분석했다.",
+    "g": {
+     "researchers": "n. 研究人员（复数）| 연구원들",
+     "analysed": "v. 分析（过去式）| 분석했다",
+     "data": "n. 数据 | 데이터",
+     "from": "prep. 来自 | ~의",
+     "over": "prep. 超过 | ~넘는",
+     "5,000": "num. 五千 | 5,000",
+     "patients": "n. 患者（复数）| 환자"
+    },
+    "kg": {
+     "연구원들은": "研究员们 + 은",
+     "5,000명이": "五千名 + 이",
+     "넘는": "넘다 + 는",
+     "환자의": "患者 + 의",
+     "데이터를": "数据 + 를",
+     "분석했다": "분석하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "data 的单复数",
+      "d": "data 原为 datum 的复数，正式文体谓语可用复数，日常也常用单数。",
+      "ex": [
+       {
+        "en": "The data show a clear trend.",
+        "zh": "数据显示出明显的趋势。",
+        "ko": "데이터는 뚜렷한 추세를 보여 준다."
+       },
+       {
+        "en": "This data is useful.",
+        "zh": "这些数据很有用。",
+        "ko": "이 데이터는 유용하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's analyse the problem.",
+    "src": "",
+    "zh": "我们来分析一下问题。",
+    "ko": "문제를 분석해 보자.",
+    "g": {
+     "analyse": "v. 分析 | 분석하다",
+     "problem": "n. 问题 | 문제"
+    },
+    "kg": {
+     "문제를": "问题 + 를",
+     "분석해": "분석하다 + 여",
+     "보자": "보다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "analyse data",
+    "zh": "分析数据",
+    "ko": "데이터를 분석하다"
+   }
+  ]
+ },
+ {
+  "w": "diagnose",
+  "ipa": "/ˈdaɪəɡnəʊz/",
+  "pos": "v.",
+  "zh": "诊断；判断（问题）",
+  "ko": "진단하다；원인을 밝히다",
+  "kor": "jindanhada",
+  "mn": {
+   "r": "dia(穿过) + gnose(知道)",
+   "d": "“看穿而知道”＝诊断。gnos＝知道（agnostic 不可知论者）。be diagnosed with 被诊断患有；diagnosis n. 诊断（复数 diagnoses）。",
+   "fam": [
+    "identify 识别",
+    "detect 发现",
+    "treat 治疗"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She was diagnosed with diabetes at the age of twelve.",
+    "src": "雅思风格",
+    "zh": "她十二岁时被诊断出患有糖尿病。",
+    "ko": "그녀는 열두 살에 당뇨병 진단을 받았다.",
+    "g": {
+     "diagnosed": "v. 诊断（过去分词）| 진단을 받았다",
+     "diabetes": "n. 糖尿病 | 당뇨병",
+     "age": "n. 年龄 | 살",
+     "twelve": "num. 十二 | 열두"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "열두": "十二",
+     "살에": "岁 + 에",
+     "당뇨병": "糖尿病",
+     "진단을": "诊断 + 을",
+     "받았다": "받다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be diagnosed with",
+      "d": "be diagnosed with + 疾病 = 被诊断患有……",
+      "ex": [
+       {
+        "en": "He was diagnosed with cancer.",
+        "zh": "他被诊断出癌症。",
+        "ko": "그는 암 진단을 받았다."
+       },
+       {
+        "en": "Many children are diagnosed with ADHD.",
+        "zh": "许多孩子被诊断为多动症。",
+        "ko": "많은 아이들이 ADHD 진단을 받는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The mechanic diagnosed the fault quickly.",
+    "src": "",
+    "zh": "机修工很快找到了故障原因。",
+    "ko": "정비공은 고장 원인을 빨리 찾아냈다.",
+    "g": {
+     "mechanic": "n. 机修工 | 정비공",
+     "diagnosed": "v. 判断（过去式）| 찾아냈다",
+     "fault": "n. 故障 | 고장",
+     "quickly": "adv. 迅速地 | 빨리"
+    },
+    "kg": {
+     "정비공은": "整备工 + 은",
+     "고장": "故障",
+     "원인을": "原因 + 을",
+     "빨리": "快",
+     "찾아냈다": "찾아내다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be diagnosed with",
+    "zh": "被诊断患有",
+    "ko": "~ 진단을 받다"
+   }
+  ]
+ },
+ {
+  "w": "infer",
+  "ipa": "/ɪnˈfɜː(r)/",
+  "pos": "v.",
+  "zh": "推断；推论；暗示",
+  "ko": "추론하다；추론해 내다",
+  "kor": "churonhada",
+  "mn": {
+   "r": "in(向内) + fer(带)",
+   "d": "“把结论带进来”＝推断。infer A from B 从 B 推断出 A；inference n. 推论。雅思阅读：What can be inferred from paragraph C? 从 C 段可以推断出什么？",
+   "fam": [
+    "deduce 推断",
+    "conclude 得出结论",
+    "imply 暗示"
+   ]
+  },
+  "ex": [
+   {
+    "en": "What can we infer from the writer's description of the town?",
+    "src": "雅思风格",
+    "zh": "从作者对小镇的描述中，我们能推断出什么？",
+    "ko": "작가의 마을 묘사로부터 우리는 무엇을 추론할 수 있는가?",
+    "g": {
+     "what": "pron. 什么 | 무엇",
+     "infer": "v. 推断 | 추론하다",
+     "from": "prep. 从 | ~로부터",
+     "writer's": "n. 作者的 | 작가의",
+     "description": "n. 描述 | 묘사",
+     "town": "n. 小镇 | 마을"
+    },
+    "kg": {
+     "작가의": "作家 + 의",
+     "마을": "村镇",
+     "묘사로부터": "描写 + 로부터",
+     "우리는": "我们 + 는",
+     "무엇을": "什么 + 을",
+     "추론할": "추론하다 + ㄹ",
+     "수": "可能",
+     "있는가": "있다 + 는가"
+    },
+    "gram": [
+     {
+      "t": "infer A from B",
+      "d": "infer sth from sth = 从……推断出……；同义 deduce/conclude from。",
+      "ex": [
+       {
+        "en": "I inferred from his smile that he agreed.",
+        "zh": "我从他的微笑推断他同意了。",
+        "ko": "그의 미소로 보아 동의했다고 추론했다."
+       },
+       {
+        "en": "What do you conclude from this?",
+        "zh": "你从中得出什么结论？",
+        "ko": "이것으로부터 어떤 결론을 내리나요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The answer can be inferred.",
+    "src": "",
+    "zh": "答案可以推断出来。",
+    "ko": "답은 추론할 수 있다.",
+    "g": {
+     "answer": "n. 答案 | 답",
+     "inferred": "v. 推断（过去分词）| 추론하다"
+    },
+    "kg": {
+     "답은": "答 + 은",
+     "추론할": "추론하다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "infer from",
+    "zh": "从……推断",
+    "ko": "~로부터 추론하다"
+   }
+  ]
+ }
+]
