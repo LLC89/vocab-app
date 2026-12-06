@@ -1,0 +1,2297 @@
+[
+ {
+  "w": "handwriting",
+  "ipa": "/ˈhændraɪtɪŋ/",
+  "pos": "n.",
+  "zh": "笔迹；手写；书法",
+  "ko": "필체；손글씨；육필",
+  "kor": "pilche",
+  "mn": {
+   "r": "hand(手) + writing(书写)",
+   "d": "“用手写的字”＝笔迹。neat/messy handwriting 工整/潦草的字迹；handwritten adj. 手写的。",
+   "fam": [
+    "script 手迹",
+    "calligraphy 书法",
+    "typing 打字"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some teachers worry that children's handwriting is getting worse because they type so much.",
+    "src": "雅思风格",
+    "zh": "一些老师担心，孩子们因为打字太多，字写得越来越差。",
+    "ko": "일부 교사들은 아이들이 타자를 너무 많이 쳐서 필체가 나빠지고 있다고 걱정한다.",
+    "g": {
+     "some": "det. 一些 | 일부",
+     "teachers": "n. 老师（复数）| 교사들",
+     "worry": "v. 担心 | 걱정하다",
+     "children's": "n. 孩子们的 | 아이들",
+     "handwriting": "n. 笔迹 | 필체",
+     "getting": "v. 变得（现在分词）| ~고 있다",
+     "worse": "adj. 更差的 | 나빠지다",
+     "because": "conj. 因为 | ~서",
+     "type": "v. 打字 | 타자를 치다",
+     "much": "adv. 很多 | 많이"
+    },
+    "kg": {
+     "일부": "一部分",
+     "교사들은": "教师们 + 은",
+     "아이들이": "孩子们 + 이",
+     "타자를": "打字 + 를",
+     "너무": "太",
+     "많이": "많다 → 副词",
+     "쳐서": "치다 + 어서",
+     "필체가": "笔体 + 가",
+     "나빠지고": "나빠지다 + 고",
+     "있다고": "있다 + 다고",
+     "걱정한다": "担心 + 한다"
+    },
+    "gram": [
+     {
+      "t": "get + 比较级",
+      "d": "get worse/better/bigger = 变得更差/更好/更大（表变化过程）。",
+      "ex": [
+       {
+        "en": "The weather is getting colder.",
+        "zh": "天气越来越冷了。",
+        "ko": "날씨가 점점 추워지고 있다."
+       },
+       {
+        "en": "His English got better quickly.",
+        "zh": "他的英语进步很快。",
+        "ko": "그의 영어 실력이 빨리 늘었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "eoseo",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "I can't read your handwriting.",
+    "src": "",
+    "zh": "我看不懂你的字。",
+    "ko": "네 글씨를 못 알아보겠어.",
+    "g": {
+     "read": "v. 认读 | 알아보다",
+     "your": "pron. 你的 | 네",
+     "handwriting": "n. 字迹 | 글씨"
+    },
+    "kg": {
+     "네": "你的",
+     "글씨를": "字 + 를",
+     "못": "不能",
+     "알아보겠어": "알아보다 + 겠어"
+    },
+    "gram": [],
+    "kgr": [
+     "gess",
+     "an_mot",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "neat handwriting",
+    "zh": "工整的字迹",
+    "ko": "깔끔한 글씨"
+   }
+  ]
+ },
+ {
+  "w": "language",
+  "ipa": "/ˈlæŋɡwɪdʒ/",
+  "pos": "n.",
+  "zh": "语言；语言文字；用语；措辞",
+  "ko": "언어；말；말투",
+  "kor": "eoneo",
+  "mn": {
+   "r": "拉丁语 lingua“舌头”",
+   "d": "lingu＝舌头 → 语言（linguist 语言学家、bilingual 双语的）。mother tongue/first language 母语；body language 肢体语言；bad language 粗话。",
+   "fam": [
+    "tongue 语言",
+    "speech 言语",
+    "dialect 方言"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Learning a second language at an early age can improve children's memory.",
+    "src": "雅思风格",
+    "zh": "从小学习第二语言能提高儿童的记忆力。",
+    "ko": "어린 나이에 제2 외국어를 배우면 아이들의 기억력이 향상될 수 있다.",
+    "g": {
+     "learning": "v. 学习（动名词）| 배우면",
+     "second": "adj. 第二的 | 제2",
+     "language": "n. 语言 | 외국어",
+     "early": "adj. 早的 | 어린",
+     "age": "n. 年龄 | 나이",
+     "improve": "v. 提高 | 향상되다",
+     "children's": "n. 儿童的 | 아이들의",
+     "memory": "n. 记忆力 | 기억력"
+    },
+    "kg": {
+     "어린": "年幼的",
+     "나이에": "年龄 + 에",
+     "제2": "第二",
+     "외국어를": "外国语 + 를",
+     "배우면": "배우다 + 면",
+     "아이들의": "孩子们 + 의",
+     "기억력이": "记忆力 + 이",
+     "향상될": "向上 + 될",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "动名词作主语",
+      "d": "Learning a language is … = 学语言是……（V-ing 作主语，谓语用单数）。",
+      "ex": [
+       {
+        "en": "Swimming is good exercise.",
+        "zh": "游泳是很好的运动。",
+        "ko": "수영은 좋은 운동이다."
+       },
+       {
+        "en": "Reading books helps you relax.",
+        "zh": "读书帮你放松。",
+        "ko": "책을 읽으면 긴장이 풀린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Body language says a lot.",
+    "src": "",
+    "zh": "肢体语言很能说明问题。",
+    "ko": "몸짓 언어는 많은 것을 말해 준다.",
+    "g": {
+     "body": "n. 身体 | 몸짓",
+     "language": "n. 语言 | 언어",
+     "says": "v. 说明 | 말해 주다",
+     "lot": "n. 许多 | 많은 것"
+    },
+    "kg": {
+     "몸짓": "身体动作",
+     "언어는": "语言 + 는",
+     "많은": "많다 + 은",
+     "것을": "것 + 을",
+     "말해": "말하다 + 여",
+     "준다": "주다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "body language",
+    "zh": "肢体语言",
+    "ko": "몸짓 언어"
+   },
+   {
+    "en": "first language",
+    "zh": "母语",
+    "ko": "모국어"
+   }
+  ]
+ },
+ {
+  "w": "symbol",
+  "ipa": "/ˈsɪmbl/",
+  "pos": "n.",
+  "zh": "象征；标志；符号",
+  "ko": "상징；기호；표상",
+  "kor": "sangjing",
+  "mn": {
+   "r": "sym(一起) + bol(扔)",
+   "d": "希腊语 symbolon：把信物“扔在一起”对合以验证身份 → 符号、象征。a symbol of peace 和平的象征；chemical symbol 化学符号；symbolic adj. 象征性的；symbolise v. 象征。",
+   "fam": [
+    "sign 符号",
+    "emblem 徽章",
+    "token 象征"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The dove is widely recognised as a symbol of peace.",
+    "src": "雅思风格",
+    "zh": "鸽子被普遍认为是和平的象征。",
+    "ko": "비둘기는 평화의 상징으로 널리 인식된다.",
+    "g": {
+     "dove": "n. 鸽子 | 비둘기",
+     "widely": "adv. 广泛地 | 널리",
+     "recognised": "v. 认为（过去分词）| 인식되다",
+     "symbol": "n. 象征 | 상징",
+     "peace": "n. 和平 | 평화"
+    },
+    "kg": {
+     "비둘기는": "鸽子 + 는",
+     "평화의": "和平 + 의",
+     "상징으로": "象征 + 으로",
+     "널리": "广泛地",
+     "인식된다": "认识 + 된다"
+    },
+    "gram": [
+     {
+      "t": "be recognised as",
+      "d": "be recognised/regarded/seen as = 被认为是……",
+      "ex": [
+       {
+        "en": "He is regarded as a genius.",
+        "zh": "他被视为天才。",
+        "ko": "그는 천재로 여겨진다."
+       },
+       {
+        "en": "It is seen as a sign of luck.",
+        "zh": "它被看作好运的标志。",
+        "ko": "그것은 행운의 징조로 여겨진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "What does this symbol mean?",
+    "src": "",
+    "zh": "这个符号是什么意思？",
+    "ko": "이 기호는 무슨 뜻이야?",
+    "g": {
+     "symbol": "n. 符号 | 기호",
+     "mean": "v. 意思是 | 뜻"
+    },
+    "kg": {
+     "이": "这",
+     "기호는": "记号 + 는",
+     "무슨": "什么",
+     "뜻이야": "意思 + 이야"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a symbol of peace",
+    "zh": "和平的象征",
+    "ko": "평화의 상징"
+   }
+  ]
+ },
+ {
+  "w": "sign",
+  "ipa": "/saɪn/",
+  "pos": "n./v.",
+  "zh": "标志；迹象；手势；签名；签署",
+  "ko": "표지판；징후；신호；서명하다",
+  "kor": "pyojipan",
+  "mn": {
+   "r": "拉丁语 signum“标记”",
+   "d": "g 不发音；signature n. 签名（g 发音）。road sign 路标；a sign of 迹象；sign language 手语；sign a contract 签合同；sign up 报名。",
+   "fam": [
+    "signal 信号",
+    "symbol 符号",
+    "indication 迹象"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A high temperature is often the first sign of an infection.",
+    "src": "雅思风格",
+    "zh": "发高烧往往是感染的最初迹象。",
+    "ko": "고열은 흔히 감염의 첫 번째 징후이다.",
+    "g": {
+     "high": "adj. 高的 | 고",
+     "temperature": "n. 体温 | 열",
+     "often": "adv. 往往 | 흔히",
+     "first": "adj. 最初的 | 첫 번째",
+     "sign": "n. 迹象 | 징후",
+     "infection": "n. 感染 | 감염"
+    },
+    "kg": {
+     "고열은": "高热 + 은",
+     "흔히": "常常",
+     "감염의": "感染 + 의",
+     "첫": "第一",
+     "번째": "第……个",
+     "징후이다": "征候 + 이다"
+    },
+    "gram": [
+     {
+      "t": "sign up for",
+      "d": "sign up (for sth) = 报名参加；sign in/out = 登录/签退。",
+      "ex": [
+       {
+        "en": "I signed up for a yoga class.",
+        "zh": "我报名了瑜伽课。",
+        "ko": "요가 수업에 등록했다."
+       },
+       {
+        "en": "Please sign in first.",
+        "zh": "请先登录。",
+        "ko": "먼저 로그인하세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "Please sign here.",
+    "src": "",
+    "zh": "请在这里签名。",
+    "ko": "여기에 서명해 주세요.",
+    "g": {
+     "please": "adv. 请 | ~주세요",
+     "sign": "v. 签名 | 서명하다",
+     "here": "adv. 这里 | 여기"
+    },
+    "kg": {
+     "여기에": "这里 + 에",
+     "서명해": "署名 + 해",
+     "주세요": "주다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "road sign",
+    "zh": "路标",
+    "ko": "도로 표지판"
+   },
+   {
+    "en": "sign language",
+    "zh": "手语",
+    "ko": "수화"
+   }
+  ]
+ },
+ {
+  "w": "gesture",
+  "ipa": "/ˈdʒestʃə(r)/",
+  "pos": "n./v.",
+  "zh": "手势；姿态；表示；做手势",
+  "ko": "몸짓；제스처；표시；손짓하다",
+  "kor": "momjit",
+  "mn": {
+   "r": "拉丁语 gerere“举止；进行”",
+   "d": "gest＝带来、进行（digest 消化、suggest 建议）。make a gesture 做手势；a gesture of goodwill 善意的表示。",
+   "fam": [
+    "sign 手势",
+    "signal 信号",
+    "motion 动作"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The same gesture can have completely different meanings in different cultures.",
+    "src": "雅思风格",
+    "zh": "同一个手势在不同文化中可能有完全不同的含义。",
+    "ko": "같은 몸짓도 문화에 따라 완전히 다른 의미를 가질 수 있다.",
+    "g": {
+     "same": "adj. 相同的 | 같은",
+     "gesture": "n. 手势 | 몸짓",
+     "completely": "adv. 完全地 | 완전히",
+     "different": "adj. 不同的 | 다른",
+     "meanings": "n. 含义（复数）| 의미",
+     "cultures": "n. 文化（复数）| 문화"
+    },
+    "kg": {
+     "같은": "相同的",
+     "몸짓도": "动作 + 도",
+     "문화에": "文化 + 에",
+     "따라": "根据",
+     "완전히": "完全地",
+     "다른": "不同的",
+     "의미를": "意味 + 를",
+     "가질": "가지다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "the same … as",
+      "d": "the same + n. (as …) = 与……相同的……",
+      "ex": [
+       {
+        "en": "She has the same bag as me.",
+        "zh": "她和我有一样的包。",
+        "ko": "그녀는 나와 같은 가방을 가지고 있다."
+       },
+       {
+        "en": "We live in the same town.",
+        "zh": "我们住在同一个镇。",
+        "ko": "우리는 같은 동네에 산다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "e_ttara",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Flowers were a kind gesture.",
+    "src": "",
+    "zh": "送花是一种友善的表示。",
+    "ko": "꽃은 친절한 표시였다.",
+    "g": {
+     "flowers": "n. 花（复数）| 꽃",
+     "kind": "adj. 友善的 | 친절한",
+     "gesture": "n. 表示 | 표시"
+    },
+    "kg": {
+     "꽃은": "花 + 은",
+     "친절한": "亲切的",
+     "표시였다": "表示 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a gesture of goodwill",
+    "zh": "善意的表示",
+    "ko": "호의의 표시"
+   }
+  ]
+ },
+ {
+  "w": "pictograph",
+  "ipa": "/ˈpɪktəɡrɑːf/",
+  "pos": "n.",
+  "zh": "象形文字；图画文字；象形图",
+  "ko": "상형 문자；그림 문자",
+  "kor": "sanghyeong munja",
+  "mn": {
+   "r": "picto(图画) + graph(写)",
+   "d": "picture 图画 + graph 写 → 用图画写的字。同义 pictogram。汉字“日、月、山”就是 pictographs。",
+   "fam": [
+    "hieroglyph 象形文字",
+    "character 字",
+    "alphabet 字母"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many early Chinese characters began as simple pictographs of objects like the sun and mountains.",
+    "src": "雅思风格",
+    "zh": "许多早期汉字最初是太阳、山之类物体的简单象形图。",
+    "ko": "많은 초기 한자는 해와 산 같은 사물을 본뜬 간단한 상형 문자에서 시작되었다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "early": "adj. 早期的 | 초기",
+     "chinese": "adj. 中国的 | 한",
+     "characters": "n. 文字（复数）| 자",
+     "began": "v. 开始（begin 过去式）| 시작되었다",
+     "simple": "adj. 简单的 | 간단한",
+     "pictographs": "n. 象形文字（复数）| 상형 문자",
+     "objects": "n. 物体（复数）| 사물",
+     "like": "prep. 像 | ~같은",
+     "sun": "n. 太阳 | 해",
+     "mountains": "n. 山（复数）| 산"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "초기": "初期",
+     "한자는": "汉字 + 는",
+     "해와": "太阳 + 와",
+     "산": "山",
+     "같은": "像……的",
+     "사물을": "事物 + 을",
+     "본뜬": "본뜨다 + ㄴ",
+     "간단한": "简单的",
+     "상형": "象形",
+     "문자에서": "文字 + 에서",
+     "시작되었다": "开始 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "begin as",
+      "d": "begin/start as + n. = 起初是……",
+      "ex": [
+       {
+        "en": "The company began as a small shop.",
+        "zh": "公司起初只是一家小店。",
+        "ko": "그 회사는 작은 가게로 시작했다."
+       },
+       {
+        "en": "He started as a waiter.",
+        "zh": "他从服务员做起。",
+        "ko": "그는 웨이터로 시작했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "This pictograph means \"water\".",
+    "src": "",
+    "zh": "这个象形字表示“水”。",
+    "ko": "이 상형 문자는 \"물\"을 뜻한다.",
+    "g": {
+     "pictograph": "n. 象形字 | 상형 문자",
+     "means": "v. 意思是 | 뜻하다",
+     "water": "n. 水 | 물"
+    },
+    "kg": {
+     "이": "这",
+     "상형": "象形",
+     "문자는": "文字 + 는",
+     "물을": "水 + 을",
+     "뜻한다": "뜻하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ancient pictographs",
+    "zh": "古代象形文字",
+    "ko": "고대 상형 문자"
+   }
+  ]
+ },
+ {
+  "w": "wedge",
+  "ipa": "/wedʒ/",
+  "pos": "n./v.",
+  "zh": "楔子；楔形物；把……楔住；挤入",
+  "ko": "쐐기；쐐기 모양；쐐기로 고정하다；끼워 넣다",
+  "kor": "ssaegi",
+  "mn": {
+   "r": "古英语 wecg",
+   "d": "楔子＝一头厚一头尖的木块/金属块。cuneiform（楔形文字）就是 wedge-shaped writing；a wedge of cheese 一块楔形奶酪；drive a wedge between 离间。",
+   "fam": [
+    "block 块",
+    "chock 垫木",
+    "cuneiform 楔形文字"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The ancient Sumerians pressed wedge-shaped marks into clay to record information.",
+    "src": "雅思风格",
+    "zh": "古代苏美尔人把楔形符号压在黏土上来记录信息。",
+    "ko": "고대 수메르인들은 정보를 기록하기 위해 점토에 쐐기 모양의 자국을 눌러 새겼다.",
+    "g": {
+     "ancient": "adj. 古代的 | 고대",
+     "sumerians": "n. 苏美尔人 | 수메르인들",
+     "pressed": "v. 压（过去式）| 눌러 새겼다",
+     "wedge-shaped": "adj. 楔形的 | 쐐기 모양의",
+     "marks": "n. 记号（复数）| 자국",
+     "clay": "n. 黏土 | 점토",
+     "record": "v. 记录 | 기록하다",
+     "information": "n. 信息 | 정보"
+    },
+    "kg": {
+     "고대": "古代",
+     "수메르인들은": "苏美尔人们 + 은",
+     "정보를": "情报 + 를",
+     "기록하기": "记录 + 하기",
+     "위해": "为了",
+     "점토에": "粘土 + 에",
+     "쐐기": "楔子",
+     "모양의": "模样 + 의",
+     "자국을": "痕迹 + 을",
+     "눌러": "누르다 + 어",
+     "새겼다": "새기다 过去式"
+    },
+    "gram": [
+     {
+      "t": "n. + -shaped",
+      "d": "n. + -shaped = ……形状的：wedge-shaped、heart-shaped、V-shaped。",
+      "ex": [
+       {
+        "en": "She gave me a heart-shaped box.",
+        "zh": "她送我一个心形盒子。",
+        "ko": "그녀는 나에게 하트 모양 상자를 주었다."
+       },
+       {
+        "en": "The valley is V-shaped.",
+        "zh": "这个山谷呈V形。",
+        "ko": "그 계곡은 V자 모양이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He used a wedge to keep the door open.",
+    "src": "",
+    "zh": "他用楔子把门撑开。",
+    "ko": "그는 쐐기로 문을 열어 두었다.",
+    "g": {
+     "used": "v. 用（过去式）| ~로",
+     "wedge": "n. 楔子 | 쐐기",
+     "keep": "v. 使保持 | 두다",
+     "door": "n. 门 | 문",
+     "open": "adj. 开着的 | 열어"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "쐐기로": "楔子 + 로",
+     "문을": "门 + 을",
+     "열어": "열다 + 어",
+     "두었다": "두다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_nota",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drive a wedge between",
+    "zh": "离间",
+    "ko": "사이를 이간질하다"
+   }
+  ]
+ },
+ {
+  "w": "knot",
+  "ipa": "/nɒt/",
+  "pos": "n./v.",
+  "zh": "结；绳结；节（航速单位）；打结",
+  "ko": "매듭；노트（속도 단위）；매듭을 짓다",
+  "kor": "maedeup",
+  "mn": {
+   "r": "古英语 cnotta",
+   "d": "k 不发音，与 not 同音。tie a knot 打结；tie the knot 结婚（口语）；a knot in my stomach 心里紧张；knot 节＝海里/小时。",
+   "fam": [
+    "tie 系",
+    "loop 圈",
+    "untie 解开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Before writing systems existed, some peoples used knots in strings to keep records.",
+    "src": "雅思风格",
+    "zh": "在文字系统出现之前，一些民族用绳子打结来记事。",
+    "ko": "문자 체계가 생기기 전에 일부 민족은 끈에 매듭을 지어 기록을 남겼다.",
+    "g": {
+     "before": "conj. 在……之前 | ~기 전에",
+     "writing": "n. 文字 | 문자",
+     "systems": "n. 系统（复数）| 체계",
+     "existed": "v. 存在（过去式）| 생기다",
+     "some": "det. 一些 | 일부",
+     "peoples": "n. 民族（复数）| 민족",
+     "used": "v. 使用（过去式）| 지어",
+     "knots": "n. 结（复数）| 매듭",
+     "strings": "n. 绳子（复数）| 끈",
+     "keep": "v. 保存 | 남기다",
+     "records": "n. 记录（复数）| 기록"
+    },
+    "kg": {
+     "문자": "文字",
+     "체계가": "体系 + 가",
+     "생기기": "생기다 + 기",
+     "전에": "前 + 에",
+     "일부": "一部分",
+     "민족은": "民族 + 은",
+     "끈에": "绳子 + 에",
+     "매듭을": "结 + 을",
+     "지어": "짓다 + 어",
+     "기록을": "记录 + 을",
+     "남겼다": "남기다 过去式"
+    },
+    "gram": [
+     {
+      "t": "people vs peoples",
+      "d": "people = 人们（复数意义）；a people / peoples = 一个民族 / 多个民族。",
+      "ex": [
+       {
+        "en": "The peoples of Asia are diverse.",
+        "zh": "亚洲各民族多种多样。",
+        "ko": "아시아의 민족들은 다양하다."
+       },
+       {
+        "en": "Many people came.",
+        "zh": "来了很多人。",
+        "ko": "많은 사람들이 왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "They tied the knot last spring.",
+    "src": "",
+    "zh": "他们去年春天结婚了。",
+    "ko": "그들은 작년 봄에 결혼했다.",
+    "g": {
+     "tied": "v. 系（过去式）| 결혼했다",
+     "knot": "n. 结（tie the knot 结婚）| 결혼",
+     "last": "adj. 上一个 | 작년",
+     "spring": "n. 春天 | 봄"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "작년": "昨年（去年）",
+     "봄에": "春天 + 에",
+     "결혼했다": "结婚 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tie a knot",
+    "zh": "打结",
+    "ko": "매듭을 묶다"
+   },
+   {
+    "en": "tie the knot",
+    "zh": "结婚",
+    "ko": "결혼하다"
+   }
+  ]
+ },
+ {
+  "w": "linguistics",
+  "ipa": "/lɪŋˈɡwɪstɪks/",
+  "pos": "n.",
+  "zh": "语言学",
+  "ko": "언어학",
+  "kor": "eoneohak",
+  "mn": {
+   "r": "lingu(舌头；语言) + -istics(学科)",
+   "d": "linguist n. 语言学家；会多种语言的人；linguistic adj. 语言的。学科名 -ics 结尾作单数（physics、economics）。applied linguistics 应用语言学。",
+   "fam": [
+    "philology 语文学",
+    "phonetics 语音学",
+    "grammar 语法"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Linguistics is the scientific study of language and how it is structured.",
+    "src": "雅思风格",
+    "zh": "语言学是对语言及其结构的科学研究。",
+    "ko": "언어학은 언어와 그 구조에 대한 과학적 연구이다.",
+    "g": {
+     "linguistics": "n. 语言学 | 언어학",
+     "scientific": "adj. 科学的 | 과학적",
+     "study": "n. 研究 | 연구",
+     "language": "n. 语言 | 언어",
+     "how": "adv. 如何 | 그",
+     "structured": "v. 构成（过去分词）| 구조"
+    },
+    "kg": {
+     "언어학은": "语言学 + 은",
+     "언어와": "语言 + 와",
+     "그": "它的",
+     "구조에": "构造 + 에",
+     "대한": "对于……的",
+     "과학적": "科学的",
+     "연구이다": "研究 + 이다"
+    },
+    "gram": [
+     {
+      "t": "-ics 学科名作单数",
+      "d": "linguistics / mathematics / economics 作学科时谓语用单数。",
+      "ex": [
+       {
+        "en": "Economics is a difficult subject.",
+        "zh": "经济学是门难学的科目。",
+        "ko": "경제학은 어려운 과목이다."
+       },
+       {
+        "en": "Physics was my favourite.",
+        "zh": "物理曾是我最喜欢的。",
+        "ko": "물리학은 내가 가장 좋아하던 과목이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "She has a degree in linguistics.",
+    "src": "",
+    "zh": "她有语言学学位。",
+    "ko": "그녀는 언어학 학위가 있다.",
+    "g": {
+     "degree": "n. 学位 | 학위",
+     "linguistics": "n. 语言学 | 언어학"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "언어학": "语言学",
+     "학위가": "学位 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "applied linguistics",
+    "zh": "应用语言学",
+    "ko": "응용 언어학"
+   }
+  ]
+ },
+ {
+  "w": "semantic",
+  "ipa": "/sɪˈmæntɪk/",
+  "pos": "adj.",
+  "zh": "语义的；语义学的",
+  "ko": "의미의；의미론의",
+  "kor": "uimiron",
+  "mn": {
+   "r": "希腊语 sēmantikos“有意义的”",
+   "d": "sema＝符号、意义。semantics n. 语义学；semantic meaning 语义；semantic difference 语义差别。",
+   "fam": [
+    "meaning 意义",
+    "lexical 词汇的",
+    "syntactic 句法的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a subtle semantic difference between \"house\" and \"home\".",
+    "src": "雅思风格",
+    "zh": "“house”和“home”之间有细微的语义差别。",
+    "ko": "\"house\"와 \"home\" 사이에는 미묘한 의미 차이가 있다.",
+    "g": {
+     "subtle": "adj. 细微的 | 미묘한",
+     "semantic": "adj. 语义的 | 의미",
+     "difference": "n. 差别 | 차이",
+     "between": "prep. 在……之间 | 사이",
+     "house": "n. 房子 | house",
+     "home": "n. 家 | home"
+    },
+    "kg": {
+     "house와": "house + 와",
+     "home": "home",
+     "사이에는": "之间 + 에 + 는",
+     "미묘한": "微妙的",
+     "의미": "意味",
+     "차이가": "差异 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "difference between A and B",
+      "d": "the difference between A and B = A 与 B 之间的区别。",
+      "ex": [
+       {
+        "en": "What's the difference between them?",
+        "zh": "它们有什么区别？",
+        "ko": "그 둘의 차이가 뭐야?"
+       },
+       {
+        "en": "There is no difference.",
+        "zh": "没有区别。",
+        "ko": "차이가 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "This is a semantic question.",
+    "src": "",
+    "zh": "这是个语义问题。",
+    "ko": "이것은 의미론적 문제다.",
+    "g": {
+     "semantic": "adj. 语义的 | 의미론적",
+     "question": "n. 问题 | 문제"
+    },
+    "kg": {
+     "이것은": "这个 + 은",
+     "의미론적": "意味论的",
+     "문제다": "问题 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "semantic meaning",
+    "zh": "语义",
+    "ko": "의미적 뜻"
+   }
+  ]
+ },
+ {
+  "w": "syntax",
+  "ipa": "/ˈsɪntæks/",
+  "pos": "n.",
+  "zh": "句法；句子结构；（计算机）语法",
+  "ko": "통사론；구문；문법",
+  "kor": "gumun",
+  "mn": {
+   "r": "syn(一起) + tax(排列)",
+   "d": "“把词排列在一起”＝句法。syntactic adj. 句法的；syntax error（编程）语法错误。",
+   "fam": [
+    "grammar 语法",
+    "structure 结构",
+    "semantics 语义"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Korean syntax differs from English because the verb usually comes at the end of the sentence.",
+    "src": "雅思风格",
+    "zh": "韩语句法与英语不同，因为动词通常位于句末。",
+    "ko": "한국어 구문은 동사가 보통 문장 끝에 오기 때문에 영어와 다르다.",
+    "g": {
+     "korean": "n. 韩语 | 한국어",
+     "syntax": "n. 句法 | 구문",
+     "differs": "v. 不同 | 다르다",
+     "from": "prep. 与 | ~와",
+     "english": "n. 英语 | 영어",
+     "because": "conj. 因为 | ~기 때문에",
+     "verb": "n. 动词 | 동사",
+     "usually": "adv. 通常 | 보통",
+     "comes": "v. 位于 | 오다",
+     "end": "n. 末尾 | 끝",
+     "sentence": "n. 句子 | 문장"
+    },
+    "kg": {
+     "한국어": "韩国语",
+     "구문은": "构文 + 은",
+     "동사가": "动词 + 가",
+     "보통": "普通（通常）",
+     "문장": "文章（句子）",
+     "끝에": "末尾 + 에",
+     "오기": "오다 + 기",
+     "때문에": "因为",
+     "영어와": "英语 + 와",
+     "다르다": "不同"
+    },
+    "gram": [
+     {
+      "t": "differ from",
+      "d": "differ from = be different from = 与……不同。",
+      "ex": [
+       {
+        "en": "My opinion differs from yours.",
+        "zh": "我的看法和你不同。",
+        "ko": "내 의견은 너와 다르다."
+       },
+       {
+        "en": "Cats differ from dogs in many ways.",
+        "zh": "猫和狗在很多方面不同。",
+        "ko": "고양이는 여러 면에서 개와 다르다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "eo_boda",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Check the syntax of your code.",
+    "src": "",
+    "zh": "检查一下你代码的语法。",
+    "ko": "코드의 문법을 확인해 봐.",
+    "g": {
+     "check": "v. 检查 | 확인하다",
+     "syntax": "n. 语法 | 문법",
+     "code": "n. 代码 | 코드"
+    },
+    "kg": {
+     "코드의": "代码 + 의",
+     "문법을": "文法 + 을",
+     "확인해": "确认 + 해",
+     "봐": "보다"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "syntax error",
+    "zh": "语法错误",
+    "ko": "구문 오류"
+   }
+  ]
+ },
+ {
+  "w": "grammar",
+  "ipa": "/ˈɡræmə(r)/",
+  "pos": "n.",
+  "zh": "语法；语法书；基本原理",
+  "ko": "문법；문법책",
+  "kor": "munbeop",
+  "mn": {
+   "r": "希腊语 grammatikē“文字的技艺”",
+   "d": "gram＝写（telegram 电报、programme 节目）。注意拼写 -ar 不是 -er！grammatical adj. 语法的；grammar school 文法学校。",
+   "fam": [
+    "syntax 句法",
+    "usage 用法",
+    "structure 结构"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Good grammar is important, but fluency matters more in the speaking test.",
+    "src": "雅思风格",
+    "zh": "语法好固然重要，但在口语考试中流利度更重要。",
+    "ko": "좋은 문법도 중요하지만, 말하기 시험에서는 유창성이 더 중요하다.",
+    "g": {
+     "good": "adj. 好的 | 좋은",
+     "grammar": "n. 语法 | 문법",
+     "important": "adj. 重要的 | 중요한",
+     "fluency": "n. 流利 | 유창성",
+     "matters": "v. 要紧 | 중요하다",
+     "more": "adv. 更 | 더",
+     "speaking": "n. 口语 | 말하기",
+     "test": "n. 考试 | 시험"
+    },
+    "kg": {
+     "좋은": "好的",
+     "문법도": "文法 + 도",
+     "중요하지만": "重要 + 하지만",
+     "말하기": "说话",
+     "시험에서는": "考试 + 에서 + 는",
+     "유창성이": "流畅性 + 이",
+     "더": "更",
+     "중요하다": "重要"
+    },
+    "gram": [
+     {
+      "t": "matter 作动词",
+      "d": "matter v. = 要紧、重要；It doesn't matter. 没关系。",
+      "ex": [
+       {
+        "en": "What matters most is health.",
+        "zh": "最重要的是健康。",
+        "ko": "가장 중요한 것은 건강이다."
+       },
+       {
+        "en": "It doesn't matter if you're late.",
+        "zh": "你迟到也没关系。",
+        "ko": "늦어도 괜찮아."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "My grammar is not perfect.",
+    "src": "",
+    "zh": "我的语法不完美。",
+    "ko": "내 문법은 완벽하지 않다.",
+    "g": {
+     "grammar": "n. 语法 | 문법",
+     "perfect": "adj. 完美的 | 완벽한"
+    },
+    "kg": {
+     "내": "我的",
+     "문법은": "文法 + 은",
+     "완벽하지": "完璧 + 하지",
+     "않다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "grammar mistake",
+    "zh": "语法错误",
+    "ko": "문법 오류"
+   }
+  ]
+ },
+ {
+  "w": "phonetics",
+  "ipa": "/fəˈnetɪks/",
+  "pos": "n.",
+  "zh": "语音学；发音",
+  "ko": "음성학；발음",
+  "kor": "eumseonghak",
+  "mn": {
+   "r": "phon(声音) + -etics",
+   "d": "phon＝声音（telephone 电话、microphone 麦克风、symphony 交响乐）。phonetic adj. 语音的；phonetic symbols 音标（IPA）。",
+   "fam": [
+    "phonology 音系学",
+    "pronunciation 发音",
+    "linguistics 语言学"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Studying phonetics helped me understand why some English sounds were difficult for me.",
+    "src": "雅思风格",
+    "zh": "学习语音学帮助我理解为什么有些英语发音对我来说很难。",
+    "ko": "음성학을 공부하니 왜 어떤 영어 소리가 나에게 어려운지 이해하는 데 도움이 되었다.",
+    "g": {
+     "studying": "v. 学习（动名词）| 공부하니",
+     "phonetics": "n. 语音学 | 음성학",
+     "helped": "v. 帮助（过去式）| 도움이 되었다",
+     "understand": "v. 理解 | 이해하다",
+     "why": "adv. 为什么 | 왜",
+     "some": "det. 某些 | 어떤",
+     "english": "adj. 英语的 | 영어",
+     "sounds": "n. 声音（复数）| 소리",
+     "difficult": "adj. 难的 | 어려운"
+    },
+    "kg": {
+     "음성학을": "音声学 + 을",
+     "공부하니": "工夫（学习）+ 하니",
+     "왜": "为什么",
+     "어떤": "某些",
+     "영어": "英语",
+     "소리가": "声音 + 가",
+     "나에게": "我 + 에게",
+     "어려운지": "어렵다 + ㄴ지",
+     "이해하는": "理解 + 하는",
+     "데": "在……方面",
+     "도움이": "帮助 + 이",
+     "되었다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "help sb (to) do",
+      "d": "help sb (to) do sth = 帮助某人做某事（to 可省）。",
+      "ex": [
+       {
+        "en": "Can you help me carry this?",
+        "zh": "你能帮我搬这个吗？",
+        "ko": "이것 좀 들어 줄래?"
+       },
+       {
+        "en": "Music helps me to relax.",
+        "zh": "音乐帮我放松。",
+        "ko": "음악은 내가 긴장을 푸는 데 도움이 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Phonetic symbols show pronunciation.",
+    "src": "",
+    "zh": "音标显示发音。",
+    "ko": "발음 기호는 발음을 보여 준다.",
+    "g": {
+     "phonetic": "adj. 语音的 | 발음",
+     "symbols": "n. 符号（复数）| 기호",
+     "show": "v. 显示 | 보여 주다",
+     "pronunciation": "n. 发音 | 발음"
+    },
+    "kg": {
+     "발음": "发音",
+     "기호는": "记号 + 는",
+     "발음을": "发音 + 을",
+     "보여": "보이다 + 어",
+     "준다": "주다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "phonetic symbols",
+    "zh": "音标",
+    "ko": "발음 기호"
+   }
+  ]
+ },
+ {
+  "w": "pronounce",
+  "ipa": "/prəˈnaʊns/",
+  "pos": "v.",
+  "zh": "发音；宣布；宣称",
+  "ko": "발음하다；선언하다；공표하다",
+  "kor": "bareumhada",
+  "mn": {
+   "r": "pro(向前) + nounce(报告)",
+   "d": "拉丁语 nuntiare“宣告”（announce 宣布）。注意名词 pronunciation 拼写去掉 o：pro-nun-ci-a-tion！pronounce sb dead 宣布某人死亡。",
+   "fam": [
+    "articulate 清晰地发音",
+    "say 说",
+    "declare 宣布"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many learners find it hard to pronounce the \"th\" sound in English.",
+    "src": "雅思风格",
+    "zh": "许多学习者觉得英语中的“th”音很难发。",
+    "ko": "많은 학습자들은 영어의 \"th\" 소리를 발음하기 어렵다고 느낀다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "learners": "n. 学习者（复数）| 학습자들",
+     "find": "v. 觉得 | 느끼다",
+     "hard": "adj. 难的 | 어렵다",
+     "pronounce": "v. 发音 | 발음하다",
+     "th": "n. th 音 | th",
+     "sound": "n. 声音 | 소리",
+     "english": "n. 英语 | 영어"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "학습자들은": "学习者们 + 은",
+     "영어의": "英语 + 의",
+     "th": "th",
+     "소리를": "声音 + 를",
+     "발음하기": "发音 + 하기",
+     "어렵다고": "어렵다 + 고",
+     "느낀다": "느끼다 现在时"
+    },
+    "gram": [
+     {
+      "t": "find it + adj. + to do",
+      "d": "find it hard/easy to do = 觉得做……难/容易（it 是形式宾语）。",
+      "ex": [
+       {
+        "en": "I find it easy to make friends.",
+        "zh": "我觉得交朋友很容易。",
+        "ko": "나는 친구를 쉽게 사귄다."
+       },
+       {
+        "en": "She found it difficult to sleep.",
+        "zh": "她觉得难以入睡。",
+        "ko": "그녀는 잠들기 어려웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_swipda",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "How do you pronounce your name?",
+    "src": "",
+    "zh": "你的名字怎么念？",
+    "ko": "이름을 어떻게 발음해요?",
+    "g": {
+     "how": "adv. 如何 | 어떻게",
+     "pronounce": "v. 念 | 발음하다",
+     "your": "pron. 你的 | 이",
+     "name": "n. 名字 | 이름"
+    },
+    "kg": {
+     "이름을": "名字 + 을",
+     "어떻게": "怎么",
+     "발음해요": "发音 + 해요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hard to pronounce",
+    "zh": "难发音",
+    "ko": "발음하기 어려운"
+   }
+  ]
+ },
+ {
+  "w": "intonation",
+  "ipa": "/ˌɪntəˈneɪʃn/",
+  "pos": "n.",
+  "zh": "语调；声调；音准",
+  "ko": "억양；인토네이션；음조",
+  "kor": "eogyang",
+  "mn": {
+   "r": "in(入) + ton(音调) + -ation",
+   "d": "tone 音调 → intonation 说话时的升降调。rising/falling intonation 升/降调。雅思口语评分“发音”项考查语调。",
+   "fam": [
+    "tone 语气",
+    "pitch 音高",
+    "stress 重音"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A rising intonation at the end of a sentence often shows that it is a question.",
+    "src": "雅思风格",
+    "zh": "句末用升调通常表示这是一个问句。",
+    "ko": "문장 끝의 올라가는 억양은 흔히 그것이 질문임을 나타낸다.",
+    "g": {
+     "rising": "adj. 上升的 | 올라가는",
+     "intonation": "n. 语调 | 억양",
+     "end": "n. 末尾 | 끝",
+     "sentence": "n. 句子 | 문장",
+     "often": "adv. 通常 | 흔히",
+     "shows": "v. 表明 | 나타내다",
+     "question": "n. 问句 | 질문"
+    },
+    "kg": {
+     "문장": "文章（句子）",
+     "끝의": "末尾 + 의",
+     "올라가는": "올라가다 + 는",
+     "억양은": "抑扬 + 은",
+     "흔히": "常常",
+     "그것이": "那个 + 이",
+     "질문임을": "质问 + 임 + 을",
+     "나타낸다": "나타내다 现在时"
+    },
+    "gram": [
+     {
+      "t": "show that …",
+      "d": "show/suggest/indicate that + 从句 = 表明……",
+      "ex": [
+       {
+        "en": "Studies show that sleep is vital.",
+        "zh": "研究表明睡眠至关重要。",
+        "ko": "연구에 따르면 수면은 매우 중요하다."
+       },
+       {
+        "en": "Her smile showed that she was happy.",
+        "zh": "她的笑容表明她很开心。",
+        "ko": "그녀의 미소는 그녀가 행복하다는 것을 보여 주었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Your intonation sounds natural.",
+    "src": "",
+    "zh": "你的语调听起来很自然。",
+    "ko": "네 억양은 자연스럽게 들린다.",
+    "g": {
+     "your": "pron. 你的 | 네",
+     "intonation": "n. 语调 | 억양",
+     "sounds": "v. 听起来 | 들리다",
+     "natural": "adj. 自然的 | 자연스러운"
+    },
+    "kg": {
+     "네": "你的",
+     "억양은": "抑扬 + 은",
+     "자연스럽게": "自然地",
+     "들린다": "들리다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rising intonation",
+    "zh": "升调",
+    "ko": "올라가는 억양"
+   }
+  ]
+ },
+ {
+  "w": "inflection",
+  "ipa": "/ɪnˈflekʃn/",
+  "pos": "n.",
+  "zh": "（词的）屈折变化；词形变化；语调变化",
+  "ko": "굴절；어형 변화；억양 변화",
+  "kor": "gulieol",
+  "mn": {
+   "r": "in(向内) + flect(弯曲) + -ion",
+   "d": "flect/flex＝弯（reflect 反射、flexible 灵活的）。单词“弯曲”变形：walk → walked、child → children 都是 inflection；也指声音高低变化。",
+   "fam": [
+    "ending 词尾",
+    "conjugation 动词变位",
+    "intonation 语调"
+   ]
+  },
+  "ex": [
+   {
+    "en": "English has relatively few inflections compared with languages like German or Russian.",
+    "src": "雅思风格",
+    "zh": "与德语或俄语等语言相比，英语的屈折变化相对较少。",
+    "ko": "영어는 독일어나 러시아어 같은 언어에 비해 어형 변화가 비교적 적다.",
+    "g": {
+     "english": "n. 英语 | 영어",
+     "relatively": "adv. 相对地 | 비교적",
+     "few": "adj. 很少的 | 적다",
+     "inflections": "n. 屈折变化（复数）| 어형 변화",
+     "compared": "v. 比较（过去分词）| ~에 비해",
+     "languages": "n. 语言（复数）| 언어",
+     "like": "prep. 像 | 같은",
+     "german": "n. 德语 | 독일어",
+     "russian": "n. 俄语 | 러시아어"
+    },
+    "kg": {
+     "영어는": "英语 + 는",
+     "독일어나": "德语 + 나",
+     "러시아어": "俄语",
+     "같은": "像……的",
+     "언어에": "语言 + 에",
+     "비해": "比较",
+     "어형": "语形",
+     "변화가": "变化 + 가",
+     "비교적": "比较",
+     "적다": "少"
+    },
+    "gram": [
+     {
+      "t": "compared with/to",
+      "d": "compared with/to … = 与……相比（分词短语作状语）。",
+      "ex": [
+       {
+        "en": "Compared with last year, sales rose.",
+        "zh": "与去年相比，销量上升了。",
+        "ko": "작년에 비해 매출이 올랐다."
+       },
+       {
+        "en": "It's cheap compared to London.",
+        "zh": "和伦敦比这里便宜。",
+        "ko": "런던에 비하면 싸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She spoke without any inflection.",
+    "src": "",
+    "zh": "她说话毫无抑扬顿挫。",
+    "ko": "그녀는 억양 없이 말했다.",
+    "g": {
+     "spoke": "v. 说话（speak 过去式）| 말했다",
+     "without": "prep. 没有 | 없이",
+     "any": "det. 任何 | 아무",
+     "inflection": "n. 语调变化 | 억양"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "억양": "抑扬",
+     "없이": "没有地",
+     "말했다": "말하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "verb inflection",
+    "zh": "动词变形",
+    "ko": "동사 굴절"
+   }
+  ]
+ },
+ {
+  "w": "dialect",
+  "ipa": "/ˈdaɪəlekt/",
+  "pos": "n.",
+  "zh": "方言；土话",
+  "ko": "방언；사투리",
+  "kor": "saturi",
+  "mn": {
+   "r": "dia(之间) + lect(说)",
+   "d": "希腊语 dialektos“交谈方式”。lect＝说、选（lecture 讲座）。regional dialect 地方方言；the Busan dialect 釜山方言。",
+   "fam": [
+    "accent 口音",
+    "vernacular 本地话",
+    "standard language 标准语"
+   ]
+  },
+  "ex": [
+   {
+    "en": "People from Busan speak a dialect that sounds quite strong to people from Seoul.",
+    "src": "雅思风格",
+    "zh": "釜山人说的方言在首尔人听来口音相当重。",
+    "ko": "부산 사람들은 서울 사람들에게 꽤 강하게 들리는 사투리를 쓴다.",
+    "g": {
+     "people": "n. 人们 | 사람들",
+     "from": "prep. 来自 | ~의",
+     "busan": "n. 釜山 | 부산",
+     "speak": "v. 说 | 쓰다",
+     "dialect": "n. 方言 | 사투리",
+     "sounds": "v. 听起来 | 들리다",
+     "quite": "adv. 相当 | 꽤",
+     "strong": "adj. 浓重的 | 강한",
+     "seoul": "n. 首尔 | 서울"
+    },
+    "kg": {
+     "부산": "釜山",
+     "사람들은": "人们 + 은",
+     "서울": "首尔",
+     "사람들에게": "人们 + 에게",
+     "꽤": "相当",
+     "강하게": "强地",
+     "들리는": "들리다 + 는",
+     "사투리를": "方言 + 를",
+     "쓴다": "쓰다 现在时"
+    },
+    "gram": [
+     {
+      "t": "sound + adj.",
+      "d": "sound + adj. = 听起来……（系动词）；sound like + n.",
+      "ex": [
+       {
+        "en": "That sounds great!",
+        "zh": "听起来太棒了！",
+        "ko": "그거 좋네!"
+       },
+       {
+        "en": "It sounds like a good plan.",
+        "zh": "听起来是个好计划。",
+        "ko": "좋은 계획 같아."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "My grandmother speaks a local dialect.",
+    "src": "",
+    "zh": "我奶奶说当地方言。",
+    "ko": "우리 할머니는 지역 사투리를 쓰신다.",
+    "g": {
+     "grandmother": "n. 奶奶 | 할머니",
+     "speaks": "v. 说 | 쓰시다",
+     "local": "adj. 当地的 | 지역",
+     "dialect": "n. 方言 | 사투리"
+    },
+    "kg": {
+     "우리": "我们（我的）",
+     "할머니는": "奶奶 + 는",
+     "지역": "地域",
+     "사투리를": "方言 + 를",
+     "쓰신다": "쓰다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "si",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "regional dialect",
+    "zh": "地方方言",
+    "ko": "지역 방언"
+   }
+  ]
+ },
+ {
+  "w": "accent",
+  "ipa": "/ˈæksent/",
+  "pos": "n./v.",
+  "zh": "口音；重音；强调；重读",
+  "ko": "억양；말씨；강세；강조하다",
+  "kor": "malssi",
+  "mn": {
+   "r": "ad(向) + cent(唱)",
+   "d": "拉丁语 accentus“加在歌上的调”。a strong/slight accent 浓重/轻微的口音；a British accent 英国口音；accent mark 重音符号。",
+   "fam": [
+    "dialect 方言",
+    "stress 重音",
+    "pronunciation 发音"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Having an accent is natural and does not lower your IELTS score if you are clear.",
+    "src": "雅思风格",
+    "zh": "有口音是很自然的，只要你说得清楚，就不会降低你的雅思分数。",
+    "ko": "억양이 있는 것은 자연스러우며 명확하게 말하면 IELTS 점수가 깎이지 않는다.",
+    "g": {
+     "having": "v. 有（动名词）| 있는 것",
+     "accent": "n. 口音 | 억양",
+     "natural": "adj. 自然的 | 자연스러운",
+     "lower": "v. 降低 | 깎이다",
+     "your": "pron. 你的 | 너의",
+     "ielts": "n. 雅思 | IELTS",
+     "score": "n. 分数 | 점수",
+     "clear": "adj. 清楚的 | 명확한"
+    },
+    "kg": {
+     "억양이": "口音 + 이",
+     "있는": "있다 + 는",
+     "것은": "것 + 은",
+     "자연스러우며": "自然 + 스러우며",
+     "명확하게": "明确地",
+     "말하면": "말하다 + 면",
+     "IELTS": "雅思",
+     "점수가": "分数 + 가",
+     "깎이지": "깎이다 + 지",
+     "않는다": "不"
+    },
+    "gram": [
+     {
+      "t": "lower 作动词",
+      "d": "lower v. = 降低（≈ reduce）：lower prices/the risk/your voice。",
+      "ex": [
+       {
+        "en": "Exercise can lower blood pressure.",
+        "zh": "运动能降低血压。",
+        "ko": "운동은 혈압을 낮출 수 있다."
+       },
+       {
+        "en": "Please lower your voice.",
+        "zh": "请小声一点。",
+        "ko": "목소리를 좀 낮춰 주세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "neun_geot",
+     "myeon",
+     "myeo"
+    ]
+   },
+   {
+    "en": "She has a strong Scottish accent.",
+    "src": "",
+    "zh": "她有很重的苏格兰口音。",
+    "ko": "그녀는 강한 스코틀랜드 억양이 있다.",
+    "g": {
+     "strong": "adj. 浓重的 | 강한",
+     "scottish": "adj. 苏格兰的 | 스코틀랜드",
+     "accent": "n. 口音 | 억양"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "강한": "强的",
+     "스코틀랜드": "苏格兰",
+     "억양이": "口音 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a strong accent",
+    "zh": "浓重的口音",
+    "ko": "강한 억양"
+   }
+  ]
+ },
+ {
+  "w": "utterance",
+  "ipa": "/ˈʌtərəns/",
+  "pos": "n.",
+  "zh": "话语；言论；发声",
+  "ko": "발화；말；발언",
+  "kor": "balhwa",
+  "mn": {
+   "r": "utter(说出) + -ance",
+   "d": "utter v. 说出、发出（声音）；adj. 完全的（utter nonsense 一派胡言）。utterance 一句话、一次发言。",
+   "fam": [
+    "statement 陈述",
+    "remark 评论",
+    "speech 言语"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A child's first utterances are usually single words such as \"mama\".",
+    "src": "雅思风格",
+    "zh": "孩子最初说的话通常是像“妈妈”这样的单个词。",
+    "ko": "아이의 첫 발화는 보통 \"엄마\" 같은 한 단어이다.",
+    "g": {
+     "child's": "n. 孩子的 | 아이의",
+     "first": "adj. 最初的 | 첫",
+     "utterances": "n. 话语（复数）| 발화",
+     "usually": "adv. 通常 | 보통",
+     "single": "adj. 单个的 | 한",
+     "words": "n. 单词（复数）| 단어",
+     "such": "adj. 像（such as）| 같은",
+     "mama": "n. 妈妈 | 엄마"
+    },
+    "kg": {
+     "아이의": "孩子 + 의",
+     "첫": "第一",
+     "발화는": "发话 + 는",
+     "보통": "普通（通常）",
+     "엄마": "妈妈",
+     "같은": "像……的",
+     "한": "一个",
+     "단어이다": "单语（单词）+ 이다"
+    },
+    "gram": [
+     {
+      "t": "utter 作形容词",
+      "d": "utter adj. = 完全的、彻底的（只作定语）：utter nonsense / utter silence。",
+      "ex": [
+       {
+        "en": "That's utter nonsense!",
+        "zh": "那是一派胡言！",
+        "ko": "그건 완전히 헛소리야!"
+       },
+       {
+        "en": "There was utter silence.",
+        "zh": "一片寂静。",
+        "ko": "완전한 침묵이 흘렀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "He didn't utter a word.",
+    "src": "",
+    "zh": "他一句话也没说。",
+    "ko": "그는 한마디도 하지 않았다.",
+    "g": {
+     "utter": "v. 说出 | 하다",
+     "word": "n. 话 | 한마디"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "한마디도": "一句话 + 도",
+     "하지": "하다 + 지",
+     "않았다": "않다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "utter a word",
+    "zh": "说一句话",
+    "ko": "한마디 하다"
+   }
+  ]
+ },
+ {
+  "w": "oral",
+  "ipa": "/ˈɔːrəl/",
+  "pos": "adj./n.",
+  "zh": "口头的；口腔的；口服的；口试",
+  "ko": "구두의；구강의；경구의；구술시험",
+  "kor": "gudu",
+  "mn": {
+   "r": "拉丁语 os/oris“嘴”",
+   "d": "or＝嘴（oracle 神谕）。oral exam 口试；oral history 口述历史；oral hygiene 口腔卫生；oral medicine 口服药。别与 aural（听觉的）混淆。",
+   "fam": [
+    "spoken 口语的",
+    "verbal 口头的",
+    "written 书面的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Before writing was invented, history was passed down through oral tradition.",
+    "src": "雅思风格",
+    "zh": "在文字发明之前，历史是通过口头传统流传下来的。",
+    "ko": "문자가 발명되기 전에는 역사가 구전을 통해 전해졌다.",
+    "g": {
+     "before": "conj. 在……之前 | ~기 전에",
+     "writing": "n. 文字 | 문자",
+     "invented": "v. 发明（过去分词）| 발명되다",
+     "history": "n. 历史 | 역사",
+     "passed": "v. 传递（过去分词）| 전해졌다",
+     "down": "adv. 向下（pass down 流传）| 전하다",
+     "through": "prep. 通过 | ~을 통해",
+     "oral": "adj. 口头的 | 구전",
+     "tradition": "n. 传统 | 전"
+    },
+    "kg": {
+     "문자가": "文字 + 가",
+     "발명되기": "发明 + 되기",
+     "전에는": "前 + 에 + 는",
+     "역사가": "历史 + 가",
+     "구전을": "口传 + 을",
+     "통해": "通过",
+     "전해졌다": "传 + 해졌다"
+    },
+    "gram": [
+     {
+      "t": "pass down",
+      "d": "pass down/on = 传下去、流传（传给后代）。",
+      "ex": [
+       {
+        "en": "The ring was passed down from my grandmother.",
+        "zh": "这枚戒指是奶奶传下来的。",
+        "ko": "이 반지는 할머니로부터 물려받은 것이다."
+       },
+       {
+        "en": "Stories are passed on to children.",
+        "zh": "故事被传给孩子们。",
+        "ko": "이야기는 아이들에게 전해진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We have an oral exam tomorrow.",
+    "src": "",
+    "zh": "我们明天有口试。",
+    "ko": "우리는 내일 구술시험이 있다.",
+    "g": {
+     "oral": "adj. 口头的 | 구술",
+     "exam": "n. 考试 | 시험",
+     "tomorrow": "adv. 明天 | 내일"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "내일": "来日（明天）",
+     "구술시험이": "口述考试 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "oral tradition",
+    "zh": "口头传统",
+    "ko": "구전 전통"
+   },
+   {
+    "en": "oral exam",
+    "zh": "口试",
+    "ko": "구술시험"
+   }
+  ]
+ },
+ {
+  "w": "verbal",
+  "ipa": "/ˈvɜːbl/",
+  "pos": "adj.",
+  "zh": "言语的；口头的；动词的",
+  "ko": "언어의；말로 하는；동사의",
+  "kor": "eoneoui",
+  "mn": {
+   "r": "拉丁语 verbum“词”",
+   "d": "verb＝词（verb 动词、verbatim 逐字的）。verbal agreement 口头协议；verbal abuse 言语辱骂；non-verbal communication 非语言交流。",
+   "fam": [
+    "oral 口头的",
+    "spoken 口语的",
+    "non-verbal 非言语的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Up to seventy per cent of communication may be non-verbal, such as facial expressions.",
+    "src": "雅思风格",
+    "zh": "多达七成的交流可能是非语言的，比如面部表情。",
+    "ko": "의사소통의 최대 70퍼센트는 표정 같은 비언어적인 것일 수 있다.",
+    "g": {
+     "up": "adv. 多达（up to）| 최대",
+     "seventy": "num. 七十 | 70",
+     "per": "prep. 每（per cent）| 퍼센트",
+     "cent": "n. 百分 | 퍼센트",
+     "communication": "n. 交流 | 의사소통",
+     "non-verbal": "adj. 非语言的 | 비언어적인",
+     "such": "adj. 像（such as）| 같은",
+     "facial": "adj. 面部的 | 표",
+     "expressions": "n. 表情（复数）| 정"
+    },
+    "kg": {
+     "의사소통의": "意思疏通 + 의",
+     "최대": "最大",
+     "70퍼센트는": "百分之七十 + 는",
+     "표정": "表情",
+     "같은": "像……的",
+     "비언어적인": "非言语的",
+     "것일": "것 + 일",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "up to + 数字",
+      "d": "up to + 数字 = 多达、最多……",
+      "ex": [
+       {
+        "en": "The hall holds up to 500 people.",
+        "zh": "大厅最多容纳 500 人。",
+        "ko": "홀은 최대 500명을 수용한다."
+       },
+       {
+        "en": "Prices rose by up to 20%.",
+        "zh": "价格最多上涨了 20%。",
+        "ko": "가격이 최대 20% 올랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "We only had a verbal agreement.",
+    "src": "",
+    "zh": "我们只有口头协议。",
+    "ko": "우리는 구두 합의만 했다.",
+    "g": {
+     "only": "adv. 只 | ~만",
+     "verbal": "adj. 口头的 | 구두",
+     "agreement": "n. 协议 | 합의"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "구두": "口头",
+     "합의만": "合意 + 만",
+     "했다": "하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "verbal agreement",
+    "zh": "口头协议",
+    "ko": "구두 합의"
+   },
+   {
+    "en": "non-verbal communication",
+    "zh": "非语言交流",
+    "ko": "비언어적 의사소통"
+   }
+  ]
+ },
+ {
+  "w": "syllable",
+  "ipa": "/ˈsɪləbl/",
+  "pos": "n.",
+  "zh": "音节",
+  "ko": "음절",
+  "kor": "eumjeol",
+  "mn": {
+   "r": "syl(一起) + lab(拿)",
+   "d": "希腊语 syllabē“合在一起的（字母）”。“banana”有三个音节 ba-na-na；stress the second syllable 重读第二个音节；syllabus（教学大纲）不同源但形近。",
+   "fam": [
+    "phoneme 音素",
+    "sound 声音",
+    "stress 重音"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In the word \"photography\", the stress falls on the second syllable.",
+    "src": "雅思风格",
+    "zh": "在“photography”这个词中，重音落在第二个音节上。",
+    "ko": "\"photography\"라는 단어에서는 강세가 두 번째 음절에 온다.",
+    "g": {
+     "word": "n. 单词 | 단어",
+     "photography": "n. 摄影 | photography",
+     "stress": "n. 重音 | 강세",
+     "falls": "v. 落在 | 오다",
+     "second": "adj. 第二的 | 두 번째",
+     "syllable": "n. 音节 | 음절"
+    },
+    "kg": {
+     "photography라는": "photography + 라는",
+     "단어에서는": "单词 + 에서 + 는",
+     "강세가": "强势 + 가",
+     "두": "二",
+     "번째": "第……个",
+     "음절에": "音节 + 에",
+     "온다": "오다 现在时"
+    },
+    "gram": [
+     {
+      "t": "fall on",
+      "d": "fall on = （重音）落在；（日期）恰逢。",
+      "ex": [
+       {
+        "en": "Christmas falls on a Friday this year.",
+        "zh": "今年圣诞节在星期五。",
+        "ko": "올해 크리스마스는 금요일이다."
+       },
+       {
+        "en": "The stress falls on the first syllable.",
+        "zh": "重音在第一个音节。",
+        "ko": "강세는 첫 음절에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "\"Cat\" has one syllable.",
+    "src": "",
+    "zh": "“cat”只有一个音节。",
+    "ko": "\"cat\"은 한 음절이다.",
+    "g": {
+     "cat": "n. 猫 | cat",
+     "syllable": "n. 音节 | 음절"
+    },
+    "kg": {
+     "cat은": "cat + 은",
+     "한": "一",
+     "음절이다": "音节 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stressed syllable",
+    "zh": "重读音节",
+    "ko": "강세 음절"
+   }
+  ]
+ },
+ {
+  "w": "phoneme",
+  "ipa": "/ˈfəʊniːm/",
+  "pos": "n.",
+  "zh": "音素；音位",
+  "ko": "음소",
+  "kor": "eumso",
+  "mn": {
+   "r": "phon(声音) + -eme(单位)",
+   "d": "-eme 表示语言学的最小单位（morpheme 词素）。英语约有 44 个 phonemes；/p/ 和 /b/ 是不同的音素（pat vs bat）。",
+   "fam": [
+    "sound 声音",
+    "syllable 音节",
+    "morpheme 词素"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Korean speakers often find it hard to hear the difference between the English phonemes /l/ and /r/.",
+    "src": "雅思风格",
+    "zh": "韩国人常常觉得很难听出英语音素 /l/ 和 /r/ 的区别。",
+    "ko": "한국어 화자들은 흔히 영어 음소 /l/과 /r/의 차이를 듣기 어려워한다.",
+    "g": {
+     "korean": "adj. 韩国的 | 한국어",
+     "speakers": "n. 说话者（复数）| 화자들",
+     "often": "adv. 常常 | 흔히",
+     "find": "v. 觉得 | ~어하다",
+     "hard": "adj. 难的 | 어려운",
+     "hear": "v. 听出 | 듣다",
+     "difference": "n. 区别 | 차이",
+     "between": "prep. 在……之间 | ~과",
+     "english": "adj. 英语的 | 영어",
+     "phonemes": "n. 音素（复数）| 음소"
+    },
+    "kg": {
+     "한국어": "韩国语",
+     "화자들은": "话者们 + 은",
+     "흔히": "常常",
+     "영어": "英语",
+     "음소": "音素",
+     "/l/과": "/l/ + 과",
+     "/r/의": "/r/ + 의",
+     "차이를": "差异 + 를",
+     "듣기": "듣다 + 기",
+     "어려워한다": "어렵다 + 워하다"
+    },
+    "gram": [
+     {
+      "t": "hear the difference",
+      "d": "hear/tell the difference between A and B = 听出/分辨 A 和 B 的区别。",
+      "ex": [
+       {
+        "en": "Can you tell the difference?",
+        "zh": "你能分辨出区别吗？",
+        "ko": "차이를 구별할 수 있어?"
+       },
+       {
+        "en": "I can't tell the twins apart.",
+        "zh": "我分不清这对双胞胎。",
+        "ko": "나는 그 쌍둥이를 구별하지 못한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_swipda",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "English has about 44 phonemes.",
+    "src": "",
+    "zh": "英语大约有 44 个音素。",
+    "ko": "영어에는 약 44개의 음소가 있다.",
+    "g": {
+     "english": "n. 英语 | 영어",
+     "about": "adv. 大约 | 약",
+     "44": "num. 四十四 | 44",
+     "phonemes": "n. 音素（复数）| 음소"
+    },
+    "kg": {
+     "영어에는": "英语 + 에 + 는",
+     "약": "约",
+     "44개의": "四十四个 + 의",
+     "음소가": "音素 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "English phonemes",
+    "zh": "英语音素",
+    "ko": "영어 음소"
+   }
+  ]
+ }
+]
