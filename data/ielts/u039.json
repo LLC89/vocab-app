@@ -1,0 +1,2928 @@
+[
+ {
+  "w": "instrument",
+  "ipa": "/ˈɪnstrəmənt/",
+  "pos": "n.",
+  "zh": "仪器；器械；乐器；手段",
+  "ko": "기구；기계；악기；수단",
+  "kor": "gigu",
+  "mn": {
+   "r": "in(在上) + stru(建造) + -ment",
+   "d": "“用来建造的东西”＝工具、仪器；奏乐的工具＝乐器。musical instrument 乐器；scientific instruments 科学仪器；instrumental adj. 起重要作用的（be instrumental in）。",
+   "fam": [
+    "tool 工具",
+    "device 装置",
+    "means 手段"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Learning a musical instrument can improve children's memory and concentration.",
+    "src": "雅思风格",
+    "zh": "学一门乐器能提高孩子的记忆力和专注力。",
+    "ko": "악기를 배우면 아이들의 기억력과 집중력이 향상될 수 있다.",
+    "g": {
+     "learning": "v. 学习（动名词）| 배우다",
+     "musical": "adj. 音乐的 | 악",
+     "instrument": "n. 乐器 | 기",
+     "improve": "v. 提高 | 향상되다",
+     "children's": "n. 孩子们的 | 아이들의",
+     "memory": "n. 记忆力 | 기억력",
+     "concentration": "n. 专注力 | 집중력"
+    },
+    "kg": {
+     "악기를": "乐器 + 를",
+     "배우면": "배우다 + 면",
+     "아이들의": "孩子们 + 의",
+     "기억력과": "记忆力 + 과",
+     "집중력이": "集中力 + 이",
+     "향상될": "向上 + 될",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "play + the + 乐器",
+      "d": "play the piano/violin/guitar（乐器前加 the）；play football（球类不加）。",
+      "ex": [
+       {
+        "en": "She plays the violin.",
+        "zh": "她拉小提琴。",
+        "ko": "그녀는 바이올린을 켠다."
+       },
+       {
+        "en": "He plays tennis on Sundays.",
+        "zh": "他周日打网球。",
+        "ko": "그는 일요일마다 테니스를 친다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The pilot checked the instruments.",
+    "src": "",
+    "zh": "飞行员检查了仪表。",
+    "ko": "조종사는 계기를 점검했다.",
+    "g": {
+     "pilot": "n. 飞行员 | 조종사",
+     "checked": "v. 检查（过去式）| 점검했다",
+     "instruments": "n. 仪表（复数）| 계기"
+    },
+    "kg": {
+     "조종사는": "操纵士 + 는",
+     "계기를": "计器 + 를",
+     "점검했다": "점검하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "musical instrument",
+    "zh": "乐器",
+    "ko": "악기"
+   }
+  ]
+ },
+ {
+  "w": "tool",
+  "ipa": "/tuːl/",
+  "pos": "n.",
+  "zh": "工具；用具；手段",
+  "ko": "도구；공구；수단",
+  "kor": "dogu",
+  "mn": {
+   "r": "古英语 tōl“器具”",
+   "d": "a useful tool 有用的工具；power tools 电动工具；tools of the trade 谋生工具；toolbox 工具箱。",
+   "fam": [
+    "instrument 器械",
+    "implement 工具",
+    "device 装置"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The internet is a powerful tool for learning, but it can also be a distraction.",
+    "src": "雅思风格",
+    "zh": "互联网是强大的学习工具，但也可能让人分心。",
+    "ko": "인터넷은 강력한 학습 도구이지만 집중을 방해할 수도 있다.",
+    "g": {
+     "internet": "n. 互联网 | 인터넷",
+     "powerful": "adj. 强大的 | 강력한",
+     "tool": "n. 工具 | 도구",
+     "learning": "n. 学习 | 학습",
+     "also": "adv. 也 | ~도",
+     "distraction": "n. 使人分心的事 | 집중을 방해하는 것"
+    },
+    "kg": {
+     "인터넷은": "互联网 + 은",
+     "강력한": "强力的",
+     "학습": "学习",
+     "도구이지만": "道具 + 이지만",
+     "집중을": "集中 + 을",
+     "방해할": "妨害 + 할",
+     "수도": "可能 + 도",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "a tool for (doing) sth",
+      "d": "a tool/method/way for (doing) sth = 用于……的工具/方法。",
+      "ex": [
+       {
+        "en": "a tool for cutting wood",
+        "zh": "切割木头的工具",
+        "ko": "나무를 자르는 도구"
+       },
+       {
+        "en": "a method for teaching grammar",
+        "zh": "教语法的方法",
+        "ko": "문법을 가르치는 방법"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "sudo_itda",
+     "jiman",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Where is the tool box?",
+    "src": "",
+    "zh": "工具箱在哪儿？",
+    "ko": "공구 상자 어디 있어?",
+    "g": {
+     "where": "adv. 哪里 | 어디",
+     "tool": "n. 工具 | 공구",
+     "box": "n. 箱子 | 상자"
+    },
+    "kg": {
+     "공구": "工具",
+     "상자": "箱子",
+     "어디": "哪里",
+     "있어": "있다"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "useful tool",
+    "zh": "有用的工具",
+    "ko": "유용한 도구"
+   }
+  ]
+ },
+ {
+  "w": "gauge",
+  "ipa": "/ɡeɪdʒ/",
+  "pos": "n./v.",
+  "zh": "测量仪；量规；标准；轨距；测量；估计；判断",
+  "ko": "계기；측정기；기준；측정하다；판단하다",
+  "kor": "gyegi",
+  "mn": {
+   "r": "古法语 gauge“量规”",
+   "d": "注意拼写 au 但读 /eɪ/。fuel gauge 油量表；gauge public opinion 判断民意；a gauge of 衡量……的标准。",
+   "fam": [
+    "measure 测量",
+    "judge 判断",
+    "indicator 指示器"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is difficult to gauge how many people will attend the event.",
+    "src": "雅思风格",
+    "zh": "很难估计会有多少人参加这个活动。",
+    "ko": "행사에 몇 명이 참석할지 가늠하기 어렵다.",
+    "g": {
+     "difficult": "adj. 困难的 | 어려운",
+     "gauge": "v. 估计 | 가늠하다",
+     "many": "adj. 多少（how many）| 몇",
+     "people": "n. 人 | 명",
+     "will": "modal. 将会 | ~ㄹ지",
+     "attend": "v. 参加 | 참석하다",
+     "event": "n. 活动 | 행사"
+    },
+    "kg": {
+     "행사에": "行事（活动）+ 에",
+     "몇": "几",
+     "명이": "名 + 이",
+     "참석할지": "参席 + 할지",
+     "가늠하기": "가늠하다（估量）+ 기",
+     "어렵다": "难"
+    },
+    "gram": [
+     {
+      "t": "a gauge of",
+      "d": "a gauge/measure/indicator of sth = 衡量……的标准/指标。",
+      "ex": [
+       {
+        "en": "Sales are a gauge of success.",
+        "zh": "销量是衡量成功的标准。",
+        "ko": "판매량은 성공의 척도다."
+       },
+       {
+        "en": "GDP is an indicator of growth.",
+        "zh": "GDP 是增长的指标。",
+        "ko": "GDP는 성장의 지표다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_whether",
+     "gi_swipda",
+     "nominal",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The fuel gauge shows empty.",
+    "src": "",
+    "zh": "油量表显示没油了。",
+    "ko": "연료 계기판이 바닥을 가리킨다.",
+    "g": {
+     "fuel": "n. 燃料 | 연료",
+     "gauge": "n. 测量仪 | 계기판",
+     "shows": "v. 显示 | 가리키다",
+     "empty": "adj. 空的 | 바닥"
+    },
+    "kg": {
+     "연료": "燃料",
+     "계기판이": "计器板 + 이",
+     "바닥을": "底 + 을",
+     "가리킨다": "가리키다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fuel gauge",
+    "zh": "油量表",
+    "ko": "연료계"
+   }
+  ]
+ },
+ {
+  "w": "measure",
+  "ipa": "/ˈmeʒə(r)/",
+  "pos": "v./n.",
+  "zh": "测量；衡量；措施；度量单位；尺度",
+  "ko": "측정하다；재다；평가하다；조치；척도",
+  "kor": "cheukjeonghada",
+  "mn": {
+   "r": "拉丁语 mensura“量度”",
+   "d": "measure the length 量长度；take measures to do 采取措施做……；a measure of 一定程度的；measurement n. 测量；尺寸。",
+   "fam": [
+    "gauge 测量",
+    "assess 评估",
+    "step 步骤"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government must take urgent measures to reduce air pollution.",
+    "src": "雅思风格",
+    "zh": "政府必须采取紧急措施减少空气污染。",
+    "ko": "정부는 대기 오염을 줄이기 위해 긴급 조치를 취해야 한다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "must": "modal. 必须 | ~해야 한다",
+     "take": "v. 采取 | 취하다",
+     "urgent": "adj. 紧急的 | 긴급",
+     "measures": "n. 措施（复数）| 조치",
+     "reduce": "v. 减少 | 줄이다",
+     "air": "n. 空气 | 대기",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "대기": "大气",
+     "오염을": "污染 + 을",
+     "줄이기": "줄이다 + 기",
+     "위해": "为了",
+     "긴급": "紧急",
+     "조치를": "措置 + 를",
+     "취해야": "取 + 해야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "take measures/steps/action",
+      "d": "take measures/steps/action to do sth = 采取措施/步骤/行动做……（作文高频）。",
+      "ex": [
+       {
+        "en": "We must take steps to protect wildlife.",
+        "zh": "我们必须采取措施保护野生动物。",
+        "ko": "야생 동물을 보호하기 위한 조치를 취해야 한다."
+       },
+       {
+        "en": "Action must be taken now.",
+        "zh": "必须立即采取行动。",
+        "ko": "지금 당장 조치를 취해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The nurse measured my height.",
+    "src": "",
+    "zh": "护士量了我的身高。",
+    "ko": "간호사가 내 키를 쟀다.",
+    "g": {
+     "nurse": "n. 护士 | 간호사",
+     "measured": "v. 测量（过去式）| 쟀다",
+     "height": "n. 身高 | 키"
+    },
+    "kg": {
+     "간호사가": "看护师 + 가",
+     "내": "我的",
+     "키를": "身高 + 를",
+     "쟀다": "재다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take measures",
+    "zh": "采取措施",
+    "ko": "조치를 취하다"
+   }
+  ]
+ },
+ {
+  "w": "calculate",
+  "ipa": "/ˈkælkjuleɪt/",
+  "pos": "v.",
+  "zh": "计算；估计；推测；（be calculated to）旨在",
+  "ko": "계산하다；산정하다；추정하다",
+  "kor": "gyesanhada",
+  "mn": {
+   "r": "拉丁语 calculus“小石子”",
+   "d": "古罗马人用小石子计数 → 计算。calculator n. 计算器；calculation n. 计算；calculated risk 经过估算的风险。",
+   "fam": [
+    "compute 计算",
+    "work out 算出",
+    "estimate 估计"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists have calculated that the ice will melt completely within fifty years.",
+    "src": "雅思风格",
+    "zh": "科学家计算出冰将在五十年内完全融化。",
+    "ko": "과학자들은 그 얼음이 50년 안에 완전히 녹을 것이라고 계산했다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "calculated": "v. 计算（过去分词）| 계산했다",
+     "that": "conj. （引导从句）| ~고",
+     "ice": "n. 冰 | 얼음",
+     "will": "modal. 将会 | ~ㄹ 것이다",
+     "melt": "v. 融化 | 녹다",
+     "completely": "adv. 完全地 | 완전히",
+     "within": "prep. 在……之内 | ~안에",
+     "fifty": "num. 五十 | 50",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "그": "那个",
+     "얼음이": "冰 + 이",
+     "50년": "五十年",
+     "안에": "里面 + 에",
+     "완전히": "完全地",
+     "녹을": "녹다 + 을",
+     "것이라고": "것 + 이라고",
+     "계산했다": "계산하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "within + 时间",
+      "d": "within + 时间段 = 在……之内（不超过）；in + 时间段 = ……之后。",
+      "ex": [
+       {
+        "en": "Reply within 24 hours.",
+        "zh": "24 小时内回复。",
+        "ko": "24시간 안에 답장하세요."
+       },
+       {
+        "en": "I'll be back in ten minutes.",
+        "zh": "我十分钟后回来。",
+        "ko": "10분 후에 돌아올게."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Calculate the total cost.",
+    "src": "",
+    "zh": "算一下总费用。",
+    "ko": "총비용을 계산해라.",
+    "g": {
+     "calculate": "v. 计算 | 계산하다",
+     "total": "adj. 总的 | 총",
+     "cost": "n. 费用 | 비용"
+    },
+    "kg": {
+     "총비용을": "总费用 + 을",
+     "계산해라": "계산하다 + 여라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "calculate the cost",
+    "zh": "计算费用",
+    "ko": "비용을 계산하다"
+   }
+  ]
+ },
+ {
+  "w": "compute",
+  "ipa": "/kəmˈpjuːt/",
+  "pos": "v.",
+  "zh": "计算；估算；用计算机计算",
+  "ko": "계산하다；산출하다；컴퓨터로 처리하다",
+  "kor": "sanchulhada",
+  "mn": {
+   "r": "com(共同) + pute(思考；计算)",
+   "d": "“放在一起算”＝计算。computer 计算机就是“计算者”。computation n. 计算；computing n. 计算机技术。",
+   "fam": [
+    "calculate 计算",
+    "reckon 计算",
+    "estimate 估计"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The software can compute the best route in less than a second.",
+    "src": "雅思风格",
+    "zh": "这个软件能在不到一秒内算出最佳路线。",
+    "ko": "그 소프트웨어는 1초도 안 되어 최적의 경로를 산출할 수 있다.",
+    "g": {
+     "software": "n. 软件 | 소프트웨어",
+     "compute": "v. 计算 | 산출하다",
+     "best": "adj. 最佳的 | 최적의",
+     "route": "n. 路线 | 경로",
+     "less": "adj. 更少（less than 不到）| ~도 안 되다",
+     "than": "conj. 比 | ~보다",
+     "second": "n. 秒 | 초"
+    },
+    "kg": {
+     "그": "那个",
+     "소프트웨어는": "软件 + 는",
+     "1초도": "一秒 + 도",
+     "안": "不",
+     "되어": "되다 + 어",
+     "최적의": "最适 + 의",
+     "경로를": "经路 + 를",
+     "산출할": "산출하다（算出）+ ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "less than / more than",
+      "d": "less than + 数量 = 少于；more than = 多于。",
+      "ex": [
+       {
+        "en": "It took less than an hour.",
+        "zh": "花了不到一小时。",
+        "ko": "한 시간도 안 걸렸다."
+       },
+       {
+        "en": "More than half agreed.",
+        "zh": "一半以上的人同意。",
+        "ko": "절반 이상이 동의했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "an_mot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The data were computed by machine.",
+    "src": "",
+    "zh": "数据由机器计算。",
+    "ko": "데이터는 기계로 계산되었다.",
+    "g": {
+     "data": "n. 数据 | 데이터",
+     "computed": "v. 计算（过去分词）| 계산되었다",
+     "machine": "n. 机器 | 기계"
+    },
+    "kg": {
+     "데이터는": "数据 + 는",
+     "기계로": "机械 + 로",
+     "계산되었다": "计算 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cloud computing",
+    "zh": "云计算",
+    "ko": "클라우드 컴퓨팅"
+   }
+  ]
+ },
+ {
+  "w": "count",
+  "ipa": "/kaʊnt/",
+  "pos": "v./n.",
+  "zh": "数；计算；算入；有价值；重要；计数；总数",
+  "ko": "세다；계산하다；포함하다；중요하다；셈",
+  "kor": "seda",
+  "mn": {
+   "r": "古法语 conter“计算”",
+   "d": "count to ten 数到十；count on 依靠；Every minute counts. 每分钟都很重要；countless adj. 无数的；countable 可数的。",
+   "fam": [
+    "number 编号",
+    "matter 要紧",
+    "calculate 计算"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In an exam, every second counts, so don't waste time on one difficult question.",
+    "src": "雅思风格",
+    "zh": "考试中每一秒都很重要，所以别在一道难题上浪费时间。",
+    "ko": "시험에서는 1초도 중요하니 어려운 문제 하나에 시간을 낭비하지 마라.",
+    "g": {
+     "exam": "n. 考试 | 시험",
+     "every": "det. 每个 | ~도",
+     "second": "n. 秒 | 1초",
+     "counts": "v. 重要 | 중요하다",
+     "waste": "v. 浪费 | 낭비하다",
+     "time": "n. 时间 | 시간",
+     "difficult": "adj. 难的 | 어려운",
+     "question": "n. 问题 | 문제"
+    },
+    "kg": {
+     "시험에서는": "考试 + 에서 + 는",
+     "1초도": "一秒 + 도",
+     "중요하니": "重要 + 하니",
+     "어려운": "어렵다 + ㄴ",
+     "문제": "问题",
+     "하나에": "一个 + 에",
+     "시간을": "时间 + 을",
+     "낭비하지": "浪费 + 하지",
+     "마라": "말다 命令"
+    },
+    "gram": [
+     {
+      "t": "count on / rely on",
+      "d": "count on / rely on / depend on sb = 依靠、指望某人。",
+      "ex": [
+       {
+        "en": "You can count on me.",
+        "zh": "你可以指望我。",
+        "ko": "나만 믿어."
+       },
+       {
+        "en": "Don't rely on luck.",
+        "zh": "别指望运气。",
+        "ko": "운에 의지하지 마라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_mara",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Count to ten slowly.",
+    "src": "",
+    "zh": "慢慢数到十。",
+    "ko": "천천히 열까지 세어라.",
+    "g": {
+     "count": "v. 数 | 세다",
+     "ten": "num. 十 | 열",
+     "slowly": "adv. 慢慢地 | 천천히"
+    },
+    "kg": {
+     "천천히": "慢慢地",
+     "열까지": "十 + 까지",
+     "세어라": "세다 + 어라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_buteo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "count on",
+    "zh": "依靠",
+    "ko": "~에 의지하다"
+   }
+  ]
+ },
+ {
+  "w": "estimate",
+  "ipa": "/ˈestɪmeɪt/ v.; /ˈestɪmət/ n.",
+  "pos": "v./n.",
+  "zh": "估计；估算；估价；估计数；报价",
+  "ko": "추정하다；어림잡다；견적；추정치",
+  "kor": "chujeonghada",
+  "mn": {
+   "r": "拉丁语 aestimare“估价”",
+   "d": "esteem（尊重）同源：给出价值判断＝估计。It is estimated that … 据估计……（图表作文高频）；a rough estimate 粗略估计；estimation n.。",
+   "fam": [
+    "calculate 计算",
+    "guess 猜测",
+    "assess 评估"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is estimated that over two billion people use social media every day.",
+    "src": "雅思风格",
+    "zh": "据估计，每天有超过二十亿人使用社交媒体。",
+    "ko": "매일 20억 명 이상이 소셜 미디어를 사용하는 것으로 추정된다.",
+    "g": {
+     "estimated": "v. 估计（过去分词）| 추정된다",
+     "that": "conj. （引导从句）| ~것으로",
+     "over": "prep. 超过 | 이상",
+     "two": "num. 二 | 20",
+     "billion": "num. 十亿 | 억",
+     "people": "n. 人 | 명",
+     "social": "adj. 社交的 | 소셜",
+     "media": "n. 媒体 | 미디어",
+     "every": "det. 每 | 매일"
+    },
+    "kg": {
+     "매일": "每日",
+     "20억": "二十亿",
+     "명": "名",
+     "이상이": "以上 + 이",
+     "소셜": "社交",
+     "미디어를": "媒体 + 를",
+     "사용하는": "사용하다 + 는",
+     "것으로": "것 + 으로",
+     "추정된다": "推定 + 된다"
+    },
+    "gram": [
+     {
+      "t": "It is estimated that …",
+      "d": "It is estimated/believed/reported that … = 据估计/认为/报道……",
+      "ex": [
+       {
+        "en": "It is believed that he left.",
+        "zh": "据信他已经离开。",
+        "ko": "그가 떠난 것으로 알려졌다."
+       },
+       {
+        "en": "It is reported that ten died.",
+        "zh": "据报道有十人死亡。",
+        "ko": "10명이 사망한 것으로 보도되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Can you give me a rough estimate?",
+    "src": "",
+    "zh": "你能给我个大概估计吗？",
+    "ko": "대략적인 견적을 주실 수 있나요?",
+    "g": {
+     "give": "v. 给 | 주다",
+     "rough": "adj. 大概的 | 대략적인",
+     "estimate": "n. 估计 | 견적"
+    },
+    "kg": {
+     "대략적인": "大略的",
+     "견적을": "见积（报价）+ 을",
+     "주실": "주다 敬语 + ㄹ",
+     "수": "可能",
+     "있나요": "있다 + 나요"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "yo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rough estimate",
+    "zh": "粗略估计",
+    "ko": "대략적인 추정"
+   }
+  ]
+ },
+ {
+  "w": "assess",
+  "ipa": "/əˈses/",
+  "pos": "v.",
+  "zh": "评估；评定；估价；核定（税额）",
+  "ko": "평가하다；사정하다；산정하다",
+  "kor": "pyeonggahada",
+  "mn": {
+   "r": "as(在旁) + sess(坐)",
+   "d": "拉丁语 assidere“坐在法官旁边”（协助评判）→ 评定、评估。assessment n. 评估；考核；assess the damage 评估损失；assess students 考核学生。",
+   "fam": [
+    "evaluate 评价",
+    "judge 判断",
+    "appraise 估价"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students are assessed through a combination of exams and coursework.",
+    "src": "雅思风格",
+    "zh": "学生通过考试和课程作业相结合的方式接受考核。",
+    "ko": "학생들은 시험과 과제를 결합한 방식으로 평가받는다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "assessed": "v. 考核（过去分词）| 평가받는다",
+     "through": "prep. 通过 | ~으로",
+     "combination": "n. 结合 | 결합",
+     "exams": "n. 考试（复数）| 시험",
+     "coursework": "n. 课程作业 | 과제"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "시험과": "考试 + 과",
+     "과제를": "课题 + 를",
+     "결합한": "结合 + 한",
+     "방식으로": "方式 + 으로",
+     "평가받는다": "评价 + 받다 现在时"
+    },
+    "gram": [
+     {
+      "t": "a combination of A and B",
+      "d": "a combination/mixture of A and B = A 与 B 的结合/混合。",
+      "ex": [
+       {
+        "en": "a combination of luck and skill",
+        "zh": "运气和技巧的结合",
+        "ko": "운과 실력의 조합"
+       },
+       {
+        "en": "a mixture of joy and fear",
+        "zh": "喜悦和恐惧交织",
+        "ko": "기쁨과 두려움이 뒤섞인 감정"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Experts assessed the damage.",
+    "src": "",
+    "zh": "专家评估了损失。",
+    "ko": "전문가들이 피해를 평가했다.",
+    "g": {
+     "experts": "n. 专家（复数）| 전문가들",
+     "assessed": "v. 评估（过去式）| 평가했다",
+     "damage": "n. 损失 | 피해"
+    },
+    "kg": {
+     "전문가들이": "专门家们 + 이",
+     "피해를": "被害（损失）+ 를",
+     "평가했다": "평가하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "assess the damage",
+    "zh": "评估损失",
+    "ko": "피해를 평가하다"
+   }
+  ]
+ },
+ {
+  "w": "evaluate",
+  "ipa": "/ɪˈvæljueɪt/",
+  "pos": "v.",
+  "zh": "评价；评估；求……的值",
+  "ko": "평가하다；가치를 판단하다",
+  "kor": "pyeonggahada",
+  "mn": {
+   "r": "e(出) + valu(价值) + -ate",
+   "d": "“把价值得出来”＝评价。evaluation n. 评价；evaluate the effectiveness of 评估……的效果。雅思作文：evaluate both sides 评价双方观点。",
+   "fam": [
+    "assess 评估",
+    "judge 判断",
+    "appraise 评价"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Researchers will evaluate the effectiveness of the new teaching method.",
+    "src": "雅思风格",
+    "zh": "研究人员将评估这种新教学方法的效果。",
+    "ko": "연구원들은 새로운 교수법의 효과를 평가할 것이다.",
+    "g": {
+     "researchers": "n. 研究人员（复数）| 연구원들",
+     "will": "modal. 将会 | ~ㄹ 것이다",
+     "evaluate": "v. 评估 | 평가하다",
+     "effectiveness": "n. 效果 | 효과",
+     "new": "adj. 新的 | 새로운",
+     "teaching": "n. 教学 | 교수",
+     "method": "n. 方法 | 법"
+    },
+    "kg": {
+     "연구원들은": "研究员们 + 은",
+     "새로운": "新的",
+     "교수법의": "教授法 + 의",
+     "효과를": "效果 + 를",
+     "평가할": "평가하다 + ㄹ",
+     "것이다": "것 + 이다"
+    },
+    "gram": [
+     {
+      "t": "-ness 名词后缀",
+      "d": "adj. + -ness → 名词：effective → effectiveness，happy → happiness，aware → awareness。",
+      "ex": [
+       {
+        "en": "Raise public awareness.",
+        "zh": "提高公众意识。",
+        "ko": "대중의 인식을 높여라."
+       },
+       {
+        "en": "Kindness costs nothing.",
+        "zh": "善意不花分文。",
+        "ko": "친절은 돈이 들지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "We need to evaluate the results.",
+    "src": "",
+    "zh": "我们需要评价结果。",
+    "ko": "우리는 결과를 평가해야 한다.",
+    "g": {
+     "need": "v. 需要 | ~해야 하다",
+     "evaluate": "v. 评价 | 평가하다",
+     "results": "n. 结果（复数）| 결과"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "결과를": "结果 + 를",
+     "평가해야": "평가하다 + 여야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "evaluate the effectiveness",
+    "zh": "评估效果",
+    "ko": "효과를 평가하다"
+   }
+  ]
+ },
+ {
+  "w": "accessory",
+  "ipa": "/əkˈsesəri/",
+  "pos": "n./adj.",
+  "zh": "配件；附件；饰品；从犯；附属的",
+  "ko": "액세서리；부속품；장신구；공범；부수적인",
+  "kor": "aekseseori",
+  "mn": {
+   "r": "access(接近) + -ory",
+   "d": "“附加到旁边的东西”＝配件、饰品；法律上“从旁协助犯罪的人”＝从犯。phone accessories 手机配件；fashion accessories 时尚饰品；an accessory to murder 谋杀从犯。",
+   "fam": [
+    "attachment 附件",
+    "extra 额外之物",
+    "ornament 装饰品"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The shop sells phone accessories such as cases, chargers and headphones.",
+    "src": "雅思风格",
+    "zh": "这家店出售手机配件，如手机壳、充电器和耳机。",
+    "ko": "그 가게는 케이스, 충전기, 헤드폰 같은 휴대폰 액세서리를 판다.",
+    "g": {
+     "shop": "n. 商店 | 가게",
+     "sells": "v. 出售 | 팔다",
+     "phone": "n. 手机 | 휴대폰",
+     "accessories": "n. 配件（复数）| 액세서리",
+     "such": "adj. 例如（such as）| ~같은",
+     "cases": "n. 外壳（复数）| 케이스",
+     "chargers": "n. 充电器（复数）| 충전기",
+     "headphones": "n. 耳机（复数）| 헤드폰"
+    },
+    "kg": {
+     "그": "那个",
+     "가게는": "商店 + 는",
+     "케이스": "外壳",
+     "충전기": "充电器",
+     "헤드폰": "耳机",
+     "같은": "像……的",
+     "휴대폰": "手机",
+     "액세서리를": "配件 + 를",
+     "판다": "팔다 现在时"
+    },
+    "gram": [
+     {
+      "t": "such as 举例",
+      "d": "such as + 名词列举（不用于句首，句首用 For example）。",
+      "ex": [
+       {
+        "en": "Fruits such as oranges contain vitamin C.",
+        "zh": "橙子之类的水果含维生素 C。",
+        "ko": "오렌지 같은 과일에는 비타민 C가 들어 있다."
+       },
+       {
+        "en": "I like sports such as tennis.",
+        "zh": "我喜欢网球之类的运动。",
+        "ko": "나는 테니스 같은 운동을 좋아한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She wore matching accessories.",
+    "src": "",
+    "zh": "她戴着配套的饰品。",
+    "ko": "그녀는 어울리는 장신구를 착용했다.",
+    "g": {
+     "wore": "v. 戴（wear 过去式）| 착용했다",
+     "matching": "adj. 配套的 | 어울리는",
+     "accessories": "n. 饰品（复数）| 장신구"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "어울리는": "相配的",
+     "장신구를": "装身具 + 를",
+     "착용했다": "착용하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fashion accessories",
+    "zh": "时尚饰品",
+    "ko": "패션 액세서리"
+   }
+  ]
+ },
+ {
+  "w": "byproduct",
+  "ipa": "/ˈbaɪprɒdʌkt/",
+  "pos": "n.",
+  "zh": "副产品；附带结果；副作用",
+  "ko": "부산물；부수적 결과",
+  "kor": "busanmul",
+  "mn": {
+   "r": "by(次要的) + product(产品)",
+   "d": "“次要的产品”＝副产品；引申为附带的结果。也写 by-product。a by-product of 是……的副产品。",
+   "fam": [
+    "side effect 副作用",
+    "consequence 后果",
+    "spin-off 衍生产品"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Heat is a byproduct of the process, so the machine needs a cooling system.",
+    "src": "雅思风格",
+    "zh": "热量是这个过程的副产品，所以机器需要冷却系统。",
+    "ko": "열은 그 공정의 부산물이므로 기계에는 냉각 장치가 필요하다.",
+    "g": {
+     "heat": "n. 热量 | 열",
+     "byproduct": "n. 副产品 | 부산물",
+     "process": "n. 过程 | 공정",
+     "machine": "n. 机器 | 기계",
+     "needs": "v. 需要 | 필요하다",
+     "cooling": "adj. 冷却的 | 냉각",
+     "system": "n. 系统 | 장치"
+    },
+    "kg": {
+     "열은": "热 + 은",
+     "그": "那个",
+     "공정의": "工程（工序）+ 의",
+     "부산물이므로": "副产物 + 이므로",
+     "기계에는": "机械 + 에 + 는",
+     "냉각": "冷却",
+     "장치가": "装置 + 가",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "-므로（韩语）/ so",
+      "d": "韩语 -(으)므로 = 因为（书面）；英语 so / therefore。",
+      "ex": [
+       {
+        "en": "It was late, so we left.",
+        "zh": "太晚了，所以我们走了。",
+        "ko": "늦었으므로 우리는 떠났다."
+       },
+       {
+        "en": "He is ill; therefore, he is absent.",
+        "zh": "他病了，所以缺席。",
+        "ko": "그는 아프므로 결석했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "nikka",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Stress can be a byproduct of success.",
+    "src": "",
+    "zh": "压力可能是成功的附带结果。",
+    "ko": "스트레스는 성공의 부산물일 수 있다.",
+    "g": {
+     "stress": "n. 压力 | 스트레스",
+     "byproduct": "n. 附带结果 | 부산물",
+     "success": "n. 成功 | 성공"
+    },
+    "kg": {
+     "스트레스는": "压力 + 는",
+     "성공의": "成功 + 의",
+     "부산물일": "副产物 + 일",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a byproduct of",
+    "zh": "……的副产品",
+    "ko": "~의 부산물"
+   }
+  ]
+ },
+ {
+  "w": "auxiliary",
+  "ipa": "/ɔːɡˈzɪliəri/",
+  "pos": "adj./n.",
+  "zh": "辅助的；备用的；助动词；辅助人员",
+  "ko": "보조의；예비의；조동사；보조원",
+  "kor": "bojoui",
+  "mn": {
+   "r": "拉丁语 auxilium“帮助”",
+   "d": "auxiliary verb 助动词（do, be, have）；auxiliary staff 辅助人员；auxiliary power 备用电源。",
+   "fam": [
+    "supporting 辅助的",
+    "additional 附加的",
+    "main 主要的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In English questions, we usually need an auxiliary verb such as \"do\" or \"have\".",
+    "src": "雅思风格",
+    "zh": "英语疑问句中，我们通常需要 do 或 have 这样的助动词。",
+    "ko": "영어 의문문에서는 보통 do나 have 같은 조동사가 필요하다.",
+    "g": {
+     "english": "adj. 英语的 | 영어",
+     "questions": "n. 疑问句（复数）| 의문문",
+     "usually": "adv. 通常 | 보통",
+     "need": "v. 需要 | 필요하다",
+     "auxiliary": "adj. 辅助的 | 조",
+     "verb": "n. 动词 | 동사",
+     "such": "adj. 例如（such as）| ~같은",
+     "have": "v. （助动词）| have"
+    },
+    "kg": {
+     "영어": "英语",
+     "의문문에서는": "疑问文 + 에서 + 는",
+     "보통": "普通（通常）",
+     "do나": "do + 나",
+     "have": "have",
+     "같은": "像……的",
+     "조동사가": "助动词 + 가",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "助动词构成疑问",
+      "d": "一般疑问句：助动词提前——Do you…? / Have you…? / Is he…?",
+      "ex": [
+       {
+        "en": "Do you like coffee?",
+        "zh": "你喜欢咖啡吗？",
+        "ko": "커피 좋아하세요?"
+       },
+       {
+        "en": "Have you finished?",
+        "zh": "你做完了吗？",
+        "ko": "다 끝냈어요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The hospital has an auxiliary generator.",
+    "src": "",
+    "zh": "医院有备用发电机。",
+    "ko": "그 병원에는 예비 발전기가 있다.",
+    "g": {
+     "hospital": "n. 医院 | 병원",
+     "auxiliary": "adj. 备用的 | 예비",
+     "generator": "n. 发电机 | 발전기"
+    },
+    "kg": {
+     "그": "那个",
+     "병원에는": "病院 + 에 + 는",
+     "예비": "预备",
+     "발전기가": "发电机 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "auxiliary verb",
+    "zh": "助动词",
+    "ko": "조동사"
+   }
+  ]
+ },
+ {
+  "w": "versatile",
+  "ipa": "/ˈvɜːsətaɪl/",
+  "pos": "adj.",
+  "zh": "多才多艺的；多用途的；多功能的",
+  "ko": "다재다능한；다용도의；다목적의",
+  "kor": "dajaedaneunghan",
+  "mn": {
+   "r": "vers(转) + -atile(能……的)",
+   "d": "“能灵活转向的”＝多才多艺、多用途。versatility n. 多功能性。a versatile actor 戏路宽的演员；a versatile material 用途广泛的材料。",
+   "fam": [
+    "adaptable 适应力强的",
+    "flexible 灵活的",
+    "limited 有限的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Bamboo is a versatile material that can be used for building, furniture and even clothing.",
+    "src": "雅思风格",
+    "zh": "竹子是一种用途广泛的材料，可用于建筑、家具甚至服装。",
+    "ko": "대나무는 건축, 가구, 심지어 의류에도 쓰일 수 있는 다용도 소재이다.",
+    "g": {
+     "bamboo": "n. 竹子 | 대나무",
+     "versatile": "adj. 多用途的 | 다용도",
+     "material": "n. 材料 | 소재",
+     "used": "v. 使用（过去分词）| 쓰이다",
+     "building": "n. 建筑 | 건축",
+     "furniture": "n. 家具 | 가구",
+     "even": "adv. 甚至 | 심지어",
+     "clothing": "n. 服装 | 의류"
+    },
+    "kg": {
+     "대나무는": "竹子 + 는",
+     "건축": "建筑",
+     "가구": "家具",
+     "심지어": "甚至",
+     "의류에도": "衣类 + 에 + 도",
+     "쓰일": "쓰이다 + ㄹ",
+     "수": "可能",
+     "있는": "있다 + 는",
+     "다용도": "多用途",
+     "소재이다": "素材 + 이다"
+    },
+    "gram": [
+     {
+      "t": "be used for doing / to do",
+      "d": "be used for (doing) sth / be used to do = 被用来……（区别 be used to doing 习惯于）。",
+      "ex": [
+       {
+        "en": "A knife is used for cutting.",
+        "zh": "刀是用来切的。",
+        "ko": "칼은 자르는 데 쓰인다."
+       },
+       {
+        "en": "I'm used to getting up early.",
+        "zh": "我习惯早起。",
+        "ko": "나는 일찍 일어나는 데 익숙하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "He is a versatile player.",
+    "src": "",
+    "zh": "他是个全能型球员。",
+    "ko": "그는 다재다능한 선수다.",
+    "g": {
+     "versatile": "adj. 多才多艺的 | 다재다능한",
+     "player": "n. 球员 | 선수"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "다재다능한": "多才多能的",
+     "선수다": "选手 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "versatile material",
+    "zh": "多用途材料",
+    "ko": "다용도 소재"
+   }
+  ]
+ },
+ {
+  "w": "add",
+  "ipa": "/æd/",
+  "pos": "v.",
+  "zh": "添加；增加；补充说；加起来",
+  "ko": "더하다；추가하다；덧붙여 말하다；합하다",
+  "kor": "deohada",
+  "mn": {
+   "r": "拉丁语 addere“放进去”",
+   "d": "add A to B 把 A 加到 B；add up 合计；说得通；add to 增加（= increase）；addition n. 增加；加法（in addition 此外）；additional adj. 额外的。",
+   "fam": [
+    "include 包括",
+    "increase 增加",
+    "subtract 减去"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Add a little salt to the soup and stir it for two minutes.",
+    "src": "雅思风格",
+    "zh": "往汤里加一点盐，搅拌两分钟。",
+    "ko": "수프에 소금을 조금 넣고 2분 동안 저어라.",
+    "g": {
+     "add": "v. 加 | 넣다",
+     "little": "adj. 少量的 | 조금",
+     "salt": "n. 盐 | 소금",
+     "soup": "n. 汤 | 수프",
+     "stir": "v. 搅拌 | 젓다",
+     "two": "num. 二 | 2",
+     "minutes": "n. 分钟（复数）| 분"
+    },
+    "kg": {
+     "수프에": "汤 + 에",
+     "소금을": "盐 + 을",
+     "조금": "一点",
+     "넣고": "넣다 + 고",
+     "2분": "两分钟",
+     "동안": "期间",
+     "저어라": "젓다 + 어라"
+    },
+    "gram": [
+     {
+      "t": "add A to B / add to",
+      "d": "add A to B = 把 A 加入 B；add to sth = 增添、加剧（= increase）。",
+      "ex": [
+       {
+        "en": "The rain added to our problems.",
+        "zh": "雨使我们的麻烦更多了。",
+        "ko": "비 때문에 문제가 더 커졌다."
+       },
+       {
+        "en": "Add your name to the list.",
+        "zh": "把你的名字加到名单上。",
+        "ko": "명단에 이름을 추가해."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "go",
+     "ga_ra",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The numbers don't add up.",
+    "src": "",
+    "zh": "这些数字对不上。",
+    "ko": "숫자가 맞지 않는다.",
+    "g": {
+     "numbers": "n. 数字（复数）| 숫자",
+     "add": "v. 合计（add up）| 맞다"
+    },
+    "kg": {
+     "숫자가": "数字 + 가",
+     "맞지": "맞다 + 지",
+     "않는다": "않다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "add up",
+    "zh": "合计；说得通",
+    "ko": "합산하다"
+   },
+   {
+    "en": "in addition",
+    "zh": "此外",
+    "ko": "게다가"
+   }
+  ]
+ },
+ {
+  "w": "accumulate",
+  "ipa": "/əˈkjuːmjəleɪt/",
+  "pos": "v.",
+  "zh": "积累；积聚；堆积",
+  "ko": "축적하다；모으다；쌓이다",
+  "kor": "chukjeokada",
+  "mn": {
+   "r": "ac(加强) + cumul(堆积) + -ate",
+   "d": "cumul＝堆（cumulative 累积的）。“越堆越多”＝积累。accumulate wealth/knowledge 积累财富/知识；dust accumulates 灰尘堆积；accumulation n.。",
+   "fam": [
+    "gather 聚集",
+    "collect 收集",
+    "disperse 分散"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Over the years, she accumulated a huge collection of rare books.",
+    "src": "雅思风格",
+    "zh": "多年来，她积累了大量珍本书籍。",
+    "ko": "수년에 걸쳐 그녀는 엄청난 양의 희귀 서적을 모았다.",
+    "g": {
+     "over": "prep. 在……期间 | ~에 걸쳐",
+     "years": "n. 年（复数）| 년",
+     "accumulated": "v. 积累（过去式）| 모았다",
+     "huge": "adj. 巨大的 | 엄청난",
+     "collection": "n. 收藏 | 양",
+     "rare": "adj. 珍稀的 | 희귀",
+     "books": "n. 书（复数）| 서적"
+    },
+    "kg": {
+     "수년에": "数年 + 에",
+     "걸쳐": "跨越",
+     "그녀는": "她 + 는",
+     "엄청난": "巨大的",
+     "양의": "量 + 의",
+     "희귀": "稀贵",
+     "서적을": "书籍 + 을",
+     "모았다": "모으다 过去式"
+    },
+    "gram": [
+     {
+      "t": "over the years",
+      "d": "over the years/past decade = 多年来/过去十年间（常与现在完成时连用）。",
+      "ex": [
+       {
+        "en": "Prices have risen over the past decade.",
+        "zh": "过去十年价格上涨了。",
+        "ko": "지난 10년간 가격이 올랐다."
+       },
+       {
+        "en": "Over the years, we became close.",
+        "zh": "多年来我们变得亲近。",
+        "ko": "세월이 흐르며 우리는 가까워졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_geolchyeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Dust accumulated on the shelves.",
+    "src": "",
+    "zh": "架子上积满了灰尘。",
+    "ko": "선반 위에 먼지가 쌓였다.",
+    "g": {
+     "dust": "n. 灰尘 | 먼지",
+     "accumulated": "v. 堆积（过去式）| 쌓였다",
+     "shelves": "n. 架子（复数）| 선반"
+    },
+    "kg": {
+     "선반": "架子",
+     "위에": "上面 + 에",
+     "먼지가": "灰尘 + 가",
+     "쌓였다": "쌓이다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "accumulate wealth",
+    "zh": "积累财富",
+    "ko": "부를 축적하다"
+   }
+  ]
+ },
+ {
+  "w": "assemble",
+  "ipa": "/əˈsembl/",
+  "pos": "v.",
+  "zh": "集合；聚集；装配；组装",
+  "ko": "모이다；모으다；조립하다",
+  "kor": "joriphada",
+  "mn": {
+   "r": "as(向) + semble(一起)",
+   "d": "“到一起”＝集合；把零件放一起＝组装。assembly n. 集会；装配（assembly line 装配线）。assemble furniture 组装家具。",
+   "fam": [
+    "gather 聚集",
+    "construct 建造",
+    "dismantle 拆卸"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The furniture arrived in pieces, and it took us three hours to assemble it.",
+    "src": "雅思风格",
+    "zh": "家具送来时是零件，我们花了三个小时才组装好。",
+    "ko": "가구가 조각조각 배달되어 조립하는 데 세 시간이 걸렸다.",
+    "g": {
+     "furniture": "n. 家具 | 가구",
+     "arrived": "v. 到达（过去式）| 배달되었다",
+     "pieces": "n. 零件（复数）| 조각조각",
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "three": "num. 三 | 세",
+     "hours": "n. 小时（复数）| 시간",
+     "assemble": "v. 组装 | 조립하다"
+    },
+    "kg": {
+     "가구가": "家具 + 가",
+     "조각조각": "一块块",
+     "배달되어": "配达 + 되어",
+     "조립하는": "组立 + 하는",
+     "데": "在……方面",
+     "세": "三",
+     "시간이": "时间 + 이",
+     "걸렸다": "걸리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "in pieces",
+      "d": "in pieces = 成碎片、拆散的；fall to pieces = 散架、崩溃。",
+      "ex": [
+       {
+        "en": "The vase lay in pieces.",
+        "zh": "花瓶碎了一地。",
+        "ko": "꽃병은 산산조각이 났다."
+       },
+       {
+        "en": "My old car is falling to pieces.",
+        "zh": "我的旧车快散架了。",
+        "ko": "내 낡은 차는 다 망가져 간다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Students assembled in the hall.",
+    "src": "",
+    "zh": "学生们在礼堂集合。",
+    "ko": "학생들이 강당에 모였다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "assembled": "v. 集合（过去式）| 모였다",
+     "hall": "n. 礼堂 | 강당"
+    },
+    "kg": {
+     "학생들이": "学生们 + 이",
+     "강당에": "讲堂 + 에",
+     "모였다": "모이다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "assembly line",
+    "zh": "装配线",
+    "ko": "조립 라인"
+   }
+  ]
+ },
+ {
+  "w": "gather",
+  "ipa": "/ˈɡæðə(r)/",
+  "pos": "v.",
+  "zh": "聚集；收集；采集；推断；逐渐增加",
+  "ko": "모이다；모으다；수집하다；추측하다",
+  "kor": "moida",
+  "mn": {
+   "r": "古英语 gaderian“聚到一起”",
+   "d": "together（一起）同源。gather information 收集信息；gather around 围拢；I gather (that) … 我推断……；gather speed 加速；gathering n. 聚会。",
+   "fam": [
+    "collect 收集",
+    "assemble 集合",
+    "scatter 分散"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Researchers gathered data from hospitals across the country.",
+    "src": "雅思风格",
+    "zh": "研究人员从全国各地的医院收集了数据。",
+    "ko": "연구원들은 전국의 병원에서 데이터를 수집했다.",
+    "g": {
+     "researchers": "n. 研究人员（复数）| 연구원들",
+     "gathered": "v. 收集（过去式）| 수집했다",
+     "data": "n. 数据 | 데이터",
+     "from": "prep. 从 | ~에서",
+     "hospitals": "n. 医院（复数）| 병원",
+     "across": "prep. 遍及 | 전",
+     "country": "n. 国家 | 국"
+    },
+    "kg": {
+     "연구원들은": "研究员们 + 은",
+     "전국의": "全国 + 의",
+     "병원에서": "病院 + 에서",
+     "데이터를": "数据 + 를",
+     "수집했다": "수집하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "I gather (that) …",
+      "d": "I gather (that) … = 我听说/推断……（委婉表达）。",
+      "ex": [
+       {
+        "en": "I gather you're moving.",
+        "zh": "我听说你要搬家。",
+        "ko": "이사 간다고 들었어."
+       },
+       {
+        "en": "From what I gather, he quit.",
+        "zh": "据我所知，他辞职了。",
+        "ko": "내가 알기로는 그가 그만뒀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A crowd gathered outside.",
+    "src": "",
+    "zh": "一群人聚集在外面。",
+    "ko": "밖에 사람들이 모였다.",
+    "g": {
+     "crowd": "n. 人群 | 사람들",
+     "gathered": "v. 聚集（过去式）| 모였다",
+     "outside": "adv. 在外面 | 밖에"
+    },
+    "kg": {
+     "밖에": "外面 + 에",
+     "사람들이": "人们 + 이",
+     "모였다": "모이다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "gather information",
+    "zh": "收集信息",
+    "ko": "정보를 모으다"
+   }
+  ]
+ },
+ {
+  "w": "attach",
+  "ipa": "/əˈtætʃ/",
+  "pos": "v.",
+  "zh": "附上；系上；贴上；使依附；认为有（重要性）",
+  "ko": "첨부하다；붙이다；부착하다；부여하다",
+  "kor": "cheombuhada",
+  "mn": {
+   "r": "古法语 atachier“钉上”",
+   "d": "attach A to B 把 A 附在 B 上；attached file 附件；attach importance to 重视；be attached to sb 喜欢、依恋某人；attachment n. 附件；依恋。",
+   "fam": [
+    "fasten 系牢",
+    "connect 连接",
+    "detach 分开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Please find attached my CV and a cover letter for the position.",
+    "src": "雅思风格",
+    "zh": "随信附上我的简历和这一职位的求职信，请查收。",
+    "ko": "해당 직무에 대한 제 이력서와 자기소개서를 첨부하오니 확인해 주십시오.",
+    "g": {
+     "please": "adv. 请 | ~주십시오",
+     "find": "v. 查收 | 확인하다",
+     "attached": "adj. 附上的 | 첨부한",
+     "cv": "n. 简历 | 이력서",
+     "cover": "n. 封面（cover letter 求职信）| 자기소개서",
+     "letter": "n. 信 | 서",
+     "position": "n. 职位 | 직무"
+    },
+    "kg": {
+     "해당": "该",
+     "직무에": "职务 + 에",
+     "대한": "对于……的",
+     "제": "我的（谦称）",
+     "이력서와": "履历书 + 와",
+     "자기소개서를": "自己绍介书 + 를",
+     "첨부하오니": "添附 + 하오니",
+     "확인해": "확인하다 + 여",
+     "주십시오": "주다 敬语"
+    },
+    "gram": [
+     {
+      "t": "attach importance to",
+      "d": "attach importance/value to sth = 重视……",
+      "ex": [
+       {
+        "en": "Koreans attach importance to education.",
+        "zh": "韩国人重视教育。",
+        "ko": "한국인은 교육을 중시한다."
+       },
+       {
+        "en": "Don't attach too much weight to it.",
+        "zh": "别太看重它。",
+        "ko": "그것을 너무 중요하게 여기지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "seyo",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "She is very attached to her dog.",
+    "src": "",
+    "zh": "她非常依恋她的狗。",
+    "ko": "그녀는 자기 개에게 무척 애착이 있다.",
+    "g": {
+     "very": "adv. 非常 | 무척",
+     "attached": "adj. 依恋的 | 애착이 있는",
+     "dog": "n. 狗 | 개"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "자기": "自己",
+     "개에게": "狗 + 에게",
+     "무척": "非常",
+     "애착이": "爱着 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "attach a file",
+    "zh": "附上文件",
+    "ko": "파일을 첨부하다"
+   }
+  ]
+ },
+ {
+  "w": "belong",
+  "ipa": "/bɪˈlɒŋ/",
+  "pos": "v.",
+  "zh": "属于；应在（某处）；适合；归属",
+  "ko": "속하다；~의 것이다；제자리에 있다；어울리다",
+  "kor": "sokada",
+  "mn": {
+   "r": "be(加强) + long(适合)",
+   "d": "belong to sb 属于某人；belong in/on 应放在（某处）；feel like I belong 有归属感；belongings n. 随身物品。belong 不用进行时。",
+   "fam": [
+    "be owned by 归……所有",
+    "fit in 融入",
+    "own 拥有"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many international students say it takes time to feel that they belong.",
+    "src": "雅思风格",
+    "zh": "许多国际学生说，要有归属感需要时间。",
+    "ko": "많은 유학생들은 소속감을 느끼는 데 시간이 걸린다고 말한다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "international": "adj. 国际的 | 유학",
+     "students": "n. 学生（复数）| 학생들",
+     "say": "v. 说 | 말하다",
+     "takes": "v. 花费 | 걸리다",
+     "time": "n. 时间 | 시간",
+     "feel": "v. 感觉 | 느끼다",
+     "belong": "v. 归属 | 소속감"
+    },
+    "kg": {
+     "많은": "많다 + 은",
+     "유학생들은": "留学生们 + 은",
+     "소속감을": "所属感 + 을",
+     "느끼는": "느끼다 + 는",
+     "데": "在……方面",
+     "시간이": "时间 + 이",
+     "걸린다고": "걸리다 + ㄴ다고",
+     "말한다": "말하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "belong to",
+      "d": "belong to sb/sth = 属于（不用进行时，不用被动）。",
+      "ex": [
+       {
+        "en": "This bag belongs to me.",
+        "zh": "这个包是我的。",
+        "ko": "이 가방은 내 거야."
+       },
+       {
+        "en": "Korea belongs to East Asia.",
+        "zh": "韩国属于东亚。",
+        "ko": "한국은 동아시아에 속한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Put the books back where they belong.",
+    "src": "",
+    "zh": "把书放回原处。",
+    "ko": "책을 제자리에 갖다 놓아라.",
+    "g": {
+     "books": "n. 书（复数）| 책",
+     "back": "adv. 回原处 | 갖다 놓다",
+     "where": "adv. ……的地方 | 제자리",
+     "belong": "v. 应在 | 제자리"
+    },
+    "kg": {
+     "책을": "书 + 을",
+     "제자리에": "原位 + 에",
+     "갖다": "拿去",
+     "놓아라": "놓다 + 아라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "belong to",
+    "zh": "属于",
+    "ko": "~에 속하다"
+   },
+   {
+    "en": "sense of belonging",
+    "zh": "归属感",
+    "ko": "소속감"
+   }
+  ]
+ },
+ {
+  "w": "optics",
+  "ipa": "/ˈɒptɪks/",
+  "pos": "n.",
+  "zh": "光学；（政治等的）观感",
+  "ko": "광학；이미지",
+  "kor": "gwanghak",
+  "mn": {
+   "r": "希腊语 optikos“视觉的”",
+   "d": "opt＝看（optician 眼镜商、optical 光学的）。optics 作学科名谓语用单数。fibre optics 光纤；optical illusion 视错觉。",
+   "fam": [
+    "physics 物理",
+    "vision 视觉",
+    "image 形象"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Optics is the branch of physics that studies how light behaves.",
+    "src": "雅思风格",
+    "zh": "光学是研究光的特性的物理学分支。",
+    "ko": "광학은 빛이 어떻게 작용하는지 연구하는 물리학의 한 분야이다.",
+    "g": {
+     "optics": "n. 光学 | 광학",
+     "branch": "n. 分支 | 분야",
+     "physics": "n. 物理学 | 물리학",
+     "that": "pron. （关系代词）| ~는",
+     "studies": "v. 研究 | 연구하다",
+     "how": "adv. 如何 | 어떻게",
+     "light": "n. 光 | 빛",
+     "behaves": "v. 表现 | 작용하다"
+    },
+    "kg": {
+     "광학은": "光学 + 은",
+     "빛이": "光 + 이",
+     "어떻게": "怎样",
+     "작용하는지": "作用 + 하는지",
+     "연구하는": "研究 + 하는",
+     "물리학의": "物理学 + 의",
+     "한": "一",
+     "분야이다": "分野（领域）+ 이다"
+    },
+    "gram": [
+     {
+      "t": "-ics 学科名用单数",
+      "d": "physics, mathematics, economics, optics 作学科时谓语用单数。",
+      "ex": [
+       {
+        "en": "Mathematics is my favourite subject.",
+        "zh": "数学是我最喜欢的科目。",
+        "ko": "수학은 내가 가장 좋아하는 과목이다."
+       },
+       {
+        "en": "Economics is hard.",
+        "zh": "经济学很难。",
+        "ko": "경제학은 어렵다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_whether",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Fibre optics carry internet signals.",
+    "src": "",
+    "zh": "光纤传输网络信号。",
+    "ko": "광섬유는 인터넷 신호를 전달한다.",
+    "g": {
+     "fibre": "n. 纤维 | 섬유",
+     "optics": "n. 光学 | 광",
+     "carry": "v. 传输 | 전달하다",
+     "internet": "n. 互联网 | 인터넷",
+     "signals": "n. 信号（复数）| 신호"
+    },
+    "kg": {
+     "광섬유는": "光纤维 + 는",
+     "인터넷": "互联网",
+     "신호를": "信号 + 를",
+     "전달한다": "전달하다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fibre optics",
+    "zh": "光纤",
+    "ko": "광섬유"
+   }
+  ]
+ },
+ {
+  "w": "microscope",
+  "ipa": "/ˈmaɪkrəskəʊp/",
+  "pos": "n.",
+  "zh": "显微镜",
+  "ko": "현미경",
+  "kor": "hyeonmigyeong",
+  "mn": {
+   "r": "micro(微小) + scope(看)",
+   "d": "“看微小东西的工具”＝显微镜。scope＝看（telescope 望远镜、periscope 潜望镜）。under the microscope 在显微镜下；受到严格审视；microscopic adj. 微观的。",
+   "fam": [
+    "telescope 望远镜",
+    "lens 镜片",
+    "magnifier 放大镜"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Under the microscope, you can see that the cells are completely different shapes.",
+    "src": "雅思风格",
+    "zh": "在显微镜下，你可以看到这些细胞形状完全不同。",
+    "ko": "현미경으로 보면 세포들의 모양이 완전히 다르다는 것을 알 수 있다.",
+    "g": {
+     "under": "prep. 在……下 | ~으로",
+     "microscope": "n. 显微镜 | 현미경",
+     "see": "v. 看到 | 알다",
+     "cells": "n. 细胞（复数）| 세포들",
+     "completely": "adv. 完全地 | 완전히",
+     "different": "adj. 不同的 | 다른",
+     "shapes": "n. 形状（复数）| 모양"
+    },
+    "kg": {
+     "현미경으로": "显微镜 + 으로",
+     "보면": "보다 + 면",
+     "세포들의": "细胞们 + 의",
+     "모양이": "模样 + 이",
+     "완전히": "完全地",
+     "다르다는": "다르다 + 는",
+     "것을": "것 + 을",
+     "알": "알다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "under the microscope",
+      "d": "be under the microscope = 受到严格审查（比喻义）。",
+      "ex": [
+       {
+        "en": "His decisions are under the microscope.",
+        "zh": "他的决定正受到严格审查。",
+        "ko": "그의 결정은 면밀한 검토를 받고 있다."
+       },
+       {
+        "en": "The industry is under scrutiny.",
+        "zh": "这个行业正受到审查。",
+        "ko": "그 산업은 감시를 받고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "myeon",
+     "daneun"
+    ]
+   },
+   {
+    "en": "Look through the microscope.",
+    "src": "",
+    "zh": "用显微镜看。",
+    "ko": "현미경을 들여다봐.",
+    "g": {
+     "look": "v. 看 | 보다",
+     "through": "prep. 通过 | ~을",
+     "microscope": "n. 显微镜 | 현미경"
+    },
+    "kg": {
+     "현미경을": "显微镜 + 을",
+     "들여다봐": "들여다보다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under the microscope",
+    "zh": "在显微镜下；受严格审视",
+    "ko": "현미경 아래；면밀한 검토 중"
+   }
+  ]
+ },
+ {
+  "w": "lens",
+  "ipa": "/lenz/",
+  "pos": "n.",
+  "zh": "透镜；镜头；镜片；（眼球）晶状体",
+  "ko": "렌즈；수정체",
+  "kor": "renjeu",
+  "mn": {
+   "r": "拉丁语 lens“小扁豆”",
+   "d": "凸透镜形状像小扁豆 → lens。复数 lenses。contact lenses 隐形眼镜；camera lens 相机镜头；through the lens of 从……的角度。",
+   "fam": [
+    "glass 镜片",
+    "optics 光学",
+    "filter 滤镜"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I wear contact lenses because glasses get in the way when I play sports.",
+    "src": "雅思风格",
+    "zh": "我戴隐形眼镜，因为运动时戴框架眼镜很碍事。",
+    "ko": "운동할 때 안경이 거추장스러워서 나는 콘택트렌즈를 낀다.",
+    "g": {
+     "wear": "v. 戴 | 끼다",
+     "contact": "n. 接触 | 콘택트",
+     "lenses": "n. 镜片（复数）| 렌즈",
+     "because": "conj. 因为 | ~서",
+     "glasses": "n. 眼镜 | 안경",
+     "way": "n. 路（get in the way 碍事）| 거추장스럽다",
+     "when": "conj. 当……时 | ~때",
+     "play": "v. 做（运动）| 하다",
+     "sports": "n. 运动（复数）| 운동"
+    },
+    "kg": {
+     "운동할": "运动 + 할",
+     "때": "时",
+     "안경이": "眼镜 + 이",
+     "거추장스러워서": "碍事 + 어서",
+     "나는": "我 + 는",
+     "콘택트렌즈를": "隐形眼镜 + 를",
+     "낀다": "끼다 现在时"
+    },
+    "gram": [
+     {
+      "t": "get in the way",
+      "d": "get in the way (of sth) = 妨碍（……）。",
+      "ex": [
+       {
+        "en": "Don't let fear get in the way.",
+        "zh": "别让恐惧阻碍你。",
+        "ko": "두려움이 방해하게 두지 마라."
+       },
+       {
+        "en": "Work got in the way of my studies.",
+        "zh": "工作妨碍了学习。",
+        "ko": "일이 공부에 방해가 되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "eoseo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Clean the camera lens.",
+    "src": "",
+    "zh": "擦一下相机镜头。",
+    "ko": "카메라 렌즈를 닦아라.",
+    "g": {
+     "clean": "v. 擦 | 닦다",
+     "camera": "n. 相机 | 카메라",
+     "lens": "n. 镜头 | 렌즈"
+    },
+    "kg": {
+     "카메라": "相机",
+     "렌즈를": "镜头 + 를",
+     "닦아라": "닦다 + 아라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "contact lenses",
+    "zh": "隐形眼镜",
+    "ko": "콘택트렌즈"
+   }
+  ]
+ },
+ {
+  "w": "radar",
+  "ipa": "/ˈreɪdɑː(r)/",
+  "pos": "n.",
+  "zh": "雷达",
+  "ko": "레이더；전파 탐지기",
+  "kor": "reideo",
+  "mn": {
+   "r": "ra(dio) d(etecting) a(nd) r(anging) 首字母缩写",
+   "d": "“无线电探测和测距”。正反读都一样（回文词）。on/off sb's radar 在/不在某人关注范围内；under the radar 不被注意地。",
+   "fam": [
+    "sonar 声呐",
+    "detector 探测器",
+    "sensor 传感器"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The plane disappeared from the radar shortly after take-off.",
+    "src": "雅思风格",
+    "zh": "飞机起飞后不久就从雷达上消失了。",
+    "ko": "그 비행기는 이륙 직후 레이더에서 사라졌다.",
+    "g": {
+     "plane": "n. 飞机 | 비행기",
+     "disappeared": "v. 消失（过去式）| 사라졌다",
+     "from": "prep. 从 | ~에서",
+     "radar": "n. 雷达 | 레이더",
+     "shortly": "adv. 不久 | 직후",
+     "after": "prep. 在……之后 | 후",
+     "take-off": "n. 起飞 | 이륙"
+    },
+    "kg": {
+     "그": "那个",
+     "비행기는": "飞行机 + 는",
+     "이륙": "离陆（起飞）",
+     "직후": "直后（刚……之后）",
+     "레이더에서": "雷达 + 에서",
+     "사라졌다": "사라지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "shortly after/before",
+      "d": "shortly after/before = ……后/前不久。",
+      "ex": [
+       {
+        "en": "He arrived shortly after six.",
+        "zh": "他六点刚过就到了。",
+        "ko": "그는 6시 조금 넘어 도착했다."
+       },
+       {
+        "en": "She left shortly before midnight.",
+        "zh": "她午夜前不久离开了。",
+        "ko": "그녀는 자정 조금 전에 떠났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The issue is not on my radar.",
+    "src": "",
+    "zh": "我没关注这个问题。",
+    "ko": "그 문제는 내 관심 밖이다.",
+    "g": {
+     "issue": "n. 问题 | 문제",
+     "radar": "n. 雷达（关注范围）| 관심"
+    },
+    "kg": {
+     "그": "那个",
+     "문제는": "问题 + 는",
+     "내": "我的",
+     "관심": "关心",
+     "밖이다": "外面 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under the radar",
+    "zh": "不受注意地",
+    "ko": "눈에 띄지 않게"
+   }
+  ]
+ },
+ {
+  "w": "echo",
+  "ipa": "/ˈekəʊ/",
+  "pos": "n./v.",
+  "zh": "回声；共鸣；反响；回响；重复；附和",
+  "ko": "메아리；반향；울리다；되풀이하다；공감하다",
+  "kor": "meari",
+  "mn": {
+   "r": "希腊神话仙女 Echo",
+   "d": "仙女 Echo 因受罚只能重复别人的最后几个字 → 回声。复数 echoes。echo sb's views 附和某人的观点；find an echo 引起共鸣。",
+   "fam": [
+    "repeat 重复",
+    "reflect 反射",
+    "resonance 共鸣"
+   ]
+  },
+  "ex": [
+   {
+    "en": "His words echoed the feelings of many young people who could not find work.",
+    "src": "雅思风格",
+    "zh": "他的话说出了许多找不到工作的年轻人的心声。",
+    "ko": "그의 말은 일자리를 찾지 못한 많은 젊은이들의 마음을 대변했다.",
+    "g": {
+     "words": "n. 话（复数）| 말",
+     "echoed": "v. 反映（过去式）| 대변했다",
+     "feelings": "n. 感受（复数）| 마음",
+     "many": "adj. 许多 | 많은",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人们 | 이들",
+     "could": "modal. 能（过去）| ~하지 못하다",
+     "find": "v. 找到 | 찾다",
+     "work": "n. 工作 | 일자리"
+    },
+    "kg": {
+     "그의": "他的",
+     "말은": "话 + 은",
+     "일자리를": "工作岗位 + 를",
+     "찾지": "찾다 + 지",
+     "못한": "못하다 + ㄴ",
+     "많은": "많다 + 은",
+     "젊은이들의": "年轻人们 + 의",
+     "마음을": "心 + 을",
+     "대변했다": "代辩（代言）+ 했다"
+    },
+    "gram": [
+     {
+      "t": "echo / reflect",
+      "d": "echo sth = 反映、附和（观点）；reflect sth = 反映、体现。",
+      "ex": [
+       {
+        "en": "The poll reflects public anger.",
+        "zh": "民调反映了公众的愤怒。",
+        "ko": "여론 조사는 대중의 분노를 반영한다."
+       },
+       {
+        "en": "She echoed my concerns.",
+        "zh": "她附和了我的担忧。",
+        "ko": "그녀는 내 우려에 공감했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Our voices echoed in the cave.",
+    "src": "",
+    "zh": "我们的声音在山洞里回荡。",
+    "ko": "우리 목소리가 동굴 안에서 울렸다.",
+    "g": {
+     "voices": "n. 声音（复数）| 목소리",
+     "echoed": "v. 回荡（过去式）| 울렸다",
+     "cave": "n. 山洞 | 동굴"
+    },
+    "kg": {
+     "우리": "我们",
+     "목소리가": "嗓音 + 가",
+     "동굴": "洞窟",
+     "안에서": "里面 + 에서",
+     "울렸다": "울리다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "echo the views",
+    "zh": "附和观点",
+    "ko": "견해에 공감하다"
+   }
+  ]
+ },
+ {
+  "w": "sensor",
+  "ipa": "/ˈsensə(r)/",
+  "pos": "n.",
+  "zh": "传感器；感应器；探测器",
+  "ko": "센서；감지기",
+  "kor": "senseo",
+  "mn": {
+   "r": "sense(感觉) + -or",
+   "d": "“能感觉的装置”＝传感器。motion sensor 运动传感器；temperature sensor 温度传感器；sensory adj. 感官的。",
+   "fam": [
+    "detector 探测器",
+    "monitor 监控器",
+    "gauge 测量仪"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The lights are controlled by a sensor, so they turn on when someone enters the room.",
+    "src": "雅思风格",
+    "zh": "灯由传感器控制，有人进房间时就会亮。",
+    "ko": "조명은 센서로 제어되어 누군가 방에 들어오면 켜진다.",
+    "g": {
+     "lights": "n. 灯（复数）| 조명",
+     "controlled": "v. 控制（过去分词）| 제어되다",
+     "sensor": "n. 传感器 | 센서",
+     "turn": "v. 打开（turn on）| 켜지다",
+     "when": "conj. 当……时 | ~면",
+     "someone": "pron. 某人 | 누군가",
+     "enters": "v. 进入 | 들어오다",
+     "room": "n. 房间 | 방"
+    },
+    "kg": {
+     "조명은": "照明 + 은",
+     "센서로": "传感器 + 로",
+     "제어되어": "制御（控制）+ 되어",
+     "누군가": "某人",
+     "방에": "房间 + 에",
+     "들어오면": "들어오다 + 면",
+     "켜진다": "켜지다 现在时"
+    },
+    "gram": [
+     {
+      "t": "turn on / turn off",
+      "d": "turn on/off = 打开/关闭（灯、电器）；被动/自动用 turn on 不及物。",
+      "ex": [
+       {
+        "en": "Turn off the lights when you leave.",
+        "zh": "离开时关灯。",
+        "ko": "나갈 때 불을 꺼라."
+       },
+       {
+        "en": "The heating turns on at 6.",
+        "zh": "暖气六点自动打开。",
+        "ko": "난방은 6시에 켜진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The car has a parking sensor.",
+    "src": "",
+    "zh": "这辆车有倒车传感器。",
+    "ko": "그 차에는 주차 센서가 있다.",
+    "g": {
+     "car": "n. 汽车 | 차",
+     "parking": "n. 停车 | 주차",
+     "sensor": "n. 传感器 | 센서"
+    },
+    "kg": {
+     "그": "那个",
+     "차에는": "车 + 에 + 는",
+     "주차": "驻车（停车）",
+     "센서가": "传感器 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "motion sensor",
+    "zh": "运动传感器",
+    "ko": "동작 감지 센서"
+   }
+  ]
+ },
+ {
+  "w": "multimedia",
+  "ipa": "/ˌmʌltiˈmiːdiə/",
+  "pos": "n./adj.",
+  "zh": "多媒体；多媒体的",
+  "ko": "멀티미디어；다중 매체의",
+  "kor": "meoltimidieo",
+  "mn": {
+   "r": "multi(多) + media(媒体)",
+   "d": "结合文字、图像、声音、视频等多种媒体。multimedia presentation 多媒体演示；multimedia classroom 多媒体教室。",
+   "fam": [
+    "digital 数字的",
+    "interactive 互动的",
+    "audiovisual 视听的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Teachers now use multimedia materials, such as videos and podcasts, in class.",
+    "src": "雅思风格",
+    "zh": "老师们现在在课堂上使用视频和播客等多媒体材料。",
+    "ko": "교사들은 이제 수업에서 동영상이나 팟캐스트 같은 멀티미디어 자료를 사용한다.",
+    "g": {
+     "teachers": "n. 老师（复数）| 교사들",
+     "now": "adv. 现在 | 이제",
+     "use": "v. 使用 | 사용하다",
+     "multimedia": "adj. 多媒体的 | 멀티미디어",
+     "materials": "n. 材料（复数）| 자료",
+     "such": "adj. 例如（such as）| ~같은",
+     "videos": "n. 视频（复数）| 동영상",
+     "podcasts": "n. 播客（复数）| 팟캐스트",
+     "class": "n. 课堂 | 수업"
+    },
+    "kg": {
+     "교사들은": "教师们 + 은",
+     "이제": "现在",
+     "수업에서": "授业（课）+ 에서",
+     "동영상이나": "动映像（视频）+ 이나",
+     "팟캐스트": "播客",
+     "같은": "像……的",
+     "멀티미디어": "多媒体",
+     "자료를": "资料 + 를",
+     "사용한다": "사용하다 现在时"
+    },
+    "gram": [
+     {
+      "t": "in class / in the class",
+      "d": "in class = 在课堂上（上课时）；in the class = 在这个班里。",
+      "ex": [
+       {
+        "en": "Don't talk in class.",
+        "zh": "上课别说话。",
+        "ko": "수업 중에 떠들지 마."
+       },
+       {
+        "en": "She is the tallest in the class.",
+        "zh": "她是班里最高的。",
+        "ko": "그녀는 반에서 키가 제일 크다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The museum has multimedia displays.",
+    "src": "",
+    "zh": "博物馆有多媒体展示。",
+    "ko": "그 박물관에는 멀티미디어 전시가 있다.",
+    "g": {
+     "museum": "n. 博物馆 | 박물관",
+     "multimedia": "adj. 多媒体的 | 멀티미디어",
+     "displays": "n. 展示（复数）| 전시"
+    },
+    "kg": {
+     "그": "那个",
+     "박물관에는": "博物馆 + 에 + 는",
+     "멀티미디어": "多媒体",
+     "전시가": "展示 + 가",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "multimedia presentation",
+    "zh": "多媒体演示",
+    "ko": "멀티미디어 발표"
+   }
+  ]
+ },
+ {
+  "w": "network",
+  "ipa": "/ˈnetwɜːk/",
+  "pos": "n./v.",
+  "zh": "网络；网状系统；关系网；建立人脉；联网",
+  "ko": "네트워크；망；인맥；인맥을 쌓다；연결하다",
+  "kor": "neteuwokeu",
+  "mn": {
+   "r": "net(网) + work(工作；结构)",
+   "d": "“网状的结构”＝网络。social network 社交网络；transport network 交通网；networking n. 建立人脉。",
+   "fam": [
+    "system 系统",
+    "web 网",
+    "connection 联系"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Going to conferences is a great way to network with people in your field.",
+    "src": "雅思风格",
+    "zh": "参加会议是和同行建立人脉的好方法。",
+    "ko": "학회에 참석하는 것은 같은 분야 사람들과 인맥을 쌓는 좋은 방법이다.",
+    "g": {
+     "going": "v. 去（动名词）| 참석하는 것",
+     "conferences": "n. 会议（复数）| 학회",
+     "great": "adj. 很好的 | 좋은",
+     "way": "n. 方法 | 방법",
+     "network": "v. 建立人脉 | 인맥을 쌓다",
+     "people": "n. 人们 | 사람들",
+     "your": "pron. 你的 | 같은",
+     "field": "n. 领域 | 분야"
+    },
+    "kg": {
+     "학회에": "学会 + 에",
+     "참석하는": "参席 + 하는",
+     "것은": "것 + 은",
+     "같은": "相同的",
+     "분야": "分野（领域）",
+     "사람들과": "人们 + 과",
+     "인맥을": "人脉 + 을",
+     "쌓는": "쌓다 + 는",
+     "좋은": "좋다 + 은",
+     "방법이다": "方法 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a way to do / of doing",
+      "d": "a way to do sth = a way of doing sth = 做……的方法。",
+      "ex": [
+       {
+        "en": "Walking is a good way to relax.",
+        "zh": "散步是放松的好方法。",
+        "ko": "걷기는 긴장을 푸는 좋은 방법이다."
+       },
+       {
+        "en": "Is there a way of fixing it?",
+        "zh": "有办法修好吗？",
+        "ko": "고칠 방법이 있어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The city has a good rail network.",
+    "src": "",
+    "zh": "这座城市铁路网很发达。",
+    "ko": "그 도시는 철도망이 잘 갖춰져 있다.",
+    "g": {
+     "city": "n. 城市 | 도시",
+     "good": "adj. 好的 | 잘",
+     "rail": "n. 铁路 | 철도",
+     "network": "n. 网络 | 망"
+    },
+    "kg": {
+     "그": "那个",
+     "도시는": "都市 + 는",
+     "철도망이": "铁道网 + 이",
+     "잘": "好",
+     "갖춰져": "갖추다 被动 + 어",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "si",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "social network",
+    "zh": "社交网络",
+    "ko": "소셜 네트워크"
+   }
+  ]
+ },
+ {
+  "w": "browser",
+  "ipa": "/ˈbraʊzə(r)/",
+  "pos": "n.",
+  "zh": "浏览器；浏览者",
+  "ko": "브라우저；둘러보는 사람",
+  "kor": "beuraujeo",
+  "mn": {
+   "r": "browse(浏览) + -er",
+   "d": "browse 原指动物“吃嫩叶”→ 随意翻看、浏览。web browser 网页浏览器；browse the internet 上网浏览；just browsing 只是随便看看（购物时）。",
+   "fam": [
+    "search engine 搜索引擎",
+    "viewer 查看器",
+    "website 网站"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If the page does not load, try clearing your browser history and refreshing.",
+    "src": "雅思风格",
+    "zh": "如果页面打不开，试着清除浏览器历史记录并刷新。",
+    "ko": "페이지가 열리지 않으면 브라우저 기록을 지우고 새로 고침을 해 보세요.",
+    "g": {
+     "page": "n. 页面 | 페이지",
+     "load": "v. 加载 | 열리다",
+     "try": "v. 试 | 해 보다",
+     "clearing": "v. 清除（动名词）| 지우다",
+     "your": "pron. 你的 | 당신의",
+     "browser": "n. 浏览器 | 브라우저",
+     "history": "n. 历史记录 | 기록",
+     "refreshing": "v. 刷新（动名词）| 새로 고침"
+    },
+    "kg": {
+     "페이지가": "页面 + 가",
+     "열리지": "열리다 + 지",
+     "않으면": "않다 + 으면",
+     "브라우저": "浏览器",
+     "기록을": "记录 + 을",
+     "지우고": "지우다 + 고",
+     "새로": "重新",
+     "고침을": "修改 + 을",
+     "해": "하다 + 여",
+     "보세요": "보다 请求"
+    },
+    "gram": [
+     {
+      "t": "try doing vs try to do",
+      "d": "try doing = 试着做（看效果）；try to do = 努力设法做。",
+      "ex": [
+       {
+        "en": "Try restarting your computer.",
+        "zh": "试试重启电脑。",
+        "ko": "컴퓨터를 재시작해 봐."
+       },
+       {
+        "en": "I tried to open it but failed.",
+        "zh": "我设法打开但失败了。",
+        "ko": "열려고 했지만 실패했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "eo_boda",
+     "myeon",
+     "go"
+    ]
+   },
+   {
+    "en": "Which browser do you use?",
+    "src": "",
+    "zh": "你用哪个浏览器？",
+    "ko": "어떤 브라우저를 써?",
+    "g": {
+     "which": "det. 哪个 | 어떤",
+     "browser": "n. 浏览器 | 브라우저",
+     "use": "v. 使用 | 쓰다"
+    },
+    "kg": {
+     "어떤": "哪个",
+     "브라우저를": "浏览器 + 를",
+     "써": "쓰다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "web browser",
+    "zh": "网页浏览器",
+    "ko": "웹 브라우저"
+   }
+  ]
+ },
+ {
+  "w": "dial",
+  "ipa": "/ˈdaɪəl/",
+  "pos": "v./n.",
+  "zh": "拨（电话号码）；调节；表盘；刻度盘；拨号盘",
+  "ko": "전화를 걸다；다이얼을 돌리다；다이얼；눈금판",
+  "kor": "jeonhwareul geolda",
+  "mn": {
+   "r": "拉丁语 dialis“每日的”",
+   "d": "原指日晷（显示每日时间的盘）→ 表盘、刻度盘；转动拨号盘＝拨号。dial a number 拨号；dial 999 拨打急救电话；dial down 降低；dialling code 区号。",
+   "fam": [
+    "call 打电话",
+    "ring 打电话",
+    "face 表面"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In an emergency in the UK, you should dial 999 for the police or an ambulance.",
+    "src": "雅思风格",
+    "zh": "在英国遇到紧急情况，你应该拨打 999 叫警察或救护车。",
+    "ko": "영국에서 긴급 상황이 발생하면 경찰이나 구급차를 부르기 위해 999에 전화해야 한다.",
+    "g": {
+     "emergency": "n. 紧急情况 | 긴급 상황",
+     "uk": "n. 英国 | 영국",
+     "should": "modal. 应该 | ~해야 한다",
+     "dial": "v. 拨打 | 전화하다",
+     "999": "num. 999 | 999",
+     "police": "n. 警察 | 경찰",
+     "ambulance": "n. 救护车 | 구급차"
+    },
+    "kg": {
+     "영국에서": "英国 + 에서",
+     "긴급": "紧急",
+     "상황이": "状况 + 이",
+     "발생하면": "发生 + 하면",
+     "경찰이나": "警察 + 이나",
+     "구급차를": "救急车 + 를",
+     "부르기": "부르다 + 기",
+     "위해": "为了",
+     "999에": "999 + 에",
+     "전화해야": "电话 + 해야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "in an emergency / in case of",
+      "d": "in an emergency = 在紧急情况下；in case of fire = 万一着火。",
+      "ex": [
+       {
+        "en": "In case of fire, use the stairs.",
+        "zh": "万一着火，请走楼梯。",
+        "ko": "화재 시에는 계단을 이용하세요."
+       },
+       {
+        "en": "Keep calm in an emergency.",
+        "zh": "紧急情况下保持冷静。",
+        "ko": "비상시에는 침착해라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "myeon",
+     "handa"
+    ]
+   },
+   {
+    "en": "My watch has a blue dial.",
+    "src": "",
+    "zh": "我的手表是蓝色表盘。",
+    "ko": "내 시계는 다이얼이 파란색이다.",
+    "g": {
+     "watch": "n. 手表 | 시계",
+     "blue": "adj. 蓝色的 | 파란색",
+     "dial": "n. 表盘 | 다이얼"
+    },
+    "kg": {
+     "내": "我的",
+     "시계는": "时计（手表）+ 는",
+     "다이얼이": "表盘 + 이",
+     "파란색이다": "蓝色 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dial a number",
+    "zh": "拨号",
+    "ko": "번호를 누르다"
+   }
+  ]
+ }
+]
