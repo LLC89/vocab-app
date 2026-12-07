@@ -1,0 +1,2963 @@
+[
+ {
+  "w": "nap",
+  "ipa": "/næp/",
+  "pos": "n./v.",
+  "zh": "小睡；打盹；小睡；打盹",
+  "ko": "낮잠；선잠；낮잠 자다",
+  "kor": "natjam",
+  "mn": {
+   "r": "古英语 hnappian",
+   "d": "过去式 napped。take/have a nap 小睡一会儿；power nap 短暂充电小睡；catch sb napping 趁某人不备。",
+   "fam": [
+    "doze 打盹",
+    "siesta 午睡",
+    "wake 醒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Research shows that a short nap after lunch can improve concentration in the afternoon.",
+    "src": "雅思风格",
+    "zh": "研究表明午饭后小睡片刻能提高下午的注意力。",
+    "ko": "연구에 따르면 점심 후 짧은 낮잠은 오후 집중력을 높일 수 있다.",
+    "g": {
+     "research": "n. 研究 | 연구에",
+     "shows": "v. 表明 | 따르면",
+     "short": "adj. 短的 | 짧은",
+     "nap": "n. 小睡 | 낮잠은",
+     "after": "prep. 在……之后 | 후",
+     "lunch": "n. 午餐 | 점심",
+     "can": "aux. 能 | 수 있다",
+     "improve": "v. 提高 | 높일",
+     "concentration": "n. 注意力 | 집중력을",
+     "afternoon": "n. 下午 | 오후"
+    },
+    "kg": {
+     "연구에": "研究 + 에",
+     "따르면": "根据",
+     "점심": "午饭",
+     "후": "后",
+     "짧은": "短的",
+     "낮잠은": "午睡 + 은",
+     "오후": "午后",
+     "집중력을": "集中力 + 을",
+     "높일": "提高 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "power nap",
+      "d": "power nap = 短暂（15-20 分钟）提神小睡。",
+      "ex": [
+       {
+        "en": "A power nap helps me recharge.",
+        "zh": "小睡一会儿能帮我充电。",
+        "ko": "짧은 낮잠은 재충전에 도움이 된다."
+       },
+       {
+        "en": "The baby is taking a nap.",
+        "zh": "宝宝在小睡。",
+        "ko": "아기가 낮잠을 자고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "e_ttareumyeon",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I need a nap.",
+    "src": "",
+    "zh": "我需要小睡一会儿。",
+    "ko": "낮잠 좀 자야겠다.",
+    "g": {
+     "need": "v. 需要 | ~야겠다",
+     "nap": "n. 小睡 | 낮잠"
+    },
+    "kg": {
+     "낮잠": "午睡",
+     "좀": "稍微",
+     "자야겠다": "得睡"
+    },
+    "gram": [],
+    "kgr": [
+     "gess"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take a nap",
+    "zh": "小睡",
+    "ko": "낮잠을 자다"
+   },
+   {
+    "en": "power nap",
+    "zh": "提神小睡",
+    "ko": "짧은 낮잠"
+   }
+  ]
+ },
+ {
+  "w": "doze",
+  "ipa": "/dəʊz/",
+  "pos": "v./n.",
+  "zh": "打盹；打瞌睡；小睡；瞌睡",
+  "ko": "졸다；꾸벅꾸벅 졸다；선잠",
+  "kor": "jolda",
+  "mn": {
+   "r": "或源自北欧语 dusa“打盹”",
+   "d": "doze off 打瞌睡、不知不觉睡着；fall into a doze 进入浅睡；dozy 昏昏欲睡的。",
+   "fam": [
+    "nap 小睡",
+    "drowse 打盹",
+    "wake 醒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I dozed off in front of the television and missed the end of the film.",
+    "src": "雅思风格",
+    "zh": "我在电视机前打瞌睡，错过了电影结尾。",
+    "ko": "텔레비전 앞에서 졸다가 영화 끝부분을 놓쳤다.",
+    "g": {
+     "dozed": "v. 打瞌睡（doze off 过去式）| 졸다가",
+     "off": "adv. 入睡 | 졸다가",
+     "front": "n. 前面（in front of）| 앞에서",
+     "television": "n. 电视 | 텔레비전",
+     "missed": "v. 错过（过去式）| 놓쳤다",
+     "end": "n. 结尾 | 끝부분을",
+     "film": "n. 电影 | 영화"
+    },
+    "kg": {
+     "텔레비전": "电视",
+     "앞에서": "前面 + 에서",
+     "졸다가": "打盹 + 다가",
+     "영화": "电影",
+     "끝부분을": "结尾部分 + 을",
+     "놓쳤다": "错过了"
+    },
+    "gram": [
+     {
+      "t": "doze off",
+      "d": "doze off / nod off / drift off = 不知不觉睡着。",
+      "ex": [
+       {
+        "en": "He nodded off during the lecture.",
+        "zh": "他在讲座上打盹了。",
+        "ko": "그는 강의 중에 졸았다."
+       },
+       {
+        "en": "Grandpa was dozing in his chair.",
+        "zh": "爷爷在椅子上打瞌睡。",
+        "ko": "할아버지는 의자에서 졸고 계셨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daga",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Don't doze off!",
+    "src": "",
+    "zh": "别打瞌睡！",
+    "ko": "졸지 마!",
+    "g": {
+     "doze": "v. 打瞌睡 | 졸지",
+     "off": "adv. 入睡 | 졸지"
+    },
+    "kg": {
+     "졸지": "打盹 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "doze off",
+    "zh": "打瞌睡",
+    "ko": "졸다"
+   }
+  ]
+ },
+ {
+  "w": "quiet",
+  "ipa": "/ˈkwaɪət/",
+  "pos": "adj./n./v.",
+  "zh": "安静的；宁静的；文静的；平静的；安静；平静；使安静",
+  "ko": "조용한；고요한；얌전한；평온한；고요；조용하게 하다",
+  "kor": "joyonghan",
+  "mn": {
+   "r": "拉丁语 quietus“静止的”",
+   "d": "keep quiet 保持安静、保密；quiet life 平静的生活；peace and quiet 安宁；on the quiet 秘密地；quietly 安静地。注意 quite 相当（拼写）。",
+   "fam": [
+    "silent 寂静的",
+    "calm 平静的",
+    "noisy 吵闹的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After years in the busy city, they moved to the countryside for some peace and quiet.",
+    "src": "雅思风格",
+    "zh": "在繁忙的城市生活多年后，他们搬到乡下寻求安宁。",
+    "ko": "분주한 도시에서 수년을 보낸 뒤 그들은 평화와 고요를 찾아 시골로 이사했다.",
+    "g": {
+     "after": "prep. 在……之后 | 뒤",
+     "years": "n. 年（复数）| 수년을",
+     "busy": "adj. 繁忙的 | 분주한",
+     "city": "n. 城市 | 도시에서",
+     "moved": "v. 搬家（过去式）| 이사했다",
+     "countryside": "n. 乡村 | 시골로",
+     "some": "det. 一些 | ~",
+     "peace": "n. 平静 | 평화와",
+     "quiet": "n. 安静 | 고요를"
+    },
+    "kg": {
+     "분주한": "奔走的",
+     "도시에서": "都市 + 에서",
+     "수년을": "数年 + 을",
+     "보낸": "度过的",
+     "뒤": "后",
+     "그들은": "他们 + 은",
+     "평화와": "和平 + 와",
+     "고요를": "宁静 + 를",
+     "찾아": "寻找 + 아",
+     "시골로": "乡村 + 로",
+     "이사했다": "移徙 + 했다"
+    },
+    "gram": [
+     {
+      "t": "quiet vs quite",
+      "d": "quiet /ˈkwaɪət/ 安静的；quite /kwaɪt/ 相当——拼写易混。",
+      "ex": [
+       {
+        "en": "It's quite cold today.",
+        "zh": "今天相当冷。",
+        "ko": "오늘은 꽤 춥다."
+       },
+       {
+        "en": "Please keep quiet in the library.",
+        "zh": "图书馆里请保持安静。",
+        "ko": "도서관에서는 조용히 해 주세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Be quiet, please.",
+    "src": "",
+    "zh": "请安静。",
+    "ko": "조용히 해 주세요.",
+    "g": {
+     "quiet": "adj. 安静的 | 조용히"
+    },
+    "kg": {
+     "조용히": "安静地",
+     "해": "做 + 해",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "peace and quiet",
+    "zh": "安宁",
+    "ko": "평화와 고요"
+   },
+   {
+    "en": "keep quiet",
+    "zh": "保持安静",
+    "ko": "조용히 하다"
+   }
+  ]
+ },
+ {
+  "w": "asleep",
+  "ipa": "/əˈsliːp/",
+  "pos": "adj.",
+  "zh": "睡着的；熟睡的；（四肢）麻木的",
+  "ko": "잠든；자고 있는；（팔다리가）저린",
+  "kor": "jamdeun",
+  "mn": {
+   "r": "a- 在 + sleep",
+   "d": "表语形容词（不作前置定语：说 a sleeping baby 而非 an asleep baby）。fall asleep 睡着；fast/sound asleep 熟睡；half asleep 半睡半醒；My leg is asleep. 我腿麻了。",
+   "fam": [
+    "sleeping 睡着的",
+    "dormant 休眠的",
+    "awake 醒着的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The children were fast asleep by the time their parents got home from the party.",
+    "src": "雅思风格",
+    "zh": "父母从聚会回到家时，孩子们已经熟睡了。",
+    "ko": "부모가 파티에서 집에 돌아왔을 때 아이들은 이미 깊이 잠들어 있었다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들은",
+     "fast": "adv. 熟（fast asleep 熟睡）| 깊이",
+     "asleep": "adj. 睡着的 | 잠들어 있었다",
+     "time": "n. 时候（by the time）| 때",
+     "parents": "n. 父母 | 부모가",
+     "got": "v. 到达（get 过去式）| 돌아왔을",
+     "home": "adv. 回家 | 집에",
+     "party": "n. 聚会 | 파티에서",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "부모가": "父母 + 가",
+     "파티에서": "派对 + 에서",
+     "집에": "家 + 에",
+     "돌아왔을": "回来的",
+     "때": "时",
+     "아이들은": "孩子们 + 은",
+     "이미": "已经",
+     "깊이": "深深地",
+     "잠들어": "睡着 + 어",
+     "있었다": "在"
+    },
+    "gram": [
+     {
+      "t": "by the time",
+      "d": "by the time + 过去时从句，主句常用过去完成时或 was/were + 状态。",
+      "ex": [
+       {
+        "en": "By the time we arrived, the film had started.",
+        "zh": "我们到的时候电影已经开始了。",
+        "ko": "우리가 도착했을 때 영화는 이미 시작했다."
+       },
+       {
+        "en": "I fell asleep on the train.",
+        "zh": "我在火车上睡着了。",
+        "ko": "기차에서 잠들었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "ttae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He's fast asleep.",
+    "src": "",
+    "zh": "他睡得很熟。",
+    "ko": "그는 푹 잠들었다.",
+    "g": {
+     "fast": "adv. 熟 | 푹",
+     "asleep": "adj. 睡着的 | 잠들었다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "푹": "沉沉地",
+     "잠들었다": "睡着了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fall asleep",
+    "zh": "睡着",
+    "ko": "잠들다"
+   },
+   {
+    "en": "fast asleep",
+    "zh": "熟睡",
+    "ko": "깊이 잠든"
+   }
+  ]
+ },
+ {
+  "w": "cripple",
+  "ipa": "/ˈkrɪpl/",
+  "pos": "v./n.",
+  "zh": "使残废；严重损害；使陷入瘫痪；跛子（冒犯语）",
+  "ko": "불구로 만들다；심각한 타격을 주다；마비시키다；장애인（모욕적）",
+  "kor": "tagyeok",
+  "mn": {
+   "r": "古英语 crypel（creep 爬行同源）",
+   "d": "be crippled by debt 被债务压垮；crippling costs 巨大的费用；crippling strike 造成瘫痪的罢工。名词指人有冒犯性，应避免使用。",
+   "fam": [
+    "disable 使残疾",
+    "paralyse 使瘫痪",
+    "strengthen 加强"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The country's economy was crippled by years of war and corruption.",
+    "src": "雅思风格",
+    "zh": "多年的战争和腐败使该国经济陷入瘫痪。",
+    "ko": "그 나라의 경제는 수년간의 전쟁과 부패로 심각한 타격을 입었다.",
+    "g": {
+     "country's": "n. 国家的 | 나라의",
+     "economy": "n. 经济 | 경제는",
+     "crippled": "v. 严重损害（过去分词）| 심각한 타격을 입었다",
+     "years": "n. 年（复数）| 수년간의",
+     "war": "n. 战争 | 전쟁과",
+     "corruption": "n. 腐败 | 부패로"
+    },
+    "kg": {
+     "그": "那个",
+     "나라의": "国家 + 의",
+     "경제는": "经济 + 는",
+     "수년간의": "数年间 + 의",
+     "전쟁과": "战争 + 과",
+     "부패로": "腐败 + 로",
+     "심각한": "深刻的",
+     "타격을": "打击 + 을",
+     "입었다": "受到了"
+    },
+    "gram": [
+     {
+      "t": "crippling",
+      "d": "crippling = 严重损害的、造成极大困难的（costs/debt/pain）。",
+      "ex": [
+       {
+        "en": "Students face crippling debts.",
+        "zh": "学生面临沉重的债务。",
+        "ko": "학생들은 감당하기 힘든 빚에 시달린다."
+       },
+       {
+        "en": "The strike crippled public transport.",
+        "zh": "罢工使公共交通瘫痪。",
+        "ko": "파업으로 대중교통이 마비되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Debt crippled the firm.",
+    "src": "",
+    "zh": "债务拖垮了公司。",
+    "ko": "부채가 회사를 무너뜨렸다.",
+    "g": {
+     "debt": "n. 债务 | 부채가",
+     "crippled": "v. 拖垮（过去式）| 무너뜨렸다",
+     "firm": "n. 公司 | 회사를"
+    },
+    "kg": {
+     "부채가": "负债 + 가",
+     "회사를": "会社 + 를",
+     "무너뜨렸다": "击垮了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "crippling debt",
+    "zh": "沉重的债务",
+    "ko": "감당 못 할 빚"
+   }
+  ]
+ },
+ {
+  "w": "lame",
+  "ipa": "/leɪm/",
+  "pos": "adj.",
+  "zh": "跛的；瘸的；（借口）站不住脚的；蹩脚的",
+  "ko": "절름발이의；다리를 저는；（변명이）궁색한；어설픈",
+  "kor": "gungsaek",
+  "mn": {
+   "r": "古英语 lama",
+   "d": "a lame excuse 站不住脚的借口；go lame 跛了；lame duck 跛脚鸭（即将卸任而无实权的官员）。指人跛脚现常避免使用。",
+   "fam": [
+    "weak 无力的",
+    "feeble 站不住脚的",
+    "convincing 令人信服的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He gave a lame excuse about traffic for arriving an hour late to the meeting.",
+    "src": "雅思风格",
+    "zh": "他开会迟到一小时，却拿交通当蹩脚的借口。",
+    "ko": "그는 회의에 한 시간 늦게 와 놓고 교통 체증이라는 궁색한 변명을 했다.",
+    "g": {
+     "gave": "v. 给（give 过去式）| 했다",
+     "lame": "adj. 站不住脚的 | 궁색한",
+     "excuse": "n. 借口 | 변명을",
+     "traffic": "n. 交通 | 교통 체증이라는",
+     "arriving": "v. 到达（动名词）| 와 놓고",
+     "hour": "n. 小时 | 한 시간",
+     "late": "adv. 迟到 | 늦게",
+     "meeting": "n. 会议 | 회의에"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "회의에": "会议 + 에",
+     "한": "一",
+     "시간": "时间",
+     "늦게": "晚",
+     "와": "来 + 아",
+     "놓고": "之后",
+     "교통": "交通",
+     "체증이라는": "滞症 + 이라는",
+     "궁색한": "穷塞的",
+     "변명을": "辩明 + 을",
+     "했다": "做了"
+    },
+    "gram": [
+     {
+      "t": "lame duck",
+      "d": "lame duck = 跛脚鸭（任期将满、失去实权的领导人）；也指经营不善的企业。",
+      "ex": [
+       {
+        "en": "The president is now a lame duck.",
+        "zh": "总统现在是跛脚鸭了。",
+        "ko": "대통령은 이제 레임덕 상태다."
+       },
+       {
+        "en": "The horse went lame.",
+        "zh": "那匹马跛了。",
+        "ko": "그 말은 다리를 절게 되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_nota",
+     "go",
+     "daneun",
+     "past"
+    ]
+   },
+   {
+    "en": "That joke was lame.",
+    "src": "",
+    "zh": "那个笑话真冷。",
+    "ko": "그 농담 썰렁했어.",
+    "g": {
+     "joke": "n. 笑话 | 농담",
+     "lame": "adj. 蹩脚的 | 썰렁했어"
+    },
+    "kg": {
+     "그": "那个",
+     "농담": "玩笑",
+     "썰렁했어": "冷场了"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a lame excuse",
+    "zh": "蹩脚的借口",
+    "ko": "궁색한 변명"
+   },
+   {
+    "en": "lame duck",
+    "zh": "跛脚鸭",
+    "ko": "레임덕"
+   }
+  ]
+ },
+ {
+  "w": "dwarf",
+  "ipa": "/dwɔːf/",
+  "pos": "v./n./adj.",
+  "zh": "使显得矮小；使相形见绌；侏儒（冒犯语）；矮小的",
+  "ko": "왜소해 보이게 하다；무색하게 하다；난쟁이（모욕적）；왜성의",
+  "kor": "waeso",
+  "mn": {
+   "r": "古英语 dweorg",
+   "d": "动词最常用：be dwarfed by 被……衬得矮小；dwarf planet 矮行星；dwarf tree 矮树。指人有冒犯性，用 person of short stature。",
+   "fam": [
+    "overshadow 使相形见绌",
+    "tower over 高耸于",
+    "magnify 放大"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The old church is now dwarfed by the modern skyscrapers that surround it.",
+    "src": "雅思风格",
+    "zh": "这座老教堂如今被周围的现代摩天大楼衬得很矮小。",
+    "ko": "그 오래된 교회는 이제 주변을 둘러싼 현대식 고층 빌딩에 가려 왜소해 보인다.",
+    "g": {
+     "old": "adj. 老的 | 오래된",
+     "church": "n. 教堂 | 교회는",
+     "now": "adv. 如今 | 이제",
+     "dwarfed": "v. 使显得矮小（过去分词）| 왜소해 보인다",
+     "modern": "adj. 现代的 | 현대식",
+     "skyscrapers": "n. 摩天大楼（复数）| 고층 빌딩에",
+     "surround": "v. 环绕 | 둘러싼"
+    },
+    "kg": {
+     "그": "那个",
+     "오래된": "古老的",
+     "교회는": "教会 + 는",
+     "이제": "如今",
+     "주변을": "周边 + 을",
+     "둘러싼": "围绕的",
+     "현대식": "现代式",
+     "고층": "高层",
+     "빌딩에": "大楼 + 에",
+     "가려": "遮挡 + 어",
+     "왜소해": "矮小 + 해",
+     "보인다": "看起来"
+    },
+    "gram": [
+     {
+      "t": "be dwarfed by",
+      "d": "be dwarfed by sth = 被……衬得矮小/相形见绌。",
+      "ex": [
+       {
+        "en": "Our problems are dwarfed by theirs.",
+        "zh": "和他们的问题相比我们的不算什么。",
+        "ko": "우리 문제는 그들의 문제에 비하면 아무것도 아니다."
+       },
+       {
+        "en": "Pluto is now classified as a dwarf planet.",
+        "zh": "冥王星现在被归类为矮行星。",
+        "ko": "명왕성은 이제 왜소 행성으로 분류된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_boda",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The mountain dwarfs the village.",
+    "src": "",
+    "zh": "大山衬得村庄很渺小。",
+    "ko": "산이 마을을 왜소하게 만든다.",
+    "g": {
+     "mountain": "n. 山 | 산이",
+     "dwarfs": "v. 使显得矮小 | 왜소하게 만든다",
+     "village": "n. 村庄 | 마을을"
+    },
+    "kg": {
+     "산이": "山 + 이",
+     "마을을": "村庄 + 을",
+     "왜소하게": "矮小地",
+     "만든다": "使成为"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada",
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be dwarfed by",
+    "zh": "被……衬得矮小",
+    "ko": "~에 가려 왜소해 보이다"
+   },
+   {
+    "en": "dwarf planet",
+    "zh": "矮行星",
+    "ko": "왜소 행성"
+   }
+  ]
+ },
+ {
+  "w": "pregnancy",
+  "ipa": "/ˈpreɡnənsi/",
+  "pos": "n.",
+  "zh": "怀孕；妊娠；孕期",
+  "ko": "임신；임신 기간",
+  "kor": "imsin",
+  "mn": {
+   "r": "拉丁语 praegnans（prae- 前 + gnasci 出生）",
+   "d": "during pregnancy 怀孕期间；teenage pregnancy 少女怀孕；pregnancy test 验孕；pregnant 怀孕的；be pregnant with 怀着……",
+   "fam": [
+    "gestation 妊娠",
+    "expectancy 期待",
+    "birth 分娩"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Women are advised not to drink alcohol during pregnancy.",
+    "src": "雅思风格",
+    "zh": "建议女性在孕期不要饮酒。",
+    "ko": "여성은 임신 중에 술을 마시지 않도록 권고받는다.",
+    "g": {
+     "women": "n. 女性（复数）| 여성은",
+     "advised": "v. 建议（过去分词）| 권고받는다",
+     "drink": "v. 喝 | 마시지",
+     "alcohol": "n. 酒精 | 술을",
+     "during": "prep. 在……期间 | 중에",
+     "pregnancy": "n. 怀孕 | 임신"
+    },
+    "kg": {
+     "여성은": "女性 + 은",
+     "임신": "妊娠",
+     "중에": "中 + 에",
+     "술을": "酒 + 을",
+     "마시지": "喝 + 지",
+     "않도록": "不 + 도록",
+     "권고받는다": "劝告 + 받는다"
+    },
+    "gram": [
+     {
+      "t": "be advised to do",
+      "d": "sb is advised (not) to do = 建议某人（不要）做（被动，正式）。",
+      "ex": [
+       {
+        "en": "Passengers are advised to arrive early.",
+        "zh": "建议乘客提早到达。",
+        "ko": "승객은 일찍 도착하도록 권장된다."
+       },
+       {
+        "en": "She is six months pregnant.",
+        "zh": "她怀孕六个月了。",
+        "ko": "그녀는 임신 6개월이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "jung",
+     "doro",
+     "handa"
+    ]
+   },
+   {
+    "en": "Congratulations on your pregnancy!",
+    "src": "",
+    "zh": "恭喜你怀孕了！",
+    "ko": "임신 축하해!",
+    "g": {
+     "congratulations": "n. 恭喜 | 축하해",
+     "pregnancy": "n. 怀孕 | 임신",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "임신": "妊娠",
+     "축하해": "祝贺"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "during pregnancy",
+    "zh": "孕期",
+    "ko": "임신 중"
+   },
+   {
+    "en": "pregnancy test",
+    "zh": "验孕",
+    "ko": "임신 테스트"
+   }
+  ]
+ },
+ {
+  "w": "born",
+  "ipa": "/bɔːn/",
+  "pos": "adj./v.",
+  "zh": "出生；天生的；（bear 过去分词）出生",
+  "ko": "태어난；타고난；（bear의 과거분사）태어나다",
+  "kor": "taeeonan",
+  "mn": {
+   "r": "bear 的过去分词",
+   "d": "be born in/on 出生于；born and raised 土生土长的；a born leader 天生的领导者；newborn 新生的；first-born 头胎；be born with 天生具有。",
+   "fam": [
+    "natural 天生的",
+    "innate 先天的",
+    "acquired 后天的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She is a born leader who can inspire people to work together towards a goal.",
+    "src": "雅思风格",
+    "zh": "她是天生的领导者，能激励人们为目标共同努力。",
+    "ko": "그녀는 사람들이 목표를 향해 함께 일하도록 이끄는 타고난 리더다.",
+    "g": {
+     "born": "adj. 天生的 | 타고난",
+     "leader": "n. 领导者 | 리더다",
+     "can": "aux. 能 | ~는",
+     "inspire": "v. 激励 | 이끄는",
+     "people": "n. 人们 | 사람들이",
+     "work": "v. 工作 | 일하도록",
+     "together": "adv. 一起 | 함께",
+     "towards": "prep. 朝着 | 향해",
+     "goal": "n. 目标 | 목표를"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "사람들이": "人们 + 이",
+     "목표를": "目标 + 를",
+     "향해": "朝向",
+     "함께": "一起",
+     "일하도록": "工作 + 하도록",
+     "이끄는": "引导的",
+     "타고난": "天生的",
+     "리더다": "领导 + 다"
+    },
+    "gram": [
+     {
+      "t": "be born in/on",
+      "d": "be born in + 年/月/地点；be born on + 具体日期。",
+      "ex": [
+       {
+        "en": "I was born in 1999 in Seoul.",
+        "zh": "我 1999 年生于首尔。",
+        "ko": "나는 1999년 서울에서 태어났다."
+       },
+       {
+        "en": "He was born on 5 May.",
+        "zh": "他生于五月五日。",
+        "ko": "그는 5월 5일에 태어났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Where were you born?",
+    "src": "",
+    "zh": "你在哪儿出生的？",
+    "ko": "어디서 태어났어?",
+    "g": {
+     "born": "v. 出生（过去分词）| 태어났어"
+    },
+    "kg": {
+     "어디서": "在哪里",
+     "태어났어": "出生了"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a born leader",
+    "zh": "天生的领导者",
+    "ko": "타고난 리더"
+   },
+   {
+    "en": "born and raised",
+    "zh": "土生土长的",
+    "ko": "나고 자란"
+   }
+  ]
+ },
+ {
+  "w": "condom",
+  "ipa": "/ˈkɒndɒm/",
+  "pos": "n.",
+  "zh": "避孕套；安全套",
+  "ko": "콘돔",
+  "kor": "kondom",
+  "mn": {
+   "r": "来源不明（18 世纪）",
+   "d": "use a condom 使用避孕套；free condoms 免费避孕套；常出现在公共卫生、性教育话题中。",
+   "fam": [
+    "contraceptive 避孕用具",
+    "protection 保护措施"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Health campaigns encourage young people to use condoms to prevent infection.",
+    "src": "雅思风格",
+    "zh": "健康宣传活动鼓励年轻人使用避孕套以预防感染。",
+    "ko": "보건 캠페인은 젊은이들에게 감염 예방을 위해 콘돔을 사용하도록 권장한다.",
+    "g": {
+     "health": "n. 健康 | 보건",
+     "campaigns": "n. 宣传活动（复数）| 캠페인은",
+     "encourage": "v. 鼓励 | 권장한다",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人 | 이들에게",
+     "use": "v. 使用 | 사용하도록",
+     "condoms": "n. 避孕套（复数）| 콘돔을",
+     "prevent": "v. 预防 | 예방을",
+     "infection": "n. 感染 | 감염"
+    },
+    "kg": {
+     "보건": "保健",
+     "캠페인은": "运动 + 은",
+     "젊은이들에게": "年轻人们 + 에게",
+     "감염": "感染",
+     "예방을": "预防 + 을",
+     "위해": "为了",
+     "콘돔을": "避孕套 + 을",
+     "사용하도록": "使用 + 하도록",
+     "권장한다": "劝奖 + 한다"
+    },
+    "gram": [
+     {
+      "t": "encourage sb to do",
+      "d": "encourage sb to do = 鼓励某人做（反义 discourage sb from doing）。",
+      "ex": [
+       {
+        "en": "Parents should encourage children to read.",
+        "zh": "父母应鼓励孩子阅读。",
+        "ko": "부모는 아이들이 책을 읽도록 격려해야 한다."
+       },
+       {
+        "en": "High prices discourage people from buying.",
+        "zh": "高价使人们不愿购买。",
+        "ko": "높은 가격은 사람들의 구매를 막는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "doro",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Condoms are free here.",
+    "src": "",
+    "zh": "这里的避孕套是免费的。",
+    "ko": "여기서는 콘돔이 무료다.",
+    "g": {
+     "condoms": "n. 避孕套（复数）| 콘돔이",
+     "free": "adj. 免费的 | 무료다",
+     "here": "adv. 这里 | 여기서는"
+    },
+    "kg": {
+     "여기서는": "这里 + 에서는",
+     "콘돔이": "避孕套 + 이",
+     "무료다": "无料 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "use a condom",
+    "zh": "使用避孕套",
+    "ko": "콘돔을 사용하다"
+   }
+  ]
+ },
+ {
+  "w": "clone",
+  "ipa": "/kləʊn/",
+  "pos": "n./v.",
+  "zh": "克隆；无性繁殖系；复制品；翻版；克隆；复制",
+  "ko": "복제；클론；복제품；복제하다",
+  "kor": "bokje",
+  "mn": {
+   "r": "希腊语 klōn“细枝、嫩芽”",
+   "d": "clone an animal 克隆动物；human cloning 人类克隆；a clone of 的翻版；cloning 克隆技术。Dolly the sheep 多莉羊（首只克隆哺乳动物）。",
+   "fam": [
+    "copy 复制品",
+    "replica 复制品",
+    "original 原件"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The cloning of animals raises serious ethical questions for many people.",
+    "src": "雅思风格",
+    "zh": "对许多人来说，动物克隆引发了严重的伦理问题。",
+    "ko": "동물 복제는 많은 사람들에게 심각한 윤리적 문제를 제기한다.",
+    "g": {
+     "cloning": "n. 克隆 | 복제는",
+     "animals": "n. 动物（复数）| 동물",
+     "raises": "v. 引发 | 제기한다",
+     "serious": "adj. 严重的 | 심각한",
+     "ethical": "adj. 伦理的 | 윤리적",
+     "questions": "n. 问题（复数）| 문제를",
+     "many": "det. 许多 | 많은",
+     "people": "n. 人 | 사람들에게"
+    },
+    "kg": {
+     "동물": "动物",
+     "복제는": "复制 + 는",
+     "많은": "多的",
+     "사람들에게": "人们 + 에게",
+     "심각한": "深刻的",
+     "윤리적": "伦理的",
+     "문제를": "问题 + 를",
+     "제기한다": "提起 + 한다"
+    },
+    "gram": [
+     {
+      "t": "raise questions",
+      "d": "raise questions/concerns/issues = 引发问题/担忧。",
+      "ex": [
+       {
+        "en": "The report raises concerns about safety.",
+        "zh": "报告引发了对安全的担忧。",
+        "ko": "그 보고서는 안전에 대한 우려를 제기한다."
+       },
+       {
+        "en": "Dolly was the first cloned mammal.",
+        "zh": "多莉是第一只克隆哺乳动物。",
+        "ko": "돌리는 최초의 복제 포유동물이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "That phone is a cheap clone.",
+    "src": "",
+    "zh": "那手机是个廉价山寨货。",
+    "ko": "그 휴대폰은 싸구려 복제품이다.",
+    "g": {
+     "phone": "n. 手机 | 휴대폰은",
+     "cheap": "adj. 廉价的 | 싸구려",
+     "clone": "n. 仿制品 | 복제품이다"
+    },
+    "kg": {
+     "그": "那个",
+     "휴대폰은": "手机 + 은",
+     "싸구려": "便宜货",
+     "복제품이다": "复制品 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "human cloning",
+    "zh": "人类克隆",
+    "ko": "인간 복제"
+   }
+  ]
+ },
+ {
+  "w": "symptom",
+  "ipa": "/ˈsɪmptəm/",
+  "pos": "n.",
+  "zh": "症状；征兆；迹象",
+  "ko": "증상；징후；조짐",
+  "kor": "jeungsang",
+  "mn": {
+   "r": "希腊语 symptōma“发生的事”",
+   "d": "symptoms of flu 流感症状；show symptoms 出现症状；a symptom of 的征兆；symptomatic 有症状的、作为征兆的。",
+   "fam": [
+    "sign 迹象",
+    "indication 迹象",
+    "cause 原因"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Common symptoms of the virus include fever, cough and loss of taste.",
+    "src": "雅思风格",
+    "zh": "这种病毒的常见症状包括发烧、咳嗽和味觉丧失。",
+    "ko": "그 바이러스의 흔한 증상으로는 발열 기침 미각 상실 등이 있다.",
+    "g": {
+     "common": "adj. 常见的 | 흔한",
+     "symptoms": "n. 症状（复数）| 증상으로는",
+     "virus": "n. 病毒 | 바이러스의",
+     "include": "v. 包括 | 등이 있다",
+     "fever": "n. 发烧 | 발열",
+     "cough": "n. 咳嗽 | 기침",
+     "loss": "n. 丧失 | 상실",
+     "taste": "n. 味觉 | 미각"
+    },
+    "kg": {
+     "그": "那个",
+     "바이러스의": "病毒 + 의",
+     "흔한": "常见的",
+     "증상으로는": "症状 + 으로는",
+     "발열": "发热",
+     "기침": "咳嗽",
+     "미각": "味觉",
+     "상실": "丧失",
+     "등이": "等 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "a symptom of",
+      "d": "a symptom of sth = ……的征兆（比喻，指社会问题）。",
+      "ex": [
+       {
+        "en": "Rising crime is a symptom of poverty.",
+        "zh": "犯罪率上升是贫困的征兆。",
+        "ko": "범죄 증가는 빈곤의 징후다."
+       },
+       {
+        "en": "If symptoms persist, see a doctor.",
+        "zh": "如症状持续，请就医。",
+        "ko": "증상이 지속되면 병원에 가세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_subj",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "What are your symptoms?",
+    "src": "",
+    "zh": "你有什么症状？",
+    "ko": "어떤 증상이 있으세요?",
+    "g": {
+     "symptoms": "n. 症状（复数）| 증상이",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "어떤": "什么样的",
+     "증상이": "症状 + 이",
+     "있으세요": "有吗"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "symptoms of flu",
+    "zh": "流感症状",
+    "ko": "독감 증상"
+   },
+   {
+    "en": "a symptom of",
+    "zh": "……的征兆",
+    "ko": "~의 징후"
+   }
+  ]
+ },
+ {
+  "w": "disease",
+  "ipa": "/dɪˈziːz/",
+  "pos": "n.",
+  "zh": "疾病；病；（社会）弊病",
+  "ko": "질병；병；（사회의）병폐",
+  "kor": "jilbyeong",
+  "mn": {
+   "r": "古法语 desaise（dis- 不 + aise 舒适）",
+   "d": "heart disease 心脏病；infectious disease 传染病；catch/contract a disease 染病；cure a disease 治愈疾病；diseased 有病的。",
+   "fam": [
+    "illness 疾病",
+    "disorder 失调",
+    "health 健康"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Clean water and good sanitation help to prevent the spread of infectious diseases.",
+    "src": "雅思风格",
+    "zh": "清洁的水和良好的卫生设施有助于防止传染病传播。",
+    "ko": "깨끗한 물과 좋은 위생 시설은 전염병의 확산을 막는 데 도움이 된다.",
+    "g": {
+     "clean": "adj. 清洁的 | 깨끗한",
+     "water": "n. 水 | 물과",
+     "good": "adj. 好的 | 좋은",
+     "sanitation": "n. 卫生设施 | 위생 시설은",
+     "help": "v. 帮助 | 도움이 된다",
+     "prevent": "v. 防止 | 막는",
+     "spread": "n. 传播 | 확산을",
+     "infectious": "adj. 传染的 | 전염",
+     "diseases": "n. 疾病（复数）| 병의"
+    },
+    "kg": {
+     "깨끗한": "干净的",
+     "물과": "水 + 과",
+     "좋은": "好的",
+     "위생": "卫生",
+     "시설은": "设施 + 은",
+     "전염병의": "传染病 + 의",
+     "확산을": "扩散 + 을",
+     "막는": "阻止的",
+     "데": "方面",
+     "도움이": "帮助 + 이",
+     "된다": "成为"
+    },
+    "gram": [
+     {
+      "t": "disease vs illness",
+      "d": "disease 具体疾病（可数，常有名称）；illness 生病状态（较笼统）。",
+      "ex": [
+       {
+        "en": "Malaria is a disease spread by mosquitoes.",
+        "zh": "疟疾是蚊子传播的疾病。",
+        "ko": "말라리아는 모기가 옮기는 질병이다."
+       },
+       {
+        "en": "He missed school because of illness.",
+        "zh": "他因病缺课。",
+        "ko": "그는 병 때문에 학교를 빠졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Is the disease curable?",
+    "src": "",
+    "zh": "这病能治好吗？",
+    "ko": "그 병은 치료할 수 있나요?",
+    "g": {
+     "disease": "n. 疾病 | 병은",
+     "curable": "adj. 可治愈的 | 치료할 수 있나요"
+    },
+    "kg": {
+     "그": "那个",
+     "병은": "病 + 은",
+     "치료할": "治疗 + 할",
+     "수": "可能",
+     "있나요": "有吗"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "yo",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "heart disease",
+    "zh": "心脏病",
+    "ko": "심장병"
+   },
+   {
+    "en": "infectious disease",
+    "zh": "传染病",
+    "ko": "전염병"
+   }
+  ]
+ },
+ {
+  "w": "illness",
+  "ipa": "/ˈɪlnəs/",
+  "pos": "n.",
+  "zh": "疾病；生病；患病期",
+  "ko": "병；질환；아픈 기간",
+  "kor": "byeong",
+  "mn": {
+   "r": "ill 生病的 + -ness",
+   "d": "serious illness 重病；mental illness 精神疾病；suffer from an illness 患病；terminal illness 绝症；long-term illness 长期疾病。",
+   "fam": [
+    "sickness 疾病",
+    "disease 疾病",
+    "wellness 健康"
+   ]
+  },
+  "ex": [
+   {
+    "en": "One in four people will experience some form of mental illness in their lives.",
+    "src": "雅思风格",
+    "zh": "每四个人中就有一人一生中会经历某种形式的精神疾病。",
+    "ko": "네 명 중 한 명은 일생 동안 어떤 형태로든 정신 질환을 경험한다.",
+    "g": {
+     "one": "num. 一 | 한 명은",
+     "four": "num. 四 | 네 명 중",
+     "people": "n. 人 | 명",
+     "will": "aux. 将 | ~ㄴ다",
+     "experience": "v. 经历 | 경험한다",
+     "some": "det. 某种 | 어떤",
+     "form": "n. 形式 | 형태로든",
+     "mental": "adj. 精神的 | 정신",
+     "illness": "n. 疾病 | 질환을",
+     "lives": "n. 一生（复数）| 일생 동안",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "네": "四",
+     "명": "名",
+     "중": "中",
+     "한": "一",
+     "명은": "名 + 은",
+     "일생": "一生",
+     "동안": "期间",
+     "어떤": "某种",
+     "형태로든": "形态 + 로든",
+     "정신": "精神",
+     "질환을": "疾患 + 을",
+     "경험한다": "经验 + 한다"
+    },
+    "gram": [
+     {
+      "t": "one in four",
+      "d": "one in four/ten = 四/十分之一（统计表达，雅思常用）。",
+      "ex": [
+       {
+        "en": "One in ten adults has diabetes.",
+        "zh": "每十个成人中就有一个患糖尿病。",
+        "ko": "성인 열 명 중 한 명이 당뇨병을 앓고 있다."
+       },
+       {
+        "en": "She recovered from a long illness.",
+        "zh": "她从长期患病中康复了。",
+        "ko": "그녀는 오랜 병에서 회복했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He died after a long illness.",
+    "src": "",
+    "zh": "他久病后去世了。",
+    "ko": "그는 오랜 투병 끝에 세상을 떠났다.",
+    "g": {
+     "died": "v. 去世（过去式）| 세상을 떠났다",
+     "after": "prep. 在……之后 | 끝에",
+     "long": "adj. 长的 | 오랜",
+     "illness": "n. 疾病 | 투병"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "오랜": "长久的",
+     "투병": "斗病",
+     "끝에": "最后 + 에",
+     "세상을": "世上 + 을",
+     "떠났다": "离开了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mental illness",
+    "zh": "精神疾病",
+    "ko": "정신 질환"
+   },
+   {
+    "en": "serious illness",
+    "zh": "重病",
+    "ko": "중병"
+   }
+  ]
+ },
+ {
+  "w": "moan",
+  "ipa": "/məʊn/",
+  "pos": "v./n.",
+  "zh": "呻吟；抱怨；发牢骚；呻吟声；抱怨",
+  "ko": "신음하다；불평하다；투덜거리다；신음 소리；불평",
+  "kor": "tudeol",
+  "mn": {
+   "r": "古英语 mān“抱怨”",
+   "d": "moan about 抱怨……；moan and groan 怨声载道；have a moan 发牢骚。",
+   "fam": [
+    "complain 抱怨",
+    "groan 呻吟",
+    "praise 赞扬"
+   ]
+  },
+  "ex": [
+   {
+    "en": "People always moan about the weather, but they rarely do anything about it.",
+    "src": "雅思风格",
+    "zh": "人们总在抱怨天气，却很少采取行动。",
+    "ko": "사람들은 늘 날씨에 대해 투덜거리지만 그에 대해 뭔가를 하는 경우는 드물다.",
+    "g": {
+     "people": "n. 人们 | 사람들은",
+     "always": "adv. 总是 | 늘",
+     "moan": "v. 抱怨 | 투덜거리지만",
+     "weather": "n. 天气 | 날씨에",
+     "rarely": "adv. 很少 | 드물다",
+     "anything": "pron. 任何事 | 뭔가를"
+    },
+    "kg": {
+     "사람들은": "人们 + 은",
+     "늘": "总是",
+     "날씨에": "天气 + 에",
+     "대해": "关于",
+     "투덜거리지만": "嘟囔 + 지만",
+     "그에": "那 + 에",
+     "뭔가를": "什么 + 를",
+     "하는": "做的",
+     "경우는": "情况 + 는",
+     "드물다": "少见"
+    },
+    "gram": [
+     {
+      "t": "moan about = complain about",
+      "d": "moan about sth = complain about sth（英式口语）。",
+      "ex": [
+       {
+        "en": "Stop moaning about your job.",
+        "zh": "别再抱怨工作了。",
+        "ko": "일에 대해 그만 투덜거려."
+       },
+       {
+        "en": "The injured man let out a moan.",
+        "zh": "受伤的男子发出一声呻吟。",
+        "ko": "다친 남자가 신음 소리를 냈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "jiman",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Stop moaning!",
+    "src": "",
+    "zh": "别发牢骚了！",
+    "ko": "그만 투덜거려!",
+    "g": {
+     "stop": "v. 停止 | 그만",
+     "moaning": "v. 抱怨（动名词）| 투덜거려"
+    },
+    "kg": {
+     "그만": "停止",
+     "투덜거려": "嘟囔"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "moan about",
+    "zh": "抱怨",
+    "ko": "~에 대해 불평하다"
+   }
+  ]
+ },
+ {
+  "w": "infection",
+  "ipa": "/ɪnˈfekʃn/",
+  "pos": "n.",
+  "zh": "感染；传染；传染病",
+  "ko": "감염；전염；전염병",
+  "kor": "gamyeom",
+  "mn": {
+   "r": "拉丁语 inficere“染色、污染”",
+   "d": "ear/chest infection 耳部/胸部感染；risk of infection 感染风险；spread infection 传播感染；infect 感染；infectious 传染性的。",
+   "fam": [
+    "contamination 污染",
+    "disease 疾病",
+    "immunity 免疫"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Washing your hands regularly reduces the risk of infection.",
+    "src": "雅思风格",
+    "zh": "经常洗手可降低感染风险。",
+    "ko": "손을 자주 씻으면 감염 위험이 줄어든다.",
+    "g": {
+     "washing": "v. 洗（动名词）| 씻으면",
+     "hands": "n. 手（复数）| 손을",
+     "regularly": "adv. 经常 | 자주",
+     "reduces": "v. 降低 | 줄어든다",
+     "risk": "n. 风险 | 위험이",
+     "infection": "n. 感染 | 감염",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "손을": "手 + 을",
+     "자주": "经常",
+     "씻으면": "洗 + 으면",
+     "감염": "感染",
+     "위험이": "危险 + 이",
+     "줄어든다": "减少"
+    },
+    "gram": [
+     {
+      "t": "infectious vs contagious",
+      "d": "infectious 通过空气/水等传播；contagious 通过接触传播（常可互换）。",
+      "ex": [
+       {
+        "en": "Her laugh is infectious.",
+        "zh": "她的笑声很有感染力。",
+        "ko": "그녀의 웃음은 전염성이 있다."
+       },
+       {
+        "en": "The wound became infected.",
+        "zh": "伤口感染了。",
+        "ko": "상처가 감염되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I have an ear infection.",
+    "src": "",
+    "zh": "我耳朵感染了。",
+    "ko": "귀에 염증이 생겼다.",
+    "g": {
+     "have": "v. 有 | 생겼다",
+     "ear": "n. 耳朵 | 귀에",
+     "infection": "n. 感染 | 염증이"
+    },
+    "kg": {
+     "귀에": "耳朵 + 에",
+     "염증이": "炎症 + 이",
+     "생겼다": "产生了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "risk of infection",
+    "zh": "感染风险",
+    "ko": "감염 위험"
+   },
+   {
+    "en": "ear infection",
+    "zh": "耳部感染",
+    "ko": "귀 염증"
+   }
+  ]
+ },
+ {
+  "w": "detriment",
+  "ipa": "/ˈdetrɪmənt/",
+  "pos": "n.",
+  "zh": "损害；伤害；不利",
+  "ko": "손해；해；불리",
+  "kor": "sonhae",
+  "mn": {
+   "r": "拉丁语 deterere“磨损”",
+   "d": "to the detriment of 对……有害；without detriment to 无损于；detrimental 有害的；be detrimental to 对……有害。",
+   "fam": [
+    "harm 伤害",
+    "damage 损害",
+    "benefit 益处"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He worked long hours to the detriment of his health and family life.",
+    "src": "雅思风格",
+    "zh": "他长时间工作，损害了健康和家庭生活。",
+    "ko": "그는 장시간 일하느라 건강과 가정생활을 해쳤다.",
+    "g": {
+     "worked": "v. 工作（过去式）| 일하느라",
+     "long": "adj. 长的 | 장",
+     "hours": "n. 小时（复数）| 시간",
+     "detriment": "n. 损害（to the detriment of）| 해쳤다",
+     "health": "n. 健康 | 건강과",
+     "family": "n. 家庭 | 가정",
+     "life": "n. 生活 | 생활을",
+     "his": "det. 他的 | ~"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "장시간": "长时间",
+     "일하느라": "工作 + 느라",
+     "건강과": "健康 + 과",
+     "가정생활을": "家庭生活 + 을",
+     "해쳤다": "损害了"
+    },
+    "gram": [
+     {
+      "t": "detrimental to",
+      "d": "be detrimental to sth = 对……有害（= harmful to，雅思写作高分词）。",
+      "ex": [
+       {
+        "en": "Smoking is detrimental to health.",
+        "zh": "吸烟有害健康。",
+        "ko": "흡연은 건강에 해롭다."
+       },
+       {
+        "en": "Too much screen time is detrimental to children.",
+        "zh": "屏幕时间过长对孩子有害。",
+        "ko": "과도한 화면 시청은 아이들에게 해롭다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It's to your detriment.",
+    "src": "",
+    "zh": "这对你不利。",
+    "ko": "그건 너에게 손해다.",
+    "g": {
+     "detriment": "n. 损害 | 손해다",
+     "your": "det. 你的 | 너에게"
+    },
+    "kg": {
+     "그건": "那个 + 은",
+     "너에게": "你 + 에게",
+     "손해다": "损害 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "to the detriment of",
+    "zh": "对……有害",
+    "ko": "~을 해치면서"
+   },
+   {
+    "en": "detrimental to",
+    "zh": "对……有害的",
+    "ko": "~에 해로운"
+   }
+  ]
+ },
+ {
+  "w": "broken",
+  "ipa": "/ˈbrəʊkən/",
+  "pos": "adj.",
+  "zh": "破碎的；坏了的；骨折的；中断的；破裂的；（语言）不流利的",
+  "ko": "깨진；고장 난；부러진；끊긴；파탄 난；（언어가）서툰",
+  "kor": "gojang",
+  "mn": {
+   "r": "break 的过去分词",
+   "d": "broken leg 腿骨折；broken home 破裂的家庭；broken promise 失信；broken English 蹩脚的英语；broken heart 心碎；heartbroken 伤心欲绝的。",
+   "fam": [
+    "damaged 损坏的",
+    "shattered 粉碎的",
+    "intact 完好的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He spoke in broken English, but we managed to understand what he needed.",
+    "src": "雅思风格",
+    "zh": "他说着蹩脚的英语，但我们设法理解了他需要什么。",
+    "ko": "그는 서툰 영어로 말했지만 우리는 그가 필요한 것을 알아들을 수 있었다.",
+    "g": {
+     "spoke": "v. 说（speak 过去式）| 말했지만",
+     "broken": "adj. 不流利的 | 서툰",
+     "english": "n. 英语 | 영어로",
+     "managed": "v. 设法（过去式）| ~ㄹ 수 있었다",
+     "understand": "v. 理解 | 알아들을",
+     "needed": "v. 需要（过去式）| 필요한"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "서툰": "生疏的",
+     "영어로": "英语 + 로",
+     "말했지만": "说了 + 지만",
+     "우리는": "我们 + 는",
+     "그가": "他 + 가",
+     "필요한": "需要的",
+     "것을": "东西 + 을",
+     "알아들을": "听懂 + 을",
+     "수": "可能",
+     "있었다": "有"
+    },
+    "gram": [
+     {
+      "t": "broken home",
+      "d": "broken home = 破裂的家庭（父母离异）。",
+      "ex": [
+       {
+        "en": "He grew up in a broken home.",
+        "zh": "他在一个破碎的家庭长大。",
+        "ko": "그는 결손 가정에서 자랐다."
+       },
+       {
+        "en": "The lift is broken again.",
+        "zh": "电梯又坏了。",
+        "ko": "엘리베이터가 또 고장 났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "jiman",
+     "past"
+    ]
+   },
+   {
+    "en": "My phone is broken.",
+    "src": "",
+    "zh": "我手机坏了。",
+    "ko": "휴대폰이 고장 났다.",
+    "g": {
+     "phone": "n. 手机 | 휴대폰이",
+     "broken": "adj. 坏了的 | 고장 났다",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "휴대폰이": "手机 + 이",
+     "고장": "故障",
+     "났다": "发生了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "broken English",
+    "zh": "蹩脚的英语",
+    "ko": "서툰 영어"
+   },
+   {
+    "en": "broken home",
+    "zh": "破裂的家庭",
+    "ko": "결손 가정"
+   }
+  ]
+ },
+ {
+  "w": "disable",
+  "ipa": "/dɪsˈeɪbl/",
+  "pos": "v.",
+  "zh": "使残疾；使丧失能力；使无效；禁用（功能）",
+  "ko": "장애를 입히다；무력하게 만들다；비활성화하다",
+  "kor": "bihwalseong",
+  "mn": {
+   "r": "dis- 不 + able 能",
+   "d": "disable the alarm 关闭警报；be disabled 残疾；disabled people 残疾人（现多用 people with disabilities）；disability 残疾；disabled access 无障碍通道。",
+   "fam": [
+    "deactivate 停用",
+    "incapacitate 使无能力",
+    "enable 使能够"
+   ]
+  },
+  "ex": [
+   {
+    "en": "You can disable notifications in the settings if they distract you.",
+    "src": "雅思风格",
+    "zh": "如果通知让你分心，可以在设置中关闭。",
+    "ko": "알림이 방해가 된다면 설정에서 비활성화할 수 있다.",
+    "g": {
+     "can": "aux. 能 | 수 있다",
+     "disable": "v. 禁用 | 비활성화할",
+     "notifications": "n. 通知（复数）| 알림이",
+     "settings": "n. 设置（复数）| 설정에서",
+     "distract": "v. 使分心 | 방해가 된다면"
+    },
+    "kg": {
+     "알림이": "通知 + 이",
+     "방해가": "妨害 + 가",
+     "된다면": "成为 + 다면",
+     "설정에서": "设定 + 에서",
+     "비활성화할": "非活性化 + 할",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "disability",
+      "d": "people with disabilities / disabled people = 残疾人（前者更尊重）。",
+      "ex": [
+       {
+        "en": "The building has disabled access.",
+        "zh": "大楼有无障碍通道。",
+        "ko": "그 건물에는 장애인 출입구가 있다."
+       },
+       {
+        "en": "An injury disabled him for life.",
+        "zh": "一次受伤使他终身残疾。",
+        "ko": "부상으로 그는 평생 장애를 입었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "p_subj",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Disable the alarm.",
+    "src": "",
+    "zh": "把警报关掉。",
+    "ko": "경보를 해제해.",
+    "g": {
+     "disable": "v. 关闭 | 해제해",
+     "alarm": "n. 警报 | 경보를"
+    },
+    "kg": {
+     "경보를": "警报 + 를",
+     "해제해": "解除"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "disable notifications",
+    "zh": "关闭通知",
+    "ko": "알림을 끄다"
+   },
+   {
+    "en": "disabled access",
+    "zh": "无障碍通道",
+    "ko": "장애인 출입구"
+   }
+  ]
+ },
+ {
+  "w": "invalid",
+  "ipa": "/ɪnˈvælɪd/ adj.；/ˈɪnvəlɪd/ n.",
+  "pos": "adj./n.",
+  "zh": "无效的；作废的；站不住脚的；病弱者；伤残者",
+  "ko": "무효의；효력이 없는；근거 없는；병약자；환자",
+  "kor": "muhyo",
+  "mn": {
+   "r": "in- 不 + valid 有效的",
+   "d": "（形容词，重音在后）invalid passport 无效护照；an invalid argument 站不住脚的论点；invalidate 使无效；（名词，重音在前）病弱者（现较少用）。",
+   "fam": [
+    "void 无效的",
+    "null 无效的",
+    "valid 有效的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Your ticket is invalid because it was bought for a different date.",
+    "src": "雅思风格",
+    "zh": "你的票无效，因为它是买的另一个日期的。",
+    "ko": "그 표는 다른 날짜로 구매한 것이라 무효다.",
+    "g": {
+     "ticket": "n. 票 | 표는",
+     "invalid": "adj. 无效的 | 무효다",
+     "bought": "v. 买（buy 过去分词）| 구매한",
+     "different": "adj. 不同的 | 다른",
+     "date": "n. 日期 | 날짜로",
+     "because": "conj. 因为 | ~라",
+     "your": "det. 你的 | 그"
+    },
+    "kg": {
+     "그": "那个",
+     "표는": "票 + 는",
+     "다른": "别的",
+     "날짜로": "日期 + 로",
+     "구매한": "购买的",
+     "것이라": "东西 + 이라",
+     "무효다": "无效 + 다"
+    },
+    "gram": [
+     {
+      "t": "invalid 重音",
+      "d": "invalid 形容词 /ɪnˈvælɪd/ 无效的；名词 /ˈɪnvəlɪd/ 病弱者——重音不同。",
+      "ex": [
+       {
+        "en": "Your password is invalid.",
+        "zh": "你的密码无效。",
+        "ko": "비밀번호가 유효하지 않습니다."
+       },
+       {
+        "en": "Her argument is based on invalid assumptions.",
+        "zh": "她的论点基于站不住脚的假设。",
+        "ko": "그녀의 주장은 근거 없는 가정에 기초한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "This coupon is invalid.",
+    "src": "",
+    "zh": "这张优惠券无效。",
+    "ko": "이 쿠폰은 무효다.",
+    "g": {
+     "coupon": "n. 优惠券 | 쿠폰은",
+     "invalid": "adj. 无效的 | 무효다"
+    },
+    "kg": {
+     "이": "这",
+     "쿠폰은": "优惠券 + 은",
+     "무효다": "无效 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "invalid passport",
+    "zh": "无效护照",
+    "ko": "무효 여권"
+   },
+   {
+    "en": "invalid argument",
+    "zh": "站不住脚的论点",
+    "ko": "근거 없는 주장"
+   }
+  ]
+ },
+ {
+  "w": "patience",
+  "ipa": "/ˈpeɪʃns/",
+  "pos": "n.",
+  "zh": "耐心；忍耐力；（纸牌）单人游戏",
+  "ko": "인내；참을성；（카드）혼자 하는 게임",
+  "kor": "innae",
+  "mn": {
+   "r": "拉丁语 pati“忍受”",
+   "d": "lose patience 失去耐心；run out of patience 耐心耗尽；have the patience to do 有耐心做；try sb's patience 考验某人的耐心；patient 有耐心的、病人。",
+   "fam": [
+    "tolerance 容忍",
+    "endurance 忍耐",
+    "impatience 不耐烦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Learning a new language requires a great deal of patience and practice.",
+    "src": "雅思风格",
+    "zh": "学一门新语言需要极大的耐心和练习。",
+    "ko": "새로운 언어를 배우는 데는 많은 인내와 연습이 필요하다.",
+    "g": {
+     "learning": "v. 学习（动名词）| 배우는",
+     "new": "adj. 新的 | 새로운",
+     "language": "n. 语言 | 언어를",
+     "requires": "v. 需要 | 필요하다",
+     "great": "adj. 大的 | 많은",
+     "deal": "n. 量（a great deal of）| 많은",
+     "patience": "n. 耐心 | 인내와",
+     "practice": "n. 练习 | 연습이"
+    },
+    "kg": {
+     "새로운": "新的",
+     "언어를": "语言 + 를",
+     "배우는": "学的",
+     "데는": "方面 + 는",
+     "많은": "多的",
+     "인내와": "忍耐 + 와",
+     "연습이": "练习 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "lose patience with",
+      "d": "lose patience with sb = 对某人失去耐心。",
+      "ex": [
+       {
+        "en": "The teacher lost patience with the noisy class.",
+        "zh": "老师对吵闹的班级失去了耐心。",
+        "ko": "선생님은 시끄러운 반에 인내심을 잃었다."
+       },
+       {
+        "en": "Thank you for your patience.",
+        "zh": "感谢您的耐心等待。",
+        "ko": "기다려 주셔서 감사합니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "My patience is running out.",
+    "src": "",
+    "zh": "我快没耐心了。",
+    "ko": "인내심이 바닥나고 있다.",
+    "g": {
+     "patience": "n. 耐心 | 인내심이",
+     "running": "v. 耗尽（run out）| 바닥나고",
+     "out": "adv. 完 | 바닥나고",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "인내심이": "忍耐心 + 이",
+     "바닥나고": "见底 + 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lose patience",
+    "zh": "失去耐心",
+    "ko": "인내심을 잃다"
+   },
+   {
+    "en": "try sb's patience",
+    "zh": "考验耐心",
+    "ko": "인내심을 시험하다"
+   }
+  ]
+ },
+ {
+  "w": "dysfunction",
+  "ipa": "/dɪsˈfʌŋkʃn/",
+  "pos": "n.",
+  "zh": "功能障碍；机能失调；（社会关系）不正常",
+  "ko": "기능 장애；기능 이상；（관계의）비정상",
+  "kor": "gineung",
+  "mn": {
+   "r": "dys- 不良 + function 功能",
+   "d": "liver dysfunction 肝功能障碍；family dysfunction 家庭失和；dysfunctional 功能失调的、不正常的；a dysfunctional family 问题家庭。",
+   "fam": [
+    "malfunction 故障",
+    "disorder 失调",
+    "normality 正常"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children from dysfunctional families may struggle at school.",
+    "src": "雅思风格",
+    "zh": "来自问题家庭的孩子在学校可能会遇到困难。",
+    "ko": "문제 가정 출신의 아이들은 학교에서 어려움을 겪을 수 있다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들은",
+     "dysfunctional": "adj. 不正常的 | 문제",
+     "families": "n. 家庭（复数）| 가정",
+     "may": "aux. 可能 | 수 있다",
+     "struggle": "v. 挣扎 | 어려움을 겪을",
+     "school": "n. 学校 | 학교에서"
+    },
+    "kg": {
+     "문제": "问题",
+     "가정": "家庭",
+     "출신의": "出身 + 의",
+     "아이들은": "孩子们 + 은",
+     "학교에서": "学校 + 에서",
+     "어려움을": "困难 + 을",
+     "겪을": "经历 + 을",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "dys- 前缀",
+      "d": "dys- = 不良、困难：dyslexia 阅读障碍、dysfunction 功能障碍。",
+      "ex": [
+       {
+        "en": "He was diagnosed with dyslexia.",
+        "zh": "他被诊断为阅读障碍。",
+        "ko": "그는 난독증 진단을 받았다."
+       },
+       {
+        "en": "The organisation is completely dysfunctional.",
+        "zh": "这个组织完全失灵了。",
+        "ko": "그 조직은 완전히 제 기능을 못 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "It shows signs of dysfunction.",
+    "src": "",
+    "zh": "它显示出功能障碍的迹象。",
+    "ko": "기능 장애의 징후가 보인다.",
+    "g": {
+     "shows": "v. 显示 | 보인다",
+     "signs": "n. 迹象（复数）| 징후가",
+     "dysfunction": "n. 功能障碍 | 기능 장애의"
+    },
+    "kg": {
+     "기능": "机能",
+     "장애의": "障碍 + 의",
+     "징후가": "征候 + 가",
+     "보인다": "看得见"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dysfunctional family",
+    "zh": "问题家庭",
+    "ko": "문제 가정"
+   }
+  ]
+ },
+ {
+  "w": "diabetes",
+  "ipa": "/ˌdaɪəˈbiːtiːz/",
+  "pos": "n.",
+  "zh": "糖尿病",
+  "ko": "당뇨병",
+  "kor": "dangnyo",
+  "mn": {
+   "r": "希腊语 diabētēs“虹吸管”（指多尿）",
+   "d": "type 1/2 diabetes 1/2 型糖尿病；have/develop diabetes 患上糖尿病；diabetic 糖尿病的、糖尿病患者；blood sugar 血糖。",
+   "fam": [
+    "disease 疾病",
+    "condition 病症",
+    "health 健康"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Rates of type 2 diabetes have risen sharply due to poor diet and lack of exercise.",
+    "src": "雅思风格",
+    "zh": "由于饮食不良和缺乏运动，2 型糖尿病的发病率急剧上升。",
+    "ko": "잘못된 식습관과 운동 부족으로 제2형 당뇨병 발병률이 급격히 증가했다.",
+    "g": {
+     "rates": "n. 比率（复数）| 발병률이",
+     "type": "n. 型 | 제2형",
+     "diabetes": "n. 糖尿病 | 당뇨병",
+     "risen": "v. 上升（rise 过去分词）| 증가했다",
+     "sharply": "adv. 急剧地 | 급격히",
+     "due": "adj. 由于（due to）| ~으로",
+     "poor": "adj. 不良的 | 잘못된",
+     "diet": "n. 饮食 | 식습관과",
+     "lack": "n. 缺乏 | 부족으로",
+     "exercise": "n. 运动 | 운동"
+    },
+    "kg": {
+     "잘못된": "错误的",
+     "식습관과": "饮食习惯 + 과",
+     "운동": "运动",
+     "부족으로": "不足 + 으로",
+     "제2형": "第二型",
+     "당뇨병": "糖尿病",
+     "발병률이": "发病率 + 이",
+     "급격히": "急剧地",
+     "증가했다": "增加 + 했다"
+    },
+    "gram": [
+     {
+      "t": "due to",
+      "d": "due to + n. = 由于（= because of / owing to）。",
+      "ex": [
+       {
+        "en": "The flight was delayed due to fog.",
+        "zh": "航班因雾延误。",
+        "ko": "항공편이 안개로 인해 지연되었다."
+       },
+       {
+        "en": "Diabetics must monitor their blood sugar.",
+        "zh": "糖尿病患者必须监测血糖。",
+        "ko": "당뇨병 환자는 혈당을 관리해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He has diabetes.",
+    "src": "",
+    "zh": "他有糖尿病。",
+    "ko": "그는 당뇨병이 있다.",
+    "g": {
+     "has": "v. 患有 | 있다",
+     "diabetes": "n. 糖尿病 | 당뇨병이"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "당뇨병이": "糖尿病 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "type 2 diabetes",
+    "zh": "2 型糖尿病",
+    "ko": "제2형 당뇨병"
+   }
+  ]
+ },
+ {
+  "w": "obesity",
+  "ipa": "/əʊˈbiːsəti/",
+  "pos": "n.",
+  "zh": "肥胖；肥胖症",
+  "ko": "비만；비만증",
+  "kor": "biman",
+  "mn": {
+   "r": "拉丁语 obesus“吃胖了的”",
+   "d": "childhood obesity 儿童肥胖；obesity rates 肥胖率；tackle obesity 应对肥胖问题；obese 肥胖的。",
+   "fam": [
+    "overweight 超重",
+    "fatness 肥胖",
+    "thinness 消瘦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Childhood obesity has become a major public health concern in many countries.",
+    "src": "雅思风格",
+    "zh": "儿童肥胖已成为许多国家的重大公共卫生问题。",
+    "ko": "소아 비만은 많은 나라에서 주요 공중 보건 문제가 되었다.",
+    "g": {
+     "childhood": "n. 儿童时期 | 소아",
+     "obesity": "n. 肥胖 | 비만은",
+     "become": "v. 成为（过去分词）| 되었다",
+     "major": "adj. 重大的 | 주요",
+     "public": "adj. 公共的 | 공중",
+     "health": "n. 卫生 | 보건",
+     "concern": "n. 问题 | 문제가",
+     "many": "det. 许多 | 많은",
+     "countries": "n. 国家（复数）| 나라에서"
+    },
+    "kg": {
+     "소아": "小儿",
+     "비만은": "肥满 + 은",
+     "많은": "多的",
+     "나라에서": "国家 + 에서",
+     "주요": "主要",
+     "공중": "公众",
+     "보건": "保健",
+     "문제가": "问题 + 가",
+     "되었다": "成为了"
+    },
+    "gram": [
+     {
+      "t": "obese / overweight",
+      "d": "overweight 超重（较委婉）＜ obese 肥胖（医学，BMI≥30）。",
+      "ex": [
+       {
+        "en": "Nearly a third of adults are obese.",
+        "zh": "近三分之一的成年人肥胖。",
+        "ko": "성인의 거의 3분의 1이 비만이다."
+       },
+       {
+        "en": "Junk food contributes to obesity.",
+        "zh": "垃圾食品导致肥胖。",
+        "ko": "정크 푸드는 비만의 원인이 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Obesity is rising.",
+    "src": "",
+    "zh": "肥胖率在上升。",
+    "ko": "비만이 증가하고 있다.",
+    "g": {
+     "obesity": "n. 肥胖 | 비만이",
+     "rising": "v. 上升（现在分词）| 증가하고"
+    },
+    "kg": {
+     "비만이": "肥满 + 이",
+     "증가하고": "增加 + 하고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_wa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "childhood obesity",
+    "zh": "儿童肥胖",
+    "ko": "소아 비만"
+   },
+   {
+    "en": "obesity rates",
+    "zh": "肥胖率",
+    "ko": "비만율"
+   }
+  ]
+ },
+ {
+  "w": "overweight",
+  "ipa": "/ˌəʊvəˈweɪt/",
+  "pos": "adj.",
+  "zh": "超重的；过胖的；超过规定重量的",
+  "ko": "과체중의；비만의；중량 초과의",
+  "kor": "gwacheje",
+  "mn": {
+   "r": "over 过 + weight 重量",
+   "d": "be overweight 超重；slightly overweight 稍微超重；overweight luggage 超重行李；five kilos overweight 超重五公斤。",
+   "fam": [
+    "heavy 重的",
+    "plump 丰满的",
+    "underweight 体重不足的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My suitcase was overweight, so I had to pay an extra fee at the airport.",
+    "src": "雅思风格",
+    "zh": "我的行李箱超重了，只好在机场多付钱。",
+    "ko": "여행 가방이 중량을 초과해서 공항에서 추가 요금을 내야 했다.",
+    "g": {
+     "suitcase": "n. 行李箱 | 여행 가방이",
+     "overweight": "adj. 超重的 | 중량을 초과해서",
+     "had": "v. 不得不（have to）| ~야 했다",
+     "pay": "v. 支付 | 내야",
+     "extra": "adj. 额外的 | 추가",
+     "fee": "n. 费用 | 요금을",
+     "airport": "n. 机场 | 공항에서",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "여행": "旅行",
+     "가방이": "包 + 이",
+     "중량을": "重量 + 을",
+     "초과해서": "超过 + 해서",
+     "공항에서": "空港 + 에서",
+     "추가": "追加",
+     "요금을": "料金 + 을",
+     "내야": "交 + 야",
+     "했다": "做了"
+    },
+    "gram": [
+     {
+      "t": "数量 + overweight",
+      "d": "数量 + overweight = 超重……（five kilos overweight 超重五公斤）。",
+      "ex": [
+       {
+        "en": "He is about ten kilos overweight.",
+        "zh": "他超重约十公斤。",
+        "ko": "그는 10킬로그램쯤 과체중이다."
+       },
+       {
+        "en": "Being overweight increases health risks.",
+        "zh": "超重会增加健康风险。",
+        "ko": "과체중은 건강 위험을 높인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "eoseo",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I'm a bit overweight.",
+    "src": "",
+    "zh": "我有点超重。",
+    "ko": "나는 약간 과체중이다.",
+    "g": {
+     "bit": "n. 一点（a bit）| 약간",
+     "overweight": "adj. 超重的 | 과체중이다"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "약간": "若干",
+     "과체중이다": "过体重 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "overweight luggage",
+    "zh": "超重行李",
+    "ko": "초과 수하물"
+   }
+  ]
+ },
+ {
+  "w": "hypertension",
+  "ipa": "/ˌhaɪpəˈtenʃn/",
+  "pos": "n.",
+  "zh": "高血压；过度紧张",
+  "ko": "고혈압；과도한 긴장",
+  "kor": "gohyeorap",
+  "mn": {
+   "r": "hyper- 过度 + tension 张力",
+   "d": "suffer from hypertension 患高血压；= high blood pressure；hypotension 低血压；hypertensive 高血压的。",
+   "fam": [
+    "high blood pressure 高血压",
+    "hypotension 低血压"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Eating too much salt is a major cause of hypertension.",
+    "src": "雅思风格",
+    "zh": "吃盐过多是高血压的主要原因。",
+    "ko": "소금을 너무 많이 먹는 것은 고혈압의 주요 원인이다.",
+    "g": {
+     "eating": "v. 吃（动名词）| 먹는",
+     "much": "adj. 很多 | 많이",
+     "salt": "n. 盐 | 소금을",
+     "major": "adj. 主要的 | 주요",
+     "cause": "n. 原因 | 원인이다",
+     "hypertension": "n. 高血压 | 고혈압의"
+    },
+    "kg": {
+     "소금을": "盐 + 을",
+     "너무": "太",
+     "많이": "多",
+     "먹는": "吃的",
+     "것은": "事 + 은",
+     "고혈압의": "高血压 + 의",
+     "주요": "主要",
+     "원인이다": "原因 + 이다"
+    },
+    "gram": [
+     {
+      "t": "hyper- / hypo-",
+      "d": "hyper- = 过度（hyperactive 多动的）；hypo- = 不足（hypothermia 体温过低）。",
+      "ex": [
+       {
+        "en": "The child is hyperactive.",
+        "zh": "这孩子多动。",
+        "ko": "그 아이는 과잉 행동을 보인다."
+       },
+       {
+        "en": "Climbers risk hypothermia.",
+        "zh": "登山者有体温过低的风险。",
+        "ko": "등산객은 저체온증 위험이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "He has hypertension.",
+    "src": "",
+    "zh": "他有高血压。",
+    "ko": "그는 고혈압이 있다.",
+    "g": {
+     "has": "v. 患有 | 있다",
+     "hypertension": "n. 高血压 | 고혈압이"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "고혈압이": "高血压 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "suffer from hypertension",
+    "zh": "患高血压",
+    "ko": "고혈압을 앓다"
+   }
+  ]
+ },
+ {
+  "w": "paralyse",
+  "ipa": "/ˈpærəlaɪz/",
+  "pos": "v.",
+  "zh": "使瘫痪；使麻痹；使陷于停顿；使不知所措",
+  "ko": "마비시키다；（기능을）정지시키다；얼어붙게 하다",
+  "kor": "mabi",
+  "mn": {
+   "r": "希腊语 paralyein“使松弛”",
+   "d": "美式 paralyze。be paralysed from the waist down 腰部以下瘫痪；be paralysed with fear 吓得不能动弹；paralysis 瘫痪、停滞。",
+   "fam": [
+    "immobilise 使不能动",
+    "cripple 使瘫痪",
+    "activate 激活"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A heavy snowstorm paralysed the city, closing schools and roads for days.",
+    "src": "雅思风格",
+    "zh": "一场大暴雪使城市陷入瘫痪，学校和道路关闭了好几天。",
+    "ko": "폭설이 도시를 마비시켜 며칠 동안 학교와 도로가 폐쇄되었다.",
+    "g": {
+     "heavy": "adj. 大的 | 폭",
+     "snowstorm": "n. 暴风雪 | 설이",
+     "paralysed": "v. 使瘫痪（过去式）| 마비시켜",
+     "city": "n. 城市 | 도시를",
+     "closing": "v. 关闭（现在分词）| 폐쇄되었다",
+     "schools": "n. 学校（复数）| 학교와",
+     "roads": "n. 道路（复数）| 도로가",
+     "days": "n. 天（复数）| 며칠 동안"
+    },
+    "kg": {
+     "폭설이": "暴雪 + 이",
+     "도시를": "都市 + 를",
+     "마비시켜": "麻痹 + 시켜",
+     "며칠": "几天",
+     "동안": "期间",
+     "학교와": "学校 + 와",
+     "도로가": "道路 + 가",
+     "폐쇄되었다": "闭锁 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "be paralysed with fear",
+      "d": "be paralysed with fear = 吓得动弹不得。",
+      "ex": [
+       {
+        "en": "She was paralysed with fear.",
+        "zh": "她吓得动弹不得。",
+        "ko": "그녀는 공포로 몸이 굳었다."
+       },
+       {
+        "en": "He was paralysed after a car accident.",
+        "zh": "他车祸后瘫痪了。",
+        "ko": "그는 교통사고 후 마비되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "sikida",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Fear paralysed me.",
+    "src": "",
+    "zh": "恐惧让我动弹不得。",
+    "ko": "두려움에 몸이 얼어붙었다.",
+    "g": {
+     "fear": "n. 恐惧 | 두려움에",
+     "paralysed": "v. 使麻痹（过去式）| 얼어붙었다"
+    },
+    "kg": {
+     "두려움에": "恐惧 + 에",
+     "몸이": "身体 + 이",
+     "얼어붙었다": "冻住了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be paralysed with fear",
+    "zh": "吓得动弹不得",
+    "ko": "공포로 몸이 굳다"
+   }
+  ]
+ },
+ {
+  "w": "dizzy",
+  "ipa": "/ˈdɪzi/",
+  "pos": "adj.",
+  "zh": "头晕的；眩晕的；使人头晕的；（口）愚蠢的",
+  "ko": "어지러운；현기증 나는；아찔한",
+  "kor": "eojireoun",
+  "mn": {
+   "r": "古英语 dysig“愚蠢的”",
+   "d": "feel dizzy 感到头晕；dizzy spell 一阵头晕；dizzy heights 令人眩晕的高度（高位）；dizziness 头晕。",
+   "fam": [
+    "giddy 眩晕的",
+    "light-headed 头晕的",
+    "steady 稳定的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I felt dizzy after standing up too quickly, so I sat down again.",
+    "src": "雅思风格",
+    "zh": "我站起来太快感到头晕，就又坐下了。",
+    "ko": "너무 빨리 일어났더니 어지러워서 다시 앉았다.",
+    "g": {
+     "felt": "v. 感到（feel 过去式）| ~서",
+     "dizzy": "adj. 头晕的 | 어지러워서",
+     "after": "prep. 在……之后 | ~더니",
+     "standing": "v. 站（stand up）| 일어났더니",
+     "up": "adv. 起来 | 일어났더니",
+     "quickly": "adv. 快地 | 빨리",
+     "sat": "v. 坐（sit 过去式）| 앉았다",
+     "down": "adv. 下 | 앉았다",
+     "again": "adv. 再 | 다시"
+    },
+    "kg": {
+     "너무": "太",
+     "빨리": "快",
+     "일어났더니": "站起来 + 더니",
+     "어지러워서": "晕 + 어서",
+     "다시": "再",
+     "앉았다": "坐下了"
+    },
+    "gram": [
+     {
+      "t": "dizzy heights",
+      "d": "the dizzy heights of = 令人目眩的高位（常带调侃）。",
+      "ex": [
+       {
+        "en": "She reached the dizzy heights of manager.",
+        "zh": "她爬到了经理的高位。",
+        "ko": "그녀는 관리자라는 높은 자리에 올랐다."
+       },
+       {
+        "en": "Heights make me dizzy.",
+        "zh": "高处让我头晕。",
+        "ko": "높은 곳에 가면 어지럽다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "past"
+    ]
+   },
+   {
+    "en": "I feel dizzy.",
+    "src": "",
+    "zh": "我头晕。",
+    "ko": "어지러워.",
+    "g": {
+     "feel": "v. 感到 | ~",
+     "dizzy": "adj. 头晕的 | 어지러워"
+    },
+    "kg": {
+     "어지러워": "头晕"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "feel dizzy",
+    "zh": "感到头晕",
+    "ko": "어지럽다"
+   },
+   {
+    "en": "dizzy spell",
+    "zh": "一阵头晕",
+    "ko": "현기증"
+   }
+  ]
+ },
+ {
+  "w": "insane",
+  "ipa": "/ɪnˈseɪn/",
+  "pos": "adj.",
+  "zh": "精神失常的；疯狂的；荒唐的",
+  "ko": "정신 이상의；미친；말도 안 되는",
+  "kor": "michin",
+  "mn": {
+   "r": "in- 不 + sane 神志正常的",
+   "d": "go insane 发疯；drive sb insane 把某人逼疯；an insane idea 疯狂的想法；insanity 精神错乱、愚蠢之极。注：指精神疾病时较不礼貌。",
+   "fam": [
+    "crazy 疯狂的",
+    "mad 疯的",
+    "sane 理智的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It would be insane to drive in this storm, so let's wait until morning.",
+    "src": "雅思风格",
+    "zh": "在这种暴风雨中开车简直是疯了，我们等到早上吧。",
+    "ko": "이 폭풍 속에서 운전하는 건 미친 짓이니 아침까지 기다리자.",
+    "g": {
+     "insane": "adj. 疯狂的 | 미친 짓이니",
+     "drive": "v. 开车 | 운전하는",
+     "storm": "n. 暴风雨 | 폭풍",
+     "wait": "v. 等待 | 기다리자",
+     "until": "prep. 直到 | 까지",
+     "morning": "n. 早上 | 아침",
+     "would": "aux. 将会 | ~ㄹ"
+    },
+    "kg": {
+     "이": "这",
+     "폭풍": "暴风",
+     "속에서": "里 + 에서",
+     "운전하는": "运转 + 하는",
+     "건": "事 + 은",
+     "미친": "疯的",
+     "짓이니": "行为 + 이니",
+     "아침까지": "早上 + 까지",
+     "기다리자": "等吧"
+    },
+    "gram": [
+     {
+      "t": "drive sb insane",
+      "d": "drive sb insane/crazy/mad = 把某人逼疯。",
+      "ex": [
+       {
+        "en": "The noise is driving me insane.",
+        "zh": "这噪音快把我逼疯了。",
+        "ko": "그 소음 때문에 미칠 것 같다."
+       },
+       {
+        "en": "Doing the same thing and expecting different results is insanity.",
+        "zh": "重复同样的事却期待不同结果是愚蠢的。",
+        "ko": "같은 일을 반복하며 다른 결과를 기대하는 건 어리석다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "That's insane!",
+    "src": "",
+    "zh": "太疯狂了！",
+    "ko": "말도 안 돼!",
+    "g": {
+     "insane": "adj. 疯狂的 | 말도 안 돼"
+    },
+    "kg": {
+     "말도": "话 + 도",
+     "안": "不",
+     "돼": "成"
+    },
+    "gram": [],
+    "kgr": [
+     "an_mot",
+     "p_do"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drive sb insane",
+    "zh": "把某人逼疯",
+    "ko": "미치게 하다"
+   },
+   {
+    "en": "go insane",
+    "zh": "发疯",
+    "ko": "미치다"
+   }
+  ]
+ },
+ {
+  "w": "insomnia",
+  "ipa": "/ɪnˈsɒmniə/",
+  "pos": "n.",
+  "zh": "失眠；失眠症",
+  "ko": "불면증",
+  "kor": "bulmyeon",
+  "mn": {
+   "r": "拉丁语 in- 无 + somnus 睡眠",
+   "d": "suffer from insomnia 患失眠；chronic insomnia 慢性失眠；insomniac 失眠者。",
+   "fam": [
+    "sleeplessness 失眠",
+    "wakefulness 不眠",
+    "sleep 睡眠"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Stress and too much caffeine are common causes of insomnia.",
+    "src": "雅思风格",
+    "zh": "压力和摄入过多咖啡因是失眠的常见原因。",
+    "ko": "스트레스와 과도한 카페인은 불면증의 흔한 원인이다.",
+    "g": {
+     "stress": "n. 压力 | 스트레스와",
+     "much": "adj. 很多 | 과도한",
+     "caffeine": "n. 咖啡因 | 카페인은",
+     "common": "adj. 常见的 | 흔한",
+     "causes": "n. 原因（复数）| 원인이다",
+     "insomnia": "n. 失眠 | 불면증의"
+    },
+    "kg": {
+     "스트레스와": "压力 + 와",
+     "과도한": "过度的",
+     "카페인은": "咖啡因 + 은",
+     "불면증의": "不眠症 + 의",
+     "흔한": "常见的",
+     "원인이다": "原因 + 이다"
+    },
+    "gram": [
+     {
+      "t": "suffer from",
+      "d": "suffer from + 疾病 = 患有……（insomnia/asthma/depression）。",
+      "ex": [
+       {
+        "en": "Many people suffer from back pain.",
+        "zh": "许多人患有背痛。",
+        "ko": "많은 사람들이 요통을 앓고 있다."
+       },
+       {
+        "en": "Try reading to cure your insomnia.",
+        "zh": "试试用读书治疗失眠。",
+        "ko": "불면증 해소를 위해 책을 읽어 봐라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "I suffer from insomnia.",
+    "src": "",
+    "zh": "我有失眠症。",
+    "ko": "나는 불면증이 있다.",
+    "g": {
+     "suffer": "v. 患有 | 있다",
+     "insomnia": "n. 失眠 | 불면증이"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "불면증이": "不眠症 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "suffer from insomnia",
+    "zh": "患失眠",
+    "ko": "불면증을 앓다"
+   }
+  ]
+ }
+]

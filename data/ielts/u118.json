@@ -1,0 +1,3028 @@
+[
+ {
+  "w": "joint",
+  "ipa": "/dʒɔɪnt/",
+  "pos": "n./adj.",
+  "zh": "关节；接合处；（肉）大块；共同的；联合的",
+  "ko": "관절；이음매；（고기）덩어리；공동의；합동의",
+  "kor": "gongdong",
+  "mn": {
+   "r": "古法语 joindre“连接”（join 同源）",
+   "d": "joint pain 关节痛；joint account 联名账户；joint effort 共同努力；joint venture 合资企业；jointly 共同地；out of joint 脱臼、混乱。",
+   "fam": [
+    "shared 共同的",
+    "combined 联合的",
+    "separate 单独的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The two companies have formed a joint venture to develop electric cars.",
+    "src": "雅思风格",
+    "zh": "两家公司成立了一家合资企业来开发电动汽车。",
+    "ko": "두 회사는 전기차를 개발하기 위해 합작 회사를 설립했다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "companies": "n. 公司（复数）| 회사는",
+     "formed": "v. 成立（过去分词）| 설립했다",
+     "joint": "adj. 联合的 | 합작",
+     "venture": "n. 企业 | 회사를",
+     "develop": "v. 开发 | 개발하기",
+     "electric": "adj. 电动的 | 전기",
+     "cars": "n. 汽车（复数）| 차를"
+    },
+    "kg": {
+     "두": "两",
+     "회사는": "会社 + 는",
+     "전기차를": "电气车 + 를",
+     "개발하기": "开发 + 기",
+     "위해": "为了",
+     "합작": "合作",
+     "회사를": "会社 + 를",
+     "설립했다": "设立 + 했다"
+    },
+    "gram": [
+     {
+      "t": "joint account",
+      "d": "joint account = 联名账户；joint winners = 并列获胜者。",
+      "ex": [
+       {
+        "en": "They opened a joint bank account.",
+        "zh": "他们开了一个联名银行账户。",
+        "ko": "그들은 공동 은행 계좌를 개설했다."
+       },
+       {
+        "en": "Swimming is good for stiff joints.",
+        "zh": "游泳对僵硬的关节有好处。",
+        "ko": "수영은 뻣뻣한 관절에 좋다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "It was a joint decision.",
+    "src": "",
+    "zh": "这是共同的决定。",
+    "ko": "공동 결정이었다.",
+    "g": {
+     "joint": "adj. 共同的 | 공동",
+     "decision": "n. 决定 | 결정이었다"
+    },
+    "kg": {
+     "공동": "共同",
+     "결정이었다": "决定 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "joint venture",
+    "zh": "合资企业",
+    "ko": "합작 회사"
+   },
+   {
+    "en": "joint pain",
+    "zh": "关节痛",
+    "ko": "관절통"
+   }
+  ]
+ },
+ {
+  "w": "knee",
+  "ipa": "/niː/",
+  "pos": "n./v.",
+  "zh": "膝盖；膝；用膝盖顶",
+  "ko": "무릎；무릎으로 치다",
+  "kor": "mureup",
+  "mn": {
+   "r": "古英语 cnēow",
+   "d": "on one's knees 跪着；bring sb to their knees 使某人屈服；knee injury 膝伤；kneel 跪下；knee-jerk reaction 下意识反应。",
+   "fam": [
+    "joint 关节",
+    "lap 膝部",
+    "elbow 肘"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The economic crisis brought the country's tourism industry to its knees.",
+    "src": "雅思风格",
+    "zh": "经济危机使该国旅游业陷入瘫痪。",
+    "ko": "경제 위기로 그 나라의 관광 산업은 무릎을 꿇었다.",
+    "g": {
+     "economic": "adj. 经济的 | 경제",
+     "crisis": "n. 危机 | 위기로",
+     "brought": "v. 使（bring 过去式）| 꿇었다",
+     "country's": "n. 国家的 | 나라의",
+     "tourism": "n. 旅游 | 관광",
+     "industry": "n. 产业 | 산업은",
+     "knees": "n. 膝盖（复数）| 무릎을"
+    },
+    "kg": {
+     "경제": "经济",
+     "위기로": "危机 + 로",
+     "그": "那个",
+     "나라의": "国家 + 의",
+     "관광": "观光",
+     "산업은": "产业 + 은",
+     "무릎을": "膝盖 + 을",
+     "꿇었다": "跪下了"
+    },
+    "gram": [
+     {
+      "t": "knee-jerk reaction",
+      "d": "knee-jerk reaction = 下意识/不假思索的反应（贬义）。",
+      "ex": [
+       {
+        "en": "Banning it was a knee-jerk reaction.",
+        "zh": "禁止它是一种不假思索的反应。",
+        "ko": "그것을 금지한 것은 즉흥적인 반응이었다."
+       },
+       {
+        "en": "He went down on one knee and proposed.",
+        "zh": "他单膝跪地求婚。",
+        "ko": "그는 한쪽 무릎을 꿇고 청혼했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I hurt my knee.",
+    "src": "",
+    "zh": "我伤了膝盖。",
+    "ko": "무릎을 다쳤다.",
+    "g": {
+     "hurt": "v. 弄伤（过去式）| 다쳤다",
+     "knee": "n. 膝盖 | 무릎을",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "무릎을": "膝盖 + 을",
+     "다쳤다": "受伤了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bring sb to their knees",
+    "zh": "使某人屈服",
+    "ko": "무릎 꿇게 하다"
+   },
+   {
+    "en": "knee-jerk reaction",
+    "zh": "下意识反应",
+    "ko": "즉흥적 반응"
+   }
+  ]
+ },
+ {
+  "w": "lap",
+  "ipa": "/læp/",
+  "pos": "n./v.",
+  "zh": "（坐时）大腿上部；（跑道）一圈；舔；（波浪）拍打",
+  "ko": "무릎（앉았을 때 허벅지 위）；（경주의）한 바퀴；핥다；（물결이）찰싹거리다",
+  "kor": "mureup",
+  "mn": {
+   "r": "古英语 læppa“衣襟”",
+   "d": "sit on sb's lap 坐在某人腿上；in the lap of luxury 在奢华中；run a lap 跑一圈；laptop 笔记本电脑；lap up 舔食、欣然接受。",
+   "fam": [
+    "circuit 一圈",
+    "knee 膝",
+    "lick 舔"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The cat curled up on my lap and fell asleep while I was reading.",
+    "src": "雅思风格",
+    "zh": "我看书时，猫蜷在我腿上睡着了。",
+    "ko": "내가 책을 읽는 동안 고양이가 내 무릎 위에 몸을 웅크리고 잠들었다.",
+    "g": {
+     "cat": "n. 猫 | 고양이가",
+     "curled": "v. 蜷缩（curl up 过去式）| 웅크리고",
+     "up": "adv. 蜷起 | 웅크리고",
+     "lap": "n. 大腿上部 | 무릎 위에",
+     "fell": "v. 进入（fall asleep）| 잠들었다",
+     "asleep": "adj. 睡着的 | 잠들었다",
+     "while": "conj. 当……时 | 동안",
+     "reading": "v. 读书（现在分词）| 책을 읽는",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "내가": "我 + 가",
+     "책을": "书 + 을",
+     "읽는": "读的",
+     "동안": "期间",
+     "고양이가": "猫 + 가",
+     "내": "我的",
+     "무릎": "膝盖",
+     "위에": "上 + 에",
+     "몸을": "身体 + 을",
+     "웅크리고": "蜷缩 + 고",
+     "잠들었다": "睡着了"
+    },
+    "gram": [
+     {
+      "t": "in the lap of luxury",
+      "d": "live in the lap of luxury = 过着奢华的生活。",
+      "ex": [
+       {
+        "en": "They live in the lap of luxury.",
+        "zh": "他们过着奢华的生活。",
+        "ko": "그들은 호화로운 생활을 한다."
+       },
+       {
+        "en": "She ran ten laps of the track.",
+        "zh": "她绕跑道跑了十圈。",
+        "ko": "그녀는 트랙을 열 바퀴 돌았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "go",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Sit on my lap.",
+    "src": "",
+    "zh": "坐我腿上。",
+    "ko": "내 무릎에 앉아.",
+    "g": {
+     "sit": "v. 坐 | 앉아",
+     "lap": "n. 大腿上部 | 무릎에",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "내": "我的",
+     "무릎에": "膝盖 + 에",
+     "앉아": "坐"
+    },
+    "gram": [],
+    "kgr": [
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in the lap of luxury",
+    "zh": "在奢华中",
+    "ko": "호화롭게"
+   },
+   {
+    "en": "run a lap",
+    "zh": "跑一圈",
+    "ko": "한 바퀴 돌다"
+   }
+  ]
+ },
+ {
+  "w": "ankle",
+  "ipa": "/ˈæŋkl/",
+  "pos": "n.",
+  "zh": "踝；脚踝",
+  "ko": "발목",
+  "kor": "balmok",
+  "mn": {
+   "r": "古英语 ancleow",
+   "d": "sprain/twist one's ankle 扭伤脚踝；ankle-deep 齐踝深的；ankle boots 短靴。",
+   "fam": [
+    "joint 关节",
+    "wrist 手腕",
+    "knee 膝"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She twisted her ankle while hiking and had to be carried down the mountain.",
+    "src": "雅思风格",
+    "zh": "她徒步时扭伤了脚踝，只好被抬下山。",
+    "ko": "그녀는 등산 중에 발목을 삐어서 업혀서 산을 내려와야 했다.",
+    "g": {
+     "twisted": "v. 扭伤（过去式）| 삐어서",
+     "ankle": "n. 脚踝 | 발목을",
+     "while": "conj. 当……时 | 중에",
+     "hiking": "v. 徒步（现在分词）| 등산",
+     "had": "v. 不得不（have to）| ~야 했다",
+     "carried": "v. 抬（过去分词）| 업혀서",
+     "down": "prep. 向下 | 내려와야",
+     "mountain": "n. 山 | 산을",
+     "her": "det. 她的 | ~"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "등산": "登山",
+     "중에": "中 + 에",
+     "발목을": "脚踝 + 을",
+     "삐어서": "扭伤 + 어서",
+     "업혀서": "被背 + 서",
+     "산을": "山 + 을",
+     "내려와야": "下来 + 아야",
+     "했다": "做了"
+    },
+    "gram": [
+     {
+      "t": "twist/sprain one's ankle",
+      "d": "twist/sprain one's ankle = 扭伤脚踝；break one's ankle = 脚踝骨折。",
+      "ex": [
+       {
+        "en": "He broke his ankle playing basketball.",
+        "zh": "他打篮球时脚踝骨折。",
+        "ko": "그는 농구를 하다가 발목이 부러졌다."
+       },
+       {
+        "en": "The water was ankle-deep.",
+        "zh": "水齐脚踝深。",
+        "ko": "물이 발목까지 왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "jung",
+     "eoseo",
+     "past"
+    ]
+   },
+   {
+    "en": "My ankle is swollen.",
+    "src": "",
+    "zh": "我脚踝肿了。",
+    "ko": "발목이 부었다.",
+    "g": {
+     "ankle": "n. 脚踝 | 발목이",
+     "swollen": "adj. 肿的 | 부었다",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "발목이": "脚踝 + 이",
+     "부었다": "肿了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sprain one's ankle",
+    "zh": "扭伤脚踝",
+    "ko": "발목을 삐다"
+   }
+  ]
+ },
+ {
+  "w": "heel",
+  "ipa": "/hiːl/",
+  "pos": "n./v.",
+  "zh": "脚后跟；鞋跟；（复）高跟鞋；（命令狗）跟上",
+  "ko": "발뒤꿈치；（신발）굽；하이힐；（개에게）따라와",
+  "kor": "dwikkumchi",
+  "mn": {
+   "r": "古英语 hēla",
+   "d": "high heels 高跟鞋；Achilles' heel 致命弱点；on the heels of 紧随……之后；dig one's heels in 固执己见；head over heels in love 深深爱上。",
+   "fam": [
+    "sole 脚底",
+    "toe 脚趾",
+    "head 头"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Poor time management is my Achilles' heel, so I always use a planner.",
+    "src": "雅思风格",
+    "zh": "时间管理差是我的致命弱点，所以我总是用计划本。",
+    "ko": "시간 관리를 못하는 게 내 치명적 약점이라 나는 항상 플래너를 쓴다.",
+    "g": {
+     "poor": "adj. 差的 | 못하는",
+     "time": "n. 时间 | 시간",
+     "management": "n. 管理 | 관리를",
+     "achilles'": "n. 阿喀琉斯的（Achilles' heel 致命弱点）| 치명적",
+     "heel": "n. 脚后跟 | 약점이라",
+     "always": "adv. 总是 | 항상",
+     "use": "v. 使用 | 쓴다",
+     "planner": "n. 计划本 | 플래너를",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "시간": "时间",
+     "관리를": "管理 + 를",
+     "못하는": "做不好的",
+     "게": "것이",
+     "내": "我的",
+     "치명적": "致命的",
+     "약점이라": "弱点 + 이라",
+     "나는": "我 + 는",
+     "항상": "恒常",
+     "플래너를": "计划本 + 를",
+     "쓴다": "用"
+    },
+    "gram": [
+     {
+      "t": "Achilles' heel",
+      "d": "Achilles' heel = 致命弱点（源自希腊神话）。",
+      "ex": [
+       {
+        "en": "Defence is the team's Achilles' heel.",
+        "zh": "防守是这支队伍的致命弱点。",
+        "ko": "수비가 그 팀의 아킬레스건이다."
+       },
+       {
+        "en": "She fell head over heels in love with him.",
+        "zh": "她深深爱上了他。",
+        "ko": "그녀는 그에게 홀딱 반했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She wore high heels.",
+    "src": "",
+    "zh": "她穿着高跟鞋。",
+    "ko": "그녀는 하이힐을 신었다.",
+    "g": {
+     "wore": "v. 穿（wear 过去式）| 신었다",
+     "high": "adj. 高的 | 하이",
+     "heels": "n. 高跟鞋（复数）| 힐을"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "하이힐을": "高跟鞋 + 을",
+     "신었다": "穿了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Achilles' heel",
+    "zh": "致命弱点",
+    "ko": "아킬레스건"
+   },
+   {
+    "en": "high heels",
+    "zh": "高跟鞋",
+    "ko": "하이힐"
+   }
+  ]
+ },
+ {
+  "w": "toe",
+  "ipa": "/təʊ/",
+  "pos": "n./v.",
+  "zh": "脚趾；（鞋袜的）足尖；用脚尖踢",
+  "ko": "발가락；（신발의）앞부리；발끝으로 차다",
+  "kor": "balgarak",
+  "mn": {
+   "r": "古英语 tā",
+   "d": "on one's toes 警觉的；tread on sb's toes 得罪某人；toe the line 服从规定；from head to toe 从头到脚；tiptoe 踮脚走。",
+   "fam": [
+    "digit 趾",
+    "finger 手指",
+    "heel 脚跟"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Regular tests keep students on their toes throughout the term.",
+    "src": "雅思风格",
+    "zh": "定期测验让学生整个学期都保持警觉。",
+    "ko": "정기적인 시험은 학생들이 학기 내내 긴장을 늦추지 않게 한다.",
+    "g": {
+     "regular": "adj. 定期的 | 정기적인",
+     "tests": "n. 测验（复数）| 시험은",
+     "keep": "v. 使保持 | ~게 한다",
+     "students": "n. 学生（复数）| 학생들이",
+     "toes": "n. 脚趾（复数）（on one's toes 警觉）| 긴장을 늦추지 않게",
+     "throughout": "prep. 贯穿 | 내내",
+     "term": "n. 学期 | 학기",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "정기적인": "定期的",
+     "시험은": "试验 + 은",
+     "학생들이": "学生们 + 이",
+     "학기": "学期",
+     "내내": "一直",
+     "긴장을": "紧张 + 을",
+     "늦추지": "放松 + 지",
+     "않게": "不 + 게",
+     "한다": "使"
+    },
+    "gram": [
+     {
+      "t": "toe the line",
+      "d": "toe the line = 服从规定/命令。",
+      "ex": [
+       {
+        "en": "Employees are expected to toe the line.",
+        "zh": "员工应当服从规定。",
+        "ko": "직원들은 규칙을 따라야 한다."
+       },
+       {
+        "en": "She was dressed in black from head to toe.",
+        "zh": "她从头到脚一身黑。",
+        "ko": "그녀는 머리부터 발끝까지 검은 옷을 입었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "ji_anta",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I stubbed my toe.",
+    "src": "",
+    "zh": "我踢到脚趾了。",
+    "ko": "발가락을 찧었다.",
+    "g": {
+     "stubbed": "v. 踢到（过去式）| 찧었다",
+     "toe": "n. 脚趾 | 발가락을",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "발가락을": "脚趾 + 을",
+     "찧었다": "撞到了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on one's toes",
+    "zh": "保持警觉",
+    "ko": "긴장을 늦추지 않는"
+   },
+   {
+    "en": "from head to toe",
+    "zh": "从头到脚",
+    "ko": "머리부터 발끝까지"
+   }
+  ]
+ },
+ {
+  "w": "muscle",
+  "ipa": "/ˈmʌsl/",
+  "pos": "n./v.",
+  "zh": "肌肉；力量；权力；强行进入",
+  "ko": "근육；힘；세력；억지로 끼어들다",
+  "kor": "geunyuk",
+  "mn": {
+   "r": "拉丁语 musculus“小老鼠”（肌肉收缩似老鼠移动）",
+   "d": "build muscle 增肌；pull a muscle 拉伤肌肉；flex one's muscles 秀肌肉、显示实力；muscle in on 强行插手；muscular 肌肉发达的。",
+   "fam": [
+    "strength 力量",
+    "power 权力",
+    "weakness 虚弱"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government is flexing its muscles by sending more troops to the border.",
+    "src": "雅思风格",
+    "zh": "政府向边境增派部队，以展示实力。",
+    "ko": "정부는 국경에 더 많은 병력을 보내며 힘을 과시하고 있다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "flexing": "v. 展示（现在分词）| 과시하고",
+     "muscles": "n. 肌肉（复数）| 힘을",
+     "sending": "v. 派遣（动名词）| 보내며",
+     "more": "adj. 更多的 | 더 많은",
+     "troops": "n. 部队（复数）| 병력을",
+     "border": "n. 边境 | 국경에",
+     "its": "det. 它的 | ~"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "국경에": "国境 + 에",
+     "더": "更",
+     "많은": "多的",
+     "병력을": "兵力 + 을",
+     "보내며": "派遣 + 며",
+     "힘을": "力量 + 을",
+     "과시하고": "夸示 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "flex one's muscles",
+      "d": "flex one's muscles = 显示实力（比喻）。",
+      "ex": [
+       {
+        "en": "The company is flexing its financial muscle.",
+        "zh": "该公司正在展示其财力。",
+        "ko": "그 회사는 재정적 힘을 과시하고 있다."
+       },
+       {
+        "en": "Weight training builds muscle.",
+        "zh": "力量训练能增肌。",
+        "ko": "근력 운동은 근육을 키운다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "myeo",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I pulled a muscle.",
+    "src": "",
+    "zh": "我拉伤了肌肉。",
+    "ko": "근육이 결렸다.",
+    "g": {
+     "pulled": "v. 拉伤（过去式）| 결렸다",
+     "muscle": "n. 肌肉 | 근육이"
+    },
+    "kg": {
+     "근육이": "筋肉 + 이",
+     "결렸다": "拉伤了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "build muscle",
+    "zh": "增肌",
+    "ko": "근육을 키우다"
+   },
+   {
+    "en": "flex one's muscles",
+    "zh": "显示实力",
+    "ko": "힘을 과시하다"
+   }
+  ]
+ },
+ {
+  "w": "pore",
+  "ipa": "/pɔː(r)/",
+  "pos": "n./v.",
+  "zh": "毛孔；气孔；（pore over）仔细阅读；钻研",
+  "ko": "모공；기공；（~을）자세히 보다；탐독하다",
+  "kor": "mogong",
+  "mn": {
+   "r": "希腊语 poros“通道”",
+   "d": "clogged pores 毛孔堵塞；pore over a book 钻研一本书；porous 多孔的、能渗透的。注意 pour 倒（同音）。",
+   "fam": [
+    "opening 开口",
+    "study 研究",
+    "skim 略读"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She spent hours poring over old maps to plan the perfect route.",
+    "src": "雅思风格",
+    "zh": "她花几个小时仔细研究旧地图，规划完美路线。",
+    "ko": "그녀는 완벽한 경로를 계획하려고 몇 시간 동안 옛 지도를 꼼꼼히 들여다보았다.",
+    "g": {
+     "spent": "v. 花费（spend 过去式）| 동안",
+     "hours": "n. 小时（复数）| 몇 시간",
+     "poring": "v. 仔细阅读（pore over）| 꼼꼼히 들여다보았다",
+     "over": "prep. 在……之上 | 들여다보았다",
+     "old": "adj. 旧的 | 옛",
+     "maps": "n. 地图（复数）| 지도를",
+     "plan": "v. 规划 | 계획하려고",
+     "perfect": "adj. 完美的 | 완벽한",
+     "route": "n. 路线 | 경로를"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "완벽한": "完美的",
+     "경로를": "经路 + 를",
+     "계획하려고": "计划 + 하려고",
+     "몇": "几",
+     "시간": "时间",
+     "동안": "期间",
+     "옛": "旧",
+     "지도를": "地图 + 를",
+     "꼼꼼히": "仔细地",
+     "들여다보았다": "端详了"
+    },
+    "gram": [
+     {
+      "t": "pore over",
+      "d": "pore over sth = 仔细阅读/研究（与 pour 倒同音）。",
+      "ex": [
+       {
+        "en": "He pored over the contract.",
+        "zh": "他仔细研读合同。",
+        "ko": "그는 계약서를 꼼꼼히 읽었다."
+       },
+       {
+        "en": "Hot water opens your pores.",
+        "zh": "热水会让毛孔张开。",
+        "ko": "뜨거운 물은 모공을 연다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "dongan",
+     "go",
+     "past"
+    ]
+   },
+   {
+    "en": "Clean your pores daily.",
+    "src": "",
+    "zh": "每天清洁毛孔。",
+    "ko": "매일 모공을 깨끗이 해라.",
+    "g": {
+     "clean": "v. 清洁 | 깨끗이 해라",
+     "pores": "n. 毛孔（复数）| 모공을",
+     "daily": "adv. 每天 | 매일",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "매일": "每日",
+     "모공을": "毛孔 + 을",
+     "깨끗이": "干净地",
+     "해라": "做吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pore over",
+    "zh": "钻研",
+    "ko": "자세히 보다"
+   },
+   {
+    "en": "clogged pores",
+    "zh": "毛孔堵塞",
+    "ko": "막힌 모공"
+   }
+  ]
+ },
+ {
+  "w": "pulse",
+  "ipa": "/pʌls/",
+  "pos": "n./v.",
+  "zh": "脉搏；脉冲；节奏；豆类；搏动；跳动",
+  "ko": "맥박；펄스；리듬；콩류；고동치다；맥동하다",
+  "kor": "maekbak",
+  "mn": {
+   "r": "拉丁语 pulsus“跳动”",
+   "d": "take sb's pulse 给某人量脉搏；have one's finger on the pulse 了解最新动态；pulse rate 脉率；pulses 豆类（扁豆、鹰嘴豆等）。",
+   "fam": [
+    "heartbeat 心跳",
+    "rhythm 节奏",
+    "stillness 静止"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A good journalist always keeps a finger on the pulse of public opinion.",
+    "src": "雅思风格",
+    "zh": "优秀的记者总能把握公众舆论的脉搏。",
+    "ko": "좋은 기자는 항상 여론의 흐름을 파악하고 있다.",
+    "g": {
+     "good": "adj. 好的 | 좋은",
+     "journalist": "n. 记者 | 기자는",
+     "always": "adv. 总是 | 항상",
+     "keeps": "v. 保持 | 파악하고 있다",
+     "finger": "n. 手指 | 파악하고",
+     "pulse": "n. 脉搏（finger on the pulse 把握动态）| 흐름을",
+     "public": "adj. 公众的 | 여",
+     "opinion": "n. 舆论 | 론의"
+    },
+    "kg": {
+     "좋은": "好的",
+     "기자는": "记者 + 는",
+     "항상": "恒常",
+     "여론의": "舆论 + 의",
+     "흐름을": "流向 + 을",
+     "파악하고": "把握 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "finger on the pulse",
+      "d": "have/keep one's finger on the pulse = 掌握最新情况。",
+      "ex": [
+       {
+        "en": "She has her finger on the pulse of fashion.",
+        "zh": "她紧跟时尚潮流。",
+        "ko": "그녀는 패션 흐름을 꿰뚫고 있다."
+       },
+       {
+        "en": "The nurse took my pulse.",
+        "zh": "护士给我量了脉搏。",
+        "ko": "간호사가 내 맥박을 쟀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "His pulse is weak.",
+    "src": "",
+    "zh": "他脉搏很弱。",
+    "ko": "그의 맥박이 약하다.",
+    "g": {
+     "pulse": "n. 脉搏 | 맥박이",
+     "weak": "adj. 弱的 | 약하다",
+     "his": "det. 他的 | 그의"
+    },
+    "kg": {
+     "그의": "他的",
+     "맥박이": "脉搏 + 이",
+     "약하다": "弱"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take sb's pulse",
+    "zh": "量脉搏",
+    "ko": "맥박을 재다"
+   },
+   {
+    "en": "finger on the pulse",
+    "zh": "把握动态",
+    "ko": "흐름을 파악하다"
+   }
+  ]
+ },
+ {
+  "w": "artery",
+  "ipa": "/ˈɑːtəri/",
+  "pos": "n.",
+  "zh": "动脉；干线；要道",
+  "ko": "동맥；간선 도로；주요 통로",
+  "kor": "dongmaek",
+  "mn": {
+   "r": "希腊语 artēria“气管、动脉”",
+   "d": "blocked arteries 动脉堵塞；main artery 主干道；arterial 动脉的；vein 静脉。",
+   "fam": [
+    "main road 干道",
+    "vessel 血管",
+    "vein 静脉"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The motorway is a major artery connecting the capital with the north.",
+    "src": "雅思风格",
+    "zh": "这条高速公路是连接首都和北部的主要干线。",
+    "ko": "그 고속도로는 수도와 북부를 잇는 주요 간선 도로다.",
+    "g": {
+     "motorway": "n. 高速公路 | 고속도로는",
+     "major": "adj. 主要的 | 주요",
+     "artery": "n. 干线 | 간선 도로다",
+     "connecting": "v. 连接（现在分词）| 잇는",
+     "capital": "n. 首都 | 수도와",
+     "north": "n. 北部 | 북부를"
+    },
+    "kg": {
+     "그": "那条",
+     "고속도로는": "高速道路 + 는",
+     "수도와": "首都 + 와",
+     "북부를": "北部 + 를",
+     "잇는": "连接的",
+     "주요": "主要",
+     "간선": "干线",
+     "도로다": "道路 + 다"
+    },
+    "gram": [
+     {
+      "t": "artery vs vein",
+      "d": "artery 动脉（把血从心脏送出）；vein 静脉（把血送回心脏）。",
+      "ex": [
+       {
+        "en": "Blood returns to the heart through veins.",
+        "zh": "血液通过静脉回流心脏。",
+        "ko": "혈액은 정맥을 통해 심장으로 돌아온다."
+       },
+       {
+        "en": "Fatty food can block your arteries.",
+        "zh": "油腻食物会堵塞动脉。",
+        "ko": "기름진 음식은 동맥을 막을 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The artery was blocked.",
+    "src": "",
+    "zh": "动脉堵塞了。",
+    "ko": "동맥이 막혔다.",
+    "g": {
+     "artery": "n. 动脉 | 동맥이",
+     "blocked": "v. 堵塞（过去分词）| 막혔다"
+    },
+    "kg": {
+     "동맥이": "动脉 + 이",
+     "막혔다": "堵住了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "blocked arteries",
+    "zh": "动脉堵塞",
+    "ko": "막힌 동맥"
+   },
+   {
+    "en": "main artery",
+    "zh": "主干道",
+    "ko": "주요 간선"
+   }
+  ]
+ },
+ {
+  "w": "nerve",
+  "ipa": "/nɜːv/",
+  "pos": "n.",
+  "zh": "神经；勇气；胆量；（复）紧张；厚颜",
+  "ko": "신경；용기；배짱；（복수）긴장；뻔뻔함",
+  "kor": "singyeong",
+  "mn": {
+   "r": "拉丁语 nervus“筋、腱”",
+   "d": "lose one's nerve 失去勇气；have the nerve to do 有胆量/竟敢做；get on sb's nerves 让某人心烦；a bag of nerves 紧张得要命；nervous 紧张的；nervous system 神经系统。",
+   "fam": [
+    "courage 勇气",
+    "anxiety 焦虑",
+    "cowardice 怯懦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "His constant complaining really gets on my nerves.",
+    "src": "雅思风格",
+    "zh": "他不停地抱怨真让我心烦。",
+    "ko": "그의 끊임없는 불평이 정말 신경에 거슬린다.",
+    "g": {
+     "constant": "adj. 不断的 | 끊임없는",
+     "complaining": "n. 抱怨 | 불평이",
+     "really": "adv. 真的 | 정말",
+     "gets": "v. 使（get on sb's nerves 使心烦）| 거슬린다",
+     "nerves": "n. 神经（复数）| 신경에",
+     "his": "det. 他的 | 그의",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "그의": "他的",
+     "끊임없는": "不断的",
+     "불평이": "不平 + 이",
+     "정말": "真",
+     "신경에": "神经 + 에",
+     "거슬린다": "刺耳"
+    },
+    "gram": [
+     {
+      "t": "have the nerve to do",
+      "d": "have the nerve to do = 有胆量做；（贬）竟敢做。",
+      "ex": [
+       {
+        "en": "She had the nerve to ask for a raise.",
+        "zh": "她竟敢要求加薪。",
+        "ko": "그녀는 뻔뻔하게 월급 인상을 요구했다."
+       },
+       {
+        "en": "I wanted to jump but lost my nerve.",
+        "zh": "我想跳但没了勇气。",
+        "ko": "뛰어내리고 싶었지만 겁이 났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "You've got a nerve!",
+    "src": "",
+    "zh": "你脸皮真厚！",
+    "ko": "배짱도 좋네!",
+    "g": {
+     "got": "v. 有 | ~네",
+     "nerve": "n. 厚颜 | 배짱도"
+    },
+    "kg": {
+     "배짱도": "胆量 + 도",
+     "좋네": "好啊"
+    },
+    "gram": [],
+    "kgr": [
+     "p_do"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "get on sb's nerves",
+    "zh": "让某人心烦",
+    "ko": "신경을 거스르다"
+   },
+   {
+    "en": "lose one's nerve",
+    "zh": "失去勇气",
+    "ko": "겁먹다"
+   }
+  ]
+ },
+ {
+  "w": "hormone",
+  "ipa": "/ˈhɔːməʊn/",
+  "pos": "n.",
+  "zh": "激素；荷尔蒙",
+  "ko": "호르몬",
+  "kor": "horeumon",
+  "mn": {
+   "r": "希腊语 hormōn“激发”",
+   "d": "growth hormone 生长激素；stress hormone 压力激素；hormone levels 激素水平；hormonal 激素的。",
+   "fam": [
+    "endocrine 内分泌",
+    "chemical 化学物",
+    "enzyme 酶"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Lack of sleep can affect the hormones that control appetite.",
+    "src": "雅思风格",
+    "zh": "睡眠不足会影响控制食欲的激素。",
+    "ko": "수면 부족은 식욕을 조절하는 호르몬에 영향을 줄 수 있다.",
+    "g": {
+     "lack": "n. 缺乏 | 부족은",
+     "sleep": "n. 睡眠 | 수면",
+     "can": "aux. 能 | 수 있다",
+     "affect": "v. 影响 | 영향을 줄",
+     "hormones": "n. 激素（复数）| 호르몬에",
+     "control": "v. 控制 | 조절하는",
+     "appetite": "n. 食欲 | 식욕을"
+    },
+    "kg": {
+     "수면": "睡眠",
+     "부족은": "不足 + 은",
+     "식욕을": "食欲 + 을",
+     "조절하는": "调节 + 하는",
+     "호르몬에": "激素 + 에",
+     "영향을": "影响 + 을",
+     "줄": "给 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "affect vs effect",
+      "d": "affect（动词）影响；effect（名词）效果、影响 → have an effect on。",
+      "ex": [
+       {
+        "en": "Stress has a negative effect on health.",
+        "zh": "压力对健康有负面影响。",
+        "ko": "스트레스는 건강에 부정적인 영향을 미친다."
+       },
+       {
+        "en": "Teenagers go through hormonal changes.",
+        "zh": "青少年经历激素变化。",
+        "ko": "십대는 호르몬 변화를 겪는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "It's just hormones.",
+    "src": "",
+    "zh": "只是激素在作怪。",
+    "ko": "그냥 호르몬 때문이야.",
+    "g": {
+     "just": "adv. 只是 | 그냥",
+     "hormones": "n. 激素（复数）| 호르몬"
+    },
+    "kg": {
+     "그냥": "只是",
+     "호르몬": "激素",
+     "때문이야": "因为"
+    },
+    "gram": [],
+    "kgr": [
+     "ttaemune",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "growth hormone",
+    "zh": "生长激素",
+    "ko": "성장 호르몬"
+   },
+   {
+    "en": "stress hormone",
+    "zh": "压力激素",
+    "ko": "스트레스 호르몬"
+   }
+  ]
+ },
+ {
+  "w": "immune",
+  "ipa": "/ɪˈmjuːn/",
+  "pos": "adj.",
+  "zh": "免疫的；有免疫力的；不受影响的；豁免的",
+  "ko": "면역의；면역성이 있는；영향을 받지 않는；면제된",
+  "kor": "myeonyeok",
+  "mn": {
+   "r": "拉丁语 in- 无 + munis 义务（“免除义务”）",
+   "d": "immune system 免疫系统；be immune to 对……免疫/不受影响；immune from 免于（起诉等）；immunity 免疫力；immunise 使免疫。",
+   "fam": [
+    "resistant 有抵抗力的",
+    "exempt 豁免的",
+    "vulnerable 易受伤害的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "No country is immune to the effects of climate change.",
+    "src": "雅思风格",
+    "zh": "没有哪个国家能免受气候变化的影响。",
+    "ko": "어떤 나라도 기후 변화의 영향에서 자유롭지 않다.",
+    "g": {
+     "country": "n. 国家 | 나라도",
+     "immune": "adj. 不受影响的 | 자유롭지",
+     "effects": "n. 影响（复数）| 영향에서",
+     "climate": "n. 气候 | 기후",
+     "change": "n. 变化 | 변화의"
+    },
+    "kg": {
+     "어떤": "任何",
+     "나라도": "国家 + 도",
+     "기후": "气候",
+     "변화의": "变化 + 의",
+     "영향에서": "影响 + 에서",
+     "자유롭지": "自由 + 지",
+     "않다": "不"
+    },
+    "gram": [
+     {
+      "t": "immune to / from",
+      "d": "immune to（疾病、影响、批评）；immune from（法律责任、起诉）。",
+      "ex": [
+       {
+        "en": "Diplomats are immune from prosecution.",
+        "zh": "外交官享有起诉豁免权。",
+        "ko": "외교관은 기소로부터 면제된다."
+       },
+       {
+        "en": "Exercise boosts the immune system.",
+        "zh": "锻炼增强免疫系统。",
+        "ko": "운동은 면역 체계를 강화한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "eodo",
+     "p_eseo",
+     "p_do"
+    ]
+   },
+   {
+    "en": "I'm immune to his charm.",
+    "src": "",
+    "zh": "他的魅力对我不起作用。",
+    "ko": "나는 그의 매력에 넘어가지 않는다.",
+    "g": {
+     "immune": "adj. 不受影响的 | 넘어가지 않는다",
+     "charm": "n. 魅力 | 매력에",
+     "his": "det. 他的 | 그의"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "그의": "他的",
+     "매력에": "魅力 + 에",
+     "넘어가지": "被迷住 + 지",
+     "않는다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "immune system",
+    "zh": "免疫系统",
+    "ko": "면역 체계"
+   },
+   {
+    "en": "be immune to",
+    "zh": "对……免疫",
+    "ko": "~에 면역이 있다"
+   }
+  ]
+ },
+ {
+  "w": "stimulus",
+  "ipa": "/ˈstɪmjələs/",
+  "pos": "n.",
+  "zh": "刺激；促进因素；刺激物",
+  "ko": "자극；촉진제；자극제",
+  "kor": "jageuk",
+  "mn": {
+   "r": "拉丁语 stimulus“刺棒”",
+   "d": "复数 stimuli。economic stimulus 经济刺激；a stimulus to growth 增长的刺激因素；stimulate 刺激；stimulating 令人兴奋的。",
+   "fam": [
+    "incentive 激励",
+    "boost 推动",
+    "deterrent 威慑"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government introduced a stimulus package to boost the struggling economy.",
+    "src": "雅思风格",
+    "zh": "政府推出一揽子刺激计划以提振低迷的经济。",
+    "ko": "정부는 침체된 경제를 살리기 위해 경기 부양책을 도입했다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "introduced": "v. 推出（过去式）| 도입했다",
+     "stimulus": "n. 刺激 | 부양",
+     "package": "n. 一揽子计划 | 책을",
+     "boost": "v. 提振 | 살리기",
+     "struggling": "adj. 困难的 | 침체된",
+     "economy": "n. 经济 | 경제를"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "침체된": "沉滞的",
+     "경제를": "经济 + 를",
+     "살리기": "救活 + 기",
+     "위해": "为了",
+     "경기": "景气",
+     "부양책을": "扶养策 + 을",
+     "도입했다": "导入 + 했다"
+    },
+    "gram": [
+     {
+      "t": "stimulus 复数",
+      "d": "stimulus → stimuli（拉丁复数）；同类：fungus→fungi, cactus→cacti。",
+      "ex": [
+       {
+        "en": "Babies respond to visual stimuli.",
+        "zh": "婴儿对视觉刺激有反应。",
+        "ko": "아기는 시각적 자극에 반응한다."
+       },
+       {
+        "en": "Competition is a stimulus to innovation.",
+        "zh": "竞争促进创新。",
+        "ko": "경쟁은 혁신의 자극제다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "doeda",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "It acts as a stimulus.",
+    "src": "",
+    "zh": "它起刺激作用。",
+    "ko": "그것은 자극제 역할을 한다.",
+    "g": {
+     "acts": "v. 起作用 | 역할을 한다",
+     "stimulus": "n. 刺激 | 자극제"
+    },
+    "kg": {
+     "그것은": "那个 + 은",
+     "자극제": "刺激剂",
+     "역할을": "役割 + 을",
+     "한다": "做"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stimulus package",
+    "zh": "刺激计划",
+    "ko": "경기 부양책"
+   },
+   {
+    "en": "a stimulus to growth",
+    "zh": "增长刺激因素",
+    "ko": "성장의 자극제"
+   }
+  ]
+ },
+ {
+  "w": "biorhythm",
+  "ipa": "/ˈbaɪəʊrɪðəm/",
+  "pos": "n.",
+  "zh": "生物节律；生理节奏",
+  "ko": "바이오리듬；생체 리듬",
+  "kor": "baioridim",
+  "mn": {
+   "r": "bio- 生命 + rhythm 节奏",
+   "d": "disrupt one's biorhythm 扰乱生物节律；circadian rhythm 昼夜节律；body clock 生物钟。",
+   "fam": [
+    "body clock 生物钟",
+    "cycle 周期",
+    "irregularity 不规律"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Working night shifts can disrupt your biorhythm and affect your health.",
+    "src": "雅思风格",
+    "zh": "上夜班会扰乱生物节律，影响健康。",
+    "ko": "야간 근무는 생체 리듬을 깨뜨려 건강에 영향을 줄 수 있다.",
+    "g": {
+     "working": "v. 工作（动名词）| 근무는",
+     "night": "n. 夜晚 | 야간",
+     "shifts": "n. 班次（复数）| 근무는",
+     "can": "aux. 能 | 수 있다",
+     "disrupt": "v. 扰乱 | 깨뜨려",
+     "biorhythm": "n. 生物节律 | 생체 리듬을",
+     "affect": "v. 影响 | 영향을 줄",
+     "health": "n. 健康 | 건강에",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "야간": "夜间",
+     "근무는": "勤务 + 는",
+     "생체": "生体",
+     "리듬을": "节奏 + 을",
+     "깨뜨려": "打破 + 어",
+     "건강에": "健康 + 에",
+     "영향을": "影响 + 을",
+     "줄": "给 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "body clock",
+      "d": "body clock = biological clock = 生物钟；jet lag 时差反应。",
+      "ex": [
+       {
+        "en": "Jet lag upsets your body clock.",
+        "zh": "时差打乱生物钟。",
+        "ko": "시차는 생체 시계를 흐트러뜨린다."
+       },
+       {
+        "en": "Our biorhythms follow a 24-hour cycle.",
+        "zh": "我们的生物节律遵循 24 小时周期。",
+        "ko": "우리의 바이오리듬은 24시간 주기를 따른다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "My biorhythm is off.",
+    "src": "",
+    "zh": "我的生物钟乱了。",
+    "ko": "바이오리듬이 깨졌다.",
+    "g": {
+     "biorhythm": "n. 生物节律 | 바이오리듬이",
+     "off": "adj. 不正常的 | 깨졌다",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "바이오리듬이": "生物节律 + 이",
+     "깨졌다": "乱了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "disrupt one's biorhythm",
+    "zh": "扰乱生物节律",
+    "ko": "생체 리듬을 깨다"
+   }
+  ]
+ },
+ {
+  "w": "lifestyle",
+  "ipa": "/ˈlaɪfstaɪl/",
+  "pos": "n.",
+  "zh": "生活方式",
+  "ko": "생활 방식；라이프스타일",
+  "kor": "saenghwal",
+  "mn": {
+   "r": "life + style",
+   "d": "healthy lifestyle 健康的生活方式；sedentary lifestyle 久坐的生活方式；lifestyle choices 生活方式的选择；lifestyle diseases 生活方式病（如糖尿病）。",
+   "fam": [
+    "way of life 生活方式",
+    "habits 习惯",
+    "routine 日常"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A sedentary lifestyle is one of the main causes of obesity in developed countries.",
+    "src": "雅思风格",
+    "zh": "久坐不动的生活方式是发达国家肥胖的主要原因之一。",
+    "ko": "앉아서 지내는 생활 방식은 선진국 비만의 주요 원인 중 하나다.",
+    "g": {
+     "sedentary": "adj. 久坐的 | 앉아서 지내는",
+     "lifestyle": "n. 生活方式 | 생활 방식은",
+     "one": "pron. 之一 | 하나다",
+     "main": "adj. 主要的 | 주요",
+     "causes": "n. 原因（复数）| 원인",
+     "obesity": "n. 肥胖 | 비만의",
+     "developed": "adj. 发达的 | 선진",
+     "countries": "n. 国家（复数）| 국"
+    },
+    "kg": {
+     "앉아서": "坐着",
+     "지내는": "生活的",
+     "생활": "生活",
+     "방식은": "方式 + 은",
+     "선진국": "先进国",
+     "비만의": "肥满 + 의",
+     "주요": "主要",
+     "원인": "原因",
+     "중": "中",
+     "하나다": "一个 + 다"
+    },
+    "gram": [
+     {
+      "t": "sedentary",
+      "d": "sedentary = 久坐的、不活动的（雅思健康话题高频）。",
+      "ex": [
+       {
+        "en": "Office workers often have sedentary jobs.",
+        "zh": "上班族的工作往往久坐不动。",
+        "ko": "사무직 근로자는 대개 앉아서 일한다."
+       },
+       {
+        "en": "Small lifestyle changes can make a big difference.",
+        "zh": "生活方式的小改变能带来大不同。",
+        "ko": "작은 생활 습관 변화가 큰 차이를 만들 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "She has a busy lifestyle.",
+    "src": "",
+    "zh": "她生活很忙碌。",
+    "ko": "그녀는 바쁘게 산다.",
+    "g": {
+     "busy": "adj. 忙碌的 | 바쁘게",
+     "lifestyle": "n. 生活方式 | 산다",
+     "has": "v. 有 | ~"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "바쁘게": "忙碌地",
+     "산다": "生活"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "healthy lifestyle",
+    "zh": "健康的生活方式",
+    "ko": "건강한 생활 방식"
+   },
+   {
+    "en": "sedentary lifestyle",
+    "zh": "久坐的生活方式",
+    "ko": "앉아서 지내는 생활"
+   }
+  ]
+ },
+ {
+  "w": "habit",
+  "ipa": "/ˈhæbɪt/",
+  "pos": "n.",
+  "zh": "习惯；习性；癖好；（修士的）服装",
+  "ko": "습관；버릇；습성；（수도사의）복장",
+  "kor": "seupgwan",
+  "mn": {
+   "r": "拉丁语 habitus“状态、外表”（habere 拥有）",
+   "d": "be in the habit of 有……的习惯；get into / break a habit 养成/改掉习惯；bad habit 坏习惯；force of habit 习惯使然；habitual 习惯性的。",
+   "fam": [
+    "custom 习俗",
+    "routine 惯例",
+    "exception 例外"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It takes about two months to form a new habit, according to recent research.",
+    "src": "雅思风格",
+    "zh": "最近的研究表明，养成一个新习惯大约需要两个月。",
+    "ko": "최근 연구에 따르면 새로운 습관을 형성하는 데 약 두 달이 걸린다.",
+    "g": {
+     "takes": "v. 花费 | 걸린다",
+     "about": "adv. 大约 | 약",
+     "two": "num. 两 | 두",
+     "months": "n. 月（复数）| 달이",
+     "form": "v. 形成 | 형성하는",
+     "new": "adj. 新的 | 새로운",
+     "habit": "n. 习惯 | 습관을",
+     "according": "adv. 根据（according to）| 따르면",
+     "recent": "adj. 最近的 | 최근",
+     "research": "n. 研究 | 연구에"
+    },
+    "kg": {
+     "최근": "最近",
+     "연구에": "研究 + 에",
+     "따르면": "根据",
+     "새로운": "新的",
+     "습관을": "习惯 + 을",
+     "형성하는": "形成 + 하는",
+     "데": "方面",
+     "약": "约",
+     "두": "两",
+     "달이": "月 + 이",
+     "걸린다": "花费"
+    },
+    "gram": [
+     {
+      "t": "break a habit",
+      "d": "break/kick a habit = 改掉习惯；get into the habit of doing = 养成……习惯。",
+      "ex": [
+       {
+        "en": "It's hard to break the habit of smoking.",
+        "zh": "戒烟很难。",
+        "ko": "담배를 끊기는 어렵다."
+       },
+       {
+        "en": "I'm in the habit of reading before bed.",
+        "zh": "我习惯睡前看书。",
+        "ko": "나는 자기 전에 책을 읽는 습관이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "neun_de_space",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Old habits die hard.",
+    "src": "",
+    "zh": "积习难改。",
+    "ko": "오랜 습관은 버리기 어렵다.",
+    "g": {
+     "old": "adj. 老的 | 오랜",
+     "habits": "n. 习惯（复数）| 습관은",
+     "die": "v. 消亡 | 버리기",
+     "hard": "adv. 艰难地 | 어렵다"
+    },
+    "kg": {
+     "오랜": "长久的",
+     "습관은": "习惯 + 은",
+     "버리기": "丢弃 + 기",
+     "어렵다": "难"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_beorida",
+     "gi_swipda",
+     "nominal",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "break a habit",
+    "zh": "改掉习惯",
+    "ko": "습관을 버리다"
+   },
+   {
+    "en": "bad habit",
+    "zh": "坏习惯",
+    "ko": "나쁜 습관"
+   }
+  ]
+ },
+ {
+  "w": "sense",
+  "ipa": "/sens/",
+  "pos": "n./v.",
+  "zh": "感觉；官能；意识；理智；意义；感到；意识到",
+  "ko": "감각；의식；분별；의미；느끼다；감지하다",
+  "kor": "gamgak",
+  "mn": {
+   "r": "拉丁语 sentire“感觉”",
+   "d": "sense of humour 幽默感；common sense 常识；make sense 讲得通；in a sense 在某种意义上；come to one's senses 醒悟过来；sense danger 察觉到危险；sensible 明智的；sensitive 敏感的。",
+   "fam": [
+    "feeling 感觉",
+    "meaning 意义",
+    "nonsense 胡说"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It makes sense to book your flights early, as prices usually rise nearer the date.",
+    "src": "雅思风格",
+    "zh": "早订机票是明智的，因为越临近日期价格通常越高。",
+    "ko": "날짜가 다가올수록 가격이 대개 오르니 항공권을 일찍 예약하는 것이 합리적이다.",
+    "g": {
+     "makes": "v. 使 | 합리적이다",
+     "sense": "n. 意义（make sense 合理）| 합리적이다",
+     "book": "v. 预订 | 예약하는",
+     "flights": "n. 航班（复数）| 항공권을",
+     "early": "adv. 早 | 일찍",
+     "prices": "n. 价格（复数）| 가격이",
+     "usually": "adv. 通常 | 대개",
+     "rise": "v. 上涨 | 오르니",
+     "nearer": "adv. 更接近 | 다가올수록",
+     "date": "n. 日期 | 날짜가",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "날짜가": "日期 + 가",
+     "다가올수록": "越临近",
+     "가격이": "价格 + 이",
+     "대개": "大概",
+     "오르니": "上涨 + 니",
+     "항공권을": "航空券 + 을",
+     "일찍": "早",
+     "예약하는": "预约 + 하는",
+     "것이": "事 + 이",
+     "합리적이다": "合理的 + 이다"
+    },
+    "gram": [
+     {
+      "t": "make sense",
+      "d": "make sense = 讲得通、合理；make sense of = 理解。",
+      "ex": [
+       {
+        "en": "His explanation doesn't make sense.",
+        "zh": "他的解释说不通。",
+        "ko": "그의 설명은 말이 안 된다."
+       },
+       {
+        "en": "She has a great sense of humour.",
+        "zh": "她很有幽默感。",
+        "ko": "그녀는 유머 감각이 뛰어나다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "surok",
+     "neun_geot",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "That makes sense.",
+    "src": "",
+    "zh": "有道理。",
+    "ko": "말이 되네.",
+    "g": {
+     "makes": "v. 使 | 되네",
+     "sense": "n. 意义 | 말이"
+    },
+    "kg": {
+     "말이": "话 + 이",
+     "되네": "说得通"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make sense",
+    "zh": "讲得通",
+    "ko": "말이 되다"
+   },
+   {
+    "en": "sense of humour",
+    "zh": "幽默感",
+    "ko": "유머 감각"
+   }
+  ]
+ },
+ {
+  "w": "sight",
+  "ipa": "/saɪt/",
+  "pos": "n./v.",
+  "zh": "视力；视野；看见；景象；（复）名胜；看到",
+  "ko": "시력；시야；봄；광경；명소；목격하다",
+  "kor": "siya",
+  "mn": {
+   "r": "古英语 gesiht（see 同源）",
+   "d": "at first sight 乍一看；catch sight of 突然看见；in/out of sight 看得见/看不见；lose sight of 看不见、忘记；Out of sight, out of mind. 眼不见心不烦；sightseeing 观光。",
+   "fam": [
+    "vision 视力",
+    "view 景色",
+    "blindness 失明"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It was love at first sight when they met at a friend's wedding.",
+    "src": "雅思风格",
+    "zh": "他们在朋友的婚礼上相遇，一见钟情。",
+    "ko": "그들은 친구 결혼식에서 만나 첫눈에 반했다.",
+    "g": {
+     "love": "n. 爱 | 반했다",
+     "first": "adj. 第一的 | 첫",
+     "sight": "n. 看见（at first sight 乍一看）| 눈에",
+     "met": "v. 相遇（meet 过去式）| 만나",
+     "friend's": "n. 朋友的 | 친구",
+     "wedding": "n. 婚礼 | 결혼식에서"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "친구": "亲旧",
+     "결혼식에서": "结婚式 + 에서",
+     "만나": "见 + 아",
+     "첫눈에": "第一眼 + 에",
+     "반했다": "迷上了"
+    },
+    "gram": [
+     {
+      "t": "lose sight of",
+      "d": "lose sight of sth = 看不见；忘记（目标）。",
+      "ex": [
+       {
+        "en": "Don't lose sight of your goals.",
+        "zh": "别忘了你的目标。",
+        "ko": "목표를 잊지 마라."
+       },
+       {
+        "en": "We went to see the sights of Rome.",
+        "zh": "我们去游览罗马名胜。",
+        "ko": "우리는 로마의 명소를 구경하러 갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Get out of my sight!",
+    "src": "",
+    "zh": "滚出我的视线！",
+    "ko": "내 눈앞에서 사라져!",
+    "g": {
+     "get": "v. 离开 | 사라져",
+     "out": "adv. 出去 | 사라져",
+     "sight": "n. 视线 | 눈앞에서",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "내": "我的",
+     "눈앞에서": "眼前 + 에서",
+     "사라져": "消失"
+    },
+    "gram": [],
+    "kgr": [
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "at first sight",
+    "zh": "乍一看；一见",
+    "ko": "첫눈에"
+   },
+   {
+    "en": "lose sight of",
+    "zh": "看不见；忘记",
+    "ko": "~을 잊다"
+   }
+  ]
+ },
+ {
+  "w": "eyesight",
+  "ipa": "/ˈaɪsaɪt/",
+  "pos": "n.",
+  "zh": "视力；目力",
+  "ko": "시력",
+  "kor": "siryeok",
+  "mn": {
+   "r": "eye + sight",
+   "d": "good/poor eyesight 视力好/差；failing eyesight 视力减退；have one's eyesight tested 检查视力。",
+   "fam": [
+    "vision 视力",
+    "sight 视觉",
+    "blindness 失明"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Staring at screens for long periods may damage children's eyesight.",
+    "src": "雅思风格",
+    "zh": "长时间盯着屏幕可能损害孩子的视力。",
+    "ko": "오랫동안 화면을 보는 것은 아이들의 시력을 해칠 수 있다.",
+    "g": {
+     "staring": "v. 盯着（动名词）| 보는",
+     "screens": "n. 屏幕（复数）| 화면을",
+     "long": "adj. 长的 | 오랫동안",
+     "periods": "n. 时段（复数）| 오랫동안",
+     "may": "aux. 可能 | 수 있다",
+     "damage": "v. 损害 | 해칠",
+     "children's": "n. 孩子们的 | 아이들의",
+     "eyesight": "n. 视力 | 시력을"
+    },
+    "kg": {
+     "오랫동안": "长时间",
+     "화면을": "画面 + 을",
+     "보는": "看的",
+     "것은": "事 + 은",
+     "아이들의": "孩子们 + 의",
+     "시력을": "视力 + 을",
+     "해칠": "伤害 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "stare at",
+      "d": "stare at = 盯着看；glance at = 瞥一眼；gaze at = 凝视。",
+      "ex": [
+       {
+        "en": "Don't stare at people.",
+        "zh": "别盯着别人看。",
+        "ko": "사람을 빤히 쳐다보지 마."
+       },
+       {
+        "en": "My grandmother's eyesight is failing.",
+        "zh": "我奶奶的视力在减退。",
+        "ko": "할머니의 시력이 나빠지고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "dongan",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "My eyesight is poor.",
+    "src": "",
+    "zh": "我视力不好。",
+    "ko": "시력이 나쁘다.",
+    "g": {
+     "eyesight": "n. 视力 | 시력이",
+     "poor": "adj. 差的 | 나쁘다",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "시력이": "视力 + 이",
+     "나쁘다": "差"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "poor eyesight",
+    "zh": "视力差",
+    "ko": "나쁜 시력"
+   },
+   {
+    "en": "failing eyesight",
+    "zh": "视力减退",
+    "ko": "시력 저하"
+   }
+  ]
+ },
+ {
+  "w": "view",
+  "ipa": "/vjuː/",
+  "pos": "n./v.",
+  "zh": "看法；观点；景色；视野；看待；观看；查看",
+  "ko": "견해；관점；경치；시야；여기다；보다；살펴보다",
+  "kor": "gyeonhae",
+  "mn": {
+   "r": "古法语 veue“看见”（拉丁 videre）",
+   "d": "in my view 在我看来；point of view 观点；take the view that 认为；with a view to doing 为了；in view of 鉴于；a room with a view 有景观的房间；view A as B 把 A 看作 B。",
+   "fam": [
+    "opinion 看法",
+    "scenery 景色",
+    "ignore 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In my view, governments should invest more in public transport than in new roads.",
+    "src": "雅思风格",
+    "zh": "在我看来，政府应该更多地投资公共交通而不是新道路。",
+    "ko": "내 생각에는 정부가 새 도로보다 대중교통에 더 많이 투자해야 한다.",
+    "g": {
+     "view": "n. 看法（in my view 在我看来）| 생각에는",
+     "governments": "n. 政府（复数）| 정부가",
+     "should": "aux. 应该 | ~해야",
+     "invest": "v. 投资 | 투자해야",
+     "more": "adv. 更多 | 더 많이",
+     "public": "adj. 公共的 | 대중",
+     "transport": "n. 交通 | 교통에",
+     "new": "adj. 新的 | 새",
+     "roads": "n. 道路（复数）| 도로보다",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "내": "我的",
+     "생각에는": "想法 + 에는",
+     "정부가": "政府 + 가",
+     "새": "新",
+     "도로보다": "道路 + 보다",
+     "대중교통에": "大众交通 + 에",
+     "더": "更",
+     "많이": "多",
+     "투자해야": "投资 + 해야",
+     "한다": "做"
+    },
+    "gram": [
+     {
+      "t": "in view of / with a view to",
+      "d": "in view of = 鉴于；with a view to doing = 为了（to 是介词）。",
+      "ex": [
+       {
+        "en": "In view of the weather, the match was cancelled.",
+        "zh": "鉴于天气原因，比赛取消了。",
+        "ko": "날씨를 고려해 경기가 취소되었다."
+       },
+       {
+        "en": "He bought the land with a view to building a house.",
+        "zh": "他买地是为了盖房子。",
+        "ko": "그는 집을 지을 목적으로 땅을 샀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "What a beautiful view!",
+    "src": "",
+    "zh": "风景真美！",
+    "ko": "경치가 정말 아름답다!",
+    "g": {
+     "beautiful": "adj. 美丽的 | 아름답다",
+     "view": "n. 风景 | 경치가"
+    },
+    "kg": {
+     "경치가": "景致 + 가",
+     "정말": "真",
+     "아름답다": "美"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in my view",
+    "zh": "在我看来",
+    "ko": "내 생각에는"
+   },
+   {
+    "en": "point of view",
+    "zh": "观点",
+    "ko": "관점"
+   }
+  ]
+ },
+ {
+  "w": "visual",
+  "ipa": "/ˈvɪʒuəl/",
+  "pos": "adj./n.",
+  "zh": "视觉的；视力的；直观的；（复）画面；视觉资料",
+  "ko": "시각의；시각적인；（복수）영상；시각 자료",
+  "kor": "sigak",
+  "mn": {
+   "r": "拉丁语 visus“视觉”",
+   "d": "visual aids 直观教具；visual arts 视觉艺术；visual learner 视觉型学习者；visual impairment 视力障碍；visualise 想象、使形象化。",
+   "fam": [
+    "optical 视觉的",
+    "graphic 图像的",
+    "aural 听觉的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Using visual aids such as charts and pictures can make a presentation more effective.",
+    "src": "雅思风格",
+    "zh": "使用图表和图片等直观教具可以让演示更有效。",
+    "ko": "도표나 그림 같은 시각 자료를 사용하면 발표를 더 효과적으로 만들 수 있다.",
+    "g": {
+     "using": "v. 使用（动名词）| 사용하면",
+     "visual": "adj. 视觉的 | 시각",
+     "aids": "n. 辅助工具（复数）| 자료를",
+     "such": "adj. 诸如（such as）| 같은",
+     "charts": "n. 图表（复数）| 도표나",
+     "pictures": "n. 图片（复数）| 그림",
+     "make": "v. 使 | 만들",
+     "presentation": "n. 演示 | 발표를",
+     "more": "adv. 更 | 더",
+     "effective": "adj. 有效的 | 효과적으로",
+     "can": "aux. 能 | 수 있다"
+    },
+    "kg": {
+     "도표나": "图表 + 나",
+     "그림": "图画",
+     "같은": "一样的",
+     "시각": "视觉",
+     "자료를": "资料 + 를",
+     "사용하면": "使用 + 하면",
+     "발표를": "发表 + 를",
+     "더": "更",
+     "효과적으로": "效果的 + 으로",
+     "만들": "使成为",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "visualise",
+      "d": "visualise = 在脑中想象、使形象化。",
+      "ex": [
+       {
+        "en": "Try to visualise yourself succeeding.",
+        "zh": "试着想象自己成功的样子。",
+        "ko": "자신이 성공하는 모습을 그려 보라."
+       },
+       {
+        "en": "Some people are visual learners.",
+        "zh": "有些人是视觉型学习者。",
+        "ko": "어떤 사람들은 시각형 학습자다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "p_obj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "The film has stunning visuals.",
+    "src": "",
+    "zh": "这部电影画面震撼。",
+    "ko": "그 영화는 영상미가 뛰어나다.",
+    "g": {
+     "film": "n. 电影 | 영화는",
+     "stunning": "adj. 震撼的 | 뛰어나다",
+     "visuals": "n. 画面（复数）| 영상미가",
+     "has": "v. 有 | ~"
+    },
+    "kg": {
+     "그": "那个",
+     "영화는": "电影 + 는",
+     "영상미가": "影像美 + 가",
+     "뛰어나다": "出色"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "visual aids",
+    "zh": "直观教具",
+    "ko": "시각 자료"
+   },
+   {
+    "en": "visual arts",
+    "zh": "视觉艺术",
+    "ko": "시각 예술"
+   }
+  ]
+ },
+ {
+  "w": "visible",
+  "ipa": "/ˈvɪzəbl/",
+  "pos": "adj.",
+  "zh": "看得见的；明显的；显而易见的；引人注目的",
+  "ko": "눈에 보이는；뚜렷한；명백한；눈에 띄는",
+  "kor": "nune boineun",
+  "mn": {
+   "r": "拉丁语 visibilis（videre 看）",
+   "d": "visible to the naked eye 肉眼可见的；clearly visible 清晰可见；highly visible 很显眼的；visibility 能见度；invisible 看不见的。",
+   "fam": [
+    "noticeable 显著的",
+    "apparent 明显的",
+    "invisible 看不见的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "On a clear night, thousands of stars are visible to the naked eye.",
+    "src": "雅思风格",
+    "zh": "晴朗的夜晚，肉眼可见数千颗星星。",
+    "ko": "맑은 밤에는 수천 개의 별이 맨눈으로 보인다.",
+    "g": {
+     "clear": "adj. 晴朗的 | 맑은",
+     "night": "n. 夜晚 | 밤에는",
+     "thousands": "n. 数千 | 수천",
+     "stars": "n. 星星（复数）| 별이",
+     "visible": "adj. 看得见的 | 보인다",
+     "naked": "adj. 裸露的（naked eye 肉眼）| 맨",
+     "eye": "n. 眼睛 | 눈으로"
+    },
+    "kg": {
+     "맑은": "晴朗的",
+     "밤에는": "夜 + 에는",
+     "수천": "数千",
+     "개의": "个 + 의",
+     "별이": "星 + 이",
+     "맨눈으로": "肉眼 + 으로",
+     "보인다": "看得见"
+    },
+    "gram": [
+     {
+      "t": "visibility",
+      "d": "visibility = 能见度；low visibility 能见度低。",
+      "ex": [
+       {
+        "en": "Fog reduced visibility to 50 metres.",
+        "zh": "大雾使能见度降至 50 米。",
+        "ko": "안개로 가시거리가 50미터로 줄었다."
+       },
+       {
+        "en": "There has been a visible improvement.",
+        "zh": "有了明显改善。",
+        "ko": "눈에 띄는 개선이 있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The mark is barely visible.",
+    "src": "",
+    "zh": "那个印子几乎看不出来。",
+    "ko": "그 자국은 거의 보이지 않는다.",
+    "g": {
+     "mark": "n. 印子 | 자국은",
+     "barely": "adv. 几乎不 | 거의",
+     "visible": "adj. 看得见的 | 보이지 않는다"
+    },
+    "kg": {
+     "그": "那个",
+     "자국은": "痕迹 + 은",
+     "거의": "几乎",
+     "보이지": "看见 + 지",
+     "않는다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "visible to the naked eye",
+    "zh": "肉眼可见的",
+    "ko": "맨눈으로 보이는"
+   },
+   {
+    "en": "clearly visible",
+    "zh": "清晰可见",
+    "ko": "선명하게 보이는"
+   }
+  ]
+ },
+ {
+  "w": "vague",
+  "ipa": "/veɪɡ/",
+  "pos": "adj.",
+  "zh": "模糊的；含糊的；不明确的；茫然的",
+  "ko": "모호한；희미한；애매한；멍한",
+  "kor": "moho",
+  "mn": {
+   "r": "拉丁语 vagus“游荡的”",
+   "d": "a vague idea 模糊的概念；vague memory 模糊的记忆；be vague about 对……含糊其辞；vaguely 模糊地、隐约地。",
+   "fam": [
+    "unclear 不清楚的",
+    "ambiguous 模棱两可的",
+    "precise 精确的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The politician gave a vague answer and avoided the journalist's question.",
+    "src": "雅思风格",
+    "zh": "这位政客给了个含糊的回答，回避了记者的问题。",
+    "ko": "그 정치인은 모호한 대답으로 기자의 질문을 피했다.",
+    "g": {
+     "politician": "n. 政客 | 정치인은",
+     "gave": "v. 给（give 过去式）| 대답으로",
+     "vague": "adj. 含糊的 | 모호한",
+     "answer": "n. 回答 | 대답으로",
+     "avoided": "v. 回避（过去式）| 피했다",
+     "journalist's": "n. 记者的 | 기자의",
+     "question": "n. 问题 | 질문을"
+    },
+    "kg": {
+     "그": "那个",
+     "정치인은": "政治人 + 은",
+     "모호한": "模糊的",
+     "대답으로": "对答 + 으로",
+     "기자의": "记者 + 의",
+     "질문을": "质问 + 을",
+     "피했다": "避开了"
+    },
+    "gram": [
+     {
+      "t": "vaguely",
+      "d": "vaguely = 隐约地；vaguely familiar 有点眼熟。",
+      "ex": [
+       {
+        "en": "His face looked vaguely familiar.",
+        "zh": "他的脸看着有点眼熟。",
+        "ko": "그의 얼굴이 어렴풋이 낯익었다."
+       },
+       {
+        "en": "I have only a vague memory of it.",
+        "zh": "我对此只有模糊的记忆。",
+        "ko": "그것에 대해 희미한 기억밖에 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't be so vague.",
+    "src": "",
+    "zh": "别这么含糊。",
+    "ko": "그렇게 애매하게 말하지 마.",
+    "g": {
+     "vague": "adj. 含糊的 | 애매하게"
+    },
+    "kg": {
+     "그렇게": "那样",
+     "애매하게": "暧昧地",
+     "말하지": "说 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a vague idea",
+    "zh": "模糊的概念",
+    "ko": "막연한 생각"
+   },
+   {
+    "en": "vague memory",
+    "zh": "模糊的记忆",
+    "ko": "희미한 기억"
+   }
+  ]
+ },
+ {
+  "w": "blind",
+  "ipa": "/blaɪnd/",
+  "pos": "adj./v./n.",
+  "zh": "失明的；盲目的；视而不见的；使失明；蒙蔽；百叶窗；窗帘",
+  "ko": "눈먼；맹목적인；못 본 체하는；눈멀게 하다；판단력을 잃게 하다；블라인드",
+  "kor": "maengmok",
+  "mn": {
+   "r": "古英语 blind",
+   "d": "go blind 失明；be blind to 对……视而不见；turn a blind eye to 对……睁一只眼闭一只眼；blind faith 盲目的信仰；blind date 相亲；the blind 盲人；blindly 盲目地。",
+   "fam": [
+    "sightless 失明的",
+    "ignorant 无知的",
+    "sighted 有视力的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The authorities have turned a blind eye to illegal fishing in the area for years.",
+    "src": "雅思风格",
+    "zh": "多年来当局对该地区的非法捕鱼睁一只眼闭一只眼。",
+    "ko": "당국은 수년간 그 지역의 불법 어업을 눈감아 왔다.",
+    "g": {
+     "authorities": "n. 当局（复数）| 당국은",
+     "turned": "v. 转（过去分词）| 눈감아 왔다",
+     "blind": "adj. 视而不见的 | 눈감아",
+     "eye": "n. 眼睛 | 눈감아",
+     "illegal": "adj. 非法的 | 불법",
+     "fishing": "n. 捕鱼 | 어업을",
+     "area": "n. 地区 | 지역의",
+     "years": "n. 年（复数）| 수년간"
+    },
+    "kg": {
+     "당국은": "当局 + 은",
+     "수년간": "数年间",
+     "그": "那个",
+     "지역의": "地域 + 의",
+     "불법": "不法",
+     "어업을": "渔业 + 을",
+     "눈감아": "闭眼 + 아",
+     "왔다": "一直"
+    },
+    "gram": [
+     {
+      "t": "turn a blind eye to",
+      "d": "turn a blind eye to sth = 对……视而不见、睁一只眼闭一只眼。",
+      "ex": [
+       {
+        "en": "Teachers can't turn a blind eye to bullying.",
+        "zh": "老师不能对霸凌视而不见。",
+        "ko": "교사는 괴롭힘을 못 본 척해선 안 된다."
+       },
+       {
+        "en": "Love is blind.",
+        "zh": "爱情是盲目的。",
+        "ko": "사랑은 눈이 멀었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Close the blinds, please.",
+    "src": "",
+    "zh": "请拉上百叶窗。",
+    "ko": "블라인드 좀 내려 주세요.",
+    "g": {
+     "close": "v. 关闭 | 내려 주세요",
+     "blinds": "n. 百叶窗（复数）| 블라인드"
+    },
+    "kg": {
+     "블라인드": "百叶窗",
+     "좀": "请",
+     "내려": "放下 + 어",
+     "주세요": "请给"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "turn a blind eye to",
+    "zh": "视而不见",
+    "ko": "못 본 척하다"
+   },
+   {
+    "en": "blind date",
+    "zh": "相亲",
+    "ko": "소개팅"
+   }
+  ]
+ },
+ {
+  "w": "dumb",
+  "ipa": "/dʌm/",
+  "pos": "adj./v.",
+  "zh": "哑的；不能说话的；（口）愚蠢的；（dumb down）降低难度",
+  "ko": "말을 못 하는；（구어）멍청한；（수준을）낮추다",
+  "kor": "meongcheonghan",
+  "mn": {
+   "r": "古英语 dumb“不能说话的”",
+   "d": "be struck dumb 惊得说不出话；play dumb 装傻；dumb down 降低水平以迎合大众；a dumb question 蠢问题。注：指残疾时现多用 speech-impaired，dumb 有冒犯性。",
+   "fam": [
+    "mute 哑的",
+    "stupid 愚蠢的",
+    "articulate 能言善道的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Critics argue that television news has been dumbed down to attract more viewers.",
+    "src": "雅思风格",
+    "zh": "批评者认为电视新闻已经被浅薄化以吸引更多观众。",
+    "ko": "비평가들은 TV 뉴스가 더 많은 시청자를 끌기 위해 수준이 낮아졌다고 주장한다.",
+    "g": {
+     "critics": "n. 批评者（复数）| 비평가들은",
+     "argue": "v. 主张 | 주장한다",
+     "television": "n. 电视 | TV",
+     "news": "n. 新闻 | 뉴스가",
+     "dumbed": "v. 降低难度（dumb down 过去分词）| 수준이 낮아졌다고",
+     "down": "adv. 向下 | 낮아졌다고",
+     "attract": "v. 吸引 | 끌기",
+     "more": "adj. 更多的 | 더 많은",
+     "viewers": "n. 观众（复数）| 시청자를"
+    },
+    "kg": {
+     "비평가들은": "批评家们 + 은",
+     "TV": "电视",
+     "뉴스가": "新闻 + 가",
+     "더": "更",
+     "많은": "多的",
+     "시청자를": "视听者 + 를",
+     "끌기": "吸引 + 기",
+     "위해": "为了",
+     "수준이": "水准 + 이",
+     "낮아졌다고": "降低了 + 고",
+     "주장한다": "主张 + 한다"
+    },
+    "gram": [
+     {
+      "t": "play dumb",
+      "d": "play dumb = 装傻、装糊涂。",
+      "ex": [
+       {
+        "en": "Don't play dumb with me.",
+        "zh": "别跟我装傻。",
+        "ko": "나한테 모르는 척하지 마."
+       },
+       {
+        "en": "We were struck dumb with amazement.",
+        "zh": "我们惊讶得说不出话。",
+        "ko": "우리는 너무 놀라 말문이 막혔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "dago",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "That was a dumb mistake.",
+    "src": "",
+    "zh": "那是个愚蠢的错误。",
+    "ko": "어이없는 실수였다.",
+    "g": {
+     "dumb": "adj. 愚蠢的 | 어이없는",
+     "mistake": "n. 错误 | 실수였다"
+    },
+    "kg": {
+     "어이없는": "荒唐的",
+     "실수였다": "失手 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dumb down",
+    "zh": "降低难度",
+    "ko": "수준을 낮추다"
+   },
+   {
+    "en": "play dumb",
+    "zh": "装傻",
+    "ko": "모르는 척하다"
+   }
+  ]
+ },
+ {
+  "w": "aural",
+  "ipa": "/ˈɔːrəl/",
+  "pos": "adj.",
+  "zh": "听觉的；耳的；听力的",
+  "ko": "청각의；귀의；듣기의",
+  "kor": "cheonggak",
+  "mn": {
+   "r": "拉丁语 auris“耳朵”",
+   "d": "aural skills 听力技能；aural comprehension 听力理解；aural learner 听觉型学习者。注意 oral 口头的（读音相近）。",
+   "fam": [
+    "auditory 听觉的",
+    "acoustic 声音的",
+    "visual 视觉的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The exam tests both aural comprehension and written expression.",
+    "src": "雅思风格",
+    "zh": "考试同时测试听力理解和书面表达。",
+    "ko": "그 시험은 듣기 이해력과 작문 표현력을 모두 평가한다.",
+    "g": {
+     "exam": "n. 考试 | 시험은",
+     "tests": "v. 测试 | 평가한다",
+     "both": "det. 两者都 | 모두",
+     "aural": "adj. 听力的 | 듣기",
+     "comprehension": "n. 理解 | 이해력과",
+     "written": "adj. 书面的 | 작문",
+     "expression": "n. 表达 | 표현력을"
+    },
+    "kg": {
+     "그": "那个",
+     "시험은": "试验 + 은",
+     "듣기": "听",
+     "이해력과": "理解力 + 과",
+     "작문": "作文",
+     "표현력을": "表现力 + 을",
+     "모두": "全部",
+     "평가한다": "评价 + 한다"
+    },
+    "gram": [
+     {
+      "t": "aural vs oral",
+      "d": "aural 听觉的（ear）；oral 口头的（mouth）——英音中发音几乎相同。",
+      "ex": [
+       {
+        "en": "The oral exam lasts ten minutes.",
+        "zh": "口试持续十分钟。",
+        "ko": "구술시험은 10분간 진행된다."
+       },
+       {
+        "en": "Music training improves aural skills.",
+        "zh": "音乐训练提高听觉能力。",
+        "ko": "음악 훈련은 청각 능력을 향상시킨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is an aural learner.",
+    "src": "",
+    "zh": "她是听觉型学习者。",
+    "ko": "그녀는 청각형 학습자다.",
+    "g": {
+     "aural": "adj. 听觉的 | 청각형",
+     "learner": "n. 学习者 | 학습자다"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "청각형": "听觉型",
+     "학습자다": "学习者 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "aural comprehension",
+    "zh": "听力理解",
+    "ko": "듣기 이해"
+   }
+  ]
+ },
+ {
+  "w": "dental",
+  "ipa": "/ˈdentl/",
+  "pos": "adj.",
+  "zh": "牙齿的；牙科的",
+  "ko": "치아의；치과의",
+  "kor": "chigwa",
+  "mn": {
+   "r": "拉丁语 dens/dent- 牙齿",
+   "d": "dental care 牙齿护理；dental check-up 牙科检查；dental floss 牙线；dentist 牙医；dentistry 牙科学；denture 假牙。",
+   "fam": [
+    "oral 口腔的",
+    "orthodontic 正畸的",
+    "optical 眼科的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Regular dental check-ups can help prevent serious problems with your teeth.",
+    "src": "雅思风格",
+    "zh": "定期牙科检查有助于预防严重的牙齿问题。",
+    "ko": "정기적인 치과 검진은 심각한 치아 문제를 예방하는 데 도움이 된다.",
+    "g": {
+     "regular": "adj. 定期的 | 정기적인",
+     "dental": "adj. 牙科的 | 치과",
+     "check-ups": "n. 检查（复数）| 검진은",
+     "help": "v. 帮助 | 도움이 된다",
+     "prevent": "v. 预防 | 예방하는",
+     "serious": "adj. 严重的 | 심각한",
+     "problems": "n. 问题（复数）| 문제를",
+     "teeth": "n. 牙齿（复数）| 치아",
+     "can": "aux. 能 | ~",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "정기적인": "定期的",
+     "치과": "齿科",
+     "검진은": "检诊 + 은",
+     "심각한": "深刻的",
+     "치아": "齿牙",
+     "문제를": "问题 + 를",
+     "예방하는": "预防 + 하는",
+     "데": "方面",
+     "도움이": "帮助 + 이",
+     "된다": "成为"
+    },
+    "gram": [
+     {
+      "t": "dental floss",
+      "d": "dental floss = 牙线；floss（动词）用牙线清洁。",
+      "ex": [
+       {
+        "en": "Floss your teeth every day.",
+        "zh": "每天用牙线清洁牙齿。",
+        "ko": "매일 치실을 사용해라."
+       },
+       {
+        "en": "Dental treatment can be expensive.",
+        "zh": "牙科治疗可能很贵。",
+        "ko": "치과 치료는 비쌀 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I have a dental appointment.",
+    "src": "",
+    "zh": "我约了看牙。",
+    "ko": "치과 예약이 있다.",
+    "g": {
+     "have": "v. 有 | 있다",
+     "dental": "adj. 牙科的 | 치과",
+     "appointment": "n. 预约 | 예약이"
+    },
+    "kg": {
+     "치과": "齿科",
+     "예약이": "预约 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dental check-up",
+    "zh": "牙科检查",
+    "ko": "치과 검진"
+   },
+   {
+    "en": "dental floss",
+    "zh": "牙线",
+    "ko": "치실"
+   }
+  ]
+ },
+ {
+  "w": "awake",
+  "ipa": "/əˈweɪk/",
+  "pos": "adj./v.",
+  "zh": "醒着的；警觉的；意识到的；醒来；唤醒；意识到",
+  "ko": "깨어 있는；경계하는；알고 있는；깨다；깨우다；깨닫다",
+  "kor": "kkaeeo",
+  "mn": {
+   "r": "古英语 awacian",
+   "d": "过去式 awoke，过去分词 awoken。stay/keep awake 保持清醒；wide awake 完全清醒；lie awake 躺着睡不着；be awake to 意识到；awaken 唤醒；awakening 觉醒。",
+   "fam": [
+    "conscious 有意识的",
+    "alert 警觉的",
+    "asleep 睡着的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I lay awake half the night worrying about my presentation the next day.",
+    "src": "雅思风格",
+    "zh": "我担心第二天的演讲，半夜躺着睡不着。",
+    "ko": "다음 날 발표가 걱정되어 밤새 절반을 뜬눈으로 지새웠다.",
+    "g": {
+     "lay": "v. 躺（lie 过去式）| 지새웠다",
+     "awake": "adj. 醒着的 | 뜬눈으로",
+     "half": "n. 一半 | 절반을",
+     "night": "n. 夜晚 | 밤새",
+     "worrying": "v. 担心（现在分词）| 걱정되어",
+     "presentation": "n. 演讲 | 발표가",
+     "next": "adj. 下一个 | 다음",
+     "day": "n. 天 | 날",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "다음": "下一个",
+     "날": "天",
+     "발표가": "发表 + 가",
+     "걱정되어": "担心 + 되어",
+     "밤새": "整夜",
+     "절반을": "折半 + 을",
+     "뜬눈으로": "睁着眼 + 으로",
+     "지새웠다": "熬过了"
+    },
+    "gram": [
+     {
+      "t": "lie awake",
+      "d": "lie awake = 躺着睡不着；stay awake = 保持清醒。",
+      "ex": [
+       {
+        "en": "Coffee helps me stay awake.",
+        "zh": "咖啡帮我保持清醒。",
+        "ko": "커피는 내가 깨어 있게 도와준다."
+       },
+       {
+        "en": "Are you awake?",
+        "zh": "你醒着吗？",
+        "ko": "깨어 있어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I'm wide awake.",
+    "src": "",
+    "zh": "我完全醒了。",
+    "ko": "정신이 말똥말똥하다.",
+    "g": {
+     "wide": "adv. 完全地 | 말똥말똥",
+     "awake": "adj. 醒着的 | 말똥말똥하다"
+    },
+    "kg": {
+     "정신이": "精神 + 이",
+     "말똥말똥하다": "清醒"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stay awake",
+    "zh": "保持清醒",
+    "ko": "깨어 있다"
+   },
+   {
+    "en": "lie awake",
+    "zh": "躺着睡不着",
+    "ko": "뜬눈으로 지새우다"
+   }
+  ]
+ },
+ {
+  "w": "yawn",
+  "ipa": "/jɔːn/",
+  "pos": "v./n.",
+  "zh": "打哈欠；张开；哈欠；乏味的事",
+  "ko": "하품하다；（입을）크게 벌리다；하품；지루한 것",
+  "kor": "hapum",
+  "mn": {
+   "r": "古英语 geonian",
+   "d": "yawn widely 张大嘴打哈欠；stifle a yawn 忍住哈欠；a yawning gap 巨大的差距；（口）What a yawn! 真无聊！",
+   "fam": [
+    "gape 张口",
+    "bore 乏味的事",
+    "excitement 兴奋"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a yawning gap between the incomes of the richest and the poorest.",
+    "src": "雅思风格",
+    "zh": "最富与最穷者的收入之间存在巨大差距。",
+    "ko": "최상위 부유층과 최빈곤층의 소득 사이에는 큰 격차가 있다.",
+    "g": {
+     "yawning": "adj. 巨大的 | 큰",
+     "gap": "n. 差距 | 격차가",
+     "between": "prep. 在……之间 | 사이에는",
+     "incomes": "n. 收入（复数）| 소득",
+     "richest": "adj. 最富的 | 최상위 부유층과",
+     "poorest": "adj. 最穷的 | 최빈곤층의"
+    },
+    "kg": {
+     "최상위": "最上位",
+     "부유층과": "富裕层 + 과",
+     "최빈곤층의": "最贫困层 + 의",
+     "소득": "所得",
+     "사이에는": "之间 + 에는",
+     "큰": "大的",
+     "격차가": "格差 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "a yawning gap",
+      "d": "a yawning gap = 巨大的鸿沟/差距（比喻，像张大的嘴）。",
+      "ex": [
+       {
+        "en": "Yawning is contagious.",
+        "zh": "打哈欠会传染。",
+        "ko": "하품은 전염된다."
+       },
+       {
+        "en": "She tried to stifle a yawn.",
+        "zh": "她努力忍住哈欠。",
+        "ko": "그녀는 하품을 참으려고 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_subj",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "He yawned loudly.",
+    "src": "",
+    "zh": "他大声打了个哈欠。",
+    "ko": "그는 크게 하품했다.",
+    "g": {
+     "yawned": "v. 打哈欠（过去式）| 하품했다",
+     "loudly": "adv. 大声地 | 크게"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "크게": "大地",
+     "하품했다": "打哈欠了"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stifle a yawn",
+    "zh": "忍住哈欠",
+    "ko": "하품을 참다"
+   },
+   {
+    "en": "a yawning gap",
+    "zh": "巨大差距",
+    "ko": "큰 격차"
+   }
+  ]
+ }
+]
