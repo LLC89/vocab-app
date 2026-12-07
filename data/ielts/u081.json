@@ -1,0 +1,3024 @@
+[
+ {
+  "w": "parliament",
+  "ipa": "/ˈpɑːləmənt/",
+  "pos": "n.",
+  "zh": "议会；国会",
+  "ko": "의회；국회",
+  "kor": "uihoe",
+  "mn": {
+   "r": "法语 parler“说话” + -ment",
+   "d": "a 不发音。Member of Parliament (MP) 议员；pass a law in parliament 议会通过法律；parliamentary 议会的。",
+   "fam": [
+    "congress 国会（美）",
+    "assembly 议会",
+    "legislature 立法机关"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new law must be approved by parliament before it can take effect.",
+    "src": "雅思风格",
+    "zh": "新法律必须经议会批准才能生效。",
+    "ko": "새 법은 시행되기 전에 의회의 승인을 받아야 한다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "law": "n. 法律 | 법",
+     "must": "aux. 必须 | ~야 한다",
+     "approved": "v. 批准（过去分词）| 승인을",
+     "parliament": "n. 议会 | 의회",
+     "before": "conj. 在……之前 | 전에",
+     "take": "v. 产生（take effect 生效）| 시행되기",
+     "effect": "n. 效果 | 시행"
+    },
+    "kg": {
+     "새": "新",
+     "법은": "法 + 은",
+     "시행되기": "施行 + 되기",
+     "전에": "前 + 에",
+     "의회의": "议会 + 의",
+     "승인을": "承认 + 을",
+     "받아야": "받다 + 아야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "take effect",
+      "d": "take effect / come into force = 生效。",
+      "ex": [
+       {
+        "en": "The rule takes effect next month.",
+        "zh": "该规定下月生效。",
+        "ko": "그 규정은 다음 달부터 시행된다."
+       },
+       {
+        "en": "The medicine took effect quickly.",
+        "zh": "药很快起效了。",
+        "ko": "약이 빨리 효과를 냈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "gi_jeone",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "She was elected to parliament.",
+    "src": "",
+    "zh": "她当选为议员。",
+    "ko": "그녀는 국회의원으로 선출되었다.",
+    "g": {
+     "elected": "v. 选举（过去分词）| 선출되었다",
+     "parliament": "n. 议会 | 국회의원"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "국회의원으로": "国会议员 + 으로",
+     "선출되었다": "选出 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Member of Parliament",
+    "zh": "议员",
+    "ko": "국회의원"
+   }
+  ]
+ },
+ {
+  "w": "senate",
+  "ipa": "/ˈsenət/",
+  "pos": "n.",
+  "zh": "参议院；上议院；（大学）评议会",
+  "ko": "상원；（대학）평의회",
+  "kor": "sangwon",
+  "mn": {
+   "r": "拉丁语 senex“老人”（元老院）",
+   "d": "the US Senate 美国参议院；senator 参议员；the House of Representatives 众议院。",
+   "fam": [
+    "upper house 上议院",
+    "council 议会",
+    "legislature 立法机关"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The bill passed the House but was rejected by the Senate.",
+    "src": "雅思风格",
+    "zh": "该法案在众议院通过，但被参议院否决。",
+    "ko": "그 법안은 하원을 통과했지만 상원에서 부결되었다.",
+    "g": {
+     "bill": "n. 法案 | 법안",
+     "passed": "v. 通过（过去式）| 통과했지만",
+     "house": "n. 众议院 | 하원",
+     "rejected": "v. 否决（过去分词）| 부결되었다",
+     "senate": "n. 参议院 | 상원"
+    },
+    "kg": {
+     "그": "那个",
+     "법안은": "法案 + 은",
+     "하원을": "下院 + 을",
+     "통과했지만": "通过 + 했지만",
+     "상원에서": "上院 + 에서",
+     "부결되었다": "否决 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "bill 多义",
+      "d": "bill = ①法案 ②账单 ③钞票（美）。",
+      "ex": [
+       {
+        "en": "Can I have the bill, please?",
+        "zh": "请给我账单。",
+        "ko": "계산서 주세요."
+       },
+       {
+        "en": "He paid with a ten-dollar bill.",
+        "zh": "他用一张十美元钞票付款。",
+        "ko": "그는 10달러 지폐로 계산했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He served in the Senate for years.",
+    "src": "",
+    "zh": "他在参议院任职多年。",
+    "ko": "그는 수년간 상원 의원을 지냈다.",
+    "g": {
+     "served": "v. 任职（过去式）| 지냈다",
+     "senate": "n. 参议院 | 상원 의원",
+     "years": "n. 年（复数）| 수년간"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "수년간": "数年间",
+     "상원": "上院",
+     "의원을": "议员 + 을",
+     "지냈다": "지내다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the US Senate",
+    "zh": "美国参议院",
+    "ko": "미국 상원"
+   }
+  ]
+ },
+ {
+  "w": "conference",
+  "ipa": "/ˈkɒnfərəns/",
+  "pos": "n.",
+  "zh": "会议；研讨会；协商会",
+  "ko": "회의；학회；협의회",
+  "kor": "hakhoe",
+  "mn": {
+   "r": "confer 商讨 + -ence",
+   "d": "attend a conference 参加会议；press/news conference 新闻发布会；video conference 视频会议；in conference 在开会。",
+   "fam": [
+    "meeting 会议",
+    "convention 大会",
+    "seminar 研讨会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Over two thousand scientists attended the international conference on climate.",
+    "src": "雅思风格",
+    "zh": "两千多名科学家出席了这次国际气候会议。",
+    "ko": "2천 명이 넘는 과학자들이 국제 기후 회의에 참석했다.",
+    "g": {
+     "over": "prep. 超过 | 넘는",
+     "two": "num. 两 | 2",
+     "thousand": "num. 千 | 천",
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "attended": "v. 出席（过去式）| 참석했다",
+     "international": "adj. 国际的 | 국제",
+     "conference": "n. 会议 | 회의",
+     "climate": "n. 气候 | 기후"
+    },
+    "kg": {
+     "2천": "两千",
+     "명이": "名 + 이",
+     "넘는": "超过的",
+     "과학자들이": "科学者们 + 이",
+     "국제": "国际",
+     "기후": "气候",
+     "회의에": "会议 + 에",
+     "참석했다": "参席 + 했다"
+    },
+    "gram": [
+     {
+      "t": "attend",
+      "d": "attend + 会议/学校 = 出席（及物，不加 to）。",
+      "ex": [
+       {
+        "en": "She attends a local school.",
+        "zh": "她在本地学校上学。",
+        "ko": "그녀는 동네 학교에 다닌다."
+       },
+       {
+        "en": "The minister held a press conference.",
+        "zh": "部长召开了新闻发布会。",
+        "ko": "장관은 기자 회견을 열었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The conference starts at nine.",
+    "src": "",
+    "zh": "会议九点开始。",
+    "ko": "회의는 9시에 시작한다.",
+    "g": {
+     "conference": "n. 会议 | 회의",
+     "starts": "v. 开始 | 시작한다",
+     "nine": "num. 九 | 9시"
+    },
+    "kg": {
+     "회의는": "会议 + 는",
+     "9시에": "9点 + 에",
+     "시작한다": "开始 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "press conference",
+    "zh": "新闻发布会",
+    "ko": "기자 회견"
+   },
+   {
+    "en": "video conference",
+    "zh": "视频会议",
+    "ko": "화상 회의"
+   }
+  ]
+ },
+ {
+  "w": "meeting",
+  "ipa": "/ˈmiːtɪŋ/",
+  "pos": "n.",
+  "zh": "会议；集会；会面；相遇",
+  "ko": "회의；모임；만남；대면",
+  "kor": "moim",
+  "mn": {
+   "r": "meet 见面 + -ing",
+   "d": "hold/attend a meeting 召开/参加会议；be in a meeting 在开会；a chance meeting 偶遇；meeting point 集合点。",
+   "fam": [
+    "conference 会议",
+    "gathering 聚会",
+    "encounter 相遇"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The meeting dragged on for three hours without reaching any decision.",
+    "src": "雅思风格",
+    "zh": "会议拖了三个小时，却没达成任何决定。",
+    "ko": "회의는 아무 결정도 내리지 못한 채 세 시간이나 질질 끌었다.",
+    "g": {
+     "meeting": "n. 会议 | 회의",
+     "dragged": "v. 拖延（drag on）| 질질 끌었다",
+     "three": "num. 三 | 세",
+     "hours": "n. 小时（复数）| 시간이나",
+     "without": "prep. 没有 | 못한 채",
+     "reaching": "v. 达成（动名词）| 내리지",
+     "any": "det. 任何 | 아무",
+     "decision": "n. 决定 | 결정"
+    },
+    "kg": {
+     "회의는": "会议 + 는",
+     "아무": "任何",
+     "결정도": "决定 + 도",
+     "내리지": "내리다 + 지",
+     "못한": "没能的",
+     "채": "状态",
+     "세": "三",
+     "시간이나": "时间 + 이나",
+     "질질": "拖拖拉拉",
+     "끌었다": "끌다 过去式"
+    },
+    "gram": [
+     {
+      "t": "drag on",
+      "d": "drag on = （令人厌烦地）拖延、拖长。",
+      "ex": [
+       {
+        "en": "The war dragged on for years.",
+        "zh": "战争拖了好几年。",
+        "ko": "전쟁은 수년간 질질 끌었다."
+       },
+       {
+        "en": "Sorry, she's in a meeting.",
+        "zh": "抱歉，她在开会。",
+        "ko": "죄송하지만 그녀는 회의 중입니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's arrange a meeting.",
+    "src": "",
+    "zh": "我们安排一次会面吧。",
+    "ko": "만날 약속을 잡자.",
+    "g": {
+     "arrange": "v. 安排 | 잡자",
+     "meeting": "n. 会面 | 만날 약속"
+    },
+    "kg": {
+     "만날": "见面 + ㄹ",
+     "약속을": "约束 + 을",
+     "잡자": "잡다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hold a meeting",
+    "zh": "召开会议",
+    "ko": "회의를 열다"
+   },
+   {
+    "en": "in a meeting",
+    "zh": "在开会",
+    "ko": "회의 중"
+   }
+  ]
+ },
+ {
+  "w": "headquarters",
+  "ipa": "/ˌhedˈkwɔːtəz/",
+  "pos": "n.",
+  "zh": "总部；总公司；司令部",
+  "ko": "본사；본부；사령부",
+  "kor": "bonsa",
+  "mn": {
+   "r": "head 首 + quarters 住处",
+   "d": "单复同形，缩写 HQ。the company's headquarters 公司总部；be headquartered in 总部设在……",
+   "fam": [
+    "head office 总公司",
+    "base 基地",
+    "centre 中心"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The tech giant is headquartered in California but has offices worldwide.",
+    "src": "雅思风格",
+    "zh": "这家科技巨头总部设在加州，但在全球设有办事处。",
+    "ko": "그 기술 대기업은 캘리포니아에 본사를 두고 있지만 전 세계에 지사가 있다.",
+    "g": {
+     "tech": "n. 科技 | 기술",
+     "giant": "n. 巨头 | 대기업",
+     "headquartered": "v. 总部设在（过去分词）| 본사를 두고",
+     "california": "n. 加州 | 캘리포니아",
+     "offices": "n. 办事处（复数）| 지사",
+     "worldwide": "adv. 全球 | 전 세계에"
+    },
+    "kg": {
+     "그": "那个",
+     "기술": "技术",
+     "대기업은": "大企业 + 은",
+     "캘리포니아에": "加州 + 에",
+     "본사를": "本社 + 를",
+     "두고": "두다 + 고",
+     "있지만": "있다 + 지만",
+     "전": "全",
+     "세계에": "世界 + 에",
+     "지사가": "支社 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "be based / headquartered in",
+      "d": "be based/headquartered in = 总部（基地）设在……",
+      "ex": [
+       {
+        "en": "The firm is based in Seoul.",
+        "zh": "这家公司总部在首尔。",
+        "ko": "그 회사는 서울에 본사가 있다."
+       },
+       {
+        "en": "The headquarters is/are in London.",
+        "zh": "总部在伦敦。",
+        "ko": "본부는 런던에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "jiman",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I work at the company headquarters.",
+    "src": "",
+    "zh": "我在公司总部工作。",
+    "ko": "나는 회사 본사에서 일한다.",
+    "g": {
+     "work": "v. 工作 | 일한다",
+     "company": "n. 公司 | 회사",
+     "headquarters": "n. 总部 | 본사"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "회사": "公司",
+     "본사에서": "本社 + 에서",
+     "일한다": "工作"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "company headquarters",
+    "zh": "公司总部",
+    "ko": "회사 본사"
+   },
+   {
+    "en": "police headquarters",
+    "zh": "警察总部",
+    "ko": "경찰 본부"
+   }
+  ]
+ },
+ {
+  "w": "behalf",
+  "ipa": "/bɪˈhɑːf/",
+  "pos": "n.",
+  "zh": "代表；利益",
+  "ko": "대신；（~을）대표하여；이익",
+  "kor": "daepyo",
+  "mn": {
+   "r": "be- + half“一边”",
+   "d": "只用于短语：on behalf of sb / on sb's behalf 代表某人；为了某人的利益。",
+   "fam": [
+    "in the name of 以……名义",
+    "for 为了",
+    "representing 代表"
+   ]
+  },
+  "ex": [
+   {
+    "en": "On behalf of everyone here, I would like to thank you for your hard work.",
+    "src": "雅思风格",
+    "zh": "我谨代表在场所有人，感谢你的辛勤付出。",
+    "ko": "여기 계신 모든 분들을 대표해 여러분의 노고에 감사드립니다.",
+    "g": {
+     "behalf": "n. 代表（on behalf of）| 대표해",
+     "everyone": "pron. 每个人 | 모든 분들",
+     "here": "adv. 这里 | 여기",
+     "would": "aux. 愿意 | ~",
+     "like": "v. 想要 | ~",
+     "thank": "v. 感谢 | 감사드립니다",
+     "hard": "adj. 辛苦的 | 노고",
+     "work": "n. 工作 | 노고"
+    },
+    "kg": {
+     "여기": "这里",
+     "계신": "在的（敬语）",
+     "모든": "所有",
+     "분들을": "各位 + 을",
+     "대표해": "代表 + 해",
+     "여러분의": "各位 + 의",
+     "노고에": "劳苦 + 에",
+     "감사드립니다": "感谢（敬语）"
+    },
+    "gram": [
+     {
+      "t": "on behalf of",
+      "d": "on behalf of sb = on sb's behalf = 代表某人。",
+      "ex": [
+       {
+        "en": "I'm calling on behalf of Mr Kim.",
+        "zh": "我代表金先生打电话。",
+        "ko": "김 선생님을 대신해 전화드립니다."
+       },
+       {
+        "en": "Don't worry on my behalf.",
+        "zh": "别为我担心。",
+        "ko": "나 때문에 걱정하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "hamnida",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "She spoke on my behalf.",
+    "src": "",
+    "zh": "她代表我发言。",
+    "ko": "그녀가 나를 대신해 말했다.",
+    "g": {
+     "spoke": "v. 发言（speak 过去式）| 말했다",
+     "my": "pron. 我的 | 나를",
+     "behalf": "n. 代表 | 대신해"
+    },
+    "kg": {
+     "그녀가": "她 + 가",
+     "나를": "我 + 를",
+     "대신해": "代身 + 해",
+     "말했다": "말하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on behalf of",
+    "zh": "代表",
+    "ko": "~을 대표하여"
+   }
+  ]
+ },
+ {
+  "w": "police",
+  "ipa": "/pəˈliːs/",
+  "pos": "n./v.",
+  "zh": "警察；警方；维持治安；监管",
+  "ko": "경찰；치안을 유지하다；감시하다",
+  "kor": "gyeongchal",
+  "mn": {
+   "r": "希腊语 polis“城邦”（同 policy, politics）",
+   "d": "集合名词作复数：The police are... ；police officer 警察；police station 警察局；call the police 报警；police the streets 巡逻街道。",
+   "fam": [
+    "officer 警官",
+    "cop 警察（口）",
+    "patrol 巡逻"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The police are appealing for witnesses to come forward with information.",
+    "src": "雅思风格",
+    "zh": "警方呼吁目击者提供信息。",
+    "ko": "경찰은 목격자들에게 정보를 제공해 달라고 호소하고 있다.",
+    "g": {
+     "police": "n. 警方 | 경찰",
+     "appealing": "v. 呼吁（现在分词）| 호소하고 있다",
+     "witnesses": "n. 目击者（复数）| 목격자들",
+     "come": "v. 来 | ~",
+     "forward": "adv. 向前（come forward 主动站出来）| 제공해",
+     "information": "n. 信息 | 정보"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "목격자들에게": "目击者们 + 에게",
+     "정보를": "情报 + 를",
+     "제공해": "提供 + 해",
+     "달라고": "请求 + 고",
+     "호소하고": "呼诉 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "the police + 复数谓语",
+      "d": "the police/people/cattle 作主语时谓语用复数。",
+      "ex": [
+       {
+        "en": "The police have arrested him.",
+        "zh": "警方已逮捕了他。",
+        "ko": "경찰이 그를 체포했다."
+       },
+       {
+        "en": "Call the police!",
+        "zh": "报警！",
+        "ko": "경찰을 불러!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "dago",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Who polices the internet?",
+    "src": "",
+    "zh": "谁来监管互联网？",
+    "ko": "누가 인터넷을 감시하나?",
+    "g": {
+     "who": "pron. 谁 | 누가",
+     "polices": "v. 监管 | 감시하나",
+     "internet": "n. 互联网 | 인터넷"
+    },
+    "kg": {
+     "누가": "谁 + 가",
+     "인터넷을": "互联网 + 을",
+     "감시하나": "监视 + 하나"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "police officer",
+    "zh": "警察",
+    "ko": "경찰관"
+   },
+   {
+    "en": "call the police",
+    "zh": "报警",
+    "ko": "경찰에 신고하다"
+   }
+  ]
+ },
+ {
+  "w": "statesman",
+  "ipa": "/ˈsteɪtsmən/",
+  "pos": "n.",
+  "zh": "政治家；国务活动家",
+  "ko": "정치가；（존경받는）정치 지도자",
+  "kor": "jeongchiga",
+  "mn": {
+   "r": "state's 国家的 + man",
+   "d": "褒义，区别于 politician（中性/贬义的政客）。elder statesman 元老；statesmanship 政治才能。",
+   "fam": [
+    "leader 领袖",
+    "politician 政客",
+    "diplomat 外交家"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He is remembered as a great statesman who put his country before his party.",
+    "src": "雅思风格",
+    "zh": "他被人们铭记为一位把国家置于党派之上的伟大政治家。",
+    "ko": "그는 당보다 나라를 우선시한 위대한 정치가로 기억된다.",
+    "g": {
+     "remembered": "v. 铭记（过去分词）| 기억된다",
+     "great": "adj. 伟大的 | 위대한",
+     "statesman": "n. 政治家 | 정치가",
+     "put": "v. 置于 | 우선시한",
+     "his": "pron. 他的 | ~",
+     "country": "n. 国家 | 나라",
+     "before": "prep. 优先于 | ~보다",
+     "party": "n. 政党 | 당"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "당보다": "党 + 보다",
+     "나라를": "国家 + 를",
+     "우선시한": "优先视 + 한",
+     "위대한": "伟大的",
+     "정치가로": "政治家 + 로",
+     "기억된다": "记忆 + 된다"
+    },
+    "gram": [
+     {
+      "t": "put A before B",
+      "d": "put A before/above B = 把 A 看得比 B 重要。",
+      "ex": [
+       {
+        "en": "She puts her family before her career.",
+        "zh": "她把家庭看得比事业重。",
+        "ko": "그녀는 일보다 가족을 우선시한다."
+       },
+       {
+        "en": "Statesmen think of the next generation.",
+        "zh": "政治家考虑下一代。",
+        "ko": "정치가는 다음 세대를 생각한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Mandela was a true statesman.",
+    "src": "",
+    "zh": "曼德拉是真正的政治家。",
+    "ko": "만델라는 진정한 정치가였다.",
+    "g": {
+     "mandela": "n. 曼德拉 | 만델라",
+     "true": "adj. 真正的 | 진정한",
+     "statesman": "n. 政治家 | 정치가였다"
+    },
+    "kg": {
+     "만델라는": "曼德拉 + 는",
+     "진정한": "真正的",
+     "정치가였다": "政治家 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "elder statesman",
+    "zh": "元老",
+    "ko": "원로 정치가"
+   }
+  ]
+ },
+ {
+  "w": "mayor",
+  "ipa": "/meə(r)/",
+  "pos": "n.",
+  "zh": "市长；镇长",
+  "ko": "시장",
+  "kor": "sijang",
+  "mn": {
+   "r": "拉丁语 major“更大的”",
+   "d": "the Mayor of London 伦敦市长；run for mayor 竞选市长；mayoral election 市长选举。",
+   "fam": [
+    "governor 州长",
+    "official 官员",
+    "councillor 议员"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The mayor promised to tackle traffic congestion in the city centre.",
+    "src": "雅思风格",
+    "zh": "市长承诺解决市中心交通拥堵问题。",
+    "ko": "시장은 도심의 교통 체증을 해결하겠다고 약속했다.",
+    "g": {
+     "mayor": "n. 市长 | 시장",
+     "promised": "v. 承诺（过去式）| 약속했다",
+     "tackle": "v. 解决 | 해결하겠다고",
+     "traffic": "n. 交通 | 교통",
+     "congestion": "n. 拥堵 | 체증",
+     "city": "n. 城市 | 도",
+     "centre": "n. 中心 | 심"
+    },
+    "kg": {
+     "시장은": "市长 + 은",
+     "도심의": "都心 + 의",
+     "교통": "交通",
+     "체증을": "滞症 + 을",
+     "해결하겠다고": "解决 + 하겠다고",
+     "약속했다": "约束 + 했다"
+    },
+    "gram": [
+     {
+      "t": "tackle",
+      "d": "tackle a problem/issue = 着手解决（问题）。",
+      "ex": [
+       {
+        "en": "We must tackle climate change.",
+        "zh": "我们必须应对气候变化。",
+        "ko": "우리는 기후 변화에 대처해야 한다."
+       },
+       {
+        "en": "How should we tackle crime?",
+        "zh": "我们该如何应对犯罪？",
+        "ko": "범죄에 어떻게 대처해야 할까?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "gess",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The mayor opened the new park.",
+    "src": "",
+    "zh": "市长为新公园揭幕。",
+    "ko": "시장이 새 공원을 개장했다.",
+    "g": {
+     "mayor": "n. 市长 | 시장",
+     "opened": "v. 开放（过去式）| 개장했다",
+     "new": "adj. 新的 | 새",
+     "park": "n. 公园 | 공원"
+    },
+    "kg": {
+     "시장이": "市长 + 이",
+     "새": "新",
+     "공원을": "公园 + 을",
+     "개장했다": "开场 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "run for mayor",
+    "zh": "竞选市长",
+    "ko": "시장에 출마하다"
+   }
+  ]
+ },
+ {
+  "w": "service",
+  "ipa": "/ˈsɜːvɪs/",
+  "pos": "n./v.",
+  "zh": "服务；公共事业；（车辆）保养；礼拜仪式；（网球）发球；维修",
+  "ko": "서비스；공공 사업；정비；예배；서브；정비하다",
+  "kor": "seobiseu",
+  "mn": {
+   "r": "serve 服务 + -ice",
+   "d": "customer service 客服；public services 公共服务；the health service 医疗服务；military service 兵役；have the car serviced 给车做保养；service charge 服务费。",
+   "fam": [
+    "assistance 帮助",
+    "maintenance 保养",
+    "duty 职责"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In Korea, all able-bodied men must complete around two years of military service.",
+    "src": "雅思风格",
+    "zh": "在韩国，所有身体健全的男性都必须服大约两年兵役。",
+    "ko": "한국에서는 신체 건강한 모든 남성이 약 2년간 군 복무를 마쳐야 한다.",
+    "g": {
+     "korea": "n. 韩国 | 한국",
+     "all": "det. 所有 | 모든",
+     "able-bodied": "adj. 身体健全的 | 신체 건강한",
+     "men": "n. 男性 | 남성",
+     "must": "aux. 必须 | ~야 한다",
+     "complete": "v. 完成 | 마쳐야",
+     "around": "adv. 大约 | 약",
+     "two": "num. 两 | 2",
+     "years": "n. 年（复数）| 년간",
+     "military": "adj. 军事的 | 군",
+     "service": "n. 服务；服役 | 복무"
+    },
+    "kg": {
+     "한국에서는": "韩国 + 에서는",
+     "신체": "身体",
+     "건강한": "健康的",
+     "모든": "所有",
+     "남성이": "男性 + 이",
+     "약": "约",
+     "2년간": "两年间",
+     "군": "军",
+     "복무를": "服务 + 를",
+     "마쳐야": "마치다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "have sth done",
+      "d": "have/get sth done = 让别人做某事（如 have the car serviced 给车做保养）。",
+      "ex": [
+       {
+        "en": "I need to get my car serviced.",
+        "zh": "我需要给车做保养。",
+        "ko": "차를 정비 받아야 한다."
+       },
+       {
+        "en": "She had her hair cut.",
+        "zh": "她剪了头发。",
+        "ko": "그녀는 머리를 잘랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The service here is excellent.",
+    "src": "",
+    "zh": "这里的服务很好。",
+    "ko": "이곳 서비스는 훌륭하다.",
+    "g": {
+     "service": "n. 服务 | 서비스",
+     "here": "adv. 这里 | 이곳",
+     "excellent": "adj. 极好的 | 훌륭하다"
+    },
+    "kg": {
+     "이곳": "这里",
+     "서비스는": "服务 + 는",
+     "훌륭하다": "出色"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "customer service",
+    "zh": "客户服务",
+    "ko": "고객 서비스"
+   },
+   {
+    "en": "military service",
+    "zh": "兵役",
+    "ko": "병역"
+   }
+  ]
+ },
+ {
+  "w": "office",
+  "ipa": "/ˈɒfɪs/",
+  "pos": "n.",
+  "zh": "办公室；办事处；职务；公职；（政府）部门",
+  "ko": "사무실；사무소；직책；공직；（정부）부서",
+  "kor": "samusil",
+  "mn": {
+   "r": "拉丁语 officium“职责”",
+   "d": "head office 总部；box office 售票处/票房；take office 就职；in office 在任；run for office 竞选公职；official 官员/官方的。",
+   "fam": [
+    "workplace 工作场所",
+    "post 职位",
+    "bureau 局"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Since taking office last year, the president has focused on the economy.",
+    "src": "雅思风格",
+    "zh": "自去年就职以来，总统一直专注于经济。",
+    "ko": "작년에 취임한 이후 대통령은 경제에 집중해 왔다.",
+    "g": {
+     "since": "prep. 自从 | 이후",
+     "taking": "v. 就任（take office）| 취임한",
+     "office": "n. 职位 | 취임",
+     "last": "adj. 上一个 | 작년",
+     "year": "n. 年 | 년",
+     "president": "n. 总统 | 대통령",
+     "focused": "v. 专注（过去分词）| 집중해 왔다",
+     "economy": "n. 经济 | 경제"
+    },
+    "kg": {
+     "작년에": "昨年 + 에",
+     "취임한": "就任 + 한",
+     "이후": "以后",
+     "대통령은": "大统领 + 은",
+     "경제에": "经济 + 에",
+     "집중해": "集中 + 해",
+     "왔다": "오다 过去式"
+    },
+    "gram": [
+     {
+      "t": "take office / in office",
+      "d": "take office 就职；in office 在任；leave office 卸任。",
+      "ex": [
+       {
+        "en": "He was in office for eight years.",
+        "zh": "他在任八年。",
+        "ko": "그는 8년간 재임했다."
+       },
+       {
+        "en": "The film did well at the box office.",
+        "zh": "这部电影票房很好。",
+        "ko": "그 영화는 흥행에 성공했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I'm still at the office.",
+    "src": "",
+    "zh": "我还在办公室。",
+    "ko": "나 아직 사무실이야.",
+    "g": {
+     "still": "adv. 仍然 | 아직",
+     "office": "n. 办公室 | 사무실"
+    },
+    "kg": {
+     "나": "我",
+     "아직": "还",
+     "사무실이야": "事务室 + 이야"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take office",
+    "zh": "就职",
+    "ko": "취임하다"
+   },
+   {
+    "en": "box office",
+    "zh": "票房",
+    "ko": "매표소；흥행"
+   }
+  ]
+ },
+ {
+  "w": "bureau",
+  "ipa": "/ˈbjʊərəʊ/",
+  "pos": "n.",
+  "zh": "局；处；办事处；（美）五斗柜；（英）写字台",
+  "ko": "국；사무국；안내소；서랍장",
+  "kor": "guk",
+  "mn": {
+   "r": "法语 bureau“写字台”",
+   "d": "复数 bureaus/bureaux。the Federal Bureau of Investigation (FBI) 联邦调查局；travel bureau 旅行社；weather bureau 气象局。",
+   "fam": [
+    "agency 机构",
+    "office 办事处",
+    "department 部门"
+   ]
+  },
+  "ex": [
+   {
+    "en": "According to the weather bureau, heavy rain is expected throughout the weekend.",
+    "src": "雅思风格",
+    "zh": "据气象局称，整个周末预计有大雨。",
+    "ko": "기상청에 따르면 주말 내내 폭우가 예상된다.",
+    "g": {
+     "according": "adv. 根据（according to）| 따르면",
+     "weather": "n. 天气 | 기상",
+     "bureau": "n. 局 | 청",
+     "heavy": "adj. 大的 | 폭",
+     "rain": "n. 雨 | 우",
+     "expected": "v. 预计（过去分词）| 예상된다",
+     "throughout": "prep. 贯穿 | 내내",
+     "weekend": "n. 周末 | 주말"
+    },
+    "kg": {
+     "기상청에": "气象厅 + 에",
+     "따르면": "根据",
+     "주말": "周末",
+     "내내": "一直",
+     "폭우가": "暴雨 + 가",
+     "예상된다": "预想 + 된다"
+    },
+    "gram": [
+     {
+      "t": "according to",
+      "d": "according to + 来源 = 根据……（不可用于自己：×according to me）。",
+      "ex": [
+       {
+        "en": "According to the report, sales rose.",
+        "zh": "据报告，销售额上升了。",
+        "ko": "보고서에 따르면 매출이 늘었다."
+       },
+       {
+        "en": "Everything went according to plan.",
+        "zh": "一切按计划进行。",
+        "ko": "모든 것이 계획대로 진행됐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "doeda",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Ask at the tourist bureau.",
+    "src": "",
+    "zh": "去旅游咨询处问问。",
+    "ko": "관광 안내소에 물어봐.",
+    "g": {
+     "ask": "v. 询问 | 물어봐",
+     "tourist": "n. 游客 | 관광",
+     "bureau": "n. 办事处 | 안내소"
+    },
+    "kg": {
+     "관광": "观光",
+     "안내소에": "案内所 + 에",
+     "물어봐": "问问看"
+    },
+    "gram": [],
+    "kgr": [
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "weather bureau",
+    "zh": "气象局",
+    "ko": "기상청"
+   },
+   {
+    "en": "travel bureau",
+    "zh": "旅行社",
+    "ko": "여행사"
+   }
+  ]
+ },
+ {
+  "w": "department",
+  "ipa": "/dɪˈpɑːtmənt/",
+  "pos": "n.",
+  "zh": "部门；系；（政府）部；（商场）专柜",
+  "ko": "부서；학과；（정부）부；매장",
+  "kor": "buseo",
+  "mn": {
+   "r": "depart 分开 + -ment",
+   "d": "department store 百货商店；the English department 英语系；Department of Health 卫生部；sales department 销售部；HR department 人力资源部。",
+   "fam": [
+    "division 部门",
+    "section 科",
+    "ministry 部"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She was promoted to head of the marketing department after only two years.",
+    "src": "雅思风格",
+    "zh": "仅仅两年后，她就被提拔为市场部主管。",
+    "ko": "그녀는 불과 2년 만에 마케팅 부서장으로 승진했다.",
+    "g": {
+     "promoted": "v. 提拔（过去分词）| 승진했다",
+     "head": "n. 主管 | 장",
+     "marketing": "n. 市场营销 | 마케팅",
+     "department": "n. 部门 | 부서",
+     "after": "prep. 在……之后 | 만에",
+     "only": "adv. 仅仅 | 불과",
+     "two": "num. 两 | 2",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "불과": "不过",
+     "2년": "两年",
+     "만에": "之后",
+     "마케팅": "营销",
+     "부서장으로": "部署长 + 으로",
+     "승진했다": "升进 + 했다"
+    },
+    "gram": [
+     {
+      "t": "be promoted to",
+      "d": "be promoted to + 职位 = 晋升为……",
+      "ex": [
+       {
+        "en": "He was promoted to manager.",
+        "zh": "他被提升为经理。",
+        "ko": "그는 매니저로 승진했다."
+       },
+       {
+        "en": "Let's go to the department store.",
+        "zh": "我们去百货商店吧。",
+        "ko": "백화점에 가자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Which department do you work in?",
+    "src": "",
+    "zh": "你在哪个部门工作？",
+    "ko": "어느 부서에서 일하세요?",
+    "g": {
+     "which": "det. 哪个 | 어느",
+     "department": "n. 部门 | 부서",
+     "work": "v. 工作 | 일하세요"
+    },
+    "kg": {
+     "어느": "哪个",
+     "부서에서": "部署 + 에서",
+     "일하세요": "工作（敬语）"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "department store",
+    "zh": "百货商店",
+    "ko": "백화점"
+   },
+   {
+    "en": "sales department",
+    "zh": "销售部",
+    "ko": "영업부"
+   }
+  ]
+ },
+ {
+  "w": "administration",
+  "ipa": "/ədˌmɪnɪˈstreɪʃn/",
+  "pos": "n.",
+  "zh": "管理；行政；（美）政府；（药物）施用",
+  "ko": "관리；행정；（미）행정부；투여",
+  "kor": "haengjeong",
+  "mn": {
+   "r": "administer 管理 + -ation",
+   "d": "business administration 工商管理（MBA）；the Biden administration 拜登政府；administrative 行政的；administrator 管理员。",
+   "fam": [
+    "management 管理",
+    "government 政府",
+    "bureaucracy 官僚机构"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Too much of the hospital's budget is spent on administration rather than patient care.",
+    "src": "雅思风格",
+    "zh": "医院太多预算花在行政上，而不是病人护理上。",
+    "ko": "병원 예산의 너무 많은 부분이 환자 치료가 아닌 행정에 쓰인다.",
+    "g": {
+     "too": "adv. 太 | 너무",
+     "much": "pron. 多 | 많은 부분",
+     "hospital's": "n. 医院的 | 병원",
+     "budget": "n. 预算 | 예산",
+     "spent": "v. 花费（过去分词）| 쓰인다",
+     "administration": "n. 行政 | 행정",
+     "rather": "adv. 而不是（rather than）| 아닌",
+     "patient": "n. 病人 | 환자",
+     "care": "n. 护理 | 치료"
+    },
+    "kg": {
+     "병원": "病院",
+     "예산의": "预算 + 의",
+     "너무": "太",
+     "많은": "多的",
+     "부분이": "部分 + 이",
+     "환자": "患者",
+     "치료가": "治疗 + 가",
+     "아닌": "不是的",
+     "행정에": "行政 + 에",
+     "쓰인다": "쓰이다"
+    },
+    "gram": [
+     {
+      "t": "rather than",
+      "d": "A rather than B = 是 A 而不是 B（连接平行成分）。",
+      "ex": [
+       {
+        "en": "I'd walk rather than drive.",
+        "zh": "我宁愿走路也不开车。",
+        "ko": "나는 운전하기보다 걷겠다."
+       },
+       {
+        "en": "She studied business administration.",
+        "zh": "她学的是工商管理。",
+        "ko": "그녀는 경영학을 공부했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The new administration took power.",
+    "src": "",
+    "zh": "新政府上台了。",
+    "ko": "새 행정부가 출범했다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "administration": "n. 政府 | 행정부",
+     "took": "v. 取得（take 过去式）| 출범했다",
+     "power": "n. 权力 | 출범"
+    },
+    "kg": {
+     "새": "新",
+     "행정부가": "行政府 + 가",
+     "출범했다": "出帆 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "business administration",
+    "zh": "工商管理",
+    "ko": "경영학"
+   },
+   {
+    "en": "the administration",
+    "zh": "（美）政府",
+    "ko": "행정부"
+   }
+  ]
+ },
+ {
+  "w": "dominate",
+  "ipa": "/ˈdɒmɪneɪt/",
+  "pos": "v.",
+  "zh": "支配；主宰；在……中占首要地位；俯视",
+  "ko": "지배하다；장악하다；우세하다；내려다보다",
+  "kor": "jibae",
+  "mn": {
+   "r": "拉丁语 dominus“主人”",
+   "d": "dominate the market 主导市场；dominate the conversation 主导谈话；dominant 占优势的；domination 统治；dominance 支配地位。",
+   "fam": [
+    "control 控制",
+    "rule 统治",
+    "prevail 占优势"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A handful of tech companies dominate the global smartphone market.",
+    "src": "雅思风格",
+    "zh": "少数几家科技公司主导着全球智能手机市场。",
+    "ko": "소수의 기술 기업이 세계 스마트폰 시장을 장악하고 있다.",
+    "g": {
+     "handful": "n. 少数（a handful of）| 소수의",
+     "tech": "n. 科技 | 기술",
+     "companies": "n. 公司（复数）| 기업",
+     "dominate": "v. 主导 | 장악하고 있다",
+     "global": "adj. 全球的 | 세계",
+     "smartphone": "n. 智能手机 | 스마트폰",
+     "market": "n. 市场 | 시장"
+    },
+    "kg": {
+     "소수의": "少数 + 의",
+     "기술": "技术",
+     "기업이": "企业 + 이",
+     "세계": "世界",
+     "스마트폰": "智能手机",
+     "시장을": "市场 + 을",
+     "장악하고": "掌握 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "a handful of",
+      "d": "a handful of = 少数、一小撮。",
+      "ex": [
+       {
+        "en": "Only a handful of people came.",
+        "zh": "只来了几个人。",
+        "ko": "몇 사람만 왔다."
+       },
+       {
+        "en": "The castle dominates the town.",
+        "zh": "城堡俯视着小镇。",
+        "ko": "그 성은 마을을 내려다보고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "He tends to dominate discussions.",
+    "src": "",
+    "zh": "他往往主导讨论。",
+    "ko": "그는 토론을 독차지하는 경향이 있다.",
+    "g": {
+     "tends": "v. 倾向于 | 경향이 있다",
+     "dominate": "v. 主导 | 독차지하는",
+     "discussions": "n. 讨论（复数）| 토론"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "토론을": "讨论 + 을",
+     "독차지하는": "独占 + 하는",
+     "경향이": "倾向 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "gyeonghyang",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "dominate the market",
+    "zh": "主导市场",
+    "ko": "시장을 장악하다"
+   },
+   {
+    "en": "dominant position",
+    "zh": "主导地位",
+    "ko": "지배적 위치"
+   }
+  ]
+ },
+ {
+  "w": "power",
+  "ipa": "/ˈpaʊə(r)/",
+  "pos": "n./v.",
+  "zh": "权力；力量；能力；电力；强国；为……提供动力",
+  "ko": "권력；힘；능력；전력；강대국；동력을 공급하다",
+  "kor": "gwollyeok",
+  "mn": {
+   "r": "古法语 poeir“能够”",
+   "d": "come to power 上台；in power 执政；power cut 停电；solar power 太阳能；world power 世界强国；powered by 由……驱动；powerful 强大的。",
+   "fam": [
+    "authority 权力",
+    "energy 能源",
+    "strength 力量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The factory is powered entirely by solar energy.",
+    "src": "雅思风格",
+    "zh": "这家工厂完全由太阳能供电。",
+    "ko": "그 공장은 전적으로 태양 에너지로 가동된다.",
+    "g": {
+     "factory": "n. 工厂 | 공장",
+     "powered": "v. 提供动力（过去分词）| 가동된다",
+     "entirely": "adv. 完全地 | 전적으로",
+     "solar": "adj. 太阳的 | 태양",
+     "energy": "n. 能源 | 에너지"
+    },
+    "kg": {
+     "그": "那个",
+     "공장은": "工厂 + 은",
+     "전적으로": "全然地",
+     "태양": "太阳",
+     "에너지로": "能源 + 로",
+     "가동된다": "稼动 + 된다"
+    },
+    "gram": [
+     {
+      "t": "come to power",
+      "d": "come to/take power 掌权；in power 执政中。",
+      "ex": [
+       {
+        "en": "The party came to power in 2017.",
+        "zh": "该党 2017 年上台。",
+        "ko": "그 당은 2017년에 집권했다."
+       },
+       {
+        "en": "There was a power cut last night.",
+        "zh": "昨晚停电了。",
+        "ko": "어젯밤에 정전이 됐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Knowledge is power.",
+    "src": "",
+    "zh": "知识就是力量。",
+    "ko": "아는 것이 힘이다.",
+    "g": {
+     "knowledge": "n. 知识 | 아는 것이",
+     "power": "n. 力量 | 힘이다"
+    },
+    "kg": {
+     "아는": "知道的",
+     "것이": "事 + 이",
+     "힘이다": "力量 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_geot",
+     "p_subj",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "come to power",
+    "zh": "上台",
+    "ko": "집권하다"
+   },
+   {
+    "en": "power cut",
+    "zh": "停电",
+    "ko": "정전"
+   }
+  ]
+ },
+ {
+  "w": "influence",
+  "ipa": "/ˈɪnfluəns/",
+  "pos": "n./v.",
+  "zh": "影响；影响力；有影响的人/物；影响",
+  "ko": "영향；영향력；영향을 주는 사람；영향을 미치다",
+  "kor": "yeonghyang",
+  "mn": {
+   "r": "拉丁语 in- 入 + fluere 流（流入）",
+   "d": "have an influence on 对……有影响；under the influence (of alcohol) 酒后；influential 有影响力的；influencer 网红。",
+   "fam": [
+    "affect 影响",
+    "impact 影响",
+    "sway 左右"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Social media influencers can strongly influence what young people buy.",
+    "src": "雅思风格",
+    "zh": "社交媒体网红能强烈影响年轻人的消费。",
+    "ko": "소셜 미디어 인플루언서는 젊은이들의 구매에 강한 영향을 미칠 수 있다.",
+    "g": {
+     "social": "adj. 社交的 | 소셜",
+     "media": "n. 媒体 | 미디어",
+     "influencers": "n. 网红（复数）| 인플루언서",
+     "strongly": "adv. 强烈地 | 강한",
+     "influence": "v. 影响 | 영향을 미칠",
+     "young": "adj. 年轻的 | 젊은이들",
+     "people": "n. 人们 | 젊은이들",
+     "buy": "v. 购买 | 구매"
+    },
+    "kg": {
+     "소셜": "社交",
+     "미디어": "媒体",
+     "인플루언서는": "网红 + 는",
+     "젊은이들의": "年轻人们 + 의",
+     "구매에": "购买 + 에",
+     "강한": "强的",
+     "영향을": "影响 + 을",
+     "미칠": "미치다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "have an influence on",
+      "d": "have an influence/effect/impact on = 对……有影响。",
+      "ex": [
+       {
+        "en": "Parents have a huge influence on children.",
+        "zh": "父母对孩子影响巨大。",
+        "ko": "부모는 아이들에게 큰 영향을 준다."
+       },
+       {
+        "en": "He was driving under the influence.",
+        "zh": "他酒后驾车。",
+        "ko": "그는 음주 운전을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "She is a good influence on him.",
+    "src": "",
+    "zh": "她对他有好的影响。",
+    "ko": "그녀는 그에게 좋은 영향을 준다.",
+    "g": {
+     "good": "adj. 好的 | 좋은",
+     "influence": "n. 影响 | 영향을",
+     "him": "pron. 他 | 그에게"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "그에게": "他 + 에게",
+     "좋은": "好的",
+     "영향을": "影响 + 을",
+     "준다": "주다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have an influence on",
+    "zh": "对……有影响",
+    "ko": "~에 영향을 미치다"
+   },
+   {
+    "en": "under the influence",
+    "zh": "酒后",
+    "ko": "음주 상태로"
+   }
+  ]
+ },
+ {
+  "w": "affect",
+  "ipa": "/əˈfekt/",
+  "pos": "v.",
+  "zh": "影响；（疾病）侵袭；感动；假装",
+  "ko": "영향을 미치다；（병이）침범하다；감동시키다；~인 척하다",
+  "kor": "yeonghyang",
+  "mn": {
+   "r": "拉丁语 ad- 向 + facere 做",
+   "d": "affect 动词 / effect 名词（易混）。be badly affected by 受……严重影响；affected areas 受灾地区；affection 喜爱；affective 情感的。",
+   "fam": [
+    "influence 影响",
+    "impact 冲击",
+    "touch 感动"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Thousands of homes were affected by the floods, and many families lost everything.",
+    "src": "雅思风格",
+    "zh": "数千户家庭受洪灾影响，许多家庭失去了一切。",
+    "ko": "수천 가구가 홍수 피해를 입었고 많은 가족이 모든 것을 잃었다.",
+    "g": {
+     "thousands": "n. 数千 | 수천",
+     "homes": "n. 家庭（复数）| 가구",
+     "affected": "v. 影响（过去分词）| 피해를 입었고",
+     "floods": "n. 洪水（复数）| 홍수",
+     "many": "det. 许多 | 많은",
+     "families": "n. 家庭（复数）| 가족",
+     "lost": "v. 失去（lose 过去式）| 잃었다",
+     "everything": "pron. 一切 | 모든 것을"
+    },
+    "kg": {
+     "수천": "数千",
+     "가구가": "家口 + 가",
+     "홍수": "洪水",
+     "피해를": "被害 + 를",
+     "입었고": "입다 + 었고",
+     "많은": "多的",
+     "가족이": "家族 + 이",
+     "모든": "所有",
+     "것을": "事 + 을",
+     "잃었다": "잃다 过去式"
+    },
+    "gram": [
+     {
+      "t": "affect vs effect",
+      "d": "affect v. 影响；effect n. 影响/效果（have an effect on）。",
+      "ex": [
+       {
+        "en": "Smoking affects your health.",
+        "zh": "吸烟影响健康。",
+        "ko": "흡연은 건강에 영향을 준다."
+       },
+       {
+        "en": "Smoking has a bad effect on health.",
+        "zh": "吸烟对健康有害。",
+        "ko": "흡연은 건강에 나쁜 영향을 미친다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "go",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The news deeply affected her.",
+    "src": "",
+    "zh": "这消息让她深受触动。",
+    "ko": "그 소식은 그녀를 깊이 감동시켰다.",
+    "g": {
+     "news": "n. 消息 | 소식",
+     "deeply": "adv. 深深地 | 깊이",
+     "affected": "v. 感动（过去式）| 감동시켰다"
+    },
+    "kg": {
+     "그": "那个",
+     "소식은": "消息 + 은",
+     "그녀를": "她 + 를",
+     "깊이": "深深地",
+     "감동시켰다": "感动 + 시켰다"
+    },
+    "gram": [],
+    "kgr": [
+     "sikida",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "badly affected",
+    "zh": "受严重影响的",
+    "ko": "큰 피해를 입은"
+   },
+   {
+    "en": "affected areas",
+    "zh": "受灾地区",
+    "ko": "피해 지역"
+   }
+  ]
+ },
+ {
+  "w": "importance",
+  "ipa": "/ɪmˈpɔːtns/",
+  "pos": "n.",
+  "zh": "重要性；重要地位",
+  "ko": "중요성；중요한 지위",
+  "kor": "jungyoseong",
+  "mn": {
+   "r": "important 重要的 + -ance",
+   "d": "of great importance 非常重要；attach importance to 重视；stress/emphasise the importance of 强调……的重要性。",
+   "fam": [
+    "significance 意义",
+    "value 价值",
+    "triviality 琐碎"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Parents should teach their children the importance of saving money from a young age.",
+    "src": "雅思风格",
+    "zh": "父母应该从小教孩子存钱的重要性。",
+    "ko": "부모는 어릴 때부터 자녀에게 저축의 중요성을 가르쳐야 한다.",
+    "g": {
+     "parents": "n. 父母（复数）| 부모",
+     "should": "aux. 应该 | ~야 한다",
+     "teach": "v. 教 | 가르쳐야",
+     "children": "n. 孩子 | 자녀",
+     "importance": "n. 重要性 | 중요성",
+     "saving": "v. 存（动名词）| 저축",
+     "money": "n. 钱 | 저축",
+     "young": "adj. 年幼的 | 어릴",
+     "age": "n. 年龄 | 때부터"
+    },
+    "kg": {
+     "부모는": "父母 + 는",
+     "어릴": "小的时候",
+     "때부터": "时 + 부터",
+     "자녀에게": "子女 + 에게",
+     "저축의": "储蓄 + 의",
+     "중요성을": "重要性 + 을",
+     "가르쳐야": "가르치다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "of + 抽象名词 = 形容词",
+      "d": "of importance = important；of great value = very valuable。",
+      "ex": [
+       {
+        "en": "This is of great importance.",
+        "zh": "这非常重要。",
+        "ko": "이것은 매우 중요하다."
+       },
+       {
+        "en": "We attach great importance to safety.",
+        "zh": "我们非常重视安全。",
+        "ko": "우리는 안전을 매우 중시한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Never underestimate the importance of sleep.",
+    "src": "",
+    "zh": "永远不要低估睡眠的重要性。",
+    "ko": "수면의 중요성을 절대 과소평가하지 마라.",
+    "g": {
+     "never": "adv. 永不 | 절대",
+     "underestimate": "v. 低估 | 과소평가하지",
+     "importance": "n. 重要性 | 중요성",
+     "sleep": "n. 睡眠 | 수면"
+    },
+    "kg": {
+     "수면의": "睡眠 + 의",
+     "중요성을": "重要性 + 을",
+     "절대": "绝对",
+     "과소평가하지": "过小评价 + 하지",
+     "마라": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "of great importance",
+    "zh": "非常重要",
+    "ko": "매우 중요한"
+   },
+   {
+    "en": "attach importance to",
+    "zh": "重视",
+    "ko": "~을 중시하다"
+   }
+  ]
+ },
+ {
+  "w": "significance",
+  "ipa": "/sɪɡˈnɪfɪkəns/",
+  "pos": "n.",
+  "zh": "意义；重要性；含义",
+  "ko": "의의；중요성；의미",
+  "kor": "uiui",
+  "mn": {
+   "r": "signify 表示 + -ance",
+   "d": "historical/cultural significance 历史/文化意义；of little significance 无关紧要；significant 重要的、显著的；statistical significance 统计显著性。",
+   "fam": [
+    "importance 重要性",
+    "meaning 意义",
+    "relevance 关联"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The old temple is of great historical and cultural significance to the local people.",
+    "src": "雅思风格",
+    "zh": "这座古庙对当地人具有重大的历史和文化意义。",
+    "ko": "그 오래된 사원은 지역 주민들에게 역사적 문화적으로 큰 의미가 있다.",
+    "g": {
+     "old": "adj. 古老的 | 오래된",
+     "temple": "n. 寺庙 | 사원",
+     "great": "adj. 重大的 | 큰",
+     "historical": "adj. 历史的 | 역사적",
+     "cultural": "adj. 文化的 | 문화적으로",
+     "significance": "n. 意义 | 의미",
+     "local": "adj. 当地的 | 지역",
+     "people": "n. 人们 | 주민들"
+    },
+    "kg": {
+     "그": "那个",
+     "오래된": "古老的",
+     "사원은": "寺院 + 은",
+     "지역": "地域",
+     "주민들에게": "居民们 + 에게",
+     "역사적": "历史的",
+     "문화적으로": "文化的 + 으로",
+     "큰": "大的",
+     "의미가": "意味 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "significant 的用法",
+      "d": "significant = ①重要的 ②（数量）显著的：a significant increase 显著增长。",
+      "ex": [
+       {
+        "en": "There was a significant rise in prices.",
+        "zh": "价格显著上涨。",
+        "ko": "가격이 크게 올랐다."
+       },
+       {
+        "en": "The result has no statistical significance.",
+        "zh": "结果没有统计显著性。",
+        "ko": "그 결과는 통계적 유의성이 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Few understood its significance.",
+    "src": "",
+    "zh": "很少有人理解它的意义。",
+    "ko": "그 의미를 이해한 사람은 거의 없었다.",
+    "g": {
+     "few": "pron. 很少的人 | 거의 없었다",
+     "understood": "v. 理解（过去式）| 이해한",
+     "its": "pron. 它的 | 그",
+     "significance": "n. 意义 | 의미"
+    },
+    "kg": {
+     "그": "那个",
+     "의미를": "意味 + 를",
+     "이해한": "理解 + 한",
+     "사람은": "人 + 은",
+     "거의": "几乎",
+     "없었다": "没有 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "historical significance",
+    "zh": "历史意义",
+    "ko": "역사적 의의"
+   },
+   {
+    "en": "of little significance",
+    "zh": "无关紧要",
+    "ko": "별 의미 없는"
+   }
+  ]
+ },
+ {
+  "w": "organisation",
+  "ipa": "/ˌɔːɡənaɪˈzeɪʃn/",
+  "pos": "n.",
+  "zh": "组织；机构；团体；组织工作；安排",
+  "ko": "조직；기구；단체；조직화；준비",
+  "kor": "jojik",
+  "mn": {
+   "r": "organise 组织 + -ation",
+   "d": "美式 organization。non-profit organisation 非营利组织；the World Health Organisation (WHO) 世卫组织；good organisation 组织得好；organisational skills 组织能力。",
+   "fam": [
+    "institution 机构",
+    "association 协会",
+    "arrangement 安排"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She works for a charity organisation that provides clean water in Africa.",
+    "src": "雅思风格",
+    "zh": "她在一家为非洲提供清洁饮用水的慈善组织工作。",
+    "ko": "그녀는 아프리카에 깨끗한 물을 공급하는 자선 단체에서 일한다.",
+    "g": {
+     "works": "v. 工作 | 일한다",
+     "charity": "n. 慈善 | 자선",
+     "organisation": "n. 组织 | 단체",
+     "provides": "v. 提供 | 공급하는",
+     "clean": "adj. 清洁的 | 깨끗한",
+     "water": "n. 水 | 물",
+     "africa": "n. 非洲 | 아프리카"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "아프리카에": "非洲 + 에",
+     "깨끗한": "干净的",
+     "물을": "水 + 을",
+     "공급하는": "供给 + 하는",
+     "자선": "慈善",
+     "단체에서": "团体 + 에서",
+     "일한다": "工作"
+    },
+    "gram": [
+     {
+      "t": "work for / at / in",
+      "d": "work for + 雇主；work at + 地点；work in + 行业/部门。",
+      "ex": [
+       {
+        "en": "He works for Samsung.",
+        "zh": "他在三星工作。",
+        "ko": "그는 삼성에서 일한다."
+       },
+       {
+        "en": "She works in finance.",
+        "zh": "她在金融业工作。",
+        "ko": "그녀는 금융업에 종사한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The event needs careful organisation.",
+    "src": "",
+    "zh": "这次活动需要精心组织。",
+    "ko": "그 행사는 세심한 준비가 필요하다.",
+    "g": {
+     "event": "n. 活动 | 행사",
+     "needs": "v. 需要 | 필요하다",
+     "careful": "adj. 细心的 | 세심한",
+     "organisation": "n. 组织工作 | 준비"
+    },
+    "kg": {
+     "그": "那个",
+     "행사는": "行事 + 는",
+     "세심한": "细心的",
+     "준비가": "准备 + 가",
+     "필요하다": "必要 + 하다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "non-profit organisation",
+    "zh": "非营利组织",
+    "ko": "비영리 단체"
+   },
+   {
+    "en": "organisational skills",
+    "zh": "组织能力",
+    "ko": "조직 능력"
+   }
+  ]
+ },
+ {
+  "w": "association",
+  "ipa": "/əˌsəʊsiˈeɪʃn/",
+  "pos": "n.",
+  "zh": "协会；联盟；联合；联想；关联",
+  "ko": "협회；연합；교제；연상；관련",
+  "kor": "hyeophoe",
+  "mn": {
+   "r": "associate 联合 + -ation",
+   "d": "in association with 与……合作；a strong association between A and B A 与 B 关系密切；the Football Association 足球协会；associate 同事/联系。",
+   "fam": [
+    "society 协会",
+    "link 关联",
+    "connection 联系"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Studies show a strong association between lack of sleep and poor mental health.",
+    "src": "雅思风格",
+    "zh": "研究表明睡眠不足与心理健康不佳密切相关。",
+    "ko": "연구에 따르면 수면 부족과 정신 건강 악화 사이에는 강한 연관성이 있다.",
+    "g": {
+     "studies": "n. 研究（复数）| 연구",
+     "show": "v. 表明 | 따르면",
+     "strong": "adj. 强的 | 강한",
+     "association": "n. 关联 | 연관성",
+     "between": "prep. 在……之间 | 사이에는",
+     "lack": "n. 缺乏 | 부족",
+     "sleep": "n. 睡眠 | 수면",
+     "poor": "adj. 差的 | 악화",
+     "mental": "adj. 心理的 | 정신",
+     "health": "n. 健康 | 건강"
+    },
+    "kg": {
+     "연구에": "研究 + 에",
+     "따르면": "根据",
+     "수면": "睡眠",
+     "부족과": "不足 + 과",
+     "정신": "精神",
+     "건강": "健康",
+     "악화": "恶化",
+     "사이에는": "之间 + 에는",
+     "강한": "强的",
+     "연관성이": "联关性 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "associate A with B",
+      "d": "associate A with B = 把 A 与 B 联系起来；be associated with 与……有关。",
+      "ex": [
+       {
+        "en": "I associate summer with the beach.",
+        "zh": "我一想到夏天就想到海滩。",
+        "ko": "나는 여름 하면 해변이 떠오른다."
+       },
+       {
+        "en": "Obesity is associated with diabetes.",
+        "zh": "肥胖与糖尿病有关。",
+        "ko": "비만은 당뇨병과 관련이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "p_subj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "He joined a local sports association.",
+    "src": "",
+    "zh": "他加入了当地的体育协会。",
+    "ko": "그는 지역 체육 협회에 가입했다.",
+    "g": {
+     "joined": "v. 加入（过去式）| 가입했다",
+     "local": "adj. 当地的 | 지역",
+     "sports": "n. 体育 | 체육",
+     "association": "n. 协会 | 협회"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "지역": "地域",
+     "체육": "体育",
+     "협회에": "协会 + 에",
+     "가입했다": "加入 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in association with",
+    "zh": "与……合作",
+    "ko": "~와 협력하여"
+   },
+   {
+    "en": "trade association",
+    "zh": "行业协会",
+    "ko": "업계 협회"
+   }
+  ]
+ },
+ {
+  "w": "union",
+  "ipa": "/ˈjuːniən/",
+  "pos": "n.",
+  "zh": "工会；联盟；联合；结合；（国家）联邦",
+  "ko": "노동조합；연합；결합；연방",
+  "kor": "nojo",
+  "mn": {
+   "r": "拉丁语 unus“一”",
+   "d": "trade/labour union 工会；the European Union (EU) 欧盟；student union 学生会；the Soviet Union 苏联；unite 联合。",
+   "fam": [
+    "alliance 联盟",
+    "federation 联邦",
+    "league 联盟"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The union is threatening to strike unless workers receive a pay rise.",
+    "src": "雅思风格",
+    "zh": "工会威胁说如果工人不加薪就罢工。",
+    "ko": "노조는 노동자들의 임금이 인상되지 않으면 파업하겠다고 위협하고 있다.",
+    "g": {
+     "union": "n. 工会 | 노조",
+     "threatening": "v. 威胁（现在分词）| 위협하고 있다",
+     "strike": "v. 罢工 | 파업하겠다고",
+     "unless": "conj. 除非 | ~지 않으면",
+     "workers": "n. 工人（复数）| 노동자들",
+     "receive": "v. 得到 | 인상되지",
+     "pay": "n. 工资 | 임금",
+     "rise": "n. 增加 | 인상"
+    },
+    "kg": {
+     "노조는": "劳组 + 는",
+     "노동자들의": "劳动者们 + 의",
+     "임금이": "赁金 + 이",
+     "인상되지": "引上 + 되지",
+     "않으면": "않다 + 으면",
+     "파업하겠다고": "罢业 + 하겠다고",
+     "위협하고": "威胁 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "unless",
+      "d": "unless = if not（除非；如果不）。",
+      "ex": [
+       {
+        "en": "I won't go unless you come too.",
+        "zh": "除非你也去，否则我不去。",
+        "ko": "너도 가지 않으면 나도 안 가."
+       },
+       {
+        "en": "Unless it rains, we'll play.",
+        "zh": "除非下雨，否则我们就玩。",
+        "ko": "비가 오지 않으면 우리는 경기할 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "ji_anta",
+     "myeon",
+     "dago"
+    ]
+   },
+   {
+    "en": "The UK left the European Union.",
+    "src": "",
+    "zh": "英国脱离了欧盟。",
+    "ko": "영국은 유럽 연합을 탈퇴했다.",
+    "g": {
+     "uk": "n. 英国 | 영국",
+     "left": "v. 离开（leave 过去式）| 탈퇴했다",
+     "european": "adj. 欧洲的 | 유럽",
+     "union": "n. 联盟 | 연합"
+    },
+    "kg": {
+     "영국은": "英国 + 은",
+     "유럽": "欧洲",
+     "연합을": "联合 + 을",
+     "탈퇴했다": "脱退 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "trade union",
+    "zh": "工会",
+    "ko": "노동조합"
+   },
+   {
+    "en": "European Union",
+    "zh": "欧盟",
+    "ko": "유럽 연합"
+   }
+  ]
+ },
+ {
+  "w": "community",
+  "ipa": "/kəˈmjuːnəti/",
+  "pos": "n.",
+  "zh": "社区；社会；群体；共同体；（动植物）群落",
+  "ko": "지역 사회；공동체；집단；군집",
+  "kor": "gongdongche",
+  "mn": {
+   "r": "common 共同的 + -ity",
+   "d": "the local community 当地社区；the international community 国际社会；sense of community 社区归属感；community service 社区服务。",
+   "fam": [
+    "society 社会",
+    "neighbourhood 街坊",
+    "group 群体"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Volunteering is a great way to give back to your local community.",
+    "src": "雅思风格",
+    "zh": "做志愿者是回馈当地社区的好方法。",
+    "ko": "자원봉사는 지역 사회에 보답하는 좋은 방법이다.",
+    "g": {
+     "volunteering": "n. 志愿服务 | 자원봉사",
+     "great": "adj. 很好的 | 좋은",
+     "way": "n. 方法 | 방법이다",
+     "give": "v. 给（give back 回馈）| 보답하는",
+     "back": "adv. 回 | 보답",
+     "local": "adj. 当地的 | 지역",
+     "community": "n. 社区 | 사회"
+    },
+    "kg": {
+     "자원봉사는": "自愿奉仕 + 는",
+     "지역": "地域",
+     "사회에": "社会 + 에",
+     "보답하는": "报答 + 하는",
+     "좋은": "好的",
+     "방법이다": "方法 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a way to do / of doing",
+      "d": "a way to do = a way of doing = ……的方法。",
+      "ex": [
+       {
+        "en": "Reading is a good way to relax.",
+        "zh": "读书是放松的好方法。",
+        "ko": "독서는 휴식하기 좋은 방법이다."
+       },
+       {
+        "en": "There's no way of knowing.",
+        "zh": "无从得知。",
+        "ko": "알 방법이 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "There is a strong sense of community here.",
+    "src": "",
+    "zh": "这里有很强的社区归属感。",
+    "ko": "이곳은 공동체 의식이 강하다.",
+    "g": {
+     "strong": "adj. 强的 | 강하다",
+     "sense": "n. 感觉 | 의식이",
+     "community": "n. 社区 | 공동체",
+     "here": "adv. 这里 | 이곳은"
+    },
+    "kg": {
+     "이곳은": "这里 + 은",
+     "공동체": "共同体",
+     "의식이": "意识 + 이",
+     "강하다": "强"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "local community",
+    "zh": "当地社区",
+    "ko": "지역 사회"
+   },
+   {
+    "en": "international community",
+    "zh": "国际社会",
+    "ko": "국제 사회"
+   }
+  ]
+ },
+ {
+  "w": "consortium",
+  "ipa": "/kənˈsɔːtiəm/",
+  "pos": "n.",
+  "zh": "财团；联合企业；（大学等）联盟",
+  "ko": "컨소시엄；협력단；연합체",
+  "kor": "keonsosieom",
+  "mn": {
+   "r": "拉丁语 consors“共享命运者”",
+   "d": "复数 consortia/consortiums。a consortium of banks 银团；form a consortium 组建财团。",
+   "fam": [
+    "syndicate 财团",
+    "alliance 联盟",
+    "partnership 合伙"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A consortium of five companies won the contract to build the new airport.",
+    "src": "雅思风格",
+    "zh": "由五家公司组成的财团赢得了新机场的建设合同。",
+    "ko": "다섯 개 회사로 구성된 컨소시엄이 신공항 건설 계약을 따냈다.",
+    "g": {
+     "consortium": "n. 财团 | 컨소시엄",
+     "five": "num. 五 | 다섯",
+     "companies": "n. 公司（复数）| 회사",
+     "won": "v. 赢得（win 过去式）| 따냈다",
+     "contract": "n. 合同 | 계약",
+     "build": "v. 建造 | 건설",
+     "new": "adj. 新的 | 신",
+     "airport": "n. 机场 | 공항"
+    },
+    "kg": {
+     "다섯": "五",
+     "개": "个",
+     "회사로": "公司 + 로",
+     "구성된": "构成的",
+     "컨소시엄이": "财团 + 이",
+     "신공항": "新机场",
+     "건설": "建设",
+     "계약을": "契约 + 을",
+     "따냈다": "赢得 过去式"
+    },
+    "gram": [
+     {
+      "t": "win a contract",
+      "d": "win/award a contract = 赢得/授予合同。",
+      "ex": [
+       {
+        "en": "They were awarded the contract.",
+        "zh": "他们获得了合同。",
+        "ko": "그들은 계약을 따냈다."
+       },
+       {
+        "en": "A consortium of banks lent the money.",
+        "zh": "一个银团借出了这笔钱。",
+        "ko": "은행 연합이 돈을 빌려주었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The consortium includes three universities.",
+    "src": "",
+    "zh": "该联盟包括三所大学。",
+    "ko": "그 협력단에는 세 개 대학이 포함되어 있다.",
+    "g": {
+     "consortium": "n. 联盟 | 협력단",
+     "includes": "v. 包括 | 포함되어",
+     "three": "num. 三 | 세",
+     "universities": "n. 大学（复数）| 대학"
+    },
+    "kg": {
+     "그": "那个",
+     "협력단에는": "协力团 + 에는",
+     "세": "三",
+     "개": "个",
+     "대학이": "大学 + 이",
+     "포함되어": "包含 + 되어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a consortium of banks",
+    "zh": "银团",
+    "ko": "은행 컨소시엄"
+   }
+  ]
+ },
+ {
+  "w": "league",
+  "ipa": "/liːɡ/",
+  "pos": "n.",
+  "zh": "联盟；联合会；（体育）联赛；级别；水平",
+  "ko": "연맹；리그；수준；등급",
+  "kor": "rigeu",
+  "mn": {
+   "r": "拉丁语 ligare“捆绑”",
+   "d": "the Premier League 英超；league table 排行榜；in league with 与……勾结；not in the same league as 远不如；out of one's league 高攀不上。",
+   "fam": [
+    "alliance 联盟",
+    "association 协会",
+    "class 级别"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As a cook, I'm not in the same league as my mother.",
+    "src": "雅思风格",
+    "zh": "论厨艺，我远不如我妈妈。",
+    "ko": "요리 실력으로는 나는 우리 엄마에게 상대가 안 된다.",
+    "g": {
+     "cook": "n. 厨师 | 요리 실력",
+     "same": "adj. 相同的 | 상대가",
+     "league": "n. 级别 | 상대가 안 된다",
+     "my": "pron. 我的 | 우리",
+     "mother": "n. 母亲 | 엄마"
+    },
+    "kg": {
+     "요리": "料理",
+     "실력으로는": "实力 + 으로는",
+     "나는": "我 + 는",
+     "우리": "我们",
+     "엄마에게": "妈妈 + 에게",
+     "상대가": "对手 + 가",
+     "안": "不",
+     "된다": "되다"
+    },
+    "gram": [
+     {
+      "t": "not in the same league",
+      "d": "not in the same league as = 远不如；out of sb's league = 高不可攀。",
+      "ex": [
+       {
+        "en": "She's way out of my league.",
+        "zh": "她对我来说高不可攀。",
+        "ko": "그녀는 나한테 너무 과분하다."
+       },
+       {
+        "en": "Our school tops the league table.",
+        "zh": "我们学校在排行榜上名列第一。",
+        "ko": "우리 학교가 순위표 1위다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "an_mot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Which team won the league?",
+    "src": "",
+    "zh": "哪支队赢得了联赛冠军？",
+    "ko": "어느 팀이 리그에서 우승했어?",
+    "g": {
+     "which": "det. 哪个 | 어느",
+     "team": "n. 队 | 팀",
+     "won": "v. 赢得（win 过去式）| 우승했어",
+     "league": "n. 联赛 | 리그"
+    },
+    "kg": {
+     "어느": "哪个",
+     "팀이": "队 + 이",
+     "리그에서": "联赛 + 에서",
+     "우승했어": "优胜 + 했어"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "league table",
+    "zh": "排行榜",
+    "ko": "순위표"
+   },
+   {
+    "en": "in league with",
+    "zh": "与……勾结",
+    "ko": "~와 결탁하여"
+   }
+  ]
+ },
+ {
+  "w": "institution",
+  "ipa": "/ˌɪnstɪˈtjuːʃn/",
+  "pos": "n.",
+  "zh": "机构；（大学/医院等）公共机构；制度；惯例；（口）老字号",
+  "ko": "기관；제도；관습；（유명한）터줏대감",
+  "kor": "gigwan",
+  "mn": {
+   "r": "institute 设立 + -ion",
+   "d": "financial institution 金融机构；educational institution 教育机构；the institution of marriage 婚姻制度；institutional 制度的、机构的。",
+   "fam": [
+    "organisation 机构",
+    "establishment 机构",
+    "custom 惯例"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Universities are not just educational institutions but also centres of research.",
+    "src": "雅思风格",
+    "zh": "大学不仅是教育机构，也是研究中心。",
+    "ko": "대학은 교육 기관일 뿐만 아니라 연구의 중심지이기도 하다.",
+    "g": {
+     "universities": "n. 大学（复数）| 대학",
+     "just": "adv. 仅仅 | 뿐만",
+     "educational": "adj. 教育的 | 교육",
+     "institutions": "n. 机构（复数）| 기관",
+     "also": "adv. 也 | ~기도",
+     "centres": "n. 中心（复数）| 중심지",
+     "research": "n. 研究 | 연구"
+    },
+    "kg": {
+     "대학은": "大学 + 은",
+     "교육": "教育",
+     "기관일": "机关 + 일",
+     "뿐만": "不仅",
+     "아니라": "不是而是",
+     "연구의": "研究 + 의",
+     "중심지이기도": "中心地 + 이기도",
+     "하다": "是"
+    },
+    "gram": [
+     {
+      "t": "not just A but also B",
+      "d": "not just/only A but (also) B = 不仅 A 而且 B。",
+      "ex": [
+       {
+        "en": "She is not only smart but also kind.",
+        "zh": "她不仅聪明而且善良。",
+        "ko": "그녀는 똑똑할 뿐만 아니라 친절하다."
+       },
+       {
+        "en": "Marriage is an old institution.",
+        "zh": "婚姻是一种古老的制度。",
+        "ko": "결혼은 오래된 제도이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ppun",
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "Banks are financial institutions.",
+    "src": "",
+    "zh": "银行是金融机构。",
+    "ko": "은행은 금융 기관이다.",
+    "g": {
+     "banks": "n. 银行（复数）| 은행",
+     "financial": "adj. 金融的 | 금융",
+     "institutions": "n. 机构（复数）| 기관이다"
+    },
+    "kg": {
+     "은행은": "银行 + 은",
+     "금융": "金融",
+     "기관이다": "机关 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "financial institution",
+    "zh": "金融机构",
+    "ko": "금융 기관"
+   },
+   {
+    "en": "educational institution",
+    "zh": "教育机构",
+    "ko": "교육 기관"
+   }
+  ]
+ },
+ {
+  "w": "unite",
+  "ipa": "/juˈnaɪt/",
+  "pos": "v.",
+  "zh": "联合；团结；统一；结合",
+  "ko": "연합하다；단결하다；통일하다；결합하다",
+  "kor": "dangyeol",
+  "mn": {
+   "r": "拉丁语 unus“一”",
+   "d": "unite against 团结起来反对；the United Nations 联合国；the United Kingdom 英国；unity 团结；united 联合的。",
+   "fam": [
+    "join 结合",
+    "combine 联合",
+    "divide 分裂"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The tragedy united the whole nation in grief.",
+    "src": "雅思风格",
+    "zh": "这场悲剧让全国人民在悲痛中团结在一起。",
+    "ko": "그 비극은 온 국민을 슬픔 속에 하나로 뭉치게 했다.",
+    "g": {
+     "tragedy": "n. 悲剧 | 비극",
+     "united": "v. 使团结（过去式）| 뭉치게 했다",
+     "whole": "adj. 整个的 | 온",
+     "nation": "n. 国民 | 국민",
+     "grief": "n. 悲痛 | 슬픔"
+    },
+    "kg": {
+     "그": "那个",
+     "비극은": "悲剧 + 은",
+     "온": "全",
+     "국민을": "国民 + 을",
+     "슬픔": "悲伤",
+     "속에": "之中",
+     "하나로": "一个 + 로",
+     "뭉치게": "聚集 + 게",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "unite against / behind",
+      "d": "unite against 团结起来反对；unite behind 团结支持。",
+      "ex": [
+       {
+        "en": "We must unite against racism.",
+        "zh": "我们必须团结起来反对种族歧视。",
+        "ko": "우리는 인종차별에 맞서 단결해야 한다."
+       },
+       {
+        "en": "The party united behind its leader.",
+        "zh": "全党团结在领导人周围。",
+        "ko": "당은 지도자를 중심으로 단결했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Music unites people.",
+    "src": "",
+    "zh": "音乐把人们联系在一起。",
+    "ko": "음악은 사람들을 하나로 만든다.",
+    "g": {
+     "music": "n. 音乐 | 음악",
+     "unites": "v. 联合 | 하나로 만든다",
+     "people": "n. 人们 | 사람들"
+    },
+    "kg": {
+     "음악은": "音乐 + 은",
+     "사람들을": "人们 + 을",
+     "하나로": "一个 + 로",
+     "만든다": "만들다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the United Nations",
+    "zh": "联合国",
+    "ko": "국제 연합"
+   },
+   {
+    "en": "unite against",
+    "zh": "团结起来反对",
+    "ko": "~에 맞서 단결하다"
+   }
+  ]
+ },
+ {
+  "w": "unique",
+  "ipa": "/juˈniːk/",
+  "pos": "adj.",
+  "zh": "独特的；独一无二的；特有的；罕见的",
+  "ko": "독특한；유일한；고유한；특별한",
+  "kor": "dokteuk",
+  "mn": {
+   "r": "拉丁语 unicus“唯一的”",
+   "d": "be unique to 是……特有的；a unique opportunity 难得的机会；uniqueness 独特性。注意 unique 本身已是最高级，避免 very unique（口语常见）。",
+   "fam": [
+    "distinctive 独特的",
+    "one-of-a-kind 独一无二的",
+    "common 普通的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The kangaroo is unique to Australia and is found nowhere else in the wild.",
+    "src": "雅思风格",
+    "zh": "袋鼠是澳大利亚特有的，野外在别处找不到。",
+    "ko": "캥거루는 호주 고유종으로 다른 곳에서는 야생에서 볼 수 없다.",
+    "g": {
+     "kangaroo": "n. 袋鼠 | 캥거루",
+     "unique": "adj. 特有的 | 고유종",
+     "australia": "n. 澳大利亚 | 호주",
+     "found": "v. 发现（find 过去分词）| 볼 수",
+     "nowhere": "adv. 无处 | 없다",
+     "else": "adv. 别的 | 다른 곳",
+     "wild": "n. 野外 | 야생"
+    },
+    "kg": {
+     "캥거루는": "袋鼠 + 는",
+     "호주": "濠洲（澳洲）",
+     "고유종으로": "固有种 + 으로",
+     "다른": "别的",
+     "곳에서는": "地方 + 에서는",
+     "야생에서": "野生 + 에서",
+     "볼": "보다 + ㄹ",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "be unique to",
+      "d": "be unique to = 是……独有的；be specific to 同义。",
+      "ex": [
+       {
+        "en": "This problem is not unique to Korea.",
+        "zh": "这个问题并非韩国独有。",
+        "ko": "이 문제는 한국만의 것이 아니다."
+       },
+       {
+        "en": "Each fingerprint is unique.",
+        "zh": "每个指纹都独一无二。",
+        "ko": "지문은 모두 다르다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "This is a unique opportunity.",
+    "src": "",
+    "zh": "这是个难得的机会。",
+    "ko": "이건 특별한 기회다.",
+    "g": {
+     "unique": "adj. 难得的 | 특별한",
+     "opportunity": "n. 机会 | 기회다"
+    },
+    "kg": {
+     "이건": "这个是",
+     "특별한": "特别的",
+     "기회다": "机会 + 다"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "unique opportunity",
+    "zh": "难得的机会",
+    "ko": "특별한 기회"
+   },
+   {
+    "en": "be unique to",
+    "zh": "是……独有的",
+    "ko": "~에만 있는"
+   }
+  ]
+ },
+ {
+  "w": "nation",
+  "ipa": "/ˈneɪʃn/",
+  "pos": "n.",
+  "zh": "国家；民族；国民",
+  "ko": "국가；민족；국민",
+  "kor": "gukga",
+  "mn": {
+   "r": "拉丁语 natio“出生、种族”",
+   "d": "nation 侧重民族/人民，country 侧重领土，state 侧重政府。the United Nations 联合国；nationwide 全国性的；national 国家的；nationality 国籍。",
+   "fam": [
+    "country 国家",
+    "state 国家",
+    "people 民族"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The president addressed the nation on television after the disaster.",
+    "src": "雅思风格",
+    "zh": "灾难发生后，总统通过电视向全国发表讲话。",
+    "ko": "재난 이후 대통령은 텔레비전으로 대국민 연설을 했다.",
+    "g": {
+     "president": "n. 总统 | 대통령",
+     "addressed": "v. 发表讲话（过去式）| 연설을 했다",
+     "nation": "n. 全国人民 | 대국민",
+     "television": "n. 电视 | 텔레비전",
+     "after": "prep. 在……之后 | 이후",
+     "disaster": "n. 灾难 | 재난"
+    },
+    "kg": {
+     "재난": "灾难",
+     "이후": "以后",
+     "대통령은": "大统领 + 은",
+     "텔레비전으로": "电视 + 으로",
+     "대국민": "对国民",
+     "연설을": "演说 + 을",
+     "했다": "하다 过去式"
+    },
+    "gram": [
+     {
+      "t": "address 作动词",
+      "d": "address the nation/audience = 向全国/听众讲话；address a problem = 解决问题。",
+      "ex": [
+       {
+        "en": "We need to address this issue.",
+        "zh": "我们需要解决这个问题。",
+        "ko": "우리는 이 문제를 다뤄야 한다."
+       },
+       {
+        "en": "She addressed the crowd.",
+        "zh": "她向人群讲话。",
+        "ko": "그녀는 군중 앞에서 연설했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Korea is a proud nation.",
+    "src": "",
+    "zh": "韩国是一个骄傲的民族。",
+    "ko": "한국은 자부심 강한 나라다.",
+    "g": {
+     "korea": "n. 韩国 | 한국",
+     "proud": "adj. 自豪的 | 자부심 강한",
+     "nation": "n. 民族 | 나라다"
+    },
+    "kg": {
+     "한국은": "韩国 + 은",
+     "자부심": "自负心",
+     "강한": "强的",
+     "나라다": "国家 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the United Nations",
+    "zh": "联合国",
+    "ko": "국제 연합"
+   },
+   {
+    "en": "nationwide",
+    "zh": "全国性的",
+    "ko": "전국적인"
+   }
+  ]
+ }
+]
