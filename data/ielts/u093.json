@@ -1,0 +1,2874 @@
+[
+ {
+  "w": "suspect",
+  "ipa": "/səˈspekt/",
+  "pos": "v./n./adj.",
+  "zh": "怀疑；猜想；觉得可能；嫌疑人；可疑的",
+  "ko": "의심하다；짐작하다；용의자；의심스러운",
+  "kor": "uisim",
+  "mn": {
+   "r": "拉丁语 sub- 下 + specere 看（从下往上偷看）",
+   "d": "动词 /səˈspekt/，名词/形容词 /ˈsʌspekt/。suspect sb of sth 怀疑某人做了某事；suspect that 猜想；prime suspect 头号嫌疑人；suspicion 怀疑；suspicious 可疑的。",
+   "fam": [
+    "doubt 怀疑",
+    "guess 猜",
+    "trust 信任"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Police suspect that the fire was started deliberately to claim insurance money.",
+    "src": "雅思风格",
+    "zh": "警方怀疑火是为了骗取保险金而故意放的。",
+    "ko": "경찰은 보험금을 타려고 고의로 불을 낸 것으로 의심하고 있다.",
+    "g": {
+     "police": "n. 警察 | 경찰은",
+     "suspect": "v. 怀疑 | 의심하고 있다",
+     "fire": "n. 火 | 불을",
+     "started": "v. 引起（过去分词）| 낸",
+     "deliberately": "adv. 故意地 | 고의로",
+     "claim": "v. 索取 | 타려고",
+     "insurance": "n. 保险 | 보험",
+     "money": "n. 钱 | 금을"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "보험금을": "保险金 + 을",
+     "타려고": "领取 + 려고",
+     "고의로": "故意 + 로",
+     "불을": "火 + 을",
+     "낸": "放的",
+     "것으로": "事 + 으로",
+     "의심하고": "疑心 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "suspect vs doubt",
+      "d": "suspect that = 猜想是（倾向肯定）；doubt that/whether = 怀疑不是（倾向否定）。",
+      "ex": [
+       {
+        "en": "I suspect he's lying.",
+        "zh": "我觉得他在撒谎。",
+        "ko": "나는 그가 거짓말하는 것 같다."
+       },
+       {
+        "en": "I doubt he'll come.",
+        "zh": "我看他不会来。",
+        "ko": "그가 올지 의문이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "ryeogo",
+     "neun_geot",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The suspect was arrested.",
+    "src": "",
+    "zh": "嫌疑人被逮捕了。",
+    "ko": "용의자가 체포되었다.",
+    "g": {
+     "suspect": "n. 嫌疑人 | 용의자가",
+     "arrested": "v. 逮捕（过去分词）| 체포되었다"
+    },
+    "kg": {
+     "용의자가": "容疑者 + 가",
+     "체포되었다": "逮捕 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prime suspect",
+    "zh": "头号嫌疑人",
+    "ko": "유력한 용의자"
+   },
+   {
+    "en": "suspect sb of",
+    "zh": "怀疑某人",
+    "ko": "~을 ~로 의심하다"
+   }
+  ]
+ },
+ {
+  "w": "sentence",
+  "ipa": "/ˈsentəns/",
+  "pos": "n./v.",
+  "zh": "句子；判决；刑罚；宣判；判刑",
+  "ko": "문장；선고；형벌；선고하다",
+  "kor": "seongo",
+  "mn": {
+   "r": "拉丁语 sententia“意见、判断”",
+   "d": "a prison sentence 徒刑；life sentence 无期徒刑；death sentence 死刑；serve a sentence 服刑；be sentenced to 被判……；pass sentence 宣判。",
+   "fam": [
+    "judgement 判决",
+    "penalty 刑罚",
+    "acquittal 无罪释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The man was sentenced to ten years in prison for armed robbery.",
+    "src": "雅思风格",
+    "zh": "该男子因持械抢劫被判入狱十年。",
+    "ko": "그 남자는 무장 강도 혐의로 징역 10년을 선고받았다.",
+    "g": {
+     "man": "n. 男子 | 남자는",
+     "sentenced": "v. 判刑（过去分词）| 선고받았다",
+     "ten": "num. 十 | 10",
+     "years": "n. 年（复数）| 년을",
+     "prison": "n. 监狱 | 징역",
+     "armed": "adj. 持械的 | 무장",
+     "robbery": "n. 抢劫 | 강도"
+    },
+    "kg": {
+     "그": "那个",
+     "남자는": "男子 + 는",
+     "무장": "武装",
+     "강도": "强盗",
+     "혐의로": "嫌疑 + 로",
+     "징역": "惩役",
+     "10년을": "10年 + 을",
+     "선고받았다": "宣告 + 받았다"
+    },
+    "gram": [
+     {
+      "t": "be sentenced to",
+      "d": "be sentenced to + 刑罚 = 被判处……",
+      "ex": [
+       {
+        "en": "He was sentenced to death.",
+        "zh": "他被判死刑。",
+        "ko": "그는 사형을 선고받았다."
+       },
+       {
+        "en": "Write a sentence using this word.",
+        "zh": "用这个词造个句。",
+        "ko": "이 단어로 문장을 만들어라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She is serving a life sentence.",
+    "src": "",
+    "zh": "她正在服无期徒刑。",
+    "ko": "그녀는 무기징역을 살고 있다.",
+    "g": {
+     "serving": "v. 服（刑）| 살고 있다",
+     "life": "n. 终身 | 무기",
+     "sentence": "n. 刑罚 | 징역을"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "무기징역을": "无期惩役 + 을",
+     "살고": "服 + 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prison sentence",
+    "zh": "徒刑",
+    "ko": "징역형"
+   },
+   {
+    "en": "life sentence",
+    "zh": "无期徒刑",
+    "ko": "무기징역"
+   }
+  ]
+ },
+ {
+  "w": "arrest",
+  "ipa": "/əˈrest/",
+  "pos": "v./n.",
+  "zh": "逮捕；拘留；阻止；吸引（注意）；逮捕；停止",
+  "ko": "체포하다；저지하다；（관심을）끌다；체포；정지",
+  "kor": "chepo",
+  "mn": {
+   "r": "古法语 arester“使停下”",
+   "d": "be arrested for 因……被捕；under arrest 被捕；make an arrest 实施逮捕；cardiac arrest 心脏骤停；arrest the decline 阻止下滑。",
+   "fam": [
+    "detain 拘留",
+    "capture 捕获",
+    "release 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Two men were arrested for stealing cars from the shopping centre car park.",
+    "src": "雅思风格",
+    "zh": "两名男子因在购物中心停车场偷车被捕。",
+    "ko": "두 남자가 쇼핑센터 주차장에서 차를 훔친 혐의로 체포되었다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "men": "n. 男子（复数）| 남자가",
+     "arrested": "v. 逮捕（过去分词）| 체포되었다",
+     "stealing": "v. 偷（动名词）| 훔친",
+     "cars": "n. 汽车（复数）| 차를",
+     "shopping": "n. 购物 | 쇼핑",
+     "centre": "n. 中心 | 센터",
+     "car": "n. 汽车 | 주차",
+     "park": "n. 停车场 | 장에서"
+    },
+    "kg": {
+     "두": "两",
+     "남자가": "男子 + 가",
+     "쇼핑센터": "购物中心",
+     "주차장에서": "驻车场 + 에서",
+     "차를": "车 + 를",
+     "훔친": "偷的",
+     "혐의로": "嫌疑 + 로",
+     "체포되었다": "逮捕 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "under arrest",
+      "d": "be under arrest = 被逮捕；You're under arrest! 你被捕了！",
+      "ex": [
+       {
+        "en": "You're under arrest.",
+        "zh": "你被捕了。",
+        "ko": "당신을 체포합니다."
+       },
+       {
+        "en": "He died of cardiac arrest.",
+        "zh": "他死于心脏骤停。",
+        "ko": "그는 심정지로 사망했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Police made three arrests.",
+    "src": "",
+    "zh": "警方逮捕了三人。",
+    "ko": "경찰은 세 명을 체포했다.",
+    "g": {
+     "police": "n. 警察 | 경찰은",
+     "made": "v. 进行（make 过去式）| 체포했다",
+     "three": "num. 三 | 세",
+     "arrests": "n. 逮捕（复数）| 명을"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "세": "三",
+     "명을": "名 + 을",
+     "체포했다": "逮捕 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under arrest",
+    "zh": "被捕",
+    "ko": "체포된"
+   },
+   {
+    "en": "be arrested for",
+    "zh": "因……被捕",
+    "ko": "~혐의로 체포되다"
+   }
+  ]
+ },
+ {
+  "w": "jail",
+  "ipa": "/dʒeɪl/",
+  "pos": "n./v.",
+  "zh": "监狱；看守所；监禁；关押",
+  "ko": "교도소；구치소；투옥하다",
+  "kor": "gyodoso",
+  "mn": {
+   "r": "古法语 jaiole“鸟笼”（英式旧拼 gaol）",
+   "d": "in jail 坐牢；go to jail 入狱；be sent to jail 被送进监狱；be jailed for 因……入狱；jailbreak 越狱。",
+   "fam": [
+    "prison 监狱",
+    "imprison 监禁",
+    "free 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He spent two years in jail for driving under the influence of alcohol.",
+    "src": "雅思风格",
+    "zh": "他因酒后驾车坐了两年牢。",
+    "ko": "그는 음주 운전으로 교도소에서 2년을 보냈다.",
+    "g": {
+     "spent": "v. 度过（spend 过去式）| 보냈다",
+     "two": "num. 二 | 2",
+     "years": "n. 年（复数）| 년을",
+     "jail": "n. 监狱 | 교도소에서",
+     "driving": "v. 驾驶（动名词）| 운전으로",
+     "influence": "n. 影响（under the influence 酒后）| 음주",
+     "alcohol": "n. 酒精 | 음주"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "음주": "饮酒",
+     "운전으로": "运转 + 으로",
+     "교도소에서": "矫导所 + 에서",
+     "2년을": "2年 + 을",
+     "보냈다": "度过了"
+    },
+    "gram": [
+     {
+      "t": "in jail / to jail",
+      "d": "in jail/prison（无冠词）指坐牢；in the jail 指在监狱建筑里（如探访）。",
+      "ex": [
+       {
+        "en": "He went to jail for theft.",
+        "zh": "他因偷窃入狱。",
+        "ko": "그는 절도로 감옥에 갔다."
+       },
+       {
+        "en": "She was jailed for life.",
+        "zh": "她被判终身监禁。",
+        "ko": "그녀는 종신형을 받았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He ended up in jail.",
+    "src": "",
+    "zh": "他最后进了监狱。",
+    "ko": "그는 결국 감옥에 갔다.",
+    "g": {
+     "ended": "v. 最终（end up）| 결국",
+     "jail": "n. 监狱 | 감옥에"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "결국": "结局",
+     "감옥에": "监狱 + 에",
+     "갔다": "去了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go to jail",
+    "zh": "入狱",
+    "ko": "감옥에 가다"
+   },
+   {
+    "en": "be jailed for",
+    "zh": "因……入狱",
+    "ko": "~로 수감되다"
+   }
+  ]
+ },
+ {
+  "w": "prison",
+  "ipa": "/ˈprɪzn/",
+  "pos": "n.",
+  "zh": "监狱；牢房；监禁",
+  "ko": "교도소；감옥；수감",
+  "kor": "gamok",
+  "mn": {
+   "r": "古法语 prisun“抓捕”",
+   "d": "in prison 坐牢；go to prison 入狱；be released from prison 出狱；prison sentence 徒刑；prisoner 囚犯；imprison 监禁；prisoner of war 战俘。",
+   "fam": [
+    "jail 监狱",
+    "cell 牢房",
+    "freedom 自由"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some argue that prison should focus more on education than on punishment.",
+    "src": "雅思风格",
+    "zh": "一些人认为监狱应更注重教育而不是惩罚。",
+    "ko": "일부는 교도소가 처벌보다 교육에 더 중점을 두어야 한다고 주장한다.",
+    "g": {
+     "some": "pron. 一些人 | 일부는",
+     "argue": "v. 主张 | 주장한다",
+     "prison": "n. 监狱 | 교도소가",
+     "focus": "v. 注重 | 중점을 두어야",
+     "more": "adv. 更多 | 더",
+     "education": "n. 教育 | 교육에",
+     "punishment": "n. 惩罚 | 처벌보다"
+    },
+    "kg": {
+     "일부는": "一部 + 는",
+     "교도소가": "矫导所 + 가",
+     "처벌보다": "处罚 + 보다",
+     "교육에": "教育 + 에",
+     "더": "更",
+     "중점을": "重点 + 을",
+     "두어야": "放 + 어야",
+     "한다고": "하다 + 고",
+     "주장한다": "主张 + 한다"
+    },
+    "gram": [
+     {
+      "t": "focus more on A than on B",
+      "d": "focus more on A than (on) B = 更注重 A 而非 B。",
+      "ex": [
+       {
+        "en": "Schools should focus more on skills than on exams.",
+        "zh": "学校应更注重技能而非考试。",
+        "ko": "학교는 시험보다 기술에 더 집중해야 한다."
+       },
+       {
+        "en": "He was released from prison.",
+        "zh": "他出狱了。",
+        "ko": "그는 출소했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Prisons are overcrowded.",
+    "src": "",
+    "zh": "监狱人满为患。",
+    "ko": "교도소가 과밀하다.",
+    "g": {
+     "prisons": "n. 监狱（复数）| 교도소가",
+     "overcrowded": "adj. 过度拥挤的 | 과밀하다"
+    },
+    "kg": {
+     "교도소가": "矫导所 + 가",
+     "과밀하다": "过密 + 하다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go to prison",
+    "zh": "入狱",
+    "ko": "교도소에 가다"
+   },
+   {
+    "en": "prison sentence",
+    "zh": "徒刑",
+    "ko": "징역형"
+   }
+  ]
+ },
+ {
+  "w": "confine",
+  "ipa": "/kənˈfaɪn/",
+  "pos": "v.",
+  "zh": "限制；局限；监禁；使离不开（床、轮椅等）",
+  "ko": "한정하다；국한하다；가두다；（침대 등에）묶이다",
+  "kor": "hanjeong",
+  "mn": {
+   "r": "拉丁语 con- + finis 边界",
+   "d": "confine sth to 把……限制在；be confined to bed 卧床不起；confined space 狭小空间；confinement 监禁；the confines of 范围、界限。",
+   "fam": [
+    "limit 限制",
+    "restrict 限制",
+    "release 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The problem is not confined to big cities; it affects rural areas as well.",
+    "src": "雅思风格",
+    "zh": "这个问题不仅限于大城市，也影响农村地区。",
+    "ko": "그 문제는 대도시에만 국한되지 않고 농촌 지역에도 영향을 미친다.",
+    "g": {
+     "problem": "n. 问题 | 문제는",
+     "confined": "v. 限制（过去分词）| 국한되지",
+     "big": "adj. 大的 | 대",
+     "cities": "n. 城市（复数）| 도시에만",
+     "affects": "v. 影响 | 영향을 미친다",
+     "rural": "adj. 农村的 | 농촌",
+     "areas": "n. 地区（复数）| 지역에도",
+     "well": "adv. 也（as well）| ~도"
+    },
+    "kg": {
+     "그": "那个",
+     "문제는": "问题 + 는",
+     "대도시에만": "大都市 + 에만",
+     "국한되지": "局限 + 되지",
+     "않고": "不 + 고",
+     "농촌": "农村",
+     "지역에도": "地域 + 에도",
+     "영향을": "影响 + 을",
+     "미친다": "施加"
+    },
+    "gram": [
+     {
+      "t": "be confined to",
+      "d": "be confined to + 地点/范围 = 局限于；be confined to bed 卧床。",
+      "ex": [
+       {
+        "en": "She was confined to bed with flu.",
+        "zh": "她因流感卧床。",
+        "ko": "그녀는 독감으로 침대에 누워 있었다."
+       },
+       {
+        "en": "Please confine your answer to 100 words.",
+        "zh": "回答请限 100 词内。",
+        "ko": "답을 100단어 이내로 제한하세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "go",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "Dogs are confined indoors.",
+    "src": "",
+    "zh": "狗被关在室内。",
+    "ko": "개들은 실내에 갇혀 있다.",
+    "g": {
+     "dogs": "n. 狗（复数）| 개들은",
+     "confined": "v. 关（过去分词）| 갇혀 있다",
+     "indoors": "adv. 在室内 | 실내에"
+    },
+    "kg": {
+     "개들은": "狗们 + 은",
+     "실내에": "室内 + 에",
+     "갇혀": "被关 + 어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be confined to",
+    "zh": "局限于",
+    "ko": "~에 국한되다"
+   },
+   {
+    "en": "confined space",
+    "zh": "狭小空间",
+    "ko": "밀폐된 공간"
+   }
+  ]
+ },
+ {
+  "w": "oversee",
+  "ipa": "/ˌəʊvəˈsiː/",
+  "pos": "v.",
+  "zh": "监督；监管；管理",
+  "ko": "감독하다；관리하다",
+  "kor": "gamdok",
+  "mn": {
+   "r": "over 在上 + see 看",
+   "d": "过去式 oversaw，过去分词 overseen。oversee a project 监管项目；oversee the work 监督工作；overseer 监工。勿与 overseas 海外 混淆。",
+   "fam": [
+    "supervise 监督",
+    "manage 管理",
+    "neglect 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A senior engineer was appointed to oversee the construction of the new bridge.",
+    "src": "雅思风格",
+    "zh": "一位高级工程师被任命监督新桥的建设。",
+    "ko": "선임 엔지니어가 새 다리 건설을 감독하도록 임명되었다.",
+    "g": {
+     "senior": "adj. 高级的 | 선임",
+     "engineer": "n. 工程师 | 엔지니어가",
+     "appointed": "v. 任命（过去分词）| 임명되었다",
+     "oversee": "v. 监督 | 감독하도록",
+     "construction": "n. 建设 | 건설을",
+     "new": "adj. 新的 | 새",
+     "bridge": "n. 桥 | 다리"
+    },
+    "kg": {
+     "선임": "先任",
+     "엔지니어가": "工程师 + 가",
+     "새": "新",
+     "다리": "桥",
+     "건설을": "建设 + 을",
+     "감독하도록": "监督 + 하도록",
+     "임명되었다": "任命 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "be appointed to do",
+      "d": "be appointed (as) + 职位 / to do = 被任命为……/做……",
+      "ex": [
+       {
+        "en": "She was appointed head teacher.",
+        "zh": "她被任命为校长。",
+        "ko": "그녀는 교장으로 임명되었다."
+       },
+       {
+        "en": "He oversees 50 staff.",
+        "zh": "他管理 50 名员工。",
+        "ko": "그는 50명의 직원을 관리한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Who oversees this department?",
+    "src": "",
+    "zh": "谁管这个部门？",
+    "ko": "이 부서는 누가 관리하나요?",
+    "g": {
+     "oversees": "v. 管理 | 관리하나요",
+     "department": "n. 部门 | 부서는"
+    },
+    "kg": {
+     "이": "这",
+     "부서는": "部署 + 는",
+     "누가": "谁",
+     "관리하나요": "管理 + 하나요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "oversee a project",
+    "zh": "监管项目",
+    "ko": "프로젝트를 감독하다"
+   }
+  ]
+ },
+ {
+  "w": "supervise",
+  "ipa": "/ˈsuːpəvaɪz/",
+  "pos": "v.",
+  "zh": "监督；管理；指导",
+  "ko": "감독하다；관리하다；지도하다",
+  "kor": "gamdok",
+  "mn": {
+   "r": "拉丁语 super 在上 + videre 看",
+   "d": "supervise staff 管理员工；supervise children 照看孩子；supervise a thesis 指导论文；supervisor 主管、导师；supervision 监督；unsupervised 无人看管的。",
+   "fam": [
+    "oversee 监督",
+    "monitor 监控",
+    "neglect 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Young children should always be supervised when they are swimming.",
+    "src": "雅思风格",
+    "zh": "幼儿游泳时应始终有人看护。",
+    "ko": "어린아이가 수영할 때는 항상 보호자가 지켜봐야 한다.",
+    "g": {
+     "young": "adj. 幼小的 | 어린",
+     "children": "n. 儿童 | 아이가",
+     "should": "aux. 应该 | ~야 한다",
+     "always": "adv. 总是 | 항상",
+     "supervised": "v. 看护（过去分词）| 지켜봐야",
+     "swimming": "v. 游泳（现在分词）| 수영할 때는"
+    },
+    "kg": {
+     "어린아이가": "幼儿 + 가",
+     "수영할": "水泳 + 할",
+     "때는": "时候 + 는",
+     "항상": "恒常",
+     "보호자가": "保护者 + 가",
+     "지켜봐야": "看守 + 아야",
+     "한다": "必须"
+    },
+    "gram": [
+     {
+      "t": "supervisor",
+      "d": "supervisor = 主管（职场）；导师（研究生）。",
+      "ex": [
+       {
+        "en": "My supervisor approved my leave.",
+        "zh": "我的主管批了我的假。",
+        "ko": "상사가 내 휴가를 승인했다."
+       },
+       {
+        "en": "She supervises PhD students.",
+        "zh": "她指导博士生。",
+        "ko": "그녀는 박사 과정 학생들을 지도한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ttae",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Who will supervise the exam?",
+    "src": "",
+    "zh": "谁来监考？",
+    "ko": "누가 시험 감독을 하나요?",
+    "g": {
+     "supervise": "v. 监督 | 감독을 하나요",
+     "exam": "n. 考试 | 시험"
+    },
+    "kg": {
+     "누가": "谁",
+     "시험": "试验（考试）",
+     "감독을": "监督 + 을",
+     "하나요": "做吗"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "supervise staff",
+    "zh": "管理员工",
+    "ko": "직원을 관리하다"
+   }
+  ]
+ },
+ {
+  "w": "restrict",
+  "ipa": "/rɪˈstrɪkt/",
+  "pos": "v.",
+  "zh": "限制；限定；约束",
+  "ko": "제한하다；한정하다；억제하다",
+  "kor": "jehan",
+  "mn": {
+   "r": "拉丁语 re- 回 + stringere 拉紧",
+   "d": "restrict sth to 把……限制在；restrict access 限制进入；restrict freedom 限制自由；restriction 限制；restricted area 禁区；restrictive 限制性的。",
+   "fam": [
+    "limit 限制",
+    "confine 限制",
+    "expand 扩大"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city plans to restrict the number of cars allowed in the centre during rush hour.",
+    "src": "雅思风格",
+    "zh": "该市计划在高峰时段限制进入市中心的车辆数量。",
+    "ko": "시는 출퇴근 시간에 도심에 들어올 수 있는 차량 수를 제한할 계획이다.",
+    "g": {
+     "city": "n. 城市 | 시는",
+     "plans": "v. 计划 | 계획이다",
+     "restrict": "v. 限制 | 제한할",
+     "number": "n. 数量 | 수를",
+     "cars": "n. 汽车（复数）| 차량",
+     "allowed": "v. 允许（过去分词）| 들어올 수 있는",
+     "centre": "n. 中心 | 도심에",
+     "rush": "n. 高峰（rush hour）| 출퇴근",
+     "hour": "n. 时段 | 시간에"
+    },
+    "kg": {
+     "시는": "市 + 는",
+     "출퇴근": "出退勤",
+     "시간에": "时间 + 에",
+     "도심에": "都心 + 에",
+     "들어올": "进来 + ㄹ",
+     "수": "可能",
+     "있는": "有的",
+     "차량": "车辆",
+     "수를": "数 + 를",
+     "제한할": "制限 + 할",
+     "계획이다": "计划 + 이다"
+    },
+    "gram": [
+     {
+      "t": "restrict A to B",
+      "d": "restrict sth/sb to sth = 把……限制在……范围内。",
+      "ex": [
+       {
+        "en": "Entry is restricted to members.",
+        "zh": "仅限会员进入。",
+        "ko": "입장은 회원으로 제한된다."
+       },
+       {
+        "en": "This is a restricted area.",
+        "zh": "这是禁区。",
+        "ko": "이곳은 출입 제한 구역이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "si",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Access is restricted.",
+    "src": "",
+    "zh": "进入受限。",
+    "ko": "접근이 제한되어 있다.",
+    "g": {
+     "access": "n. 进入 | 접근이",
+     "restricted": "v. 限制（过去分词）| 제한되어 있다"
+    },
+    "kg": {
+     "접근이": "接近 + 이",
+     "제한되어": "制限 + 되어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "restrict access",
+    "zh": "限制进入",
+    "ko": "접근을 제한하다"
+   },
+   {
+    "en": "restricted area",
+    "zh": "禁区",
+    "ko": "제한 구역"
+   }
+  ]
+ },
+ {
+  "w": "restrain",
+  "ipa": "/rɪˈstreɪn/",
+  "pos": "v.",
+  "zh": "克制；抑制；阻止；制止；管制",
+  "ko": "억제하다；자제하다；제지하다",
+  "kor": "eokje",
+  "mn": {
+   "r": "拉丁语 re- 回 + stringere 拉紧（同 restrict）",
+   "d": "restrain oneself from doing 克制自己不做；restrain sb 制止某人；restrain inflation 抑制通胀；restraint 克制、约束；restrained 克制的。",
+   "fam": [
+    "control 控制",
+    "hold back 抑制",
+    "release 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She had to restrain herself from laughing during the serious meeting.",
+    "src": "雅思风格",
+    "zh": "在严肃的会议上，她不得不忍住不笑。",
+    "ko": "그녀는 진지한 회의 중에 웃음을 참아야 했다.",
+    "g": {
+     "restrain": "v. 克制 | 참아야",
+     "herself": "pron. 她自己 | 그녀는",
+     "laughing": "v. 笑（动名词）| 웃음을",
+     "during": "prep. 在……期间 | 중에",
+     "serious": "adj. 严肃的 | 진지한",
+     "meeting": "n. 会议 | 회의"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "진지한": "真挚的",
+     "회의": "会议",
+     "중에": "中 + 에",
+     "웃음을": "笑 + 음을",
+     "참아야": "忍 + 아야",
+     "했다": "了"
+    },
+    "gram": [
+     {
+      "t": "restrain oneself from doing",
+      "d": "restrain/stop/keep oneself from doing = 克制自己不做……",
+      "ex": [
+       {
+        "en": "I restrained myself from eating cake.",
+        "zh": "我忍住没吃蛋糕。",
+        "ko": "나는 케이크를 먹지 않으려고 참았다."
+       },
+       {
+        "en": "Two men restrained the attacker.",
+        "zh": "两名男子制服了袭击者。",
+        "ko": "두 남자가 공격자를 제지했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "jung",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Please restrain your dog.",
+    "src": "",
+    "zh": "请管好你的狗。",
+    "ko": "개를 붙잡아 주세요.",
+    "g": {
+     "restrain": "v. 管制 | 붙잡아",
+     "dog": "n. 狗 | 개를"
+    },
+    "kg": {
+     "개를": "狗 + 를",
+     "붙잡아": "抓住 + 아",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "restrain oneself",
+    "zh": "克制自己",
+    "ko": "자제하다"
+   }
+  ]
+ },
+ {
+  "w": "commit",
+  "ipa": "/kəˈmɪt/",
+  "pos": "v.",
+  "zh": "犯（罪、错）；承诺；致力于；把……托付给；投入（资金）",
+  "ko": "（죄를）저지르다；약속하다；전념하다；맡기다；투입하다",
+  "kor": "jeojireuda",
+  "mn": {
+   "r": "拉丁语 com- + mittere 送（交付）",
+   "d": "commit a crime 犯罪；commit suicide 自杀；commit oneself to 致力于；be committed to doing 致力于做；commitment 承诺、投入；committee 委员会。",
+   "fam": [
+    "perpetrate 犯（罪）",
+    "pledge 保证",
+    "dedicate 致力"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government is committed to reducing carbon emissions by half before 2040.",
+    "src": "雅思风格",
+    "zh": "政府致力于在 2040 年前将碳排放减半。",
+    "ko": "정부는 2040년 이전에 탄소 배출량을 절반으로 줄이는 데 전념하고 있다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "committed": "adj. 致力的 | 전념하고 있다",
+     "reducing": "v. 减少（动名词）| 줄이는",
+     "carbon": "n. 碳 | 탄소",
+     "emissions": "n. 排放（复数）| 배출량을",
+     "half": "n. 一半 | 절반으로",
+     "before": "prep. 在……之前 | 이전에",
+     "2040": "num. 2040 年 | 2040년"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "2040년": "2040年",
+     "이전에": "以前 + 에",
+     "탄소": "碳素",
+     "배출량을": "排出量 + 을",
+     "절반으로": "折半 + 으로",
+     "줄이는": "减少的",
+     "데": "方面",
+     "전념하고": "专念 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be committed to doing",
+      "d": "be committed to + doing/n.（to 是介词）= 致力于……",
+      "ex": [
+       {
+        "en": "We are committed to improving service.",
+        "zh": "我们致力于改善服务。",
+        "ko": "우리는 서비스 개선에 힘쓰고 있다."
+       },
+       {
+        "en": "He committed a serious crime.",
+        "zh": "他犯了重罪。",
+        "ko": "그는 중범죄를 저질렀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "neun_de_space",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I can't commit to that.",
+    "src": "",
+    "zh": "那件事我不能承诺。",
+    "ko": "그건 약속할 수 없어.",
+    "g": {
+     "commit": "v. 承诺 | 약속할"
+    },
+    "kg": {
+     "그건": "那个 + 은",
+     "약속할": "约束 + 할",
+     "수": "可能",
+     "없어": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "commit a crime",
+    "zh": "犯罪",
+    "ko": "범죄를 저지르다"
+   },
+   {
+    "en": "be committed to",
+    "zh": "致力于",
+    "ko": "~에 전념하다"
+   }
+  ]
+ },
+ {
+  "w": "sin",
+  "ipa": "/sɪn/",
+  "pos": "n./v.",
+  "zh": "（宗教或道德上的）罪；罪过；过错；犯罪；犯过错",
+  "ko": "（종교적·도덕적）죄；잘못；죄를 짓다",
+  "kor": "joe",
+  "mn": {
+   "r": "古英语 synn",
+   "d": "commit a sin 犯罪孽；the seven deadly sins 七宗罪；It's a sin to waste food. 浪费食物是罪过；sinful 有罪的；sinner 罪人。区别 crime 法律上的罪。",
+   "fam": [
+    "wrongdoing 坏事",
+    "offence 过错",
+    "virtue 美德"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My grandmother always said it was a sin to waste even a single grain of rice.",
+    "src": "雅思风格",
+    "zh": "我奶奶总说哪怕浪费一粒米都是罪过。",
+    "ko": "우리 할머니는 쌀 한 톨이라도 버리면 죄라고 늘 말씀하셨다.",
+    "g": {
+     "my": "pron. 我的 | 우리",
+     "grandmother": "n. 奶奶 | 할머니는",
+     "always": "adv. 总是 | 늘",
+     "said": "v. 说（say 过去式）| 말씀하셨다",
+     "sin": "n. 罪过 | 죄라고",
+     "waste": "v. 浪费 | 버리면",
+     "single": "adj. 单个的 | 한",
+     "grain": "n. 颗粒 | 톨이라도",
+     "rice": "n. 米 | 쌀"
+    },
+    "kg": {
+     "우리": "我们",
+     "할머니는": "奶奶 + 는",
+     "쌀": "米",
+     "한": "一",
+     "톨이라도": "粒 + 이라도",
+     "버리면": "扔 + 면",
+     "죄라고": "罪 + 라고",
+     "늘": "总是",
+     "말씀하셨다": "说（敬语）"
+    },
+    "gram": [
+     {
+      "t": "sin vs crime",
+      "d": "sin 宗教/道德上的罪；crime 法律上的犯罪。",
+      "ex": [
+       {
+        "en": "Lying is a sin in many religions.",
+        "zh": "撒谎在许多宗教中是罪。",
+        "ko": "많은 종교에서 거짓말은 죄다."
+       },
+       {
+        "en": "Theft is a crime.",
+        "zh": "盗窃是犯罪。",
+        "ko": "절도는 범죄다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_beorida",
+     "myeon",
+     "eodo",
+     "dago"
+    ]
+   },
+   {
+    "en": "Greed is a sin.",
+    "src": "",
+    "zh": "贪婪是一种罪。",
+    "ko": "탐욕은 죄다.",
+    "g": {
+     "greed": "n. 贪婪 | 탐욕은",
+     "sin": "n. 罪 | 죄다"
+    },
+    "kg": {
+     "탐욕은": "贪欲 + 은",
+     "죄다": "罪 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "commit a sin",
+    "zh": "犯罪孽",
+    "ko": "죄를 짓다"
+   }
+  ]
+ },
+ {
+  "w": "crime",
+  "ipa": "/kraɪm/",
+  "pos": "n.",
+  "zh": "罪行；犯罪；犯罪活动；不道德的事",
+  "ko": "범죄；죄；나쁜 짓",
+  "kor": "beomjoe",
+  "mn": {
+   "r": "拉丁语 crimen“指控”",
+   "d": "commit a crime 犯罪；crime rate 犯罪率；violent crime 暴力犯罪；fight crime 打击犯罪；crime scene 犯罪现场；criminal 罪犯、犯罪的。",
+   "fam": [
+    "offence 罪行",
+    "felony 重罪",
+    "law-abiding 守法的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some experts believe that poverty and unemployment are the main causes of crime.",
+    "src": "雅思风格",
+    "zh": "一些专家认为贫困和失业是犯罪的主要原因。",
+    "ko": "일부 전문가들은 빈곤과 실업이 범죄의 주요 원인이라고 본다.",
+    "g": {
+     "some": "det. 一些 | 일부",
+     "experts": "n. 专家（复数）| 전문가들은",
+     "believe": "v. 认为 | 본다",
+     "poverty": "n. 贫困 | 빈곤과",
+     "unemployment": "n. 失业 | 실업이",
+     "main": "adj. 主要的 | 주요",
+     "causes": "n. 原因（复数）| 원인이라고",
+     "crime": "n. 犯罪 | 범죄의"
+    },
+    "kg": {
+     "일부": "一部",
+     "전문가들은": "专门家们 + 은",
+     "빈곤과": "贫困 + 과",
+     "실업이": "失业 + 이",
+     "범죄의": "犯罪 + 의",
+     "주요": "主要",
+     "원인이라고": "原因 + 이라고",
+     "본다": "认为"
+    },
+    "gram": [
+     {
+      "t": "crime 可数/不可数",
+      "d": "crime 不可数指“犯罪活动”（crime is rising）；可数指“一桩罪行”（commit a crime）。",
+      "ex": [
+       {
+        "en": "Crime has fallen this year.",
+        "zh": "今年犯罪率下降了。",
+        "ko": "올해 범죄가 줄었다."
+       },
+       {
+        "en": "He committed several crimes.",
+        "zh": "他犯了几桩罪。",
+        "ko": "그는 여러 범죄를 저질렀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The crime rate is rising.",
+    "src": "",
+    "zh": "犯罪率在上升。",
+    "ko": "범죄율이 오르고 있다.",
+    "g": {
+     "crime": "n. 犯罪 | 범죄",
+     "rate": "n. 比率 | 율이",
+     "rising": "v. 上升（现在分词）| 오르고 있다"
+    },
+    "kg": {
+     "범죄율이": "犯罪率 + 이",
+     "오르고": "上升 + 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "crime rate",
+    "zh": "犯罪率",
+    "ko": "범죄율"
+   },
+   {
+    "en": "commit a crime",
+    "zh": "犯罪",
+    "ko": "범죄를 저지르다"
+   }
+  ]
+ },
+ {
+  "w": "vice",
+  "ipa": "/vaɪs/",
+  "pos": "n./prefix",
+  "zh": "恶习；罪恶；不道德行为；（vice-）副的；老虎钳",
+  "ko": "악덕；나쁜 습관；부도덕；부（副）~；바이스",
+  "kor": "akdeok",
+  "mn": {
+   "r": "拉丁语 vitium“缺陷”；前缀义源于拉丁 vice“代替”",
+   "d": "virtue and vice 美德与恶习；Smoking is my only vice. 抽烟是我唯一的坏习惯；vice president 副总统/副总裁；vice versa 反之亦然；vicious 恶毒的。",
+   "fam": [
+    "sin 罪",
+    "bad habit 坏习惯",
+    "virtue 美德"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Chocolate is my only real vice; I can't stop eating it once I start.",
+    "src": "雅思风格",
+    "zh": "巧克力是我唯一真正的坏习惯，一吃就停不下来。",
+    "ko": "초콜릿은 내 유일한 나쁜 습관이다 한번 먹기 시작하면 멈출 수가 없다.",
+    "g": {
+     "chocolate": "n. 巧克力 | 초콜릿은",
+     "only": "adj. 唯一的 | 유일한",
+     "real": "adj. 真正的 | ~",
+     "vice": "n. 恶习 | 나쁜 습관이다",
+     "stop": "v. 停止 | 멈출",
+     "eating": "v. 吃（动名词）| 먹기",
+     "once": "conj. 一旦 | 한번",
+     "start": "v. 开始 | 시작하면"
+    },
+    "kg": {
+     "초콜릿은": "巧克力 + 은",
+     "내": "我的",
+     "유일한": "唯一的",
+     "나쁜": "坏的",
+     "습관이다": "习惯 + 이다",
+     "한번": "一旦",
+     "먹기": "吃 + 기",
+     "시작하면": "开始 + 하면",
+     "멈출": "停 + ㄹ",
+     "수가": "办法 + 가",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "vice versa",
+      "d": "vice versa = 反之亦然。",
+      "ex": [
+       {
+        "en": "Cats dislike dogs and vice versa.",
+        "zh": "猫讨厌狗，狗也讨厌猫。",
+        "ko": "고양이는 개를 싫어하고 개도 마찬가지다."
+       },
+       {
+        "en": "She is the vice president.",
+        "zh": "她是副总裁。",
+        "ko": "그녀는 부사장이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_sijak",
+     "myeon",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Gambling is a vice.",
+    "src": "",
+    "zh": "赌博是一种恶习。",
+    "ko": "도박은 악덕이다.",
+    "g": {
+     "gambling": "n. 赌博 | 도박은",
+     "vice": "n. 恶习 | 악덕이다"
+    },
+    "kg": {
+     "도박은": "赌博 + 은",
+     "악덕이다": "恶德 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "vice versa",
+    "zh": "反之亦然",
+    "ko": "반대의 경우도 마찬가지"
+   },
+   {
+    "en": "vice president",
+    "zh": "副总统",
+    "ko": "부통령"
+   }
+  ]
+ },
+ {
+  "w": "bribe",
+  "ipa": "/braɪb/",
+  "pos": "n./v.",
+  "zh": "贿赂；行贿；收买",
+  "ko": "뇌물；뇌물을 주다；매수하다",
+  "kor": "noemul",
+  "mn": {
+   "r": "古法语 bribe“施舍的面包块”",
+   "d": "take/accept a bribe 受贿；offer a bribe 行贿；bribe sb to do 贿赂某人做；bribery 贿赂行为。",
+   "fam": [
+    "payoff 贿赂",
+    "kickback 回扣",
+    "corrupt 腐败"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The official was arrested for accepting bribes from construction companies.",
+    "src": "雅思风格",
+    "zh": "该官员因收受建筑公司贿赂而被捕。",
+    "ko": "그 공무원은 건설 회사들로부터 뇌물을 받은 혐의로 체포되었다.",
+    "g": {
+     "official": "n. 官员 | 공무원은",
+     "arrested": "v. 逮捕（过去分词）| 체포되었다",
+     "accepting": "v. 收受（动名词）| 받은",
+     "bribes": "n. 贿赂（复数）| 뇌물을",
+     "construction": "n. 建筑 | 건설",
+     "companies": "n. 公司（复数）| 회사들로부터"
+    },
+    "kg": {
+     "그": "那个",
+     "공무원은": "公务员 + 은",
+     "건설": "建设",
+     "회사들로부터": "会社们 + 로부터",
+     "뇌물을": "赂物 + 을",
+     "받은": "收的",
+     "혐의로": "嫌疑 + 로",
+     "체포되었다": "逮捕 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "bribe sb to do / with sth",
+      "d": "bribe sb (with sth) to do = （用……）收买某人做……",
+      "ex": [
+       {
+        "en": "He bribed the guard to let him in.",
+        "zh": "他贿赂守卫让他进去。",
+        "ko": "그는 경비원에게 뇌물을 주고 들어갔다."
+       },
+       {
+        "en": "I bribed my son with sweets.",
+        "zh": "我用糖哄儿子。",
+        "ko": "나는 사탕으로 아들을 달랬다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He refused the bribe.",
+    "src": "",
+    "zh": "他拒绝了贿赂。",
+    "ko": "그는 뇌물을 거절했다.",
+    "g": {
+     "refused": "v. 拒绝（过去式）| 거절했다",
+     "bribe": "n. 贿赂 | 뇌물을"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "뇌물을": "赂物 + 을",
+     "거절했다": "拒绝 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take a bribe",
+    "zh": "受贿",
+    "ko": "뇌물을 받다"
+   },
+   {
+    "en": "offer a bribe",
+    "zh": "行贿",
+    "ko": "뇌물을 주다"
+   }
+  ]
+ },
+ {
+  "w": "rob",
+  "ipa": "/rɒb/",
+  "pos": "v.",
+  "zh": "抢劫；盗取；剥夺",
+  "ko": "강탈하다；털다；빼앗다",
+  "kor": "gangtal",
+  "mn": {
+   "r": "古法语 rober（同 robe 衣服，原义“剥衣”）",
+   "d": "rob sb of sth 抢劫某人某物/剥夺；rob a bank 抢银行；robber 强盗；robbery 抢劫案；对比 steal sth from sb。",
+   "fam": [
+    "steal 偷",
+    "burgle 入室盗窃",
+    "deprive 剥夺"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Two masked men robbed the bank and escaped in a stolen car.",
+    "src": "雅思风格",
+    "zh": "两名蒙面男子抢劫了银行，开着一辆偷来的车逃走了。",
+    "ko": "복면을 쓴 두 남자가 은행을 털고 훔친 차를 타고 달아났다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "masked": "adj. 蒙面的 | 복면을 쓴",
+     "men": "n. 男子（复数）| 남자가",
+     "robbed": "v. 抢劫（过去式）| 털고",
+     "bank": "n. 银行 | 은행을",
+     "escaped": "v. 逃跑（过去式）| 달아났다",
+     "stolen": "adj. 偷来的 | 훔친",
+     "car": "n. 汽车 | 차를"
+    },
+    "kg": {
+     "복면을": "覆面 + 을",
+     "쓴": "戴的",
+     "두": "两",
+     "남자가": "男子 + 가",
+     "은행을": "银行 + 을",
+     "털고": "抢 + 고",
+     "훔친": "偷的",
+     "차를": "车 + 를",
+     "타고": "坐 + 고",
+     "달아났다": "逃跑了"
+    },
+    "gram": [
+     {
+      "t": "rob sb of sth / steal sth from sb",
+      "d": "rob + 人/地方 (of sth)；steal + 物 (from sb)。宾语不同！",
+      "ex": [
+       {
+        "en": "They robbed him of his wallet.",
+        "zh": "他们抢了他的钱包。",
+        "ko": "그들은 그의 지갑을 빼앗았다."
+       },
+       {
+        "en": "Someone stole my wallet.",
+        "zh": "有人偷了我的钱包。",
+        "ko": "누군가 내 지갑을 훔쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I was robbed last night.",
+    "src": "",
+    "zh": "我昨晚被抢了。",
+    "ko": "나는 어젯밤 강도를 당했다.",
+    "g": {
+     "robbed": "v. 抢劫（过去分词）| 강도를 당했다",
+     "last": "adj. 上一个 | 어젯밤",
+     "night": "n. 夜晚 | 어젯밤"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "어젯밤": "昨晚",
+     "강도를": "强盗 + 를",
+     "당했다": "遭受了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rob a bank",
+    "zh": "抢银行",
+    "ko": "은행을 털다"
+   },
+   {
+    "en": "rob sb of sth",
+    "zh": "剥夺某人某物",
+    "ko": "~에게서 ~을 빼앗다"
+   }
+  ]
+ },
+ {
+  "w": "pirate",
+  "ipa": "/ˈpaɪrət/",
+  "pos": "n./v./adj.",
+  "zh": "海盗；盗版者；盗版；盗用；盗版的",
+  "ko": "해적；불법 복제자；불법 복제하다；해적판의",
+  "kor": "haejeok",
+  "mn": {
+   "r": "希腊语 peirates“攻击者”",
+   "d": "pirate ship 海盗船；pirate copies 盗版；pirated DVDs 盗版光碟；piracy 海盗行为、盗版；software piracy 软件盗版。",
+   "fam": [
+    "buccaneer 海盗",
+    "bootleg 盗版的",
+    "genuine 正版的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Buying pirated films online harms the people who work in the film industry.",
+    "src": "雅思风格",
+    "zh": "在网上购买盗版电影损害电影从业者的利益。",
+    "ko": "온라인에서 불법 복제된 영화를 사는 것은 영화 산업 종사자들에게 피해를 준다.",
+    "g": {
+     "buying": "v. 购买（动名词）| 사는 것은",
+     "pirated": "adj. 盗版的 | 불법 복제된",
+     "films": "n. 电影（复数）| 영화를",
+     "online": "adv. 在网上 | 온라인에서",
+     "harms": "v. 损害 | 피해를 준다",
+     "people": "n. 人们 | 종사자들에게",
+     "work": "v. 工作 | 종사자",
+     "industry": "n. 行业 | 산업"
+    },
+    "kg": {
+     "온라인에서": "在线 + 에서",
+     "불법": "不法",
+     "복제된": "复制的",
+     "영화를": "电影 + 를",
+     "사는": "买的",
+     "것은": "事 + 은",
+     "영화": "电影",
+     "산업": "产业",
+     "종사자들에게": "从事者们 + 에게",
+     "피해를": "被害 + 를",
+     "준다": "给"
+    },
+    "gram": [
+     {
+      "t": "piracy",
+      "d": "piracy 不可数：①海盗行为 ②盗版。software/music piracy。",
+      "ex": [
+       {
+        "en": "Software piracy costs billions.",
+        "zh": "软件盗版造成数十亿损失。",
+        "ko": "소프트웨어 불법 복제로 수십억의 손실이 생긴다."
+       },
+       {
+        "en": "Pirates attacked the ship.",
+        "zh": "海盗袭击了这艘船。",
+        "ko": "해적들이 그 배를 공격했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "That DVD is a pirate copy.",
+    "src": "",
+    "zh": "那张碟是盗版。",
+    "ko": "그 DVD는 해적판이다.",
+    "g": {
+     "dvd": "n. 光碟 | DVD는",
+     "pirate": "adj. 盗版的 | 해적판이다",
+     "copy": "n. 副本 | 해적판이다"
+    },
+    "kg": {
+     "그": "那个",
+     "DVD는": "DVD + 는",
+     "해적판이다": "海贼版 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pirate copy",
+    "zh": "盗版",
+    "ko": "해적판"
+   },
+   {
+    "en": "software piracy",
+    "zh": "软件盗版",
+    "ko": "소프트웨어 불법 복제"
+   }
+  ]
+ },
+ {
+  "w": "steal",
+  "ipa": "/stiːl/",
+  "pos": "v./n.",
+  "zh": "偷；窃取；偷偷地做；悄悄移动；便宜货",
+  "ko": "훔치다；몰래 하다；살금살금 가다；헐값",
+  "kor": "humchida",
+  "mn": {
+   "r": "古英语 stelan",
+   "d": "过去式 stole，过去分词 stolen。steal sth from sb 从某人那偷东西；steal the show 抢风头；steal a glance 偷看一眼；It's a steal! 太便宜了！",
+   "fam": [
+    "rob 抢",
+    "take 拿",
+    "return 归还"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My bike was stolen from outside the library while I was studying inside.",
+    "src": "雅思风格",
+    "zh": "我在图书馆里学习时，自行车在外面被偷了。",
+    "ko": "도서관 안에서 공부하는 동안 밖에 세워 둔 자전거를 도둑맞았다.",
+    "g": {
+     "my": "pron. 我的 | ~",
+     "bike": "n. 自行车 | 자전거를",
+     "stolen": "v. 偷（过去分词）| 도둑맞았다",
+     "outside": "prep. 在……外面 | 밖에",
+     "library": "n. 图书馆 | 도서관",
+     "studying": "v. 学习（现在分词）| 공부하는",
+     "inside": "adv. 在里面 | 안에서"
+    },
+    "kg": {
+     "도서관": "图书馆",
+     "안에서": "里 + 에서",
+     "공부하는": "工夫 + 하는",
+     "동안": "期间",
+     "밖에": "外 + 에",
+     "세워": "停放 + 어",
+     "둔": "放着的",
+     "자전거를": "自转车 + 를",
+     "도둑맞았다": "被偷了"
+    },
+    "gram": [
+     {
+      "t": "steal the show",
+      "d": "steal the show = 抢尽风头。",
+      "ex": [
+       {
+        "en": "The little girl stole the show.",
+        "zh": "那个小女孩抢尽了风头。",
+        "ko": "그 어린 소녀가 무대를 압도했다."
+       },
+       {
+        "en": "At this price, it's a steal!",
+        "zh": "这个价钱简直白送！",
+        "ko": "이 가격이면 거저나 다름없다!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_nota",
+     "dongan",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Someone stole my phone.",
+    "src": "",
+    "zh": "有人偷了我的手机。",
+    "ko": "누가 내 휴대폰을 훔쳤다.",
+    "g": {
+     "someone": "pron. 某人 | 누가",
+     "stole": "v. 偷（steal 过去式）| 훔쳤다",
+     "phone": "n. 手机 | 휴대폰을"
+    },
+    "kg": {
+     "누가": "谁",
+     "내": "我的",
+     "휴대폰을": "手机 + 을",
+     "훔쳤다": "偷了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "steal the show",
+    "zh": "抢风头",
+    "ko": "주목을 독차지하다"
+   },
+   {
+    "en": "steal from",
+    "zh": "从……偷",
+    "ko": "~에게서 훔치다"
+   }
+  ]
+ },
+ {
+  "w": "thief",
+  "ipa": "/θiːf/",
+  "pos": "n.",
+  "zh": "小偷；窃贼；贼",
+  "ko": "도둑；절도범",
+  "kor": "doduk",
+  "mn": {
+   "r": "古英语 þēof",
+   "d": "复数 thieves。car thief 偷车贼；Stop, thief! 抓贼啊！；like a thief in the night 悄无声息地；theft 盗窃；identity theft 身份盗窃。",
+   "fam": [
+    "robber 强盗",
+    "burglar 入室窃贼",
+    "pickpocket 扒手"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The thieves broke in through a back window while the family was on holiday.",
+    "src": "雅思风格",
+    "zh": "窃贼趁一家人度假时从后窗闯入。",
+    "ko": "가족이 휴가를 간 사이에 도둑들이 뒷창문으로 침입했다.",
+    "g": {
+     "thieves": "n. 小偷（复数）| 도둑들이",
+     "broke": "v. 闯（break in 闯入）| 침입했다",
+     "back": "adj. 后面的 | 뒷",
+     "window": "n. 窗户 | 창문으로",
+     "family": "n. 家人 | 가족이",
+     "holiday": "n. 假期 | 휴가를"
+    },
+    "kg": {
+     "가족이": "家族 + 이",
+     "휴가를": "休假 + 를",
+     "간": "去的",
+     "사이에": "期间 + 에",
+     "도둑들이": "小偷们 + 이",
+     "뒷창문으로": "后窗门 + 으로",
+     "침입했다": "侵入 + 했다"
+    },
+    "gram": [
+     {
+      "t": "thief / robber / burglar",
+      "d": "thief 偷（不被发现）；robber 抢（用暴力）；burglar 入室盗窃。",
+      "ex": [
+       {
+        "en": "A burglar broke into our house.",
+        "zh": "有窃贼闯入我们家。",
+        "ko": "도둑이 우리 집에 침입했다."
+       },
+       {
+        "en": "Identity theft is a growing problem.",
+        "zh": "身份盗窃问题日益严重。",
+        "ko": "신원 도용이 점점 문제가 되고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The thief was caught.",
+    "src": "",
+    "zh": "小偷被抓住了。",
+    "ko": "도둑이 잡혔다.",
+    "g": {
+     "thief": "n. 小偷 | 도둑이",
+     "caught": "v. 抓住（catch 过去分词）| 잡혔다"
+    },
+    "kg": {
+     "도둑이": "小偷 + 이",
+     "잡혔다": "被抓了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "car thief",
+    "zh": "偷车贼",
+    "ko": "차 도둑"
+   },
+   {
+    "en": "identity theft",
+    "zh": "身份盗窃",
+    "ko": "신원 도용"
+   }
+  ]
+ },
+ {
+  "w": "murder",
+  "ipa": "/ˈmɜːdə(r)/",
+  "pos": "n./v.",
+  "zh": "谋杀；凶杀案；极其困难的事；谋杀；毁掉",
+  "ko": "살인；살인 사건；고역；살해하다；망치다",
+  "kor": "sarin",
+  "mn": {
+   "r": "古英语 morþor",
+   "d": "commit murder 犯谋杀罪；be charged with murder 被控谋杀；murder case 凶杀案；get away with murder 做坏事而逍遥法外；murderer 杀人犯。",
+   "fam": [
+    "killing 杀戮",
+    "homicide 杀人",
+    "manslaughter 过失杀人"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The detective spent years trying to solve the murder of the young journalist.",
+    "src": "雅思风格",
+    "zh": "那位侦探花了数年试图破解这名年轻记者被杀的案子。",
+    "ko": "그 형사는 젊은 기자의 살인 사건을 해결하려고 수년을 보냈다.",
+    "g": {
+     "detective": "n. 侦探 | 형사는",
+     "spent": "v. 花费（spend 过去式）| 보냈다",
+     "years": "n. 年（复数）| 수년을",
+     "trying": "v. 试图（现在分词）| 해결하려고",
+     "solve": "v. 破解 | 해결하려고",
+     "murder": "n. 谋杀 | 살인 사건을",
+     "young": "adj. 年轻的 | 젊은",
+     "journalist": "n. 记者 | 기자의"
+    },
+    "kg": {
+     "그": "那个",
+     "형사는": "刑事 + 는",
+     "젊은": "年轻的",
+     "기자의": "记者 + 의",
+     "살인": "杀人",
+     "사건을": "事件 + 을",
+     "해결하려고": "解决 + 하려고",
+     "수년을": "数年 + 을",
+     "보냈다": "度过了"
+    },
+    "gram": [
+     {
+      "t": "get away with murder",
+      "d": "get away with murder = 干了坏事不受惩罚（口语夸张）。",
+      "ex": [
+       {
+        "en": "Her kids get away with murder.",
+        "zh": "她的孩子干什么都不挨罚。",
+        "ko": "그녀의 아이들은 무슨 짓을 해도 혼나지 않는다."
+       },
+       {
+        "en": "Driving in this traffic is murder!",
+        "zh": "在这种交通里开车简直要命！",
+        "ko": "이런 교통 체증에서 운전하는 건 고역이다!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He was charged with murder.",
+    "src": "",
+    "zh": "他被控谋杀。",
+    "ko": "그는 살인 혐의로 기소되었다.",
+    "g": {
+     "charged": "v. 指控（过去分词）| 기소되었다",
+     "murder": "n. 谋杀 | 살인 혐의로"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "살인": "杀人",
+     "혐의로": "嫌疑 + 로",
+     "기소되었다": "起诉 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "commit murder",
+    "zh": "犯谋杀罪",
+    "ko": "살인을 저지르다"
+   },
+   {
+    "en": "murder case",
+    "zh": "凶杀案",
+    "ko": "살인 사건"
+   }
+  ]
+ },
+ {
+  "w": "suicide",
+  "ipa": "/ˈsuːɪsaɪd/",
+  "pos": "n.",
+  "zh": "自杀；自杀行为；自取灭亡的行为",
+  "ko": "자살；자멸 행위",
+  "kor": "jasal",
+  "mn": {
+   "r": "拉丁语 sui 自己 + -cide 杀（同 pesticide）",
+   "d": "commit suicide 自杀（现多说 die by suicide）；suicide prevention 自杀预防；suicide rate 自杀率；political suicide 政治自杀；suicidal 有自杀倾向的。如有困扰请向专业热线求助。",
+   "fam": [
+    "self-destruction 自我毁灭",
+    "self-harm 自伤",
+    "survival 生存"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many schools now offer counselling services as part of suicide prevention programmes.",
+    "src": "雅思风格",
+    "zh": "许多学校现在提供心理咨询服务，作为预防自杀项目的一部分。",
+    "ko": "많은 학교가 이제 자살 예방 프로그램의 일환으로 상담 서비스를 제공한다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "schools": "n. 学校（复数）| 학교가",
+     "now": "adv. 现在 | 이제",
+     "offer": "v. 提供 | 제공한다",
+     "counselling": "n. 心理咨询 | 상담",
+     "services": "n. 服务（复数）| 서비스를",
+     "part": "n. 部分 | 일환으로",
+     "suicide": "n. 自杀 | 자살",
+     "prevention": "n. 预防 | 예방",
+     "programmes": "n. 项目（复数）| 프로그램의"
+    },
+    "kg": {
+     "많은": "多的",
+     "학교가": "学校 + 가",
+     "이제": "现在",
+     "자살": "自杀",
+     "예방": "预防",
+     "프로그램의": "项目 + 의",
+     "일환으로": "一环 + 으로",
+     "상담": "相谈",
+     "서비스를": "服务 + 를",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [
+     {
+      "t": "as part of",
+      "d": "as part of sth = 作为……的一部分。",
+      "ex": [
+       {
+        "en": "Exercise should be part of your daily routine.",
+        "zh": "运动应成为你日常的一部分。",
+        "ko": "운동은 일상의 일부가 되어야 한다."
+       },
+       {
+        "en": "Quitting now would be career suicide.",
+        "zh": "现在辞职等于自毁前程。",
+        "ko": "지금 그만두면 경력을 망치는 셈이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Help is available; please talk to someone.",
+    "src": "",
+    "zh": "帮助是有的，请找人聊聊。",
+    "ko": "도움을 받을 수 있으니 누군가와 이야기해 보세요.",
+    "g": {
+     "help": "n. 帮助 | 도움을",
+     "available": "adj. 可获得的 | 받을 수 있으니",
+     "talk": "v. 谈话 | 이야기해",
+     "someone": "pron. 某人 | 누군가와"
+    },
+    "kg": {
+     "도움을": "帮助 + 을",
+     "받을": "받다 + 을",
+     "수": "可能",
+     "있으니": "有 + 니",
+     "누군가와": "某人 + 와",
+     "이야기해": "聊天 + 해",
+     "보세요": "试试"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "eo_boda",
+     "nikka",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "suicide prevention",
+    "zh": "自杀预防",
+    "ko": "자살 예방"
+   }
+  ]
+ },
+ {
+  "w": "deceive",
+  "ipa": "/dɪˈsiːv/",
+  "pos": "v.",
+  "zh": "欺骗；蒙骗；（deceive oneself）自欺",
+  "ko": "속이다；기만하다；착각하다",
+  "kor": "sogida",
+  "mn": {
+   "r": "拉丁语 de- + capere 拿（骗走）",
+   "d": "deceive sb into doing 骗某人做；be deceived by 被……欺骗；deceive oneself 自欺欺人；deception 欺骗；deceptive 骗人的、误导的；deceit 欺诈。",
+   "fam": [
+    "trick 欺骗",
+    "mislead 误导",
+    "be honest with 对……诚实"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The advertisement deceived customers into thinking the product was made in Italy.",
+    "src": "雅思风格",
+    "zh": "这则广告误导顾客以为该产品是意大利制造的。",
+    "ko": "그 광고는 고객들이 제품을 이탈리아산으로 믿도록 속였다.",
+    "g": {
+     "advertisement": "n. 广告 | 광고는",
+     "deceived": "v. 欺骗（过去式）| 속였다",
+     "customers": "n. 顾客（复数）| 고객들이",
+     "thinking": "v. 认为（动名词）| 믿도록",
+     "product": "n. 产品 | 제품을",
+     "made": "v. 制造（过去分词）| 산으로",
+     "italy": "n. 意大利 | 이탈리아"
+    },
+    "kg": {
+     "그": "那个",
+     "광고는": "广告 + 는",
+     "고객들이": "顾客们 + 이",
+     "제품을": "制品 + 을",
+     "이탈리아산으로": "意大利产 + 으로",
+     "믿도록": "相信 + 도록",
+     "속였다": "欺骗了"
+    },
+    "gram": [
+     {
+      "t": "deceive sb into doing",
+      "d": "deceive/trick sb into doing = 骗某人做……",
+      "ex": [
+       {
+        "en": "They tricked him into signing.",
+        "zh": "他们骗他签了字。",
+        "ko": "그들은 그를 속여 서명하게 했다."
+       },
+       {
+        "en": "Appearances can be deceptive.",
+        "zh": "外表可能具有欺骗性。",
+        "ko": "겉모습은 사람을 속일 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't deceive yourself.",
+    "src": "",
+    "zh": "别自欺欺人。",
+    "ko": "자신을 속이지 마.",
+    "g": {
+     "deceive": "v. 欺骗 | 속이지",
+     "yourself": "pron. 你自己 | 자신을"
+    },
+    "kg": {
+     "자신을": "自身 + 을",
+     "속이지": "欺骗 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "deceive sb into",
+    "zh": "骗某人做",
+    "ko": "~을 속여 ~하게 하다"
+   }
+  ]
+ },
+ {
+  "w": "cheat",
+  "ipa": "/tʃiːt/",
+  "pos": "v./n.",
+  "zh": "作弊；欺骗；骗取；（对伴侣）不忠；骗子；作弊行为",
+  "ko": "부정행위를 하다；속이다；사취하다；바람피우다；사기꾼",
+  "kor": "busjeong",
+  "mn": {
+   "r": "escheat“没收”的缩略",
+   "d": "cheat in/on an exam 考试作弊；cheat sb out of sth 骗走某人某物；cheat on sb 对某人不忠；cheat death 死里逃生；cheat sheet 小抄。",
+   "fam": [
+    "deceive 欺骗",
+    "swindle 诈骗",
+    "play fair 公平竞争"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students caught cheating in the exam will receive a mark of zero.",
+    "src": "雅思风格",
+    "zh": "考试作弊被抓的学生将得零分。",
+    "ko": "시험에서 부정행위를 하다 걸린 학생은 0점 처리된다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생은",
+     "caught": "v. 抓到（过去分词）| 걸린",
+     "cheating": "v. 作弊（现在分词）| 부정행위를 하다",
+     "exam": "n. 考试 | 시험에서",
+     "receive": "v. 得到 | 처리된다",
+     "mark": "n. 分数 | 점",
+     "zero": "num. 零 | 0"
+    },
+    "kg": {
+     "시험에서": "试验 + 에서",
+     "부정행위를": "不正行为 + 를",
+     "하다": "做",
+     "걸린": "被抓的",
+     "학생은": "学生 + 은",
+     "0점": "0分",
+     "처리된다": "处理 + 된다"
+    },
+    "gram": [
+     {
+      "t": "cheat sb out of / cheat on",
+      "d": "cheat sb out of sth 骗走某人某物；cheat on sb 背叛伴侣。",
+      "ex": [
+       {
+        "en": "They cheated her out of her savings.",
+        "zh": "他们骗走了她的积蓄。",
+        "ko": "그들은 그녀의 저축을 사취했다."
+       },
+       {
+        "en": "He cheated on his girlfriend.",
+        "zh": "他背着女朋友劈腿。",
+        "ko": "그는 여자 친구 몰래 바람을 피웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't cheat!",
+    "src": "",
+    "zh": "别作弊！",
+    "ko": "반칙하지 마!",
+    "g": {
+     "cheat": "v. 作弊 | 반칙하지"
+    },
+    "kg": {
+     "반칙하지": "犯规 + 하지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cheat in an exam",
+    "zh": "考试作弊",
+    "ko": "시험에서 부정행위를 하다"
+   },
+   {
+    "en": "cheat on sb",
+    "zh": "对某人不忠",
+    "ko": "바람피우다"
+   }
+  ]
+ },
+ {
+  "w": "fraud",
+  "ipa": "/frɔːd/",
+  "pos": "n.",
+  "zh": "欺诈；诈骗罪；骗子；骗局",
+  "ko": "사기；사기죄；사기꾼",
+  "kor": "sagi",
+  "mn": {
+   "r": "拉丁语 fraus“欺骗”",
+   "d": "commit fraud 实施诈骗；credit card fraud 信用卡诈骗；tax fraud 逃税欺诈；online fraud 网络诈骗；fraudulent 欺诈的；fraudster 诈骗犯。",
+   "fam": [
+    "scam 骗局",
+    "swindle 诈骗",
+    "honesty 诚实"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Banks warn customers never to share their passwords to avoid online fraud.",
+    "src": "雅思风格",
+    "zh": "银行提醒顾客，为防网络诈骗，切勿泄露密码。",
+    "ko": "은행은 온라인 사기를 막기 위해 비밀번호를 절대 공유하지 말라고 고객에게 경고한다.",
+    "g": {
+     "banks": "n. 银行（复数）| 은행은",
+     "warn": "v. 警告 | 경고한다",
+     "customers": "n. 顾客（复数）| 고객에게",
+     "never": "adv. 决不 | 절대",
+     "share": "v. 分享 | 공유하지",
+     "passwords": "n. 密码（复数）| 비밀번호를",
+     "avoid": "v. 避免 | 막기",
+     "online": "adj. 网上的 | 온라인",
+     "fraud": "n. 诈骗 | 사기를"
+    },
+    "kg": {
+     "은행은": "银行 + 은",
+     "온라인": "在线",
+     "사기를": "诈欺 + 를",
+     "막기": "防 + 기",
+     "위해": "为了",
+     "비밀번호를": "秘密番号 + 를",
+     "절대": "绝对",
+     "공유하지": "共有 + 하지",
+     "말라고": "别 + 라고",
+     "고객에게": "顾客 + 에게",
+     "경고한다": "警告 + 한다"
+    },
+    "gram": [
+     {
+      "t": "warn sb (not) to do",
+      "d": "warn sb (not) to do sth / warn sb against doing = 警告某人（不要）做……",
+      "ex": [
+       {
+        "en": "I warned him not to go.",
+        "zh": "我警告他别去。",
+        "ko": "나는 그에게 가지 말라고 경고했다."
+       },
+       {
+        "en": "He was jailed for tax fraud.",
+        "zh": "他因税务欺诈入狱。",
+        "ko": "그는 탈세 사기로 수감되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "ji_mara",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "The whole thing was a fraud.",
+    "src": "",
+    "zh": "整件事就是个骗局。",
+    "ko": "그 모든 게 사기였다.",
+    "g": {
+     "whole": "adj. 整个的 | 모든",
+     "thing": "n. 事情 | 게",
+     "fraud": "n. 骗局 | 사기였다"
+    },
+    "kg": {
+     "그": "那个",
+     "모든": "所有",
+     "게": "것이",
+     "사기였다": "诈欺 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "online fraud",
+    "zh": "网络诈骗",
+    "ko": "온라인 사기"
+   },
+   {
+    "en": "commit fraud",
+    "zh": "实施诈骗",
+    "ko": "사기를 치다"
+   }
+  ]
+ },
+ {
+  "w": "liar",
+  "ipa": "/ˈlaɪə(r)/",
+  "pos": "n.",
+  "zh": "说谎者；骗子",
+  "ko": "거짓말쟁이",
+  "kor": "geojitmal",
+  "mn": {
+   "r": "lie 说谎 + -ar",
+   "d": "a good/bad liar 很会/不会撒谎的人；a compulsive liar 习惯性说谎者；call sb a liar 说某人撒谎；lie (lied, lied) 说谎；lie (lay, lain) 躺。",
+   "fam": [
+    "fibber 撒小谎者",
+    "deceiver 骗子",
+    "honest person 诚实的人"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He is such a bad liar that his face turns red whenever he tells a lie.",
+    "src": "雅思风格",
+    "zh": "他太不会撒谎了，一说谎就脸红。",
+    "ko": "그는 거짓말을 정말 못해서 거짓말할 때마다 얼굴이 빨개진다.",
+    "g": {
+     "such": "det. 如此 | 정말",
+     "bad": "adj. 拙劣的 | 못해서",
+     "liar": "n. 说谎者 | 거짓말을",
+     "face": "n. 脸 | 얼굴이",
+     "turns": "v. 变得 | 빨개진다",
+     "red": "adj. 红的 | 빨개진다",
+     "whenever": "conj. 每当 | 때마다",
+     "tells": "v. 说 | 거짓말할",
+     "lie": "n. 谎言 | 거짓말할"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "거짓말을": "谎言 + 을",
+     "정말": "真",
+     "못해서": "不会 + 해서",
+     "거짓말할": "说谎 + 할",
+     "때마다": "每次",
+     "얼굴이": "脸 + 이",
+     "빨개진다": "变红"
+    },
+    "gram": [
+     {
+      "t": "such a/an + adj. + n. + that",
+      "d": "such + a/an + adj. + n. + that ... = 如此……以至于（与 so adj. that 对应）。",
+      "ex": [
+       {
+        "en": "It was such a hot day that we stayed in.",
+        "zh": "那天太热，我们没出门。",
+        "ko": "너무 더운 날이라 우리는 집에 있었다."
+       },
+       {
+        "en": "Don't call me a liar!",
+        "zh": "别说我撒谎！",
+        "ko": "나를 거짓말쟁이라고 부르지 마!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "mada",
+     "eoseo",
+     "handa"
+    ]
+   },
+   {
+    "en": "You're a liar!",
+    "src": "",
+    "zh": "你撒谎！",
+    "ko": "거짓말쟁이!",
+    "g": {
+     "liar": "n. 说谎者 | 거짓말쟁이"
+    },
+    "kg": {
+     "거짓말쟁이": "说谎者"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "a bad liar",
+    "zh": "不会撒谎的人",
+    "ko": "거짓말을 못하는 사람"
+   }
+  ]
+ },
+ {
+  "w": "trap",
+  "ipa": "/træp/",
+  "pos": "n./v.",
+  "zh": "陷阱；圈套；困境；设陷阱捕捉；使陷入困境；困住",
+  "ko": "덫；함정；곤경；덫으로 잡다；가두다；（곤경에）빠뜨리다",
+  "kor": "deot",
+  "mn": {
+   "r": "古英语 træppe",
+   "d": "set a trap 设陷阱；fall into a trap 落入圈套；be trapped in 被困在；poverty trap 贫困陷阱；tourist trap 宰客的旅游景点；trapped 被困的。",
+   "fam": [
+    "snare 圈套",
+    "ambush 埋伏",
+    "release 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Several people were trapped in the building after the earthquake.",
+    "src": "雅思风格",
+    "zh": "地震后有几个人被困在楼里。",
+    "ko": "지진 후 여러 사람이 건물 안에 갇혔다.",
+    "g": {
+     "several": "det. 几个 | 여러",
+     "people": "n. 人们 | 사람이",
+     "trapped": "v. 困住（过去分词）| 갇혔다",
+     "building": "n. 建筑 | 건물 안에",
+     "after": "prep. 在……之后 | 후",
+     "earthquake": "n. 地震 | 지진"
+    },
+    "kg": {
+     "지진": "地震",
+     "후": "后",
+     "여러": "几个",
+     "사람이": "人 + 이",
+     "건물": "建物",
+     "안에": "里 + 에",
+     "갇혔다": "被困了"
+    },
+    "gram": [
+     {
+      "t": "fall into the trap of doing",
+      "d": "fall into the trap of doing = 犯……的错误、陷入……的误区。",
+      "ex": [
+       {
+        "en": "Don't fall into the trap of comparing yourself to others.",
+        "zh": "别陷入和别人比较的误区。",
+        "ko": "남과 자신을 비교하는 함정에 빠지지 마라."
+       },
+       {
+        "en": "That restaurant is a tourist trap.",
+        "zh": "那家餐馆专宰游客。",
+        "ko": "그 식당은 관광객 바가지 장소다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It's a trap!",
+    "src": "",
+    "zh": "这是个圈套！",
+    "ko": "함정이다!",
+    "g": {
+     "trap": "n. 圈套 | 함정이다"
+    },
+    "kg": {
+     "함정이다": "陷阱 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "set a trap",
+    "zh": "设陷阱",
+    "ko": "덫을 놓다"
+   },
+   {
+    "en": "tourist trap",
+    "zh": "宰客景点",
+    "ko": "관광객 바가지 장소"
+   }
+  ]
+ },
+ {
+  "w": "trick",
+  "ipa": "/trɪk/",
+  "pos": "n./v./adj.",
+  "zh": "诡计；恶作剧；把戏；窍门；戏法；欺骗；哄骗；用于欺骗的",
+  "ko": "속임수；장난；요령；마술；속이다；속임수의",
+  "kor": "sokimsu",
+  "mn": {
+   "r": "古法语 trique“欺骗”",
+   "d": "play a trick on 捉弄；magic trick 魔术；the trick is to 诀窍是；do the trick 奏效；trick sb into doing 骗某人做；trick question 刁钻问题；Trick or treat! 不给糖就捣蛋！",
+   "fam": [
+    "deception 欺骗",
+    "prank 恶作剧",
+    "tip 窍门"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The trick to learning vocabulary is to review new words regularly.",
+    "src": "雅思风格",
+    "zh": "记单词的窍门是定期复习新词。",
+    "ko": "어휘를 익히는 요령은 새 단어를 규칙적으로 복습하는 것이다.",
+    "g": {
+     "trick": "n. 窍门 | 요령은",
+     "learning": "v. 学习（动名词）| 익히는",
+     "vocabulary": "n. 词汇 | 어휘를",
+     "review": "v. 复习 | 복습하는",
+     "new": "adj. 新的 | 새",
+     "words": "n. 单词（复数）| 단어를",
+     "regularly": "adv. 定期地 | 규칙적으로"
+    },
+    "kg": {
+     "어휘를": "语汇 + 를",
+     "익히는": "熟悉的",
+     "요령은": "要领 + 은",
+     "새": "新",
+     "단어를": "单词 + 를",
+     "규칙적으로": "规则的 + 으로",
+     "복습하는": "复习 + 하는",
+     "것이다": "是"
+    },
+    "gram": [
+     {
+      "t": "do the trick",
+      "d": "do the trick = 奏效、解决问题。",
+      "ex": [
+       {
+        "en": "A cup of tea should do the trick.",
+        "zh": "来杯茶应该就好了。",
+        "ko": "차 한 잔이면 될 거야."
+       },
+       {
+        "en": "My brother played a trick on me.",
+        "zh": "我哥捉弄了我。",
+        "ko": "형이 나에게 장난을 쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Is this a trick question?",
+    "src": "",
+    "zh": "这是个陷阱题吗？",
+    "ko": "이거 함정 문제야?",
+    "g": {
+     "trick": "adj. 刁钻的 | 함정",
+     "question": "n. 问题 | 문제야"
+    },
+    "kg": {
+     "이거": "这个",
+     "함정": "陷阱",
+     "문제야": "问题 + 야"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "play a trick on",
+    "zh": "捉弄",
+    "ko": "~에게 장난치다"
+   },
+   {
+    "en": "do the trick",
+    "zh": "奏效",
+    "ko": "효과가 있다"
+   }
+  ]
+ },
+ {
+  "w": "pretend",
+  "ipa": "/prɪˈtend/",
+  "pos": "v./adj.",
+  "zh": "假装；佯装；（儿童）假扮；（pretend to）自称；假装的",
+  "ko": "~인 척하다；가장하다；（놀이에서）~라고 치다；가짜의",
+  "kor": "cheok",
+  "mn": {
+   "r": "拉丁语 prae- 前 + tendere 伸（伸到前面挡着）",
+   "d": "pretend to do 假装做；pretend (that) 假装……；pretend to be 假装是；let's pretend 我们来假扮……；pretence 假装；pretentious 自命不凡的。",
+   "fam": [
+    "fake 假装",
+    "feign 佯装",
+    "be sincere 真诚"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He pretended not to see me and quickly walked to the other side of the street.",
+    "src": "雅思风格",
+    "zh": "他假装没看见我，迅速走到了街的另一边。",
+    "ko": "그는 나를 못 본 척하며 재빨리 길 건너편으로 걸어갔다.",
+    "g": {
+     "pretended": "v. 假装（过去式）| 척하며",
+     "see": "v. 看见 | 본",
+     "quickly": "adv. 迅速地 | 재빨리",
+     "walked": "v. 走（过去式）| 걸어갔다",
+     "other": "adj. 另一个 | 건너편으로",
+     "side": "n. 边 | 건너편으로",
+     "street": "n. 街道 | 길"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "나를": "我 + 를",
+     "못": "没",
+     "본": "看见的",
+     "척하며": "假装 + 하며",
+     "재빨리": "迅速地",
+     "길": "路",
+     "건너편으로": "对面 + 으로",
+     "걸어갔다": "走去了"
+    },
+    "gram": [
+     {
+      "t": "pretend to do / pretend not to do",
+      "d": "pretend to do 假装做；pretend not to do 假装没做；pretend to be doing 假装正在做。",
+      "ex": [
+       {
+        "en": "She pretended to be asleep.",
+        "zh": "她假装睡着了。",
+        "ko": "그녀는 자는 척했다."
+       },
+       {
+        "en": "Let's pretend we're pirates.",
+        "zh": "我们来假扮海盗吧。",
+        "ko": "우리 해적 놀이 하자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "an_mot",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Stop pretending!",
+    "src": "",
+    "zh": "别装了！",
+    "ko": "그만 척해!",
+    "g": {
+     "stop": "v. 停止 | 그만",
+     "pretending": "v. 假装（动名词）| 척해"
+    },
+    "kg": {
+     "그만": "停止",
+     "척해": "假装"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "pretend to do",
+    "zh": "假装做",
+    "ko": "~하는 척하다"
+   }
+  ]
+ },
+ {
+  "w": "fool",
+  "ipa": "/fuːl/",
+  "pos": "n./v./adj.",
+  "zh": "傻瓜；蠢人；小丑；愚弄；欺骗；开玩笑；愚蠢的",
+  "ko": "바보；어릿광대；속이다；농담하다；어리석은",
+  "kor": "babo",
+  "mn": {
+   "r": "拉丁语 follis“风箱”（空口大话）",
+   "d": "make a fool of oneself 出丑；make a fool of sb 愚弄某人；fool sb into doing 骗某人做；fool around 鬼混；April Fool's Day 愚人节；foolish 愚蠢的。",
+   "fam": [
+    "idiot 白痴",
+    "trick 欺骗",
+    "genius 天才"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I made a fool of myself by forgetting my lines in the school play.",
+    "src": "雅思风格",
+    "zh": "我在学校演出中忘了台词，出了洋相。",
+    "ko": "나는 학교 연극에서 대사를 까먹어 망신을 당했다.",
+    "g": {
+     "made": "v. 使（make 过去式）| 당했다",
+     "fool": "n. 傻瓜（make a fool of 出丑）| 망신을",
+     "myself": "pron. 我自己 | 나는",
+     "forgetting": "v. 忘记（动名词）| 까먹어",
+     "lines": "n. 台词（复数）| 대사를",
+     "school": "n. 学校 | 학교",
+     "play": "n. 戏剧 | 연극에서"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "학교": "学校",
+     "연극에서": "演剧 + 에서",
+     "대사를": "台词 + 를",
+     "까먹어": "忘记 + 어",
+     "망신을": "亡身 + 을",
+     "당했다": "遭受了"
+    },
+    "gram": [
+     {
+      "t": "make a fool of",
+      "d": "make a fool of oneself 出丑；make a fool of sb 让某人出丑/愚弄某人。",
+      "ex": [
+       {
+        "en": "Don't make a fool of me.",
+        "zh": "别耍我。",
+        "ko": "나를 바보로 만들지 마."
+       },
+       {
+        "en": "You can't fool me.",
+        "zh": "你骗不了我。",
+        "ko": "나를 속일 수는 없어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't be a fool.",
+    "src": "",
+    "zh": "别傻了。",
+    "ko": "바보같이 굴지 마.",
+    "g": {
+     "fool": "n. 傻瓜 | 바보같이"
+    },
+    "kg": {
+     "바보같이": "像傻瓜",
+     "굴지": "表现 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make a fool of oneself",
+    "zh": "出丑",
+    "ko": "망신을 당하다"
+   },
+   {
+    "en": "April Fool's Day",
+    "zh": "愚人节",
+    "ko": "만우절"
+   }
+  ]
+ }
+]

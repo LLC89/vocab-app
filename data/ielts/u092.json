@@ -1,0 +1,2883 @@
+[
+ {
+  "w": "just",
+  "ipa": "/dʒʌst/",
+  "pos": "adj./adv.",
+  "zh": "公正的；正义的；应得的；刚刚；正好；仅仅；只是",
+  "ko": "공정한；정의로운；마땅한；방금；꼭；단지",
+  "kor": "banggeum",
+  "mn": {
+   "r": "拉丁语 justus“正当的”（jus 法律）",
+   "d": "a just society 公正的社会；a just cause 正义事业；just now 刚才；just in time 刚好赶上；just about 几乎；justice 正义；justify 证明……正当。",
+   "fam": [
+    "fair 公正的",
+    "only 仅仅",
+    "unjust 不公正的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many people believe that a just society must give everyone equal access to education.",
+    "src": "雅思风格",
+    "zh": "许多人认为，公正的社会必须让每个人平等地接受教育。",
+    "ko": "많은 사람들은 공정한 사회라면 모두에게 평등한 교육 기회를 주어야 한다고 믿는다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "people": "n. 人们 | 사람들은",
+     "believe": "v. 相信 | 믿는다",
+     "just": "adj. 公正的 | 공정한",
+     "society": "n. 社会 | 사회라면",
+     "must": "aux. 必须 | ~야 한다",
+     "give": "v. 给 | 주어야",
+     "everyone": "pron. 每个人 | 모두에게",
+     "equal": "adj. 平等的 | 평등한",
+     "access": "n. 机会 | 기회를",
+     "education": "n. 教育 | 교육"
+    },
+    "kg": {
+     "많은": "多的",
+     "사람들은": "人们 + 은",
+     "공정한": "公正的",
+     "사회라면": "社会 + 라면",
+     "모두에게": "大家 + 에게",
+     "평등한": "平等的",
+     "교육": "教育",
+     "기회를": "机会 + 를",
+     "주어야": "给 + 어야",
+     "한다고": "하다 + 고",
+     "믿는다": "相信"
+    },
+    "gram": [
+     {
+      "t": "just 副词位置",
+      "d": "just 作“刚刚”常与完成时连用：have just done；作“仅仅”放在被修饰词前。",
+      "ex": [
+       {
+        "en": "I've just finished my homework.",
+        "zh": "我刚做完作业。",
+        "ko": "나는 방금 숙제를 끝냈다."
+       },
+       {
+        "en": "It's just a joke.",
+        "zh": "只是个玩笑。",
+        "ko": "그냥 농담이야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "myeon",
+     "dago",
+     "handa"
+    ]
+   },
+   {
+    "en": "You arrived just in time.",
+    "src": "",
+    "zh": "你来得正是时候。",
+    "ko": "너는 딱 맞춰 도착했다.",
+    "g": {
+     "arrived": "v. 到达（过去式）| 도착했다",
+     "just": "adv. 正好 | 딱",
+     "time": "n. 时间（in time 及时）| 맞춰"
+    },
+    "kg": {
+     "너는": "你 + 는",
+     "딱": "正好",
+     "맞춰": "赶上 + 어",
+     "도착했다": "到着 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "just in time",
+    "zh": "刚好赶上",
+    "ko": "때마침"
+   },
+   {
+    "en": "a just cause",
+    "zh": "正义事业",
+    "ko": "정당한 대의"
+   }
+  ]
+ },
+ {
+  "w": "prejudice",
+  "ipa": "/ˈpredʒudɪs/",
+  "pos": "n./v.",
+  "zh": "偏见；成见；歧视；使有偏见；损害",
+  "ko": "편견；선입견；편견을 갖게 하다；손상시키다",
+  "kor": "pyeongyeon",
+  "mn": {
+   "r": "拉丁语 prae- 预先 + judicium 判断",
+   "d": "prejudice against 对……的偏见；racial prejudice 种族偏见；without prejudice 无损于；prejudiced 有偏见的；prejudice sb against 使某人对……有偏见。",
+   "fam": [
+    "bias 偏见",
+    "discrimination 歧视",
+    "tolerance 宽容"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Travelling abroad can help break down prejudice against people from other cultures.",
+    "src": "雅思风格",
+    "zh": "出国旅行有助于消除对其他文化人群的偏见。",
+    "ko": "해외여행은 다른 문화권 사람들에 대한 편견을 깨는 데 도움이 될 수 있다.",
+    "g": {
+     "travelling": "v. 旅行（动名词）| 여행은",
+     "abroad": "adv. 在国外 | 해외",
+     "help": "v. 帮助 | 도움이",
+     "break": "v. 打破（break down 消除）| 깨는",
+     "prejudice": "n. 偏见 | 편견을",
+     "against": "prep. 针对 | ~에 대한",
+     "people": "n. 人们 | 사람들에",
+     "other": "adj. 其他的 | 다른",
+     "cultures": "n. 文化（复数）| 문화권"
+    },
+    "kg": {
+     "해외여행은": "海外旅行 + 은",
+     "다른": "别的",
+     "문화권": "文化圈",
+     "사람들에": "人们 + 에",
+     "대한": "对于的",
+     "편견을": "偏见 + 을",
+     "깨는": "打破的",
+     "데": "方面",
+     "도움이": "帮助 + 이",
+     "될": "成为 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "prejudice against",
+      "d": "prejudice against sb/sth = 对……的偏见（介词用 against）。",
+      "ex": [
+       {
+        "en": "She faced prejudice against women.",
+        "zh": "她遭遇了对女性的偏见。",
+        "ko": "그녀는 여성에 대한 편견에 부딪혔다."
+       },
+       {
+        "en": "Don't let it prejudice your decision.",
+        "zh": "别让它影响你的判断。",
+        "ko": "그것이 네 결정에 영향을 주게 하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "e_daehan",
+     "neun_de_space",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We must fight prejudice.",
+    "src": "",
+    "zh": "我们必须与偏见斗争。",
+    "ko": "우리는 편견과 싸워야 한다.",
+    "g": {
+     "must": "aux. 必须 | ~야 한다",
+     "fight": "v. 斗争 | 싸워야",
+     "prejudice": "n. 偏见 | 편견과"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "편견과": "偏见 + 과",
+     "싸워야": "斗争 + 어야",
+     "한다": "必须"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "racial prejudice",
+    "zh": "种族偏见",
+    "ko": "인종적 편견"
+   },
+   {
+    "en": "prejudice against",
+    "zh": "对……的偏见",
+    "ko": "~에 대한 편견"
+   }
+  ]
+ },
+ {
+  "w": "discrimination",
+  "ipa": "/dɪˌskrɪmɪˈneɪʃn/",
+  "pos": "n.",
+  "zh": "歧视；区别对待；辨别力；识别",
+  "ko": "차별；구별；식별력",
+  "kor": "chabyeol",
+  "mn": {
+   "r": "discriminate 区别 + -ion",
+   "d": "racial/sex/age discrimination 种族/性别/年龄歧视；discrimination against 对……的歧视；positive discrimination 积极区别对待；discriminate against 歧视。",
+   "fam": [
+    "prejudice 偏见",
+    "bias 偏见",
+    "equality 平等"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Laws against age discrimination protect older workers from being forced out of their jobs.",
+    "src": "雅思风格",
+    "zh": "反年龄歧视的法律保护年长员工不被迫离职。",
+    "ko": "연령 차별 금지법은 고령 노동자가 강제로 일자리에서 밀려나지 않도록 보호한다.",
+    "g": {
+     "laws": "n. 法律（复数）| 법은",
+     "against": "prep. 反对 | 금지",
+     "age": "n. 年龄 | 연령",
+     "discrimination": "n. 歧视 | 차별",
+     "protect": "v. 保护 | 보호한다",
+     "older": "adj. 年长的 | 고령",
+     "workers": "n. 员工（复数）| 노동자가",
+     "forced": "v. 强迫（过去分词）| 강제로 밀려나지",
+     "jobs": "n. 工作（复数）| 일자리에서"
+    },
+    "kg": {
+     "연령": "年龄",
+     "차별": "差别",
+     "금지법은": "禁止法 + 은",
+     "고령": "高龄",
+     "노동자가": "劳动者 + 가",
+     "강제로": "强制 + 로",
+     "일자리에서": "岗位 + 에서",
+     "밀려나지": "被挤出 + 지",
+     "않도록": "不 + 도록",
+     "보호한다": "保护 + 한다"
+    },
+    "gram": [
+     {
+      "t": "discriminate against",
+      "d": "discriminate against sb (on the grounds of ...) = （因……）歧视某人。",
+      "ex": [
+       {
+        "en": "It is illegal to discriminate against disabled people.",
+        "zh": "歧视残疾人是违法的。",
+        "ko": "장애인을 차별하는 것은 불법이다."
+       },
+       {
+        "en": "She suffered discrimination at work.",
+        "zh": "她在工作中遭受歧视。",
+        "ko": "그녀는 직장에서 차별을 당했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "doro",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Discrimination is illegal.",
+    "src": "",
+    "zh": "歧视是违法的。",
+    "ko": "차별은 불법이다.",
+    "g": {
+     "discrimination": "n. 歧视 | 차별은",
+     "illegal": "adj. 违法的 | 불법이다"
+    },
+    "kg": {
+     "차별은": "差别 + 은",
+     "불법이다": "不法 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "racial discrimination",
+    "zh": "种族歧视",
+    "ko": "인종 차별"
+   },
+   {
+    "en": "age discrimination",
+    "zh": "年龄歧视",
+    "ko": "연령 차별"
+   }
+  ]
+ },
+ {
+  "w": "accuse",
+  "ipa": "/əˈkjuːz/",
+  "pos": "v.",
+  "zh": "指控；控告；指责；谴责",
+  "ko": "고발하다；기소하다；비난하다",
+  "kor": "binan",
+  "mn": {
+   "r": "拉丁语 ad- + causa 案件",
+   "d": "accuse sb of (doing) sth 指控某人（做了）某事；be accused of 被控；the accused 被告；accusation 指控；accusing 谴责的。",
+   "fam": [
+    "charge 指控",
+    "blame 责怪",
+    "defend 辩护"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The politician was accused of using public money for his own holidays.",
+    "src": "雅思风格",
+    "zh": "这位政客被指控用公款为自己度假。",
+    "ko": "그 정치인은 공금을 자신의 휴가에 쓴 혐의로 비난을 받았다.",
+    "g": {
+     "politician": "n. 政客 | 정치인은",
+     "accused": "v. 指控（过去分词）| 비난을 받았다",
+     "using": "v. 使用（动名词）| 쓴",
+     "public": "adj. 公共的 | 공",
+     "money": "n. 钱 | 금을",
+     "own": "adj. 自己的 | 자신의",
+     "holidays": "n. 假期（复数）| 휴가에"
+    },
+    "kg": {
+     "그": "那个",
+     "정치인은": "政治人 + 은",
+     "공금을": "公金 + 을",
+     "자신의": "自身 + 의",
+     "휴가에": "休假 + 에",
+     "쓴": "用的",
+     "혐의로": "嫌疑 + 로",
+     "비난을": "非难 + 을",
+     "받았다": "받다 过去式"
+    },
+    "gram": [
+     {
+      "t": "accuse sb of / charge sb with",
+      "d": "accuse sb of sth；charge sb with sth（正式起诉）；blame sb for sth。",
+      "ex": [
+       {
+        "en": "He was charged with theft.",
+        "zh": "他被控盗窃。",
+        "ko": "그는 절도 혐의로 기소되었다."
+       },
+       {
+        "en": "Don't blame me for your mistakes.",
+        "zh": "别把你的错怪到我头上。",
+        "ko": "네 실수를 내 탓으로 돌리지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Are you accusing me?",
+    "src": "",
+    "zh": "你是在指责我吗？",
+    "ko": "지금 나를 탓하는 거야?",
+    "g": {
+     "accusing": "v. 指责（现在分词）| 탓하는"
+    },
+    "kg": {
+     "지금": "现在",
+     "나를": "我 + 를",
+     "탓하는": "怪罪的",
+     "거야": "是吗"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "accuse sb of",
+    "zh": "指控某人",
+    "ko": "~을 ~로 고발하다"
+   },
+   {
+    "en": "the accused",
+    "zh": "被告",
+    "ko": "피고인"
+   }
+  ]
+ },
+ {
+  "w": "sue",
+  "ipa": "/suː/",
+  "pos": "v.",
+  "zh": "控告；起诉；（正式）请求",
+  "ko": "고소하다；소송을 제기하다；청원하다",
+  "kor": "goso",
+  "mn": {
+   "r": "古法语 suer“追随”（同 pursue）",
+   "d": "sue sb for sth 因……起诉某人；sue for damages 起诉索赔；sue for peace 求和；lawsuit 诉讼。",
+   "fam": [
+    "take to court 起诉",
+    "prosecute 检控",
+    "settle 和解"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She sued the hospital for negligence after the operation went wrong.",
+    "src": "雅思风格",
+    "zh": "手术出错后，她以过失为由起诉了医院。",
+    "ko": "수술이 잘못된 뒤 그녀는 과실을 이유로 병원을 고소했다.",
+    "g": {
+     "sued": "v. 起诉（过去式）| 고소했다",
+     "hospital": "n. 医院 | 병원을",
+     "negligence": "n. 过失 | 과실을",
+     "operation": "n. 手术 | 수술이",
+     "went": "v. 变得（go wrong 出错）| 잘못된",
+     "wrong": "adj. 出错的 | 잘못된"
+    },
+    "kg": {
+     "수술이": "手术 + 이",
+     "잘못된": "出错的",
+     "뒤": "后",
+     "그녀는": "她 + 는",
+     "과실을": "过失 + 을",
+     "이유로": "理由 + 로",
+     "병원을": "病院 + 을",
+     "고소했다": "告诉 + 했다"
+    },
+    "gram": [
+     {
+      "t": "sue sb for sth",
+      "d": "sue sb for + 罪名/金额 = 因……起诉某人/索赔……",
+      "ex": [
+       {
+        "en": "He sued them for $1 million.",
+        "zh": "他起诉他们索赔一百万美元。",
+        "ko": "그는 그들에게 백만 달러 소송을 걸었다."
+       },
+       {
+        "en": "I'll sue you!",
+        "zh": "我要告你！",
+        "ko": "고소할 거야!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "doeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They threatened to sue.",
+    "src": "",
+    "zh": "他们威胁要起诉。",
+    "ko": "그들은 고소하겠다고 위협했다.",
+    "g": {
+     "threatened": "v. 威胁（过去式）| 위협했다",
+     "sue": "v. 起诉 | 고소하겠다고"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "고소하겠다고": "告诉 + 하겠다고",
+     "위협했다": "威胁 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "dago",
+     "gess",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sue for damages",
+    "zh": "起诉索赔",
+    "ko": "손해 배상을 청구하다"
+   }
+  ]
+ },
+ {
+  "w": "prosecute",
+  "ipa": "/ˈprɒsɪkjuːt/",
+  "pos": "v.",
+  "zh": "起诉；检控；告发；继续进行",
+  "ko": "기소하다；고발하다；수행하다",
+  "kor": "giso",
+  "mn": {
+   "r": "拉丁语 pro- 向前 + sequi 追随",
+   "d": "be prosecuted for 因……被起诉；prosecute a case 起诉案件；prosecution 起诉、控方；prosecutor 检察官；Trespassers will be prosecuted. 擅入者将被起诉。",
+   "fam": [
+    "charge 指控",
+    "sue 控告",
+    "acquit 宣告无罪"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Shoplifters will be prosecuted, according to the sign by the door.",
+    "src": "雅思风格",
+    "zh": "门边的告示写着：入店行窃者将被起诉。",
+    "ko": "문 옆 안내문에 따르면 상점 절도범은 기소된다.",
+    "g": {
+     "shoplifters": "n. 入店行窃者（复数）| 상점 절도범은",
+     "prosecuted": "v. 起诉（过去分词）| 기소된다",
+     "according": "prep. 根据（according to）| 따르면",
+     "sign": "n. 告示 | 안내문에",
+     "door": "n. 门 | 문"
+    },
+    "kg": {
+     "문": "门",
+     "옆": "旁边",
+     "안내문에": "案内文 + 에",
+     "따르면": "根据",
+     "상점": "商店",
+     "절도범은": "窃盗犯 + 은",
+     "기소된다": "起诉 + 된다"
+    },
+    "gram": [
+     {
+      "t": "prosecution / defence",
+      "d": "the prosecution 控方；the defence 辩方；prosecutor 检察官。",
+      "ex": [
+       {
+        "en": "The prosecution called its first witness.",
+        "zh": "控方传唤第一位证人。",
+        "ko": "검찰 측이 첫 번째 증인을 불렀다."
+       },
+       {
+        "en": "He was prosecuted for fraud.",
+        "zh": "他因诈骗被起诉。",
+        "ko": "그는 사기 혐의로 기소되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He may be prosecuted.",
+    "src": "",
+    "zh": "他可能会被起诉。",
+    "ko": "그는 기소될 수도 있다.",
+    "g": {
+     "may": "aux. 可能 | 수도 있다",
+     "prosecuted": "v. 起诉（过去分词）| 기소될"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "기소될": "起诉 + 될",
+     "수도": "可能也",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "sudo_itda",
+     "doeda",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be prosecuted for",
+    "zh": "因……被起诉",
+    "ko": "~로 기소되다"
+   }
+  ]
+ },
+ {
+  "w": "condemn",
+  "ipa": "/kənˈdem/",
+  "pos": "v.",
+  "zh": "谴责；指责；判刑；迫使陷入（不幸境地）；宣告（建筑）不适用",
+  "ko": "규탄하다；비난하다；선고하다；（불행에）빠뜨리다",
+  "kor": "gyutan",
+  "mn": {
+   "r": "拉丁语 con- 加强 + damnare 判罪",
+   "d": "condemn sb for 因……谴责某人；be condemned to death 被判死刑；condemn sb to a life of poverty 使某人一生贫困；condemnation 谴责。末尾 n 不发音。",
+   "fam": [
+    "criticize 批评",
+    "denounce 谴责",
+    "praise 赞扬"
+   ]
+  },
+  "ex": [
+   {
+    "en": "World leaders strongly condemned the attack on innocent civilians.",
+    "src": "雅思风格",
+    "zh": "世界各国领导人强烈谴责对无辜平民的袭击。",
+    "ko": "세계 지도자들은 무고한 민간인에 대한 공격을 강력히 규탄했다.",
+    "g": {
+     "world": "n. 世界 | 세계",
+     "leaders": "n. 领导人（复数）| 지도자들은",
+     "strongly": "adv. 强烈地 | 강력히",
+     "condemned": "v. 谴责（过去式）| 규탄했다",
+     "attack": "n. 袭击 | 공격을",
+     "innocent": "adj. 无辜的 | 무고한",
+     "civilians": "n. 平民（复数）| 민간인에"
+    },
+    "kg": {
+     "세계": "世界",
+     "지도자들은": "指导者们 + 은",
+     "무고한": "无辜的",
+     "민간인에": "民间人 + 에",
+     "대한": "对于的",
+     "공격을": "攻击 + 을",
+     "강력히": "强力地",
+     "규탄했다": "纠弹 + 했다"
+    },
+    "gram": [
+     {
+      "t": "condemn sb to",
+      "d": "be condemned to + 刑罚/处境 = 被判……/注定……",
+      "ex": [
+       {
+        "en": "He was condemned to life in prison.",
+        "zh": "他被判终身监禁。",
+        "ko": "그는 종신형을 선고받았다."
+       },
+       {
+        "en": "Poor education condemns many to low pay.",
+        "zh": "教育不足使许多人注定低薪。",
+        "ko": "부족한 교육은 많은 사람을 저임금에 머물게 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We condemn all violence.",
+    "src": "",
+    "zh": "我们谴责一切暴力。",
+    "ko": "우리는 모든 폭력을 규탄한다.",
+    "g": {
+     "condemn": "v. 谴责 | 규탄한다",
+     "all": "det. 一切 | 모든",
+     "violence": "n. 暴力 | 폭력을"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "모든": "所有",
+     "폭력을": "暴力 + 을",
+     "규탄한다": "纠弹 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "strongly condemn",
+    "zh": "强烈谴责",
+    "ko": "강력히 규탄하다"
+   }
+  ]
+ },
+ {
+  "w": "complain",
+  "ipa": "/kəmˈpleɪn/",
+  "pos": "v.",
+  "zh": "抱怨；投诉；诉说（病痛）",
+  "ko": "불평하다；항의하다；（통증을）호소하다",
+  "kor": "bulpyeong",
+  "mn": {
+   "r": "拉丁语 com- 加强 + plangere 捶胸哀悼",
+   "d": "complain about/of 抱怨；complain to sb 向某人投诉；complain that 抱怨说；complain of a headache 说头疼；complaint 投诉、抱怨；make a complaint 投诉。",
+   "fam": [
+    "grumble 发牢骚",
+    "protest 抗议",
+    "praise 赞扬"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Several guests complained to the manager about the noise from the street.",
+    "src": "雅思风格",
+    "zh": "几位客人向经理投诉街上的噪音。",
+    "ko": "몇몇 손님이 거리 소음에 대해 매니저에게 항의했다.",
+    "g": {
+     "several": "det. 几个 | 몇몇",
+     "guests": "n. 客人（复数）| 손님이",
+     "complained": "v. 投诉（过去式）| 항의했다",
+     "manager": "n. 经理 | 매니저에게",
+     "noise": "n. 噪音 | 소음에",
+     "street": "n. 街道 | 거리"
+    },
+    "kg": {
+     "몇몇": "几个",
+     "손님이": "客人 + 이",
+     "거리": "街",
+     "소음에": "噪音 + 에",
+     "대해": "关于",
+     "매니저에게": "经理 + 에게",
+     "항의했다": "抗议 + 했다"
+    },
+    "gram": [
+     {
+      "t": "complain to sb about sth",
+      "d": "complain (to sb) about/of sth；complain of 多用于病痛。",
+      "ex": [
+       {
+        "en": "She complained of chest pain.",
+        "zh": "她说胸口疼。",
+        "ko": "그녀는 가슴 통증을 호소했다."
+       },
+       {
+        "en": "I want to make a complaint.",
+        "zh": "我要投诉。",
+        "ko": "항의하고 싶습니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Stop complaining!",
+    "src": "",
+    "zh": "别抱怨了！",
+    "ko": "불평 좀 그만해!",
+    "g": {
+     "stop": "v. 停止 | 그만해",
+     "complaining": "v. 抱怨（动名词）| 불평"
+    },
+    "kg": {
+     "불평": "不平",
+     "좀": "一下",
+     "그만해": "停止"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "complain about",
+    "zh": "抱怨",
+    "ko": "~에 대해 불평하다"
+   },
+   {
+    "en": "make a complaint",
+    "zh": "投诉",
+    "ko": "항의하다"
+   }
+  ]
+ },
+ {
+  "w": "boycott",
+  "ipa": "/ˈbɔɪkɒt/",
+  "pos": "v./n.",
+  "zh": "抵制；拒绝参加；联合抵制",
+  "ko": "불매하다；보이콧하다；불참하다；불매 운동",
+  "kor": "bulmae",
+  "mn": {
+   "r": "源自 19 世纪爱尔兰地产经纪人 Boycott 被佃农集体排斥",
+   "d": "boycott a product 抵制某产品；boycott the elections 抵制选举；call for a boycott 呼吁抵制；consumer boycott 消费者抵制。",
+   "fam": [
+    "ban 禁止",
+    "shun 回避",
+    "support 支持"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Consumers boycotted the brand after reports that it used child labour.",
+    "src": "雅思风格",
+    "zh": "有报道称该品牌使用童工后，消费者抵制了它。",
+    "ko": "그 브랜드가 아동 노동을 이용했다는 보도가 나온 뒤 소비자들은 불매 운동을 벌였다.",
+    "g": {
+     "consumers": "n. 消费者（复数）| 소비자들은",
+     "boycotted": "v. 抵制（过去式）| 불매 운동을 벌였다",
+     "brand": "n. 品牌 | 브랜드가",
+     "reports": "n. 报道（复数）| 보도가",
+     "used": "v. 使用（过去式）| 이용했다는",
+     "child": "n. 儿童 | 아동",
+     "labour": "n. 劳动 | 노동을"
+    },
+    "kg": {
+     "그": "那个",
+     "브랜드가": "品牌 + 가",
+     "아동": "儿童",
+     "노동을": "劳动 + 을",
+     "이용했다는": "利用 + 했다는",
+     "보도가": "报道 + 가",
+     "나온": "出来的",
+     "뒤": "后",
+     "소비자들은": "消费者们 + 은",
+     "불매": "不买",
+     "운동을": "运动 + 을",
+     "벌였다": "展开了"
+    },
+    "gram": [
+     {
+      "t": "call for a boycott",
+      "d": "call for a boycott of sth = 呼吁抵制……",
+      "ex": [
+       {
+        "en": "Activists called for a boycott of the games.",
+        "zh": "活动人士呼吁抵制该赛事。",
+        "ko": "활동가들은 그 대회 불참을 촉구했다."
+       },
+       {
+        "en": "Several countries boycotted the Olympics.",
+        "zh": "几个国家抵制了奥运会。",
+        "ko": "여러 나라가 올림픽을 보이콧했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They boycotted the meeting.",
+    "src": "",
+    "zh": "他们拒绝参加会议。",
+    "ko": "그들은 회의에 불참했다.",
+    "g": {
+     "boycotted": "v. 拒绝参加（过去式）| 불참했다",
+     "meeting": "n. 会议 | 회의에"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "회의에": "会议 + 에",
+     "불참했다": "不参 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "consumer boycott",
+    "zh": "消费者抵制",
+    "ko": "소비자 불매 운동"
+   }
+  ]
+ },
+ {
+  "w": "session",
+  "ipa": "/ˈseʃn/",
+  "pos": "n.",
+  "zh": "会议；（议会等的）会期；一段时间；一场；学期",
+  "ko": "회의；회기；（활동의）시간；학기",
+  "kor": "hoegi",
+  "mn": {
+   "r": "拉丁语 sessio“坐”（sedere 坐）",
+   "d": "in session 正在开会；training session 培训课；question-and-answer session 问答环节；recording session 录音时段；parliamentary session 议会会期。",
+   "fam": [
+    "meeting 会议",
+    "period 时期",
+    "class 课"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Each training session lasts about an hour and includes a short break.",
+    "src": "雅思风格",
+    "zh": "每次培训课大约持续一小时，中间有短暂休息。",
+    "ko": "각 훈련 시간은 약 한 시간이며 짧은 휴식이 포함된다.",
+    "g": {
+     "each": "det. 每个 | 각",
+     "training": "n. 培训 | 훈련",
+     "session": "n. 一段时间 | 시간은",
+     "lasts": "v. 持续 | ~이며",
+     "about": "adv. 大约 | 약",
+     "hour": "n. 小时 | 한 시간이며",
+     "includes": "v. 包括 | 포함된다",
+     "short": "adj. 短的 | 짧은",
+     "break": "n. 休息 | 휴식이"
+    },
+    "kg": {
+     "각": "各",
+     "훈련": "训练",
+     "시간은": "时间 + 은",
+     "약": "约",
+     "한": "一",
+     "시간이며": "时间 + 이며",
+     "짧은": "短的",
+     "휴식이": "休息 + 이",
+     "포함된다": "包含 + 된다"
+    },
+    "gram": [
+     {
+      "t": "in session",
+      "d": "be in session = （议会、法庭）正在开会/开庭。",
+      "ex": [
+       {
+        "en": "Parliament is now in session.",
+        "zh": "议会正在开会。",
+        "ko": "의회는 현재 회기 중이다."
+       },
+       {
+        "en": "There will be a Q&A session.",
+        "zh": "会有问答环节。",
+        "ko": "질의응답 시간이 있을 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The next session starts at two.",
+    "src": "",
+    "zh": "下一场两点开始。",
+    "ko": "다음 시간은 2시에 시작한다.",
+    "g": {
+     "next": "adj. 下一个 | 다음",
+     "session": "n. 场次 | 시간은",
+     "starts": "v. 开始 | 시작한다",
+     "two": "num. 两点 | 2시에"
+    },
+    "kg": {
+     "다음": "下一个",
+     "시간은": "时间 + 은",
+     "2시에": "2点 + 에",
+     "시작한다": "开始 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "training session",
+    "zh": "培训课",
+    "ko": "훈련 시간"
+   },
+   {
+    "en": "in session",
+    "zh": "正在开会",
+    "ko": "회기 중"
+   }
+  ]
+ },
+ {
+  "w": "mediate",
+  "ipa": "/ˈmiːdieɪt/",
+  "pos": "v.",
+  "zh": "调解；斡旋；促成（协议）；影响",
+  "ko": "중재하다；조정하다；（합의를）이끌어 내다",
+  "kor": "jungjae",
+  "mn": {
+   "r": "拉丁语 medius“中间”",
+   "d": "mediate between A and B 在 A 和 B 之间调解；mediate a dispute 调解纠纷；mediate a settlement 促成和解；mediator 调解人；mediation 调解。",
+   "fam": [
+    "negotiate 谈判",
+    "arbitrate 仲裁",
+    "intervene 干预"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A neutral country was asked to mediate between the two sides in the conflict.",
+    "src": "雅思风格",
+    "zh": "一个中立国被请来在冲突双方之间斡旋。",
+    "ko": "중립국 한 곳이 분쟁 양측 사이의 중재를 요청받았다.",
+    "g": {
+     "neutral": "adj. 中立的 | 중립국",
+     "country": "n. 国家 | 국",
+     "asked": "v. 请求（过去分词）| 요청받았다",
+     "mediate": "v. 调解 | 중재를",
+     "between": "prep. 在……之间 | 사이의",
+     "two": "num. 两 | 양",
+     "sides": "n. 方面（复数）| 측",
+     "conflict": "n. 冲突 | 분쟁"
+    },
+    "kg": {
+     "중립국": "中立国",
+     "한": "一",
+     "곳이": "处 + 이",
+     "분쟁": "纷争",
+     "양측": "两侧",
+     "사이의": "之间 + 의",
+     "중재를": "仲裁 + 를",
+     "요청받았다": "要请 + 받았다"
+    },
+    "gram": [
+     {
+      "t": "mediate between",
+      "d": "mediate between A and B = 在 A 与 B 之间调停。",
+      "ex": [
+       {
+        "en": "A teacher mediated between the students.",
+        "zh": "一位老师在学生间调解。",
+        "ko": "선생님이 학생들 사이를 중재했다."
+       },
+       {
+        "en": "The UN mediated a ceasefire.",
+        "zh": "联合国促成了停火。",
+        "ko": "유엔이 휴전을 중재했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Can you mediate for us?",
+    "src": "",
+    "zh": "你能为我们调解吗？",
+    "ko": "우리 사이를 중재해 줄 수 있어?",
+    "g": {
+     "mediate": "v. 调解 | 중재해"
+    },
+    "kg": {
+     "우리": "我们",
+     "사이를": "之间 + 를",
+     "중재해": "仲裁 + 해",
+     "줄": "给 + ㄹ",
+     "수": "可能",
+     "있어": "有吗"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mediate a dispute",
+    "zh": "调解纠纷",
+    "ko": "분쟁을 중재하다"
+   }
+  ]
+ },
+ {
+  "w": "plea",
+  "ipa": "/pliː/",
+  "pos": "n.",
+  "zh": "恳求；请求；（法庭）抗辩；借口",
+  "ko": "탄원；간청；（법정）답변；핑계",
+  "kor": "tanwon",
+  "mn": {
+   "r": "古法语 plaid“协议、诉讼”（同 plead）",
+   "d": "make a plea for 恳求；an emotional plea 情真意切的请求；enter a plea of guilty/not guilty 作有罪/无罪答辩；plea bargain 认罪协议；plead 恳求、辩护。",
+   "fam": [
+    "appeal 呼吁",
+    "request 请求",
+    "excuse 借口"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The family made an emotional plea for help in finding their missing daughter.",
+    "src": "雅思风格",
+    "zh": "这家人情真意切地恳求大家帮忙寻找失踪的女儿。",
+    "ko": "그 가족은 실종된 딸을 찾도록 도와 달라고 간절히 호소했다.",
+    "g": {
+     "family": "n. 家人 | 가족은",
+     "made": "v. 做出（make 过去式）| 호소했다",
+     "emotional": "adj. 情感的 | 간절히",
+     "plea": "n. 恳求 | 호소",
+     "help": "n. 帮助 | 도와 달라고",
+     "finding": "v. 寻找（动名词）| 찾도록",
+     "missing": "adj. 失踪的 | 실종된",
+     "daughter": "n. 女儿 | 딸을"
+    },
+    "kg": {
+     "그": "那个",
+     "가족은": "家族 + 은",
+     "실종된": "失踪的",
+     "딸을": "女儿 + 을",
+     "찾도록": "找 + 도록",
+     "도와": "帮 + 아",
+     "달라고": "请求",
+     "간절히": "恳切地",
+     "호소했다": "呼诉 + 했다"
+    },
+    "gram": [
+     {
+      "t": "make a plea for",
+      "d": "make a plea for sth = 恳求……；plea of guilty 认罪答辩。",
+      "ex": [
+       {
+        "en": "He entered a plea of not guilty.",
+        "zh": "他作了无罪答辩。",
+        "ko": "그는 무죄를 주장했다."
+       },
+       {
+        "en": "They ignored her plea.",
+        "zh": "他们无视她的恳求。",
+        "ko": "그들은 그녀의 간청을 무시했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "dago",
+     "doeda",
+     "past"
+    ]
+   },
+   {
+    "en": "His plea was rejected.",
+    "src": "",
+    "zh": "他的请求被拒绝了。",
+    "ko": "그의 탄원은 기각되었다.",
+    "g": {
+     "his": "pron. 他的 | 그의",
+     "plea": "n. 请求 | 탄원은",
+     "rejected": "v. 拒绝（过去分词）| 기각되었다"
+    },
+    "kg": {
+     "그의": "他 + 의",
+     "탄원은": "叹愿 + 은",
+     "기각되었다": "弃却 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make a plea for",
+    "zh": "恳求",
+    "ko": "~을 호소하다"
+   },
+   {
+    "en": "plea bargain",
+    "zh": "认罪协议",
+    "ko": "유죄 협상"
+   }
+  ]
+ },
+ {
+  "w": "appeal",
+  "ipa": "/əˈpiːl/",
+  "pos": "n./v.",
+  "zh": "呼吁；恳求；吸引力；上诉；呼吁；有吸引力；上诉",
+  "ko": "호소；간청；매력；항소；호소하다；마음을 끌다；항소하다",
+  "kor": "hoso",
+  "mn": {
+   "r": "拉丁语 appellare“呼唤”",
+   "d": "appeal to sb for sth 向某人呼吁某物；appeal to 吸引；make an appeal 发出呼吁；lose its appeal 失去吸引力；appeal against a decision 对判决上诉；appealing 有吸引力的。",
+   "fam": [
+    "plea 请求",
+    "attraction 吸引力",
+    "repel 使厌恶"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The idea of working from home appeals to many young parents.",
+    "src": "雅思风格",
+    "zh": "居家办公的想法吸引着许多年轻父母。",
+    "ko": "재택근무라는 아이디어는 많은 젊은 부모들의 마음을 끈다.",
+    "g": {
+     "idea": "n. 想法 | 아이디어는",
+     "working": "v. 工作（动名词）| 근무라는",
+     "home": "n. 家 | 재택",
+     "appeals": "v. 吸引（appeal to）| 마음을 끈다",
+     "many": "det. 许多 | 많은",
+     "young": "adj. 年轻的 | 젊은",
+     "parents": "n. 父母 | 부모들의"
+    },
+    "kg": {
+     "재택근무라는": "在宅勤务 + 라는",
+     "아이디어는": "想法 + 는",
+     "많은": "多的",
+     "젊은": "年轻的",
+     "부모들의": "父母们 + 의",
+     "마음을": "心 + 을",
+     "끈다": "吸引"
+    },
+    "gram": [
+     {
+      "t": "appeal to / appeal for",
+      "d": "appeal to sb 吸引某人；appeal (to sb) for sth 向某人呼吁某物；appeal against 上诉。",
+      "ex": [
+       {
+        "en": "Police appealed for witnesses.",
+        "zh": "警方呼吁目击者提供线索。",
+        "ko": "경찰은 목격자를 찾는다고 호소했다."
+       },
+       {
+        "en": "He will appeal against the verdict.",
+        "zh": "他将对判决提起上诉。",
+        "ko": "그는 판결에 항소할 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The city has great appeal.",
+    "src": "",
+    "zh": "这座城市很有吸引力。",
+    "ko": "그 도시는 매력이 크다.",
+    "g": {
+     "city": "n. 城市 | 도시는",
+     "great": "adj. 很大的 | 크다",
+     "appeal": "n. 吸引力 | 매력이"
+    },
+    "kg": {
+     "그": "那个",
+     "도시는": "都市 + 는",
+     "매력이": "魅力 + 이",
+     "크다": "大"
+    },
+    "gram": [],
+    "kgr": [
+     "si",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "appeal to",
+    "zh": "吸引",
+    "ko": "~의 마음을 끌다"
+   },
+   {
+    "en": "appeal for",
+    "zh": "呼吁",
+    "ko": "~을 호소하다"
+   }
+  ]
+ },
+ {
+  "w": "contradict",
+  "ipa": "/ˌkɒntrəˈdɪkt/",
+  "pos": "v.",
+  "zh": "反驳；否认；与……相矛盾；与……抵触",
+  "ko": "반박하다；부정하다；모순되다",
+  "kor": "mosun",
+  "mn": {
+   "r": "拉丁语 contra 相反 + dicere 说",
+   "d": "contradict oneself 自相矛盾；contradict the evidence 与证据矛盾；contradiction 矛盾；contradictory 相互矛盾的；a contradiction in terms 自相矛盾的说法。",
+   "fam": [
+    "deny 否认",
+    "dispute 争论",
+    "confirm 证实"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The latest research seems to contradict earlier findings about coffee and health.",
+    "src": "雅思风格",
+    "zh": "最新研究似乎与早先关于咖啡和健康的发现相矛盾。",
+    "ko": "최신 연구는 커피와 건강에 관한 이전 연구 결과와 모순되는 것 같다.",
+    "g": {
+     "latest": "adj. 最新的 | 최신",
+     "research": "n. 研究 | 연구는",
+     "seems": "v. 似乎 | 것 같다",
+     "contradict": "v. 与……矛盾 | 모순되는",
+     "earlier": "adj. 早先的 | 이전",
+     "findings": "n. 发现（复数）| 연구 결과와",
+     "coffee": "n. 咖啡 | 커피와",
+     "health": "n. 健康 | 건강에"
+    },
+    "kg": {
+     "최신": "最新",
+     "연구는": "研究 + 는",
+     "커피와": "咖啡 + 와",
+     "건강에": "健康 + 에",
+     "관한": "关于的",
+     "이전": "以前",
+     "연구": "研究",
+     "결과와": "结果 + 와",
+     "모순되는": "矛盾 + 되는",
+     "것": "样子",
+     "같다": "似乎"
+    },
+    "gram": [
+     {
+      "t": "contradict oneself",
+      "d": "contradict oneself = 自相矛盾。",
+      "ex": [
+       {
+        "en": "You keep contradicting yourself.",
+        "zh": "你一直在自相矛盾。",
+        "ko": "너는 계속 말이 앞뒤가 안 맞아."
+       },
+       {
+        "en": "Don't contradict your mother!",
+        "zh": "别跟你妈顶嘴！",
+        "ko": "엄마 말에 반박하지 마!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_gatda",
+     "e_gwanhan",
+     "doeda",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The two reports contradict each other.",
+    "src": "",
+    "zh": "两份报告互相矛盾。",
+    "ko": "두 보고서는 서로 모순된다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "reports": "n. 报告（复数）| 보고서는",
+     "contradict": "v. 矛盾 | 모순된다",
+     "each": "pron. 各自（each other 互相）| 서로",
+     "other": "pron. 另一个 | 서로"
+    },
+    "kg": {
+     "두": "两",
+     "보고서는": "报告书 + 는",
+     "서로": "互相",
+     "모순된다": "矛盾 + 된다"
+    },
+    "gram": [],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "contradict oneself",
+    "zh": "自相矛盾",
+    "ko": "자기모순에 빠지다"
+   }
+  ]
+ },
+ {
+  "w": "persuade",
+  "ipa": "/pəˈsweɪd/",
+  "pos": "v.",
+  "zh": "说服；劝说；使相信",
+  "ko": "설득하다；납득시키다",
+  "kor": "seoldeuk",
+  "mn": {
+   "r": "拉丁语 per- 彻底 + suadere 劝告",
+   "d": "persuade sb to do 说服某人做；persuade sb into/out of doing 说服某人做/不做；persuade sb that 使某人相信；persuasion 说服；persuasive 有说服力的。",
+   "fam": [
+    "convince 使信服",
+    "talk into 说服",
+    "dissuade 劝阻"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took me a long time to persuade my parents to let me study abroad.",
+    "src": "雅思风格",
+    "zh": "我花了很长时间才说服父母让我出国留学。",
+    "ko": "부모님이 유학을 허락하도록 설득하는 데 오랜 시간이 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "long": "adj. 长的 | 오랜",
+     "time": "n. 时间 | 시간이",
+     "persuade": "v. 说服 | 설득하는",
+     "parents": "n. 父母 | 부모님이",
+     "let": "v. 让 | 허락하도록",
+     "study": "v. 学习 | 유학을",
+     "abroad": "adv. 在国外 | 유학"
+    },
+    "kg": {
+     "부모님이": "父母 + 님이",
+     "유학을": "留学 + 을",
+     "허락하도록": "许诺 + 하도록",
+     "설득하는": "说得 + 하는",
+     "데": "方面",
+     "오랜": "长久的",
+     "시간이": "时间 + 이",
+     "걸렸다": "花了"
+    },
+    "gram": [
+     {
+      "t": "persuade vs convince",
+      "d": "persuade sb to do 说服某人去做（行动）；convince sb of/that 使某人相信（观点）。",
+      "ex": [
+       {
+        "en": "She convinced me that she was right.",
+        "zh": "她让我相信她是对的。",
+        "ko": "그녀는 자기가 옳다고 나를 납득시켰다."
+       },
+       {
+        "en": "He persuaded me to stay.",
+        "zh": "他劝我留下。",
+        "ko": "그는 나를 남도록 설득했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "doro",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I couldn't persuade him.",
+    "src": "",
+    "zh": "我说服不了他。",
+    "ko": "나는 그를 설득할 수 없었다.",
+    "g": {
+     "couldn't": "aux. 不能 | 수 없었다",
+     "persuade": "v. 说服 | 설득할"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "그를": "他 + 를",
+     "설득할": "说得 + 할",
+     "수": "可能",
+     "없었다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "persuade sb to do",
+    "zh": "说服某人做",
+    "ko": "~하도록 설득하다"
+   }
+  ]
+ },
+ {
+  "w": "controversy",
+  "ipa": "/ˈkɒntrəvɜːsi/",
+  "pos": "n.",
+  "zh": "争论；争议；论战",
+  "ko": "논란；논쟁",
+  "kor": "nollan",
+  "mn": {
+   "r": "拉丁语 contra 相反 + versus 转向",
+   "d": "cause/spark controversy 引发争议；be surrounded by controversy 饱受争议；controversy over/about 关于……的争议；controversial 有争议的。",
+   "fam": [
+    "dispute 争论",
+    "debate 辩论",
+    "agreement 一致"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The decision to build a new airport has caused great controversy among local residents.",
+    "src": "雅思风格",
+    "zh": "修建新机场的决定在当地居民中引起了很大争议。",
+    "ko": "새 공항을 짓기로 한 결정은 지역 주민들 사이에서 큰 논란을 일으켰다.",
+    "g": {
+     "decision": "n. 决定 | 결정은",
+     "build": "v. 修建 | 짓기로",
+     "new": "adj. 新的 | 새",
+     "airport": "n. 机场 | 공항을",
+     "caused": "v. 引起（过去分词）| 일으켰다",
+     "great": "adj. 很大的 | 큰",
+     "controversy": "n. 争议 | 논란을",
+     "among": "prep. 在……之中 | 사이에서",
+     "local": "adj. 当地的 | 지역",
+     "residents": "n. 居民（复数）| 주민들"
+    },
+    "kg": {
+     "새": "新",
+     "공항을": "机场 + 을",
+     "짓기로": "修建 + 기로",
+     "한": "做的",
+     "결정은": "决定 + 은",
+     "지역": "地域",
+     "주민들": "住民们",
+     "사이에서": "之间 + 에서",
+     "큰": "大的",
+     "논란을": "论难 + 을",
+     "일으켰다": "引起了"
+    },
+    "gram": [
+     {
+      "t": "controversy over",
+      "d": "controversy over/about sth = 关于……的争议。",
+      "ex": [
+       {
+        "en": "There is controversy over the new tax.",
+        "zh": "新税引发了争议。",
+        "ko": "새 세금을 둘러싼 논란이 있다."
+       },
+       {
+        "en": "It is a controversial topic.",
+        "zh": "这是个有争议的话题。",
+        "ko": "그것은 논란이 많은 주제다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giro_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The film sparked controversy.",
+    "src": "",
+    "zh": "这部电影引发了争议。",
+    "ko": "그 영화는 논란을 불러일으켰다.",
+    "g": {
+     "film": "n. 电影 | 영화는",
+     "sparked": "v. 引发（过去式）| 불러일으켰다",
+     "controversy": "n. 争议 | 논란을"
+    },
+    "kg": {
+     "그": "那个",
+     "영화는": "电影 + 는",
+     "논란을": "论难 + 을",
+     "불러일으켰다": "引发了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cause controversy",
+    "zh": "引发争议",
+    "ko": "논란을 일으키다"
+   }
+  ]
+ },
+ {
+  "w": "whisper",
+  "ipa": "/ˈwɪspə(r)/",
+  "pos": "v./n.",
+  "zh": "低语；耳语；小声说；私下说；低语声；传闻",
+  "ko": "속삭이다；귓속말하다；속삭임；소문",
+  "kor": "soksagida",
+  "mn": {
+   "r": "古英语 hwisprian（拟声）",
+   "d": "whisper to sb 对某人耳语；in a whisper 小声地；whisper sth in sb's ear 在某人耳边低语；rumours are whispered 谣言私下流传。",
+   "fam": [
+    "murmur 低语",
+    "mutter 嘀咕",
+    "shout 喊叫"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She leaned over and whispered the answer in my ear so the teacher wouldn't hear.",
+    "src": "雅思风格",
+    "zh": "她俯身在我耳边小声说出答案，免得老师听到。",
+    "ko": "그녀는 선생님이 듣지 못하게 몸을 기울여 내 귀에 답을 속삭였다.",
+    "g": {
+     "leaned": "v. 倾身（过去式）| 기울여",
+     "whispered": "v. 低语（过去式）| 속삭였다",
+     "answer": "n. 答案 | 답을",
+     "ear": "n. 耳朵 | 귀에",
+     "teacher": "n. 老师 | 선생님이",
+     "wouldn't": "aux. 不会 | 못하게",
+     "hear": "v. 听见 | 듣지"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "선생님이": "老师 + 님이",
+     "듣지": "听 + 지",
+     "못하게": "不能 + 게",
+     "몸을": "身体 + 을",
+     "기울여": "倾斜 + 어",
+     "내": "我的",
+     "귀에": "耳 + 에",
+     "답을": "答 + 을",
+     "속삭였다": "低语了"
+    },
+    "gram": [
+     {
+      "t": "in a whisper",
+      "d": "in a whisper = 小声地；in a loud voice 大声地。",
+      "ex": [
+       {
+        "en": "He spoke in a whisper.",
+        "zh": "他小声说话。",
+        "ko": "그는 속삭이듯 말했다."
+       },
+       {
+        "en": "Stop whispering in class!",
+        "zh": "上课别交头接耳！",
+        "ko": "수업 중에 속닥거리지 마!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "ge",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Why are you whispering?",
+    "src": "",
+    "zh": "你为什么小声说话？",
+    "ko": "왜 속삭이는 거야?",
+    "g": {
+     "why": "adv. 为什么 | 왜",
+     "whispering": "v. 低语（现在分词）| 속삭이는"
+    },
+    "kg": {
+     "왜": "为什么",
+     "속삭이는": "低语的",
+     "거야": "是吗"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "in a whisper",
+    "zh": "小声地",
+    "ko": "속삭이듯"
+   }
+  ]
+ },
+ {
+  "w": "mutter",
+  "ipa": "/ˈmʌtə(r)/",
+  "pos": "v./n.",
+  "zh": "嘀咕；咕哝；小声抱怨；咕哝声",
+  "ko": "중얼거리다；투덜거리다；중얼거림",
+  "kor": "jungeolgeorida",
+  "mn": {
+   "r": "中古英语 moteren（拟声）",
+   "d": "mutter to oneself 自言自语；mutter about 嘀咕着抱怨；mutter under one's breath 低声嘟囔。区别 whisper（故意小声让人听）与 mutter（含糊、常带不满）。",
+   "fam": [
+    "mumble 咕哝",
+    "grumble 发牢骚",
+    "shout 喊叫"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The old man walked down the street muttering angrily to himself.",
+    "src": "雅思风格",
+    "zh": "老人沿街走着，生气地自言自语。",
+    "ko": "그 노인은 혼자 화난 듯 중얼거리며 길을 걸어갔다.",
+    "g": {
+     "old": "adj. 老的 | 노",
+     "man": "n. 男人 | 인은",
+     "walked": "v. 走（过去式）| 걸어갔다",
+     "street": "n. 街道 | 길을",
+     "muttering": "v. 嘀咕（现在分词）| 중얼거리며",
+     "angrily": "adv. 生气地 | 화난 듯",
+     "himself": "pron. 他自己 | 혼자"
+    },
+    "kg": {
+     "그": "那个",
+     "노인은": "老人 + 은",
+     "혼자": "独自",
+     "화난": "生气的",
+     "듯": "似的",
+     "중얼거리며": "嘀咕 + 며",
+     "길을": "路 + 을",
+     "걸어갔다": "走去了"
+    },
+    "gram": [
+     {
+      "t": "under one's breath",
+      "d": "mutter/say sth under one's breath = 低声嘟囔。",
+      "ex": [
+       {
+        "en": "He swore under his breath.",
+        "zh": "他低声骂了一句。",
+        "ko": "그는 작게 욕을 했다."
+       },
+       {
+        "en": "What are you muttering about?",
+        "zh": "你在嘀咕什么？",
+        "ko": "뭘 그렇게 중얼거려?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "cheoreom",
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She muttered an apology.",
+    "src": "",
+    "zh": "她咕哝着道了歉。",
+    "ko": "그녀는 작게 사과를 중얼거렸다.",
+    "g": {
+     "muttered": "v. 咕哝（过去式）| 중얼거렸다",
+     "apology": "n. 道歉 | 사과를"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "작게": "小声地",
+     "사과를": "谢过 + 를",
+     "중얼거렸다": "嘀咕了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mutter to oneself",
+    "zh": "自言自语",
+    "ko": "혼잣말로 중얼거리다"
+   }
+  ]
+ },
+ {
+  "w": "murmur",
+  "ipa": "/ˈmɜːmə(r)/",
+  "pos": "v./n.",
+  "zh": "低声说；喃喃；（流水等）潺潺声；低语声；（不满的）怨言",
+  "ko": "중얼거리다；속삭이다；졸졸 소리；웅성거림；불평",
+  "kor": "ungseong",
+  "mn": {
+   "r": "拉丁语 murmur（拟声）",
+   "d": "a murmur of agreement 一片低声赞同；the murmur of the stream 溪水潺潺；without a murmur 毫无怨言；heart murmur 心脏杂音。",
+   "fam": [
+    "whisper 低语",
+    "hum 嗡嗡声",
+    "roar 吼叫"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A murmur of approval went around the room when the plan was announced.",
+    "src": "雅思风格",
+    "zh": "计划公布时，房间里响起一片低声赞许。",
+    "ko": "계획이 발표되자 방 안에 찬성의 웅성거림이 퍼졌다.",
+    "g": {
+     "murmur": "n. 低语声 | 웅성거림이",
+     "approval": "n. 赞许 | 찬성의",
+     "went": "v. 传（go around 传遍）| 퍼졌다",
+     "around": "prep. 遍及 | 퍼졌다",
+     "room": "n. 房间 | 방 안에",
+     "plan": "n. 计划 | 계획이",
+     "announced": "v. 宣布（过去分词）| 발표되자"
+    },
+    "kg": {
+     "계획이": "计划 + 이",
+     "발표되자": "发表 + 되자",
+     "방": "房",
+     "안에": "里 + 에",
+     "찬성의": "赞成 + 의",
+     "웅성거림이": "嘈杂声 + 이",
+     "퍼졌다": "扩散了"
+    },
+    "gram": [
+     {
+      "t": "without a murmur",
+      "d": "without a murmur = 毫无怨言地。",
+      "ex": [
+       {
+        "en": "She accepted the extra work without a murmur.",
+        "zh": "她毫无怨言地接受了额外工作。",
+        "ko": "그녀는 불평 한마디 없이 추가 업무를 받아들였다."
+       },
+       {
+        "en": "I heard the murmur of the sea.",
+        "zh": "我听到大海的低吟。",
+        "ko": "나는 바다의 속삭임을 들었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He murmured something softly.",
+    "src": "",
+    "zh": "他轻声说了些什么。",
+    "ko": "그는 무언가를 나지막이 속삭였다.",
+    "g": {
+     "murmured": "v. 低声说（过去式）| 속삭였다",
+     "something": "pron. 某事 | 무언가를",
+     "softly": "adv. 轻声地 | 나지막이"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "무언가를": "某事 + 를",
+     "나지막이": "低声地",
+     "속삭였다": "低语了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "without a murmur",
+    "zh": "毫无怨言",
+    "ko": "불평 없이"
+   }
+  ]
+ },
+ {
+  "w": "silent",
+  "ipa": "/ˈsaɪlənt/",
+  "pos": "adj.",
+  "zh": "沉默的；寂静的；无声的；不发音的",
+  "ko": "조용한；침묵하는；소리 없는；묵음의",
+  "kor": "joyong",
+  "mn": {
+   "r": "拉丁语 silere“沉默”",
+   "d": "keep/remain silent 保持沉默；fall silent 安静下来；silent film 无声电影；silent letter 不发音字母（如 knife 的 k）；silence 寂静；silently 默默地。",
+   "fam": [
+    "quiet 安静的",
+    "mute 无声的",
+    "noisy 吵闹的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The whole room fell silent when the head teacher walked in.",
+    "src": "雅思风格",
+    "zh": "校长一走进来，整个房间都安静了下来。",
+    "ko": "교장 선생님이 들어오자 방 전체가 조용해졌다.",
+    "g": {
+     "whole": "adj. 整个的 | 전체가",
+     "room": "n. 房间 | 방",
+     "fell": "v. 变得（fall silent 安静下来）| 조용해졌다",
+     "silent": "adj. 安静的 | 조용해졌다",
+     "head": "adj. 首席的 | 교장",
+     "teacher": "n. 老师 | 선생님이",
+     "walked": "v. 走（过去式）| 들어오자"
+    },
+    "kg": {
+     "교장": "校长",
+     "선생님이": "老师 + 님이",
+     "들어오자": "进来 + 자",
+     "방": "房",
+     "전체가": "全体 + 가",
+     "조용해졌다": "变安静了"
+    },
+    "gram": [
+     {
+      "t": "fall silent / remain silent",
+      "d": "fall silent 安静下来（变化）；remain/keep silent 保持沉默（状态）。",
+      "ex": [
+       {
+        "en": "You have the right to remain silent.",
+        "zh": "你有权保持沉默。",
+        "ko": "당신은 묵비권을 행사할 권리가 있습니다."
+       },
+       {
+        "en": "The k in knife is silent.",
+        "zh": "knife 中的 k 不发音。",
+        "ko": "knife의 k는 묵음이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Please keep your phone on silent.",
+    "src": "",
+    "zh": "请把手机调成静音。",
+    "ko": "휴대폰을 무음으로 해 주세요.",
+    "g": {
+     "keep": "v. 保持 | 해 주세요",
+     "phone": "n. 手机 | 휴대폰을",
+     "silent": "n. 静音模式 | 무음으로"
+    },
+    "kg": {
+     "휴대폰을": "手机 + 을",
+     "무음으로": "无音 + 으로",
+     "해": "做",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "remain silent",
+    "zh": "保持沉默",
+    "ko": "침묵을 지키다"
+   },
+   {
+    "en": "silent film",
+    "zh": "无声电影",
+    "ko": "무성 영화"
+   }
+  ]
+ },
+ {
+  "w": "mute",
+  "ipa": "/mjuːt/",
+  "pos": "adj./v./n.",
+  "zh": "沉默的；无声的；哑的；（字母）不发音的；使静音；静音按钮",
+  "ko": "말 없는；소리 없는；음소거하다；음소거 버튼",
+  "kor": "eumsogeo",
+  "mn": {
+   "r": "拉丁语 mutus“哑的”",
+   "d": "mute button 静音键；mute the TV 把电视静音；remain mute 一言不发；be on mute 处于静音状态。称人“哑”可能冒犯，宜用 non-verbal / unable to speak。",
+   "fam": [
+    "silent 沉默的",
+    "quiet 安静的",
+    "unmute 取消静音"
+   ]
+  },
+  "ex": [
+   {
+    "en": "You're on mute; please unmute your microphone so we can hear you.",
+    "src": "雅思风格",
+    "zh": "你开着静音，请取消麦克风静音，我们才能听到你。",
+    "ko": "음소거 상태입니다 마이크 음소거를 해제해야 들을 수 있어요.",
+    "g": {
+     "mute": "n. 静音 | 음소거 상태입니다",
+     "please": "adv. 请 | ~",
+     "unmute": "v. 取消静音 | 해제해야",
+     "microphone": "n. 麦克风 | 마이크",
+     "hear": "v. 听见 | 들을 수 있어요"
+    },
+    "kg": {
+     "음소거": "音消去",
+     "상태입니다": "状态 + 입니다",
+     "마이크": "麦克风",
+     "음소거를": "音消去 + 를",
+     "해제해야": "解除 + 해야",
+     "들을": "听 + 을",
+     "수": "可能",
+     "있어요": "有"
+    },
+    "gram": [
+     {
+      "t": "on mute",
+      "d": "be on mute 处于静音；put sth on mute 把……静音。网课常用语。",
+      "ex": [
+       {
+        "en": "Please put your phone on mute.",
+        "zh": "请把手机静音。",
+        "ko": "휴대폰을 무음으로 해 주세요."
+       },
+       {
+        "en": "He stood mute with shock.",
+        "zh": "他震惊得说不出话。",
+        "ko": "그는 충격으로 말을 잃었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "yo",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Mute the TV, please.",
+    "src": "",
+    "zh": "请把电视静音。",
+    "ko": "TV 소리 좀 꺼 줘.",
+    "g": {
+     "mute": "v. 使静音 | 소리 좀 꺼",
+     "tv": "n. 电视 | TV"
+    },
+    "kg": {
+     "TV": "电视",
+     "소리": "声音",
+     "좀": "一下",
+     "꺼": "关 + 어",
+     "줘": "给"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "mute button",
+    "zh": "静音键",
+    "ko": "음소거 버튼"
+   },
+   {
+    "en": "on mute",
+    "zh": "静音中",
+    "ko": "음소거 상태"
+   }
+  ]
+ },
+ {
+  "w": "investigate",
+  "ipa": "/ɪnˈvestɪɡeɪt/",
+  "pos": "v.",
+  "zh": "调查；侦查；研究",
+  "ko": "조사하다；수사하다；연구하다",
+  "kor": "josa",
+  "mn": {
+   "r": "拉丁语 in- + vestigare“追踪足迹”",
+   "d": "investigate a crime 调查罪案；investigate the cause 调查原因；investigation 调查；under investigation 在调查中；investigator 调查员。",
+   "fam": [
+    "examine 检查",
+    "look into 调查",
+    "ignore 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Experts are still investigating the cause of the fire at the factory.",
+    "src": "雅思风格",
+    "zh": "专家们仍在调查工厂火灾的原因。",
+    "ko": "전문가들은 아직 공장 화재의 원인을 조사하고 있다.",
+    "g": {
+     "experts": "n. 专家（复数）| 전문가들은",
+     "still": "adv. 仍然 | 아직",
+     "investigating": "v. 调查（现在分词）| 조사하고 있다",
+     "cause": "n. 原因 | 원인을",
+     "fire": "n. 火灾 | 화재의",
+     "factory": "n. 工厂 | 공장"
+    },
+    "kg": {
+     "전문가들은": "专门家们 + 은",
+     "아직": "还",
+     "공장": "工厂",
+     "화재의": "火灾 + 의",
+     "원인을": "原因 + 을",
+     "조사하고": "调查 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "under investigation",
+      "d": "be under investigation = 正在接受调查。",
+      "ex": [
+       {
+        "en": "The case is under investigation.",
+        "zh": "此案正在调查中。",
+        "ko": "그 사건은 수사 중이다."
+       },
+       {
+        "en": "Police launched an investigation.",
+        "zh": "警方展开了调查。",
+        "ko": "경찰이 수사에 착수했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "We will investigate the complaint.",
+    "src": "",
+    "zh": "我们会调查这一投诉。",
+    "ko": "저희가 그 민원을 조사하겠습니다.",
+    "g": {
+     "investigate": "v. 调查 | 조사하겠습니다",
+     "complaint": "n. 投诉 | 민원을"
+    },
+    "kg": {
+     "저희가": "我们（谦）+ 가",
+     "그": "那个",
+     "민원을": "民愿 + 을",
+     "조사하겠습니다": "调查 + 하겠습니다"
+    },
+    "gram": [],
+    "kgr": [
+     "hamnida",
+     "gess",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "investigate a crime",
+    "zh": "调查罪案",
+    "ko": "범죄를 수사하다"
+   },
+   {
+    "en": "under investigation",
+    "zh": "调查中",
+    "ko": "조사 중"
+   }
+  ]
+ },
+ {
+  "w": "witness",
+  "ipa": "/ˈwɪtnəs/",
+  "pos": "n./v.",
+  "zh": "目击者；证人；见证；目击；见证；作证",
+  "ko": "목격자；증인；목격하다；증언하다",
+  "kor": "mokgyeokja",
+  "mn": {
+   "r": "古英语 witnes“知识”（wit 知道）",
+   "d": "eyewitness 目击者；witness an accident 目击事故；bear witness to 证明；witness statement 证人证词；be witness to 见证（历史时刻）。",
+   "fam": [
+    "observer 观察者",
+    "see 看见",
+    "testify 作证"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Police are asking anyone who witnessed the accident to come forward.",
+    "src": "雅思风格",
+    "zh": "警方请任何目击事故的人站出来。",
+    "ko": "경찰은 그 사고를 목격한 사람은 누구든 나서 달라고 요청하고 있다.",
+    "g": {
+     "police": "n. 警察 | 경찰은",
+     "asking": "v. 请求（现在分词）| 요청하고 있다",
+     "anyone": "pron. 任何人 | 누구든",
+     "witnessed": "v. 目击（过去式）| 목격한",
+     "accident": "n. 事故 | 사고를",
+     "come": "v. 来（come forward 站出来）| 나서",
+     "forward": "adv. 向前 | 나서"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "그": "那个",
+     "사고를": "事故 + 를",
+     "목격한": "目击的",
+     "사람은": "人 + 은",
+     "누구든": "无论谁",
+     "나서": "站出 + 어",
+     "달라고": "请求",
+     "요청하고": "要请 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "witness 主语为时间/地点",
+      "d": "witness 可以以时代、地点为主语：The 1990s witnessed rapid growth. 九十年代见证了快速增长。",
+      "ex": [
+       {
+        "en": "This city has witnessed great changes.",
+        "zh": "这座城市见证了巨大变化。",
+        "ko": "이 도시는 큰 변화를 겪었다."
+       },
+       {
+        "en": "She was a witness at the trial.",
+        "zh": "她是审判中的证人。",
+        "ko": "그녀는 재판의 증인이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "eoseo",
+     "dago",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Were there any witnesses?",
+    "src": "",
+    "zh": "有目击者吗？",
+    "ko": "목격자가 있었나요?",
+    "g": {
+     "any": "det. 任何 | ~",
+     "witnesses": "n. 目击者（复数）| 목격자가"
+    },
+    "kg": {
+     "목격자가": "目击者 + 가",
+     "있었나요": "有过吗"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "eyewitness",
+    "zh": "目击者",
+    "ko": "목격자"
+   },
+   {
+    "en": "witness statement",
+    "zh": "证人证词",
+    "ko": "증인 진술"
+   }
+  ]
+ },
+ {
+  "w": "justify",
+  "ipa": "/ˈdʒʌstɪfaɪ/",
+  "pos": "v.",
+  "zh": "证明……正当；为……辩护；是……的正当理由；（排版）使对齐",
+  "ko": "정당화하다；해명하다；정당한 이유가 되다",
+  "kor": "jeongdanghwa",
+  "mn": {
+   "r": "just 正当 + -ify 使",
+   "d": "justify doing sth 证明做某事有理；justify one's decision 为决定辩护；The end justifies the means. 目的证明手段正当；justification 理由；justified 合理的。",
+   "fam": [
+    "defend 辩护",
+    "explain 解释",
+    "condemn 谴责"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Nothing can justify the use of violence against peaceful protesters.",
+    "src": "雅思风格",
+    "zh": "没有什么能为对和平抗议者使用暴力辩护。",
+    "ko": "그 무엇도 평화로운 시위대에 대한 폭력 사용을 정당화할 수 없다.",
+    "g": {
+     "nothing": "pron. 没有什么 | 그 무엇도",
+     "justify": "v. 证明……正当 | 정당화할",
+     "use": "n. 使用 | 사용을",
+     "violence": "n. 暴力 | 폭력",
+     "against": "prep. 针对 | ~에 대한",
+     "peaceful": "adj. 和平的 | 평화로운",
+     "protesters": "n. 抗议者（复数）| 시위대에"
+    },
+    "kg": {
+     "그": "那",
+     "무엇도": "什么 + 도",
+     "평화로운": "和平的",
+     "시위대에": "示威队 + 에",
+     "대한": "对于的",
+     "폭력": "暴力",
+     "사용을": "使用 + 을",
+     "정당화할": "正当化 + 할",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "justify doing",
+      "d": "justify doing sth / justify sth = 证明……是正当的。",
+      "ex": [
+       {
+        "en": "How can you justify spending so much?",
+        "zh": "你怎么能为花这么多钱辩解？",
+        "ko": "그렇게 많이 쓴 걸 어떻게 정당화할 거야?"
+       },
+       {
+        "en": "Her fears were justified.",
+        "zh": "她的担心是有道理的。",
+        "ko": "그녀의 걱정은 타당했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "e_daehan",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Can you justify your answer?",
+    "src": "",
+    "zh": "你能说明你答案的理由吗？",
+    "ko": "네 답의 근거를 댈 수 있어?",
+    "g": {
+     "justify": "v. 说明理由 | 근거를 댈",
+     "answer": "n. 答案 | 답의"
+    },
+    "kg": {
+     "네": "你的",
+     "답의": "答 + 의",
+     "근거를": "根据 + 를",
+     "댈": "提出 + ㄹ",
+     "수": "可能",
+     "있어": "有吗"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_obj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "justify a decision",
+    "zh": "为决定辩护",
+    "ko": "결정을 정당화하다"
+   }
+  ]
+ },
+ {
+  "w": "reasonable",
+  "ipa": "/ˈriːznəbl/",
+  "pos": "adj.",
+  "zh": "合理的；讲道理的；（价格）公道的；尚可的",
+  "ko": "합리적인；분별 있는；（가격이）적당한；괜찮은",
+  "kor": "hamnijeok",
+  "mn": {
+   "r": "reason 理由 + -able",
+   "d": "a reasonable price 公道的价格；reasonable request 合理请求；within reason 在合理范围内；beyond reasonable doubt 排除合理怀疑；reasonably 相当地、合理地。",
+   "fam": [
+    "sensible 明智的",
+    "fair 公平的",
+    "unreasonable 不合理的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The hotel was clean and comfortable, and the prices were very reasonable.",
+    "src": "雅思风格",
+    "zh": "那家酒店干净舒适，价格也很公道。",
+    "ko": "그 호텔은 깨끗하고 편안했으며 가격도 매우 적당했다.",
+    "g": {
+     "hotel": "n. 酒店 | 호텔은",
+     "clean": "adj. 干净的 | 깨끗하고",
+     "comfortable": "adj. 舒适的 | 편안했으며",
+     "prices": "n. 价格（复数）| 가격도",
+     "very": "adv. 很 | 매우",
+     "reasonable": "adj. 公道的 | 적당했다"
+    },
+    "kg": {
+     "그": "那个",
+     "호텔은": "酒店 + 은",
+     "깨끗하고": "干净 + 하고",
+     "편안했으며": "便安 + 했으며",
+     "가격도": "价格 + 도",
+     "매우": "非常",
+     "적당했다": "适当 + 했다"
+    },
+    "gram": [
+     {
+      "t": "reasonable / reasonably",
+      "d": "reasonable 形容词；reasonably 副词“相当地”（= fairly）。",
+      "ex": [
+       {
+        "en": "The test was reasonably easy.",
+        "zh": "考试还算简单。",
+        "ko": "시험은 꽤 쉬웠다."
+       },
+       {
+        "en": "That sounds reasonable.",
+        "zh": "听起来合理。",
+        "ko": "그거 합리적인 것 같다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Be reasonable!",
+    "src": "",
+    "zh": "讲点道理！",
+    "ko": "좀 이성적으로 굴어!",
+    "g": {
+     "reasonable": "adj. 讲道理的 | 이성적으로"
+    },
+    "kg": {
+     "좀": "一点",
+     "이성적으로": "理性的 + 으로",
+     "굴어": "表现"
+    },
+    "gram": [],
+    "kgr": [
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reasonable price",
+    "zh": "公道价格",
+    "ko": "적당한 가격"
+   },
+   {
+    "en": "beyond reasonable doubt",
+    "zh": "排除合理怀疑",
+    "ko": "합리적 의심의 여지 없이"
+   }
+  ]
+ },
+ {
+  "w": "suitable",
+  "ipa": "/ˈsuːtəbl/",
+  "pos": "adj.",
+  "zh": "合适的；适宜的；适当的",
+  "ko": "적합한；알맞은；적절한",
+  "kor": "jeokhap",
+  "mn": {
+   "r": "suit 适合 + -able",
+   "d": "suitable for 适合……的；a suitable candidate 合适的人选；suitable for children 适合儿童；unsuitable 不合适的；suitability 适合性。",
+   "fam": [
+    "appropriate 适当的",
+    "fit 合适的",
+    "unsuitable 不合适的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "This film contains violence and is not suitable for young children.",
+    "src": "雅思风格",
+    "zh": "这部电影含有暴力内容，不适合幼儿观看。",
+    "ko": "이 영화는 폭력적인 내용이 있어 어린 아이들에게 적합하지 않다.",
+    "g": {
+     "film": "n. 电影 | 영화는",
+     "contains": "v. 包含 | 있어",
+     "violence": "n. 暴力 | 폭력적인 내용이",
+     "suitable": "adj. 合适的 | 적합하지",
+     "young": "adj. 幼小的 | 어린",
+     "children": "n. 儿童 | 아이들에게"
+    },
+    "kg": {
+     "이": "这",
+     "영화는": "电影 + 는",
+     "폭력적인": "暴力的",
+     "내용이": "内容 + 이",
+     "있어": "有 + 어",
+     "어린": "幼小的",
+     "아이들에게": "孩子们 + 에게",
+     "적합하지": "适合 + 하지",
+     "않다": "不"
+    },
+    "gram": [
+     {
+      "t": "suitable for / to do",
+      "d": "suitable for sb/sth；suitable to do。",
+      "ex": [
+       {
+        "en": "The house is suitable for a family.",
+        "zh": "这房子适合一家人住。",
+        "ko": "그 집은 가족이 살기에 적합하다."
+       },
+       {
+        "en": "We need someone suitable for the job.",
+        "zh": "我们需要适合这份工作的人。",
+        "ko": "우리는 그 일에 맞는 사람이 필요하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Is this a suitable time?",
+    "src": "",
+    "zh": "现在方便吗？",
+    "ko": "지금 괜찮은 시간인가요?",
+    "g": {
+     "suitable": "adj. 合适的 | 괜찮은",
+     "time": "n. 时间 | 시간인가요"
+    },
+    "kg": {
+     "지금": "现在",
+     "괜찮은": "可以的",
+     "시간인가요": "时间 + 인가요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "suitable for",
+    "zh": "适合",
+    "ko": "~에 적합한"
+   }
+  ]
+ },
+ {
+  "w": "judge",
+  "ipa": "/dʒʌdʒ/",
+  "pos": "n./v.",
+  "zh": "法官；裁判；评委；鉴赏家；判断；评判；审判；断定",
+  "ko": "판사；심판；심사위원；감정가；판단하다；심사하다；재판하다",
+  "kor": "pansa",
+  "mn": {
+   "r": "拉丁语 jus 法 + dicere 说",
+   "d": "judge sb by 根据……评判某人；judging by/from 从……判断；Don't judge a book by its cover. 别以貌取人；be a good judge of 善于判断；judgement 判断。",
+   "fam": [
+    "referee 裁判",
+    "assess 评估",
+    "defendant 被告"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Judging by the dark clouds, it's going to rain soon.",
+    "src": "雅思风格",
+    "zh": "从乌云来看，很快就要下雨了。",
+    "ko": "먹구름을 보아하니 곧 비가 올 것 같다.",
+    "g": {
+     "judging": "v. 判断（judging by 从……判断）| 보아하니",
+     "dark": "adj. 黑的 | 먹",
+     "clouds": "n. 云（复数）| 구름을",
+     "going": "v. 将要（be going to）| 것 같다",
+     "rain": "v. 下雨 | 비가 올",
+     "soon": "adv. 很快 | 곧"
+    },
+    "kg": {
+     "먹구름을": "乌云 + 을",
+     "보아하니": "看来",
+     "곧": "马上",
+     "비가": "雨 + 가",
+     "올": "来 + ㄹ",
+     "것": "样子",
+     "같다": "似乎"
+    },
+    "gram": [
+     {
+      "t": "judging by / from",
+      "d": "judging by/from sth = 从……来判断（独立分词结构）。",
+      "ex": [
+       {
+        "en": "Judging from his accent, he's from the north.",
+        "zh": "听口音，他是北方人。",
+        "ko": "말투로 보아 그는 북쪽 출신이다."
+       },
+       {
+        "en": "The judge sentenced him to five years.",
+        "zh": "法官判他五年。",
+        "ko": "판사는 그에게 징역 5년을 선고했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_gatda",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Don't judge people too quickly.",
+    "src": "",
+    "zh": "别太快评判别人。",
+    "ko": "사람을 너무 성급하게 판단하지 마.",
+    "g": {
+     "judge": "v. 评判 | 판단하지",
+     "people": "n. 人 | 사람을",
+     "too": "adv. 太 | 너무",
+     "quickly": "adv. 快地 | 성급하게"
+    },
+    "kg": {
+     "사람을": "人 + 을",
+     "너무": "太",
+     "성급하게": "性急地",
+     "판단하지": "判断 + 하지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "judging by",
+    "zh": "从……判断",
+    "ko": "~로 보아"
+   },
+   {
+    "en": "a good judge of",
+    "zh": "善于判断",
+    "ko": "~을 잘 판단하는 사람"
+   }
+  ]
+ },
+ {
+  "w": "jury",
+  "ipa": "/ˈdʒʊəri/",
+  "pos": "n.",
+  "zh": "陪审团；（比赛的）评判委员会",
+  "ko": "배심원단；심사위원단",
+  "kor": "baesimwon",
+  "mn": {
+   "r": "古法语 jurée“宣誓”（拉丁 jurare 发誓）",
+   "d": "serve on a jury 担任陪审员；the jury found him guilty 陪审团裁定他有罪；trial by jury 陪审团审判；juror 陪审员；The jury is still out. 尚无定论。",
+   "fam": [
+    "panel 专门小组",
+    "judges 评委",
+    "tribunal 法庭"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After two days of discussion, the jury found the defendant not guilty.",
+    "src": "雅思风格",
+    "zh": "经过两天的讨论，陪审团裁定被告无罪。",
+    "ko": "이틀간의 논의 끝에 배심원단은 피고인에게 무죄를 평결했다.",
+    "g": {
+     "two": "num. 两 | 이틀간의",
+     "days": "n. 天（复数）| 이틀간의",
+     "discussion": "n. 讨论 | 논의",
+     "jury": "n. 陪审团 | 배심원단은",
+     "found": "v. 裁定（find 过去式）| 평결했다",
+     "defendant": "n. 被告 | 피고인에게",
+     "guilty": "adj. 有罪的 | 무죄를"
+    },
+    "kg": {
+     "이틀간의": "两天间 + 의",
+     "논의": "论议",
+     "끝에": "末尾 + 에",
+     "배심원단은": "陪审员团 + 은",
+     "피고인에게": "被告人 + 에게",
+     "무죄를": "无罪 + 를",
+     "평결했다": "评决 + 했다"
+    },
+    "gram": [
+     {
+      "t": "the jury is still out",
+      "d": "The jury is still out (on sth) = （对某事）尚无定论。",
+      "ex": [
+       {
+        "en": "The jury is still out on whether it works.",
+        "zh": "它是否有效尚无定论。",
+        "ko": "그것이 효과가 있는지는 아직 결론이 나지 않았다."
+       },
+       {
+        "en": "She was called to serve on a jury.",
+        "zh": "她被召去担任陪审员。",
+        "ko": "그녀는 배심원으로 소환되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The jury reached a verdict.",
+    "src": "",
+    "zh": "陪审团作出了裁决。",
+    "ko": "배심원단이 평결을 내렸다.",
+    "g": {
+     "jury": "n. 陪审团 | 배심원단이",
+     "reached": "v. 作出（过去式）| 내렸다",
+     "verdict": "n. 裁决 | 평결을"
+    },
+    "kg": {
+     "배심원단이": "陪审员团 + 이",
+     "평결을": "评决 + 을",
+     "내렸다": "作出了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "serve on a jury",
+    "zh": "担任陪审员",
+    "ko": "배심원을 맡다"
+   },
+   {
+    "en": "trial by jury",
+    "zh": "陪审团审判",
+    "ko": "배심 재판"
+   }
+  ]
+ },
+ {
+  "w": "trial",
+  "ipa": "/ˈtraɪəl/",
+  "pos": "n./v.",
+  "zh": "审判；审讯；试验；试用；磨难；进行试验",
+  "ko": "재판；시험；시험 사용；시련；시험하다",
+  "kor": "jaepan",
+  "mn": {
+   "r": "try 审理/尝试 + -al",
+   "d": "on trial 受审；stand trial 受审；fair trial 公正审判；clinical trial 临床试验；free trial 免费试用；trial and error 反复试验；trial period 试用期。",
+   "fam": [
+    "hearing 审讯",
+    "test 测试",
+    "experiment 实验"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new drug is still in clinical trials and is not yet available to the public.",
+    "src": "雅思风格",
+    "zh": "这种新药仍处于临床试验阶段，尚未向公众提供。",
+    "ko": "그 신약은 아직 임상 시험 중이라 일반인은 구할 수 없다.",
+    "g": {
+     "new": "adj. 新的 | 신",
+     "drug": "n. 药 | 약은",
+     "still": "adv. 仍然 | 아직",
+     "clinical": "adj. 临床的 | 임상",
+     "trials": "n. 试验（复数）| 시험 중이라",
+     "yet": "adv. 尚 | 아직",
+     "available": "adj. 可获得的 | 구할 수",
+     "public": "n. 公众 | 일반인은"
+    },
+    "kg": {
+     "그": "那个",
+     "신약은": "新药 + 은",
+     "아직": "还",
+     "임상": "临床",
+     "시험": "试验",
+     "중이라": "中 + 이라",
+     "일반인은": "一般人 + 은",
+     "구할": "求 + ㄹ",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "trial and error",
+      "d": "by trial and error = 通过反复试验（摸索）。",
+      "ex": [
+       {
+        "en": "I learned to cook by trial and error.",
+        "zh": "我是靠反复尝试学会做饭的。",
+        "ko": "나는 시행착오를 거쳐 요리를 배웠다."
+       },
+       {
+        "en": "He is on trial for murder.",
+        "zh": "他因谋杀受审。",
+        "ko": "그는 살인 혐의로 재판을 받고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Try our free trial.",
+    "src": "",
+    "zh": "试试我们的免费试用。",
+    "ko": "무료 체험을 해 보세요.",
+    "g": {
+     "try": "v. 尝试 | 해 보세요",
+     "free": "adj. 免费的 | 무료",
+     "trial": "n. 试用 | 체험을"
+    },
+    "kg": {
+     "무료": "无料",
+     "체험을": "体验 + 을",
+     "해": "做",
+     "보세요": "看看"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on trial",
+    "zh": "受审",
+    "ko": "재판 중"
+   },
+   {
+    "en": "trial and error",
+    "zh": "反复试验",
+    "ko": "시행착오"
+   }
+  ]
+ }
+]
