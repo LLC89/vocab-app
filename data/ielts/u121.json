@@ -1,0 +1,2997 @@
+[
+ {
+  "w": "tire",
+  "ipa": "/ˈtaɪə(r)/",
+  "pos": "v./n.",
+  "zh": "（使）疲倦；（使）厌倦；（美）轮胎",
+  "ko": "피곤하게 하다；싫증나게 하다；（미）타이어",
+  "kor": "pigonhada",
+  "mn": {
+   "r": "中古英语 tyren“耗尽”",
+   "d": "tire of sth 厌倦……；tire sb out 使某人筋疲力尽；tired 疲倦的；tiring 累人的；tireless 不知疲倦的；英式“轮胎”拼作 tyre。",
+   "fam": [
+    "exhaust 耗尽",
+    "weary 使疲倦",
+    "refresh 使精神"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children quickly tire of toys that do not challenge their imagination.",
+    "src": "雅思风格",
+    "zh": "孩子们很快就会厌倦那些不能激发想象力的玩具。",
+    "ko": "아이들은 상상력을 자극하지 않는 장난감에 금방 싫증을 낸다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들은",
+     "quickly": "adv. 很快 | 금방",
+     "tire": "v. 厌倦（tire of）| 싫증을 낸다",
+     "toys": "n. 玩具（复数）| 장난감에",
+     "challenge": "v. 激发、挑战 | 자극하지",
+     "imagination": "n. 想象力 | 상상력을",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "아이들은": "孩子们 + 은",
+     "상상력을": "想象力 + 을",
+     "자극하지": "刺激 + 하지",
+     "않는": "不的",
+     "장난감에": "玩具 + 에",
+     "금방": "马上",
+     "싫증을": "厌烦 + 을",
+     "낸다": "产生"
+    },
+    "gram": [
+     {
+      "t": "tired vs tiring",
+      "d": "-ed 形容人的感受（tired 累的）；-ing 形容事物特征（tiring 累人的）。",
+      "ex": [
+       {
+        "en": "The journey was tiring.",
+        "zh": "旅途很累人。",
+        "ko": "여행은 피곤했다."
+       },
+       {
+        "en": "I'm tired of waiting.",
+        "zh": "我等烦了。",
+        "ko": "기다리는 데 지쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The long walk tired me out.",
+    "src": "",
+    "zh": "长途步行把我累坏了。",
+    "ko": "긴 산책으로 녹초가 되었다.",
+    "g": {
+     "long": "adj. 长的 | 긴",
+     "walk": "n. 步行 | 산책으로",
+     "tired": "v. 使疲倦（过去式）| 녹초가 되었다",
+     "out": "adv. 完全地 | ~"
+    },
+    "kg": {
+     "긴": "长的",
+     "산책으로": "散步 + 으로",
+     "녹초가": "筋疲力尽 + 가",
+     "되었다": "变得"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tire of",
+    "zh": "厌倦",
+    "ko": "~에 싫증 나다"
+   },
+   {
+    "en": "tire out",
+    "zh": "使筋疲力尽",
+    "ko": "녹초가 되게 하다"
+   }
+  ]
+ },
+ {
+  "w": "exhaust",
+  "ipa": "/ɪɡˈzɔːst/",
+  "pos": "v./n.",
+  "zh": "使筋疲力尽；耗尽；用完；彻底探讨；废气；排气管",
+  "ko": "기진맥진하게 하다；다 써 버리다；철저히 논하다；배기가스；배기관",
+  "kor": "gijinmaekjin",
+  "mn": {
+   "r": "拉丁语 ex 出 + haurire 汲取",
+   "d": "exhausted 筋疲力尽的；exhausting 使人疲惫的；exhaustion 精疲力竭；exhaustive 详尽的；exhaust fumes 汽车尾气；exhaust natural resources 耗尽自然资源。",
+   "fam": [
+    "drain 耗尽",
+    "deplete 消耗",
+    "replenish 补充"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If we continue at this rate, we will exhaust the world's oil reserves within decades.",
+    "src": "雅思风格",
+    "zh": "如果照这个速度下去，我们将在几十年内耗尽世界石油储量。",
+    "ko": "이 속도로 계속하면 수십 년 안에 세계 석유 매장량이 고갈될 것이다.",
+    "g": {
+     "continue": "v. 继续 | 계속하면",
+     "rate": "n. 速度 | 속도로",
+     "exhaust": "v. 耗尽 | 고갈될",
+     "world's": "n. 世界的 | 세계",
+     "oil": "n. 石油 | 석유",
+     "reserves": "n. 储量（复数）| 매장량이",
+     "within": "prep. 在……之内 | 안에",
+     "decades": "n. 几十年（复数）| 수십 년",
+     "will": "aux. 将 | 것이다"
+    },
+    "kg": {
+     "이": "这",
+     "속도로": "速度 + 로",
+     "계속하면": "继续 + 하면",
+     "수십": "数十",
+     "년": "年",
+     "안에": "里面 + 에",
+     "세계": "世界",
+     "석유": "石油",
+     "매장량이": "埋藏量 + 이",
+     "고갈될": "枯竭 + 될",
+     "것이다": "会"
+    },
+    "gram": [
+     {
+      "t": "exhaustive",
+      "d": "exhaustive = 详尽的、彻底的（≠ exhausting 累人的）。",
+      "ex": [
+       {
+        "en": "The list is not exhaustive.",
+        "zh": "这份清单并不详尽。",
+        "ko": "이 목록이 전부는 아니다."
+       },
+       {
+        "en": "Car exhaust fumes pollute the air.",
+        "zh": "汽车尾气污染空气。",
+        "ko": "자동차 배기가스가 공기를 오염시킨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "myeon",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I'm absolutely exhausted.",
+    "src": "",
+    "zh": "我累坏了。",
+    "ko": "완전히 녹초야.",
+    "g": {
+     "absolutely": "adv. 完全 | 완전히",
+     "exhausted": "adj. 筋疲力尽的 | 녹초야"
+    },
+    "kg": {
+     "완전히": "完全",
+     "녹초야": "筋疲力尽"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "exhaust fumes",
+    "zh": "汽车尾气",
+    "ko": "배기가스"
+   },
+   {
+    "en": "exhaust resources",
+    "zh": "耗尽资源",
+    "ko": "자원을 고갈시키다"
+   }
+  ]
+ },
+ {
+  "w": "fatigue",
+  "ipa": "/fəˈtiːɡ/",
+  "pos": "n.",
+  "zh": "疲劳；疲倦；（金属）疲劳；（对某事的）厌倦",
+  "ko": "피로；피곤；（금속）피로；（어떤 일에 대한）싫증",
+  "kor": "piro",
+  "mn": {
+   "r": "法语 fatiguer，拉丁语 fatigare“使疲倦”",
+   "d": "mental/physical fatigue 精神/身体疲劳；compassion fatigue 同情疲劳；metal fatigue 金属疲劳；chronic fatigue syndrome 慢性疲劳综合征。",
+   "fam": [
+    "tiredness 疲倦",
+    "exhaustion 精疲力竭",
+    "energy 精力"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Driver fatigue is thought to be a major cause of road accidents.",
+    "src": "雅思风格",
+    "zh": "司机疲劳被认为是交通事故的主要原因之一。",
+    "ko": "운전자 피로는 교통사고의 주요 원인으로 여겨진다.",
+    "g": {
+     "driver": "n. 司机 | 운전자",
+     "fatigue": "n. 疲劳 | 피로는",
+     "thought": "v. 认为（think 过去分词）| 여겨진다",
+     "major": "adj. 主要的 | 주요",
+     "cause": "n. 原因 | 원인으로",
+     "road": "n. 道路 | 교통",
+     "accidents": "n. 事故（复数）| 사고의"
+    },
+    "kg": {
+     "운전자": "运转者",
+     "피로는": "疲劳 + 는",
+     "교통사고의": "交通事故 + 의",
+     "주요": "主要",
+     "원인으로": "原因 + 으로",
+     "여겨진다": "被认为"
+    },
+    "gram": [
+     {
+      "t": "be thought to be",
+      "d": "sb/sth is thought/believed/said to be ... = 人们认为……（被动表客观）。",
+      "ex": [
+       {
+        "en": "He is said to be very rich.",
+        "zh": "据说他很富有。",
+        "ko": "그는 매우 부자라고 한다."
+       },
+       {
+        "en": "Voters are suffering from election fatigue.",
+        "zh": "选民已厌倦选举。",
+        "ko": "유권자들은 선거 피로감을 느끼고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She was pale with fatigue.",
+    "src": "",
+    "zh": "她累得脸色苍白。",
+    "ko": "그녀는 피로로 얼굴이 창백했다.",
+    "g": {
+     "pale": "adj. 苍白的 | 창백했다",
+     "fatigue": "n. 疲劳 | 피로로"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "피로로": "疲劳 + 로",
+     "얼굴이": "脸 + 이",
+     "창백했다": "苍白 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mental fatigue",
+    "zh": "精神疲劳",
+    "ko": "정신적 피로"
+   },
+   {
+    "en": "metal fatigue",
+    "zh": "金属疲劳",
+    "ko": "금속 피로"
+   }
+  ]
+ },
+ {
+  "w": "faint",
+  "ipa": "/feɪnt/",
+  "pos": "adj./v./n.",
+  "zh": "微弱的；模糊的；头晕的；昏倒；晕厥",
+  "ko": "희미한；어렴풋한；어지러운；기절하다；기절",
+  "kor": "gijeol",
+  "mn": {
+   "r": "古法语 faindre“假装、无力”",
+   "d": "a faint sound 微弱的声音；feel faint 感到头晕；not have the faintest idea 一点也不知道；faint with hunger 饿晕；faint-hearted 胆小的。",
+   "fam": [
+    "dim 暗淡的",
+    "weak 虚弱的",
+    "clear 清楚的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is only a faint chance that the missing climbers will be found alive.",
+    "src": "雅思风格",
+    "zh": "失踪的登山者被发现生还的可能性很渺茫。",
+    "ko": "실종된 등반가들이 살아서 발견될 가능성은 희박하다.",
+    "g": {
+     "only": "adv. 仅仅 | ~",
+     "faint": "adj. 微弱的 | 희박하다",
+     "chance": "n. 可能性 | 가능성은",
+     "missing": "adj. 失踪的 | 실종된",
+     "climbers": "n. 登山者（复数）| 등반가들이",
+     "found": "v. 发现（过去分词）| 발견될",
+     "alive": "adj. 活着的 | 살아서",
+     "will": "aux. 将 | ~"
+    },
+    "kg": {
+     "실종된": "失踪的",
+     "등반가들이": "登攀家们 + 이",
+     "살아서": "活着 + 서",
+     "발견될": "发现 + 될",
+     "가능성은": "可能性 + 은",
+     "희박하다": "稀薄"
+    },
+    "gram": [
+     {
+      "t": "not the faintest idea",
+      "d": "not have the faintest/slightest idea = 完全不知道。",
+      "ex": [
+       {
+        "en": "I haven't the faintest idea where he is.",
+        "zh": "我完全不知道他在哪儿。",
+        "ko": "그가 어디 있는지 전혀 모르겠다."
+       },
+       {
+        "en": "She fainted from the heat.",
+        "zh": "她热晕了。",
+        "ko": "그녀는 더위에 기절했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I feel faint.",
+    "src": "",
+    "zh": "我头晕。",
+    "ko": "어지러워.",
+    "g": {
+     "feel": "v. 感到 | ~",
+     "faint": "adj. 头晕的 | 어지러워"
+    },
+    "kg": {
+     "어지러워": "头晕"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "feel faint",
+    "zh": "感到头晕",
+    "ko": "어지럽다"
+   },
+   {
+    "en": "faint hope",
+    "zh": "一线希望",
+    "ko": "희미한 희망"
+   }
+  ]
+ },
+ {
+  "w": "feeble",
+  "ipa": "/ˈfiːbl/",
+  "pos": "adj.",
+  "zh": "虚弱的；无力的；微弱的；（借口等）站不住脚的",
+  "ko": "연약한；힘없는；희미한；（변명이）궁색한",
+  "kor": "yeonyakan",
+  "mn": {
+   "r": "拉丁语 flebilis“可悲的”",
+   "d": "a feeble old man 虚弱的老人；a feeble excuse 蹩脚的借口；a feeble attempt 无力的尝试；feebly 无力地。",
+   "fam": [
+    "weak 虚弱的",
+    "frail 脆弱的",
+    "strong 强壮的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He gave a feeble excuse for being late, which nobody believed.",
+    "src": "雅思风格",
+    "zh": "他为迟到找了个蹩脚的借口，没人相信。",
+    "ko": "그는 늦은 데 대해 궁색한 변명을 늘어놓았지만 아무도 믿지 않았다.",
+    "g": {
+     "gave": "v. 给出（give 过去式）| 늘어놓았지만",
+     "feeble": "adj. 站不住脚的 | 궁색한",
+     "excuse": "n. 借口 | 변명을",
+     "late": "adj. 迟到的 | 늦은",
+     "nobody": "pron. 没有人 | 아무도",
+     "believed": "v. 相信（过去式）| 믿지 않았다",
+     "being": "v. 是（动名词）| ~"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "늦은": "晚了的",
+     "데": "事",
+     "대해": "关于",
+     "궁색한": "穷塞的",
+     "변명을": "辩明 + 을",
+     "늘어놓았지만": "罗列 + 지만",
+     "아무도": "谁也",
+     "믿지": "相信 + 지",
+     "않았다": "没有"
+    },
+    "gram": [
+     {
+      "t": "excuse 搭配",
+      "d": "make an excuse 找借口；a lame/feeble/poor excuse 蹩脚借口；no excuse for ……没有理由。",
+      "ex": [
+       {
+        "en": "There's no excuse for rudeness.",
+        "zh": "粗鲁没有任何借口。",
+        "ko": "무례함에는 변명의 여지가 없다."
+       },
+       {
+        "en": "Her voice was feeble.",
+        "zh": "她的声音很微弱。",
+        "ko": "그녀의 목소리는 힘이 없었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "neun_de_space",
+     "jiman",
+     "past"
+    ]
+   },
+   {
+    "en": "The old dog was feeble.",
+    "src": "",
+    "zh": "那只老狗很虚弱。",
+    "ko": "그 늙은 개는 기운이 없었다.",
+    "g": {
+     "old": "adj. 老的 | 늙은",
+     "dog": "n. 狗 | 개는",
+     "feeble": "adj. 虚弱的 | 기운이 없었다"
+    },
+    "kg": {
+     "그": "那个",
+     "늙은": "老的",
+     "개는": "狗 + 는",
+     "기운이": "气力 + 이",
+     "없었다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "feeble excuse",
+    "zh": "蹩脚的借口",
+    "ko": "궁색한 변명"
+   },
+   {
+    "en": "feeble attempt",
+    "zh": "无力的尝试",
+    "ko": "미약한 시도"
+   }
+  ]
+ },
+ {
+  "w": "weary",
+  "ipa": "/ˈwɪəri/",
+  "pos": "adj./v.",
+  "zh": "疲倦的；厌倦的；令人疲倦的；（使）疲倦；（使）厌倦",
+  "ko": "지친；싫증난；지치게 하는；지치게 하다",
+  "kor": "jichin",
+  "mn": {
+   "r": "古英语 wērig",
+   "d": "be weary of 厌倦……；war-weary 厌战的；a weary sigh 疲惫的叹息；wearily 疲倦地；wearisome 令人厌烦的。",
+   "fam": [
+    "tired 疲倦的",
+    "fed up 厌烦的",
+    "energetic 精力充沛的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After years of conflict, the people were weary of war and longed for peace.",
+    "src": "雅思风格",
+    "zh": "经过多年冲突，人们厌倦了战争，渴望和平。",
+    "ko": "수년간의 분쟁 끝에 사람들은 전쟁에 지쳐 평화를 갈망했다.",
+    "g": {
+     "after": "prep. 在……之后 | 끝에",
+     "years": "n. 年（复数）| 수년간의",
+     "conflict": "n. 冲突 | 분쟁",
+     "people": "n. 人们 | 사람들은",
+     "weary": "adj. 厌倦的 | 지쳐",
+     "war": "n. 战争 | 전쟁에",
+     "longed": "v. 渴望（过去式）| 갈망했다",
+     "peace": "n. 和平 | 평화를"
+    },
+    "kg": {
+     "수년간의": "数年间 + 의",
+     "분쟁": "纷争",
+     "끝에": "末了 + 에",
+     "사람들은": "人们 + 은",
+     "전쟁에": "战争 + 에",
+     "지쳐": "疲倦 + 어",
+     "평화를": "和平 + 를",
+     "갈망했다": "渴望 + 했다"
+    },
+    "gram": [
+     {
+      "t": "be weary of",
+      "d": "be weary of sth/doing = 厌倦（= be tired of）。",
+      "ex": [
+       {
+        "en": "I grew weary of his complaints.",
+        "zh": "我厌倦了他的抱怨。",
+        "ko": "나는 그의 불평에 지쳤다."
+       },
+       {
+        "en": "She gave a weary smile.",
+        "zh": "她疲惫地笑了笑。",
+        "ko": "그녀는 지친 미소를 지었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He looked weary.",
+    "src": "",
+    "zh": "他看上去很疲惫。",
+    "ko": "그는 지쳐 보였다.",
+    "g": {
+     "looked": "v. 看起来（过去式）| 보였다",
+     "weary": "adj. 疲倦的 | 지쳐"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "지쳐": "疲倦 + 어",
+     "보였다": "看起来"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be weary of",
+    "zh": "厌倦",
+    "ko": "~에 지치다"
+   },
+   {
+    "en": "war-weary",
+    "zh": "厌战的",
+    "ko": "전쟁에 지친"
+   }
+  ]
+ },
+ {
+  "w": "weaken",
+  "ipa": "/ˈwiːkən/",
+  "pos": "v.",
+  "zh": "削弱；减弱；使虚弱；（决心）动摇",
+  "ko": "약화시키다；약해지다；쇠약하게 하다；（결심이）흔들리다",
+  "kor": "yakhwa",
+  "mn": {
+   "r": "weak + -en（使……）",
+   "d": "weaken the economy 削弱经济；weaken one's position 削弱地位；weakened immune system 免疫力下降；-en 后缀：strengthen 加强、broaden 拓宽、widen 加宽。",
+   "fam": [
+    "undermine 破坏",
+    "reduce 减少",
+    "strengthen 加强"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A lack of sleep can seriously weaken your immune system.",
+    "src": "雅思风格",
+    "zh": "缺乏睡眠会严重削弱你的免疫系统。",
+    "ko": "수면 부족은 면역 체계를 심각하게 약화시킬 수 있다.",
+    "g": {
+     "lack": "n. 缺乏 | 부족은",
+     "sleep": "n. 睡眠 | 수면",
+     "can": "aux. 能 | 수 있다",
+     "seriously": "adv. 严重地 | 심각하게",
+     "weaken": "v. 削弱 | 약화시킬",
+     "immune": "adj. 免疫的 | 면역",
+     "system": "n. 系统 | 체계를",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "수면": "睡眠",
+     "부족은": "不足 + 은",
+     "면역": "免疫",
+     "체계를": "体系 + 를",
+     "심각하게": "深刻地",
+     "약화시킬": "弱化 + 시킬",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "-en 动词后缀",
+      "d": "形容词 + -en = 使……：weaken, strengthen, widen, shorten, sharpen。",
+      "ex": [
+       {
+        "en": "They plan to widen the road.",
+        "zh": "他们计划拓宽道路。",
+        "ko": "그들은 도로를 넓힐 계획이다."
+       },
+       {
+        "en": "Exercise strengthens the heart.",
+        "zh": "运动增强心脏。",
+        "ko": "운동은 심장을 튼튼하게 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "sikida",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The storm is weakening.",
+    "src": "",
+    "zh": "暴风雨正在减弱。",
+    "ko": "폭풍이 약해지고 있다.",
+    "g": {
+     "storm": "n. 暴风雨 | 폭풍이",
+     "weakening": "v. 减弱（现在分词）| 약해지고"
+    },
+    "kg": {
+     "폭풍이": "暴风 + 이",
+     "약해지고": "变弱 + 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "weaken the economy",
+    "zh": "削弱经济",
+    "ko": "경제를 약화시키다"
+   }
+  ]
+ },
+ {
+  "w": "uncomfortable",
+  "ipa": "/ʌnˈkʌmftəbl/",
+  "pos": "adj.",
+  "zh": "不舒服的；不自在的；令人不安的",
+  "ko": "불편한；거북한；불안하게 하는",
+  "kor": "bulpyeonhan",
+  "mn": {
+   "r": "un- 不 + comfortable 舒服的",
+   "d": "feel uncomfortable 感觉不自在；an uncomfortable silence 令人尴尬的沉默；uncomfortable truth 令人不安的真相；uncomfortably 不舒服地。",
+   "fam": [
+    "awkward 尴尬的",
+    "uneasy 不安的",
+    "comfortable 舒服的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There was an uncomfortable silence after he asked about her salary.",
+    "src": "雅思风格",
+    "zh": "他问起她的薪水后，出现了令人尴尬的沉默。",
+    "ko": "그가 그녀의 월급에 대해 묻자 어색한 침묵이 흘렀다.",
+    "g": {
+     "uncomfortable": "adj. 令人不安的 | 어색한",
+     "silence": "n. 沉默 | 침묵이",
+     "after": "conj. 在……之后 | ~자",
+     "asked": "v. 问（过去式）| 묻자",
+     "salary": "n. 薪水 | 월급에",
+     "her": "det. 她的 | 그녀의"
+    },
+    "kg": {
+     "그가": "他 + 가",
+     "그녀의": "她的",
+     "월급에": "月给 + 에",
+     "대해": "关于",
+     "묻자": "一问",
+     "어색한": "尴尬的",
+     "침묵이": "沉默 + 이",
+     "흘렀다": "流过"
+    },
+    "gram": [
+     {
+      "t": "un- 前缀",
+      "d": "un- 加在形容词前表否定：uncomfortable, unhappy, unusual, unfair。",
+      "ex": [
+       {
+        "en": "It's unfair to blame her.",
+        "zh": "责怪她不公平。",
+        "ko": "그녀를 탓하는 건 불공평하다."
+       },
+       {
+        "en": "These shoes are uncomfortable.",
+        "zh": "这双鞋不舒服。",
+        "ko": "이 신발은 불편하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I feel uncomfortable here.",
+    "src": "",
+    "zh": "我在这里感觉不自在。",
+    "ko": "여기는 좀 불편해.",
+    "g": {
+     "feel": "v. 感觉 | ~",
+     "uncomfortable": "adj. 不自在的 | 불편해",
+     "here": "adv. 这里 | 여기는"
+    },
+    "kg": {
+     "여기는": "这里 + 는",
+     "좀": "有点",
+     "불편해": "不便"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "feel uncomfortable",
+    "zh": "感觉不自在",
+    "ko": "불편하다"
+   },
+   {
+    "en": "uncomfortable silence",
+    "zh": "尴尬的沉默",
+    "ko": "어색한 침묵"
+   }
+  ]
+ },
+ {
+  "w": "unconscious",
+  "ipa": "/ʌnˈkɒnʃəs/",
+  "pos": "adj./n.",
+  "zh": "失去知觉的；昏迷的；无意识的；不知道的；潜意识",
+  "ko": "의식을 잃은；무의식적인；모르는；무의식",
+  "kor": "muuisik",
+  "mn": {
+   "r": "un- 不 + conscious 有意识的",
+   "d": "knock sb unconscious 把某人打昏；be unconscious of 没意识到；unconscious bias 无意识偏见；the unconscious 潜意识；unconsciously 无意识地。",
+   "fam": [
+    "senseless 不省人事",
+    "unaware 不知道的",
+    "conscious 有意识的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many people have an unconscious bias that affects their hiring decisions.",
+    "src": "雅思风格",
+    "zh": "许多人存在影响其招聘决定的无意识偏见。",
+    "ko": "많은 사람들이 채용 결정에 영향을 미치는 무의식적 편견을 가지고 있다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "people": "n. 人们 | 사람들이",
+     "have": "v. 有 | 가지고 있다",
+     "unconscious": "adj. 无意识的 | 무의식적",
+     "bias": "n. 偏见 | 편견을",
+     "affects": "v. 影响 | 영향을 미치는",
+     "hiring": "n. 招聘 | 채용",
+     "decisions": "n. 决定（复数）| 결정에",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "많은": "多的",
+     "사람들이": "人们 + 이",
+     "채용": "采用",
+     "결정에": "决定 + 에",
+     "영향을": "影响 + 을",
+     "미치는": "施加的",
+     "무의식적": "无意识的",
+     "편견을": "偏见 + 을",
+     "가지고": "拥有 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "unconscious vs subconscious",
+      "d": "unconscious 也指昏迷；subconscious 只指潜意识。",
+      "ex": [
+       {
+        "en": "He was knocked unconscious.",
+        "zh": "他被打晕了。",
+        "ko": "그는 맞아서 의식을 잃었다."
+       },
+       {
+        "en": "She was unconscious of the danger.",
+        "zh": "她没意识到危险。",
+        "ko": "그녀는 위험을 알아차리지 못했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "He's still unconscious.",
+    "src": "",
+    "zh": "他仍然昏迷不醒。",
+    "ko": "그는 아직 의식이 없다.",
+    "g": {
+     "still": "adv. 仍然 | 아직",
+     "unconscious": "adj. 昏迷的 | 의식이 없다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "아직": "还",
+     "의식이": "意识 + 이",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "knock unconscious",
+    "zh": "打昏",
+    "ko": "기절시키다"
+   },
+   {
+    "en": "unconscious bias",
+    "zh": "无意识偏见",
+    "ko": "무의식적 편견"
+   }
+  ]
+ },
+ {
+  "w": "chronic",
+  "ipa": "/ˈkrɒnɪk/",
+  "pos": "adj.",
+  "zh": "慢性的；长期的；积习难改的；（英口）糟透的",
+  "ko": "만성의；장기적인；고질적인；（구어）형편없는",
+  "kor": "manseong",
+  "mn": {
+   "r": "希腊语 chronos“时间”",
+   "d": "chronic disease 慢性病；chronic pain 慢性疼痛；chronic shortage 长期短缺；chronic smoker 老烟枪；chronically 长期地。反义 acute 急性的。",
+   "fam": [
+    "persistent 持续的",
+    "long-term 长期的",
+    "acute 急性的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many rural hospitals suffer from a chronic shortage of qualified doctors.",
+    "src": "雅思风格",
+    "zh": "许多乡村医院长期缺乏合格的医生。",
+    "ko": "많은 시골 병원들이 자격을 갖춘 의사의 만성적인 부족에 시달린다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "rural": "adj. 乡村的 | 시골",
+     "hospitals": "n. 医院（复数）| 병원들이",
+     "suffer": "v. 遭受 | 시달린다",
+     "chronic": "adj. 长期的 | 만성적인",
+     "shortage": "n. 短缺 | 부족에",
+     "qualified": "adj. 合格的 | 자격을 갖춘",
+     "doctors": "n. 医生（复数）| 의사의"
+    },
+    "kg": {
+     "많은": "多的",
+     "시골": "乡下",
+     "병원들이": "病院们 + 이",
+     "자격을": "资格 + 을",
+     "갖춘": "具备的",
+     "의사의": "医师 + 의",
+     "만성적인": "慢性的",
+     "부족에": "不足 + 에",
+     "시달린다": "受折磨"
+    },
+    "gram": [
+     {
+      "t": "chronic vs acute",
+      "d": "chronic 慢性的、长期的；acute 急性的、剧烈的。",
+      "ex": [
+       {
+        "en": "Diabetes is a chronic condition.",
+        "zh": "糖尿病是一种慢性病。",
+        "ko": "당뇨병은 만성 질환이다."
+       },
+       {
+        "en": "She has acute appendicitis.",
+        "zh": "她得了急性阑尾炎。",
+        "ko": "그녀는 급성 맹장염에 걸렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He has chronic back pain.",
+    "src": "",
+    "zh": "他有慢性背痛。",
+    "ko": "그는 만성 요통이 있다.",
+    "g": {
+     "has": "v. 有 | 있다",
+     "chronic": "adj. 慢性的 | 만성",
+     "back": "n. 背 | 요",
+     "pain": "n. 疼痛 | 통이"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "만성": "慢性",
+     "요통이": "腰痛 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "chronic disease",
+    "zh": "慢性病",
+    "ko": "만성 질환"
+   },
+   {
+    "en": "chronic shortage",
+    "zh": "长期短缺",
+    "ko": "만성적 부족"
+   }
+  ]
+ },
+ {
+  "w": "acute",
+  "ipa": "/əˈkjuːt/",
+  "pos": "adj.",
+  "zh": "急性的；严重的；敏锐的；尖锐的；（角）锐角的",
+  "ko": "급성의；심각한；예민한；날카로운；예각의",
+  "kor": "geupseong",
+  "mn": {
+   "r": "拉丁语 acutus“尖的”",
+   "d": "acute pain 剧痛；acute shortage 严重短缺；acute sense of smell 敏锐的嗅觉；acute angle 锐角；acutely aware 敏锐地意识到。",
+   "fam": [
+    "severe 严重的",
+    "sharp 敏锐的",
+    "chronic 慢性的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Dogs have an acute sense of smell, which makes them ideal for detecting drugs.",
+    "src": "雅思风格",
+    "zh": "狗的嗅觉很敏锐，这使它们非常适合查毒品。",
+    "ko": "개는 후각이 예민해서 마약 탐지에 이상적이다.",
+    "g": {
+     "dogs": "n. 狗（复数）| 개는",
+     "have": "v. 有 | ~",
+     "acute": "adj. 敏锐的 | 예민해서",
+     "sense": "n. 感觉 | 후각이",
+     "smell": "n. 嗅觉 | 후각이",
+     "makes": "v. 使 | ~",
+     "ideal": "adj. 理想的 | 이상적이다",
+     "detecting": "v. 探测（动名词）| 탐지에",
+     "drugs": "n. 毒品（复数）| 마약"
+    },
+    "kg": {
+     "개는": "狗 + 는",
+     "후각이": "嗅觉 + 이",
+     "예민해서": "锐敏 + 해서",
+     "마약": "麻药",
+     "탐지에": "探知 + 에",
+     "이상적이다": "理想的 + 이다"
+    },
+    "gram": [
+     {
+      "t": "be acutely aware",
+      "d": "be acutely aware of = 深切意识到。",
+      "ex": [
+       {
+        "en": "She is acutely aware of the risks.",
+        "zh": "她深知其中风险。",
+        "ko": "그녀는 위험을 절실히 알고 있다."
+       },
+       {
+        "en": "There is an acute shortage of housing.",
+        "zh": "住房严重短缺。",
+        "ko": "주택이 심각하게 부족하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He has acute pain in his chest.",
+    "src": "",
+    "zh": "他胸口剧痛。",
+    "ko": "그는 가슴에 극심한 통증이 있다.",
+    "g": {
+     "has": "v. 有 | 있다",
+     "acute": "adj. 剧烈的 | 극심한",
+     "pain": "n. 疼痛 | 통증이",
+     "chest": "n. 胸 | 가슴에",
+     "his": "det. 他的 | ~"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "가슴에": "胸 + 에",
+     "극심한": "极甚的",
+     "통증이": "痛症 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "acute shortage",
+    "zh": "严重短缺",
+    "ko": "심각한 부족"
+   },
+   {
+    "en": "acute angle",
+    "zh": "锐角",
+    "ko": "예각"
+   }
+  ]
+ },
+ {
+  "w": "sore",
+  "ipa": "/sɔː(r)/",
+  "pos": "adj./n.",
+  "zh": "疼痛的；酸痛的；恼火的；痛处；疮",
+  "ko": "아픈；쑤시는；화난；아픈 곳；상처",
+  "kor": "apeun",
+  "mn": {
+   "r": "古英语 sār“痛”",
+   "d": "sore throat 喉咙痛；sore muscles 肌肉酸痛；a sore point 痛处、敏感话题；a sight for sore eyes 令人高兴见到的人或物；cold sore 唇疱疹。",
+   "fam": [
+    "painful 疼痛的",
+    "aching 酸痛的",
+    "comfortable 舒服的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Money is a sore point with him, so I would avoid mentioning it.",
+    "src": "雅思风格",
+    "zh": "钱是他的痛处，所以我会避免提起。",
+    "ko": "돈은 그에게 민감한 문제라서 언급하지 않는 게 좋겠다.",
+    "g": {
+     "money": "n. 钱 | 돈은",
+     "sore": "adj. 令人恼火的（sore point 痛处）| 민감한",
+     "point": "n. 点 | 문제라서",
+     "avoid": "v. 避免 | 않는 게 좋겠다",
+     "mentioning": "v. 提及（动名词）| 언급하지",
+     "would": "aux. 会 | ~"
+    },
+    "kg": {
+     "돈은": "钱 + 은",
+     "그에게": "他 + 에게",
+     "민감한": "敏感的",
+     "문제라서": "问题 + 라서",
+     "언급하지": "言及 + 하지",
+     "않는": "不的",
+     "게": "것이",
+     "좋겠다": "好"
+    },
+    "gram": [
+     {
+      "t": "a sight for sore eyes",
+      "d": "a sight for sore eyes = 令人高兴见到的人或物。",
+      "ex": [
+       {
+        "en": "You're a sight for sore eyes!",
+        "zh": "见到你真高兴！",
+        "ko": "너를 보니 정말 반갑다!"
+       },
+       {
+        "en": "My legs are sore after running.",
+        "zh": "跑步后我腿酸。",
+        "ko": "달리기 후에 다리가 쑤신다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "eoseo",
+     "gess",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I have a sore throat.",
+    "src": "",
+    "zh": "我嗓子疼。",
+    "ko": "목이 아파.",
+    "g": {
+     "have": "v. 有 | ~",
+     "sore": "adj. 疼痛的 | 아파",
+     "throat": "n. 喉咙 | 목이"
+    },
+    "kg": {
+     "목이": "喉咙 + 이",
+     "아파": "疼"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sore throat",
+    "zh": "喉咙痛",
+    "ko": "인후통"
+   },
+   {
+    "en": "sore point",
+    "zh": "痛处",
+    "ko": "아픈 곳"
+   }
+  ]
+ },
+ {
+  "w": "sorrow",
+  "ipa": "/ˈsɒrəʊ/",
+  "pos": "n./v.",
+  "zh": "悲伤；悲痛；伤心事；感到悲伤",
+  "ko": "슬픔；비애；슬픈 일；슬퍼하다",
+  "kor": "seulpeum",
+  "mn": {
+   "r": "古英语 sorh",
+   "d": "express sorrow 表示悲痛；to one's sorrow 令人遗憾的是；drown one's sorrows 借酒浇愁；sorrowful 悲伤的。比 sadness 更正式、深沉。",
+   "fam": [
+    "grief 悲痛",
+    "sadness 悲伤",
+    "joy 喜悦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The president expressed deep sorrow at the loss of life in the disaster.",
+    "src": "雅思风格",
+    "zh": "总统对灾难中的人员伤亡表示深切哀痛。",
+    "ko": "대통령은 재난으로 인한 인명 손실에 깊은 슬픔을 표했다.",
+    "g": {
+     "president": "n. 总统 | 대통령은",
+     "expressed": "v. 表达（过去式）| 표했다",
+     "deep": "adj. 深的 | 깊은",
+     "sorrow": "n. 悲痛 | 슬픔을",
+     "loss": "n. 丧失 | 손실에",
+     "life": "n. 生命 | 인명",
+     "disaster": "n. 灾难 | 재난으로"
+    },
+    "kg": {
+     "대통령은": "大统领 + 은",
+     "재난으로": "灾难 + 으로",
+     "인한": "因的",
+     "인명": "人命",
+     "손실에": "损失 + 에",
+     "깊은": "深的",
+     "슬픔을": "悲伤 + 을",
+     "표했다": "表示了"
+    },
+    "gram": [
+     {
+      "t": "drown one's sorrows",
+      "d": "drown one's sorrows = 借酒浇愁。",
+      "ex": [
+       {
+        "en": "He went to the pub to drown his sorrows.",
+        "zh": "他去酒吧借酒浇愁。",
+        "ko": "그는 술집에 가서 슬픔을 술로 달랬다."
+       },
+       {
+        "en": "Life is full of joys and sorrows.",
+        "zh": "人生充满悲欢。",
+        "ko": "인생은 기쁨과 슬픔으로 가득하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ro_inhae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Her eyes were full of sorrow.",
+    "src": "",
+    "zh": "她眼里满是悲伤。",
+    "ko": "그녀의 눈은 슬픔으로 가득했다.",
+    "g": {
+     "eyes": "n. 眼睛（复数）| 눈은",
+     "full": "adj. 充满的 | 가득했다",
+     "sorrow": "n. 悲伤 | 슬픔으로",
+     "her": "det. 她的 | 그녀의"
+    },
+    "kg": {
+     "그녀의": "她的",
+     "눈은": "眼睛 + 은",
+     "슬픔으로": "悲伤 + 으로",
+     "가득했다": "充满了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "express sorrow",
+    "zh": "表示悲痛",
+    "ko": "슬픔을 표하다"
+   },
+   {
+    "en": "joys and sorrows",
+    "zh": "悲欢",
+    "ko": "희로애락"
+   }
+  ]
+ },
+ {
+  "w": "suffering",
+  "ipa": "/ˈsʌfərɪŋ/",
+  "pos": "n.",
+  "zh": "痛苦；苦难；（复）苦楚",
+  "ko": "고통；고난；괴로움",
+  "kor": "gotong",
+  "mn": {
+   "r": "suffer 遭受 + -ing",
+   "d": "human suffering 人类苦难；relieve suffering 减轻痛苦；cause suffering 造成痛苦；long-suffering 长期忍受的。",
+   "fam": [
+    "pain 痛苦",
+    "hardship 艰难",
+    "comfort 安慰"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The aim of the charity is to relieve the suffering of refugees.",
+    "src": "雅思风格",
+    "zh": "该慈善机构的宗旨是减轻难民的痛苦。",
+    "ko": "그 자선 단체의 목표는 난민들의 고통을 덜어 주는 것이다.",
+    "g": {
+     "aim": "n. 目标 | 목표는",
+     "charity": "n. 慈善机构 | 자선 단체의",
+     "relieve": "v. 减轻 | 덜어 주는",
+     "suffering": "n. 痛苦 | 고통을",
+     "refugees": "n. 难民（复数）| 난민들의"
+    },
+    "kg": {
+     "그": "那个",
+     "자선": "慈善",
+     "단체의": "团体 + 의",
+     "목표는": "目标 + 는",
+     "난민들의": "难民们 + 의",
+     "고통을": "苦痛 + 을",
+     "덜어": "减轻 + 어",
+     "주는": "给的",
+     "것이다": "是"
+    },
+    "gram": [
+     {
+      "t": "suffer from / suffer",
+      "d": "suffer from + 疾病/问题（长期）；suffer + 损失/痛苦（及物）。",
+      "ex": [
+       {
+        "en": "He suffers from asthma.",
+        "zh": "他患有哮喘。",
+        "ko": "그는 천식을 앓고 있다."
+       },
+       {
+        "en": "The company suffered heavy losses.",
+        "zh": "公司遭受重大损失。",
+        "ko": "회사는 큰 손실을 입었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The war caused great suffering.",
+    "src": "",
+    "zh": "战争造成了巨大的苦难。",
+    "ko": "전쟁은 큰 고통을 낳았다.",
+    "g": {
+     "war": "n. 战争 | 전쟁은",
+     "caused": "v. 造成（过去式）| 낳았다",
+     "great": "adj. 巨大的 | 큰",
+     "suffering": "n. 苦难 | 고통을"
+    },
+    "kg": {
+     "전쟁은": "战争 + 은",
+     "큰": "大的",
+     "고통을": "苦痛 + 을",
+     "낳았다": "产生了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "relieve suffering",
+    "zh": "减轻痛苦",
+    "ko": "고통을 덜다"
+   },
+   {
+    "en": "human suffering",
+    "zh": "人类苦难",
+    "ko": "인류의 고통"
+   }
+  ]
+ },
+ {
+  "w": "lament",
+  "ipa": "/ləˈment/",
+  "pos": "v./n.",
+  "zh": "哀悼；悲叹；惋惜；挽歌；悲叹",
+  "ko": "애도하다；한탄하다；애석해하다；비가；한탄",
+  "kor": "handan",
+  "mn": {
+   "r": "拉丁语 lamentum“哭泣”",
+   "d": "lament the loss of 哀悼……的失去；lament that ... 惋惜……；lamentable 令人惋惜的、糟糕的；the late lamented 已故的（某人）。",
+   "fam": [
+    "mourn 哀悼",
+    "regret 惋惜",
+    "celebrate 庆祝"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many older people lament the loss of traditional values in modern society.",
+    "src": "雅思风格",
+    "zh": "许多老年人惋惜现代社会中传统价值观的丧失。",
+    "ko": "많은 노인들이 현대 사회에서 전통적 가치관이 사라진 것을 한탄한다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "older": "adj. 年长的 | 노인들이",
+     "people": "n. 人们 | 노인들이",
+     "lament": "v. 惋惜 | 한탄한다",
+     "loss": "n. 丧失 | 사라진",
+     "traditional": "adj. 传统的 | 전통적",
+     "values": "n. 价值观（复数）| 가치관이",
+     "modern": "adj. 现代的 | 현대",
+     "society": "n. 社会 | 사회에서"
+    },
+    "kg": {
+     "많은": "多的",
+     "노인들이": "老人们 + 이",
+     "현대": "现代",
+     "사회에서": "社会 + 에서",
+     "전통적": "传统的",
+     "가치관이": "价值观 + 이",
+     "사라진": "消失的",
+     "것을": "事 + 을",
+     "한탄한다": "恨叹 + 한다"
+    },
+    "gram": [
+     {
+      "t": "lamentable",
+      "d": "lamentable = 令人遗憾的、糟糕透顶的（正式）。",
+      "ex": [
+       {
+        "en": "The standard of service was lamentable.",
+        "zh": "服务水准糟糕透顶。",
+        "ko": "서비스 수준은 한심했다."
+       },
+       {
+        "en": "She lamented that nobody had helped.",
+        "zh": "她惋惜没人帮忙。",
+        "ko": "그녀는 아무도 돕지 않았다고 한탄했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "They lamented his death.",
+    "src": "",
+    "zh": "他们哀悼他的去世。",
+    "ko": "그들은 그의 죽음을 애도했다.",
+    "g": {
+     "lamented": "v. 哀悼（过去式）| 애도했다",
+     "death": "n. 去世 | 죽음을",
+     "his": "det. 他的 | 그의"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "그의": "他的",
+     "죽음을": "死亡 + 을",
+     "애도했다": "哀悼 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lament the loss of",
+    "zh": "哀悼……的失去",
+    "ko": "~의 상실을 한탄하다"
+   }
+  ]
+ },
+ {
+  "w": "hospital",
+  "ipa": "/ˈhɒspɪtl/",
+  "pos": "n.",
+  "zh": "医院",
+  "ko": "병원",
+  "kor": "byeongwon",
+  "mn": {
+   "r": "拉丁语 hospes“客人”（hospitality 好客同源）",
+   "d": "go to hospital（英）住院（不加冠词）；be in hospital 住院；be admitted to hospital 入院；be discharged from hospital 出院；hospitalise 使住院。",
+   "fam": [
+    "clinic 诊所",
+    "infirmary 医务室",
+    "home 家"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She was admitted to hospital with chest pains and kept in overnight.",
+    "src": "雅思风格",
+    "zh": "她因胸痛入院并留院观察了一夜。",
+    "ko": "그녀는 가슴 통증으로 병원에 입원해 하룻밤을 지냈다.",
+    "g": {
+     "admitted": "v. 收治（过去分词）| 입원해",
+     "hospital": "n. 医院 | 병원에",
+     "chest": "n. 胸 | 가슴",
+     "pains": "n. 疼痛（复数）| 통증으로",
+     "kept": "v. 留（keep 过去分词）| 지냈다",
+     "overnight": "adv. 过夜 | 하룻밤을"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "가슴": "胸",
+     "통증으로": "痛症 + 으로",
+     "병원에": "病院 + 에",
+     "입원해": "入院 + 해",
+     "하룻밤을": "一夜 + 을",
+     "지냈다": "度过了"
+    },
+    "gram": [
+     {
+      "t": "in hospital vs in the hospital",
+      "d": "英式 in hospital（作为病人）；美式 in the hospital。",
+      "ex": [
+       {
+        "en": "He's been in hospital for a week.",
+        "zh": "他住院一周了。",
+        "ko": "그는 일주일째 입원 중이다."
+       },
+       {
+        "en": "She was discharged from hospital yesterday.",
+        "zh": "她昨天出院了。",
+        "ko": "그녀는 어제 퇴원했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Take him to hospital.",
+    "src": "",
+    "zh": "送他去医院。",
+    "ko": "그를 병원에 데려가.",
+    "g": {
+     "take": "v. 带 | 데려가",
+     "hospital": "n. 医院 | 병원에"
+    },
+    "kg": {
+     "그를": "他 + 를",
+     "병원에": "病院 + 에",
+     "데려가": "带去"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be admitted to hospital",
+    "zh": "入院",
+    "ko": "입원하다"
+   },
+   {
+    "en": "be discharged from hospital",
+    "zh": "出院",
+    "ko": "퇴원하다"
+   }
+  ]
+ },
+ {
+  "w": "health",
+  "ipa": "/helθ/",
+  "pos": "n.",
+  "zh": "健康；健康状况；卫生；（经济等）兴旺",
+  "ko": "건강；건강 상태；보건；（경제의）건전성",
+  "kor": "geongang",
+  "mn": {
+   "r": "古英语 hǣlth（heal/whole 同源）",
+   "d": "in good/poor health 健康良好/不佳；public health 公共卫生；mental health 心理健康；health care 医疗保健；healthy 健康的；health and safety 健康与安全。",
+   "fam": [
+    "wellbeing 福祉",
+    "fitness 健康",
+    "illness 疾病"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Governments should spend more on mental health services for young people.",
+    "src": "雅思风格",
+    "zh": "政府应在年轻人心理健康服务上投入更多。",
+    "ko": "정부는 젊은이들을 위한 정신 건강 서비스에 더 많이 지출해야 한다.",
+    "g": {
+     "governments": "n. 政府（复数）| 정부는",
+     "should": "aux. 应该 | 해야 한다",
+     "spend": "v. 花费 | 지출해야",
+     "more": "adv. 更多 | 더 많이",
+     "mental": "adj. 心理的 | 정신",
+     "health": "n. 健康 | 건강",
+     "services": "n. 服务（复数）| 서비스에",
+     "young": "adj. 年轻的 | 젊은이들을",
+     "people": "n. 人们 | 젊은이들을"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "젊은이들을": "年轻人们 + 을",
+     "위한": "为了的",
+     "정신": "精神",
+     "건강": "健康",
+     "서비스에": "服务 + 에",
+     "더": "更",
+     "많이": "多",
+     "지출해야": "支出 + 해야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "in good health",
+      "d": "be in good/poor/excellent health = 健康状况良好/差/极佳。",
+      "ex": [
+       {
+        "en": "My grandfather is in excellent health.",
+        "zh": "我爷爷身体非常好。",
+        "ko": "할아버지는 건강이 아주 좋으시다."
+       },
+       {
+        "en": "Smoking is bad for your health.",
+        "zh": "吸烟有害健康。",
+        "ko": "흡연은 건강에 해롭다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Health is wealth.",
+    "src": "",
+    "zh": "健康就是财富。",
+    "ko": "건강이 재산이다.",
+    "g": {
+     "health": "n. 健康 | 건강이",
+     "wealth": "n. 财富 | 재산이다"
+    },
+    "kg": {
+     "건강이": "健康 + 이",
+     "재산이다": "财产 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mental health",
+    "zh": "心理健康",
+    "ko": "정신 건강"
+   },
+   {
+    "en": "public health",
+    "zh": "公共卫生",
+    "ko": "공중 보건"
+   }
+  ]
+ },
+ {
+  "w": "care",
+  "ipa": "/keə(r)/",
+  "pos": "n./v.",
+  "zh": "照顾；护理；小心；忧虑；关心；在乎；喜欢",
+  "ko": "돌봄；간호；주의；걱정；관심을 가지다；신경 쓰다；좋아하다",
+  "kor": "dolbom",
+  "mn": {
+   "r": "古英语 caru“忧虑”",
+   "d": "take care of 照顾；care for 照料、喜欢；care about 关心；health care 医疗保健；in care（儿童）由福利机构照顾；Handle with care. 小心轻放；careful 小心的；careless 粗心的。",
+   "fam": [
+    "attention 注意",
+    "concern 关心",
+    "neglect 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As the population ages, the demand for care homes is expected to rise sharply.",
+    "src": "雅思风格",
+    "zh": "随着人口老龄化，预计对养老院的需求将急剧上升。",
+    "ko": "인구가 고령화됨에 따라 요양원에 대한 수요가 급격히 증가할 것으로 예상된다.",
+    "g": {
+     "population": "n. 人口 | 인구가",
+     "ages": "v. 变老 | 고령화됨에",
+     "demand": "n. 需求 | 수요가",
+     "care": "n. 照顾（care home 养老院）| 요양원에",
+     "homes": "n. 院所（复数）| 요양원에",
+     "expected": "v. 预计（过去分词）| 예상된다",
+     "rise": "v. 上升 | 증가할",
+     "sharply": "adv. 急剧地 | 급격히"
+    },
+    "kg": {
+     "인구가": "人口 + 가",
+     "고령화됨에": "高龄化 + 됨에",
+     "따라": "随着",
+     "요양원에": "疗养院 + 에",
+     "대한": "对于的",
+     "수요가": "需要 + 가",
+     "급격히": "急剧地",
+     "증가할": "增加 + 할",
+     "것으로": "将 + 으로",
+     "예상된다": "预想"
+    },
+    "gram": [
+     {
+      "t": "care about / care for",
+      "d": "care about 在乎、关心；care for 照顾，或（否定/疑问）喜欢。",
+      "ex": [
+       {
+        "en": "Would you care for a drink?",
+        "zh": "您想喝点什么吗？",
+        "ko": "뭐 좀 마시겠어요?"
+       },
+       {
+        "en": "I don't care about money.",
+        "zh": "我不在乎钱。",
+        "ko": "나는 돈에 신경 안 쓴다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttara",
+     "e_daehan",
+     "neun_geot",
+     "doeda"
+    ]
+   },
+   {
+    "en": "Take care!",
+    "src": "",
+    "zh": "保重！",
+    "ko": "잘 지내!",
+    "g": {
+     "take": "v. 采取 | ~",
+     "care": "n. 小心 | 잘 지내"
+    },
+    "kg": {
+     "잘": "好好",
+     "지내": "过"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "take care of",
+    "zh": "照顾",
+    "ko": "돌보다"
+   },
+   {
+    "en": "health care",
+    "zh": "医疗保健",
+    "ko": "의료 서비스"
+   }
+  ]
+ },
+ {
+  "w": "sanitary",
+  "ipa": "/ˈsænətri/",
+  "pos": "adj.",
+  "zh": "卫生的；清洁的；公共卫生的",
+  "ko": "위생의；위생적인；공중위생의",
+  "kor": "wisaeng",
+  "mn": {
+   "r": "拉丁语 sanitas“健康”（sane 同源）",
+   "d": "sanitary conditions 卫生条件；sanitary towel/pad 卫生巾；sanitation 环境卫生、卫生设施；insanitary 不卫生的。",
+   "fam": [
+    "hygienic 卫生的",
+    "clean 清洁的",
+    "filthy 肮脏的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Poor sanitary conditions in the camp led to the rapid spread of disease.",
+    "src": "雅思风格",
+    "zh": "营地恶劣的卫生条件导致疾病迅速传播。",
+    "ko": "수용소의 열악한 위생 상태가 질병의 급속한 확산으로 이어졌다.",
+    "g": {
+     "poor": "adj. 恶劣的 | 열악한",
+     "sanitary": "adj. 卫生的 | 위생",
+     "conditions": "n. 条件（复数）| 상태가",
+     "camp": "n. 营地 | 수용소의",
+     "led": "v. 导致（lead 过去式）| 이어졌다",
+     "rapid": "adj. 迅速的 | 급속한",
+     "spread": "n. 传播 | 확산으로",
+     "disease": "n. 疾病 | 질병의"
+    },
+    "kg": {
+     "수용소의": "收容所 + 의",
+     "열악한": "劣恶的",
+     "위생": "卫生",
+     "상태가": "状态 + 가",
+     "질병의": "疾病 + 의",
+     "급속한": "急速的",
+     "확산으로": "扩散 + 으로",
+     "이어졌다": "连接到了"
+    },
+    "gram": [
+     {
+      "t": "sanitation",
+      "d": "sanitation = 环境卫生（下水道、垃圾处理等设施）。",
+      "ex": [
+       {
+        "en": "Millions lack access to basic sanitation.",
+        "zh": "数百万人缺乏基本卫生设施。",
+        "ko": "수백만 명이 기본 위생 시설을 이용하지 못한다."
+       },
+       {
+        "en": "The kitchen was not very sanitary.",
+        "zh": "厨房不太卫生。",
+        "ko": "부엌은 그다지 위생적이지 않았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Keep the area sanitary.",
+    "src": "",
+    "zh": "保持该区域卫生。",
+    "ko": "그 구역을 위생적으로 유지해라.",
+    "g": {
+     "keep": "v. 保持 | 유지해라",
+     "area": "n. 区域 | 구역을",
+     "sanitary": "adj. 卫生的 | 위생적으로"
+    },
+    "kg": {
+     "그": "那个",
+     "구역을": "区域 + 을",
+     "위생적으로": "卫生的 + 으로",
+     "유지해라": "维持吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sanitary conditions",
+    "zh": "卫生条件",
+    "ko": "위생 상태"
+   }
+  ]
+ },
+ {
+  "w": "medical",
+  "ipa": "/ˈmedɪkl/",
+  "pos": "adj./n.",
+  "zh": "医学的；医疗的；内科的；体检",
+  "ko": "의학의；의료의；내과의；건강 검진",
+  "kor": "uiryo",
+  "mn": {
+   "r": "拉丁语 medicus“医生”",
+   "d": "medical treatment 医疗；medical care 医疗护理；medical student 医学生；medical check-up 体检；seek medical advice 就医；medicine 药、医学；medication 药物。",
+   "fam": [
+    "clinical 临床的",
+    "health 健康的",
+    "surgical 外科的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If the symptoms continue for more than a week, you should seek medical advice.",
+    "src": "雅思风格",
+    "zh": "如果症状持续超过一周，你应该就医。",
+    "ko": "증상이 일주일 이상 계속되면 의사의 진찰을 받아야 한다.",
+    "g": {
+     "symptoms": "n. 症状（复数）| 증상이",
+     "continue": "v. 持续 | 계속되면",
+     "more": "adj. 更多的（more than 超过）| 이상",
+     "week": "n. 周 | 일주일",
+     "should": "aux. 应该 | 받아야 한다",
+     "seek": "v. 寻求 | 받아야",
+     "medical": "adj. 医疗的 | 의사의",
+     "advice": "n. 建议 | 진찰을"
+    },
+    "kg": {
+     "증상이": "症状 + 이",
+     "일주일": "一周",
+     "이상": "以上",
+     "계속되면": "继续 + 되면",
+     "의사의": "医师 + 의",
+     "진찰을": "诊察 + 을",
+     "받아야": "接受 + 아야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "seek advice",
+      "d": "seek (medical/legal) advice = 寻求（医疗/法律）建议。",
+      "ex": [
+       {
+        "en": "You should seek legal advice.",
+        "zh": "你应该咨询律师。",
+        "ko": "법률 자문을 구해야 한다."
+       },
+       {
+        "en": "She is a medical student.",
+        "zh": "她是医学生。",
+        "ko": "그녀는 의대생이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "myeon",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "He needs medical attention.",
+    "src": "",
+    "zh": "他需要医治。",
+    "ko": "그는 치료가 필요하다.",
+    "g": {
+     "needs": "v. 需要 | 필요하다",
+     "medical": "adj. 医疗的 | 치료가",
+     "attention": "n. 处理 | 치료가"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "치료가": "治疗 + 가",
+     "필요하다": "必要"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "medical treatment",
+    "zh": "医疗",
+    "ko": "의료 치료"
+   },
+   {
+    "en": "seek medical advice",
+    "zh": "就医",
+    "ko": "진찰을 받다"
+   }
+  ]
+ },
+ {
+  "w": "curative",
+  "ipa": "/ˈkjʊərətɪv/",
+  "pos": "adj./n.",
+  "zh": "治病的；有疗效的；治疗剂",
+  "ko": "치료의；치료 효과가 있는；치료제",
+  "kor": "chiryo",
+  "mn": {
+   "r": "cure 治愈 + -ative",
+   "d": "curative properties 疗效；curative treatment 根治性治疗；preventive vs curative 预防性与治疗性。",
+   "fam": [
+    "healing 治愈的",
+    "therapeutic 治疗的",
+    "harmful 有害的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some people believe that certain herbs have curative properties.",
+    "src": "雅思风格",
+    "zh": "有些人相信某些草药具有疗效。",
+    "ko": "어떤 사람들은 특정 약초에 치료 효과가 있다고 믿는다.",
+    "g": {
+     "some": "det. 一些 | 어떤",
+     "people": "n. 人们 | 사람들은",
+     "believe": "v. 相信 | 믿는다",
+     "certain": "adj. 某些 | 특정",
+     "herbs": "n. 草药（复数）| 약초에",
+     "have": "v. 有 | 있다고",
+     "curative": "adj. 有疗效的 | 치료",
+     "properties": "n. 特性（复数）| 효과가"
+    },
+    "kg": {
+     "어떤": "某些",
+     "사람들은": "人们 + 은",
+     "특정": "特定",
+     "약초에": "药草 + 에",
+     "치료": "治疗",
+     "효과가": "效果 + 가",
+     "있다고": "有 + 다고",
+     "믿는다": "相信"
+    },
+    "gram": [
+     {
+      "t": "preventive vs curative",
+      "d": "preventive 预防的；curative 治疗的。Prevention is better than cure. 预防胜于治疗。",
+      "ex": [
+       {
+        "en": "Prevention is better than cure.",
+        "zh": "预防胜于治疗。",
+        "ko": "예방이 치료보다 낫다."
+       },
+       {
+        "en": "The spa water is said to be curative.",
+        "zh": "据说这温泉水有疗效。",
+        "ko": "그 온천수는 치료 효과가 있다고 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It has no curative effect.",
+    "src": "",
+    "zh": "它没有疗效。",
+    "ko": "그것은 치료 효과가 없다.",
+    "g": {
+     "has": "v. 有 | 없다",
+     "curative": "adj. 有疗效的 | 치료",
+     "effect": "n. 效果 | 효과가"
+    },
+    "kg": {
+     "그것은": "那个 + 은",
+     "치료": "治疗",
+     "효과가": "效果 + 가",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "curative properties",
+    "zh": "疗效",
+    "ko": "치료 효과"
+   }
+  ]
+ },
+ {
+  "w": "hygiene",
+  "ipa": "/ˈhaɪdʒiːn/",
+  "pos": "n.",
+  "zh": "卫生；卫生学；保健",
+  "ko": "위생；위생학；건강 관리",
+  "kor": "wisaeng",
+  "mn": {
+   "r": "希腊女神 Hygieia（健康女神）",
+   "d": "personal hygiene 个人卫生；food hygiene 食品卫生；dental/oral hygiene 口腔卫生；hygienic 卫生的；unhygienic 不卫生的。",
+   "fam": [
+    "cleanliness 清洁",
+    "sanitation 卫生",
+    "dirt 污垢"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Good personal hygiene, such as washing your hands, helps prevent infection.",
+    "src": "雅思风格",
+    "zh": "良好的个人卫生，比如洗手，有助于预防感染。",
+    "ko": "손 씻기 같은 좋은 개인 위생은 감염 예방에 도움이 된다.",
+    "g": {
+     "good": "adj. 良好的 | 좋은",
+     "personal": "adj. 个人的 | 개인",
+     "hygiene": "n. 卫生 | 위생은",
+     "such": "adj. 例如（such as）| 같은",
+     "washing": "v. 洗（动名词）| 씻기",
+     "hands": "n. 手（复数）| 손",
+     "helps": "v. 有助于 | 도움이 된다",
+     "prevent": "v. 预防 | 예방에",
+     "infection": "n. 感染 | 감염",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "손": "手",
+     "씻기": "洗 + 기",
+     "같은": "像的",
+     "좋은": "好的",
+     "개인": "个人",
+     "위생은": "卫生 + 은",
+     "감염": "感染",
+     "예방에": "预防 + 에",
+     "도움이": "帮助 + 이",
+     "된다": "成为"
+    },
+    "gram": [
+     {
+      "t": "help (to) do",
+      "d": "help (to) do = 有助于做（to 可省略）。",
+      "ex": [
+       {
+        "en": "Exercise helps reduce stress.",
+        "zh": "运动有助于减压。",
+        "ko": "운동은 스트레스 해소에 도움이 된다."
+       },
+       {
+        "en": "Food hygiene rules are strict.",
+        "zh": "食品卫生规定很严格。",
+        "ko": "식품 위생 규정은 엄격하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "This kitchen is not hygienic.",
+    "src": "",
+    "zh": "这个厨房不卫生。",
+    "ko": "이 부엌은 비위생적이다.",
+    "g": {
+     "kitchen": "n. 厨房 | 부엌은",
+     "hygienic": "adj. 卫生的 | 비위생적이다"
+    },
+    "kg": {
+     "이": "这",
+     "부엌은": "厨房 + 은",
+     "비위생적이다": "非卫生的 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "personal hygiene",
+    "zh": "个人卫生",
+    "ko": "개인 위생"
+   },
+   {
+    "en": "food hygiene",
+    "zh": "食品卫生",
+    "ko": "식품 위생"
+   }
+  ]
+ },
+ {
+  "w": "fitness",
+  "ipa": "/ˈfɪtnəs/",
+  "pos": "n.",
+  "zh": "健康；健壮；适合；胜任",
+  "ko": "건강；체력；적합성；적성",
+  "kor": "cheryeok",
+  "mn": {
+   "r": "fit 健康的 / 合适的 + -ness",
+   "d": "physical fitness 身体健康；fitness centre 健身中心；fitness level 体能水平；fitness for the job 胜任工作；keep fit 保持健康。",
+   "fam": [
+    "health 健康",
+    "suitability 适合",
+    "weakness 虚弱"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Regular exercise improves your fitness and reduces the risk of heart disease.",
+    "src": "雅思风格",
+    "zh": "经常运动能增强体质，降低患心脏病的风险。",
+    "ko": "규칙적인 운동은 체력을 향상시키고 심장병 위험을 줄인다.",
+    "g": {
+     "regular": "adj. 有规律的 | 규칙적인",
+     "exercise": "n. 运动 | 운동은",
+     "improves": "v. 改善 | 향상시키고",
+     "fitness": "n. 健康 | 체력을",
+     "reduces": "v. 减少 | 줄인다",
+     "risk": "n. 风险 | 위험을",
+     "heart": "n. 心脏 | 심장",
+     "disease": "n. 疾病 | 병",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "규칙적인": "规则的",
+     "운동은": "运动 + 은",
+     "체력을": "体力 + 을",
+     "향상시키고": "向上 + 시키고",
+     "심장병": "心脏病",
+     "위험을": "危险 + 을",
+     "줄인다": "减少"
+    },
+    "gram": [
+     {
+      "t": "keep fit",
+      "d": "keep fit = 保持健康（动词短语）；fitness 是名词。",
+      "ex": [
+       {
+        "en": "I go swimming to keep fit.",
+        "zh": "我游泳来保持健康。",
+        "ko": "나는 건강을 유지하려고 수영을 한다."
+       },
+       {
+        "en": "They questioned his fitness for office.",
+        "zh": "他们质疑他是否胜任此职。",
+        "ko": "그들은 그가 그 직에 적합한지 의문을 제기했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "sikida",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She joined a fitness class.",
+    "src": "",
+    "zh": "她报了个健身班。",
+    "ko": "그녀는 피트니스 수업에 등록했다.",
+    "g": {
+     "joined": "v. 加入（过去式）| 등록했다",
+     "fitness": "n. 健身 | 피트니스",
+     "class": "n. 课程 | 수업에"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "피트니스": "健身",
+     "수업에": "授业 + 에",
+     "등록했다": "登录 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "physical fitness",
+    "zh": "身体健康",
+    "ko": "체력"
+   },
+   {
+    "en": "fitness centre",
+    "zh": "健身中心",
+    "ko": "피트니스 센터"
+   }
+  ]
+ },
+ {
+  "w": "clinic",
+  "ipa": "/ˈklɪnɪk/",
+  "pos": "n.",
+  "zh": "诊所；门诊部；专科医院；（专题）讲习班",
+  "ko": "진료소；클리닉；전문 병원；（특정 주제의）강습회",
+  "kor": "jinryoso",
+  "mn": {
+   "r": "希腊语 klinē“床”（床边诊疗）",
+   "d": "dental clinic 牙科诊所；outpatient clinic 门诊部；private clinic 私人诊所；clinical 临床的；clinical trial 临床试验。",
+   "fam": [
+    "surgery 诊所（英）",
+    "health centre 保健中心",
+    "hospital 医院"
+   ]
+  },
+  "ex": [
+   {
+    "en": "New drugs must go through clinical trials before they can be sold.",
+    "src": "雅思风格",
+    "zh": "新药在出售前必须经过临床试验。",
+    "ko": "신약은 판매되기 전에 임상 시험을 거쳐야 한다.",
+    "g": {
+     "new": "adj. 新的 | 신",
+     "drugs": "n. 药物（复数）| 약은",
+     "must": "aux. 必须 | 거쳐야 한다",
+     "go": "v. 经历（go through）| 거쳐야",
+     "through": "prep. 经过 | 거쳐야",
+     "clinical": "adj. 临床的 | 임상",
+     "trials": "n. 试验（复数）| 시험을",
+     "before": "conj. 在……之前 | 전에",
+     "can": "aux. 能 | ~",
+     "sold": "v. 出售（sell 过去分词）| 판매되기"
+    },
+    "kg": {
+     "신약은": "新药 + 은",
+     "판매되기": "贩卖 + 되기",
+     "전에": "前 + 에",
+     "임상": "临床",
+     "시험을": "试验 + 을",
+     "거쳐야": "经过 + 야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "clinical",
+      "d": "clinical = 临床的；也可形容冷漠的、毫无感情的（a clinical manner）。",
+      "ex": [
+       {
+        "en": "The room felt cold and clinical.",
+        "zh": "房间感觉冰冷毫无生气。",
+        "ko": "그 방은 차갑고 삭막한 느낌이었다."
+       },
+       {
+        "en": "She works at a dental clinic.",
+        "zh": "她在牙科诊所工作。",
+        "ko": "그녀는 치과에서 일한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "gi_jeone",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "Go to the clinic tomorrow.",
+    "src": "",
+    "zh": "明天去诊所。",
+    "ko": "내일 진료소에 가 봐.",
+    "g": {
+     "go": "v. 去 | 가 봐",
+     "clinic": "n. 诊所 | 진료소에",
+     "tomorrow": "adv. 明天 | 내일"
+    },
+    "kg": {
+     "내일": "明天",
+     "진료소에": "诊疗所 + 에",
+     "가": "去",
+     "봐": "看看"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "clinical trial",
+    "zh": "临床试验",
+    "ko": "임상 시험"
+   },
+   {
+    "en": "dental clinic",
+    "zh": "牙科诊所",
+    "ko": "치과"
+   }
+  ]
+ },
+ {
+  "w": "physician",
+  "ipa": "/fɪˈzɪʃn/",
+  "pos": "n.",
+  "zh": "医生；内科医生",
+  "ko": "의사；내과 의사",
+  "kor": "naegwa uisa",
+  "mn": {
+   "r": "physic（古义“医术”）+ -ian",
+   "d": "主要用于美式和正式语境。general physician 内科医生；consult a physician 看医生。注意区别 physicist 物理学家。",
+   "fam": [
+    "doctor 医生",
+    "surgeon 外科医生",
+    "patient 病人"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Always consult your physician before starting a new exercise programme.",
+    "src": "雅思风格",
+    "zh": "开始新的锻炼计划前一定要咨询医生。",
+    "ko": "새로운 운동 프로그램을 시작하기 전에 항상 의사와 상담하라.",
+    "g": {
+     "always": "adv. 总是 | 항상",
+     "consult": "v. 咨询 | 상담하라",
+     "physician": "n. 医生 | 의사와",
+     "before": "prep. 在……之前 | 전에",
+     "starting": "v. 开始（动名词）| 시작하기",
+     "new": "adj. 新的 | 새로운",
+     "exercise": "n. 锻炼 | 운동",
+     "programme": "n. 计划 | 프로그램을",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "새로운": "新的",
+     "운동": "运动",
+     "프로그램을": "程序 + 을",
+     "시작하기": "开始 + 하기",
+     "전에": "前 + 에",
+     "항상": "恒常",
+     "의사와": "医师 + 와",
+     "상담하라": "相谈 + 하라"
+    },
+    "gram": [
+     {
+      "t": "physician vs physicist",
+      "d": "physician 医生；physicist 物理学家（physics 物理）。",
+      "ex": [
+       {
+        "en": "Einstein was a famous physicist.",
+        "zh": "爱因斯坦是著名物理学家。",
+        "ko": "아인슈타인은 유명한 물리학자였다."
+       },
+       {
+        "en": "Her father is a physician.",
+        "zh": "她父亲是内科医生。",
+        "ko": "그녀의 아버지는 내과 의사다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "See a physician.",
+    "src": "",
+    "zh": "去看医生。",
+    "ko": "의사에게 진찰받아라.",
+    "g": {
+     "see": "v. 看 | 진찰받아라",
+     "physician": "n. 医生 | 의사에게"
+    },
+    "kg": {
+     "의사에게": "医师 + 에게",
+     "진찰받아라": "诊察 + 받아라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "consult a physician",
+    "zh": "看医生",
+    "ko": "의사와 상담하다"
+   }
+  ]
+ },
+ {
+  "w": "surgeon",
+  "ipa": "/ˈsɜːdʒən/",
+  "pos": "n.",
+  "zh": "外科医生",
+  "ko": "외과 의사",
+  "kor": "oegwa uisa",
+  "mn": {
+   "r": "希腊语 kheirourgia“手工”（kheir 手 + ergon 工作）",
+   "d": "heart/brain surgeon 心脏/脑外科医生；plastic surgeon 整形医生；surgery 外科手术、（英）诊所；surgical 外科的；undergo surgery 接受手术。",
+   "fam": [
+    "physician 内科医生",
+    "doctor 医生",
+    "patient 病人"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The patient had to undergo surgery to remove the tumour.",
+    "src": "雅思风格",
+    "zh": "病人不得不接受手术切除肿瘤。",
+    "ko": "그 환자는 종양을 제거하기 위해 수술을 받아야 했다.",
+    "g": {
+     "patient": "n. 病人 | 환자는",
+     "had": "v. 不得不（have to）| 받아야 했다",
+     "undergo": "v. 经历 | 받아야",
+     "surgery": "n. 手术 | 수술을",
+     "remove": "v. 切除 | 제거하기",
+     "tumour": "n. 肿瘤 | 종양을"
+    },
+    "kg": {
+     "그": "那个",
+     "환자는": "患者 + 는",
+     "종양을": "肿疡 + 을",
+     "제거하기": "除去 + 하기",
+     "위해": "为了",
+     "수술을": "手术 + 을",
+     "받아야": "接受 + 아야",
+     "했다": "做了"
+    },
+    "gram": [
+     {
+      "t": "undergo",
+      "d": "undergo surgery/treatment/changes = 经历、接受（手术/治疗/变化）。",
+      "ex": [
+       {
+        "en": "The city has undergone huge changes.",
+        "zh": "这座城市经历了巨变。",
+        "ko": "그 도시는 엄청난 변화를 겪었다."
+       },
+       {
+        "en": "She is a skilled heart surgeon.",
+        "zh": "她是技术精湛的心脏外科医生。",
+        "ko": "그녀는 숙련된 심장 외과 의사다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The surgeon operated quickly.",
+    "src": "",
+    "zh": "外科医生迅速做了手术。",
+    "ko": "외과 의사는 신속하게 수술했다.",
+    "g": {
+     "surgeon": "n. 外科医生 | 외과 의사는",
+     "operated": "v. 动手术（过去式）| 수술했다",
+     "quickly": "adv. 迅速地 | 신속하게"
+    },
+    "kg": {
+     "외과": "外科",
+     "의사는": "医师 + 는",
+     "신속하게": "迅速地",
+     "수술했다": "手术 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "plastic surgeon",
+    "zh": "整形医生",
+    "ko": "성형외과 의사"
+   },
+   {
+    "en": "undergo surgery",
+    "zh": "接受手术",
+    "ko": "수술을 받다"
+   }
+  ]
+ },
+ {
+  "w": "operation",
+  "ipa": "/ˌɒpəˈreɪʃn/",
+  "pos": "n.",
+  "zh": "手术；运转；操作；行动；经营；（数）运算",
+  "ko": "수술；작동；조작；작전；운영；연산",
+  "kor": "susul",
+  "mn": {
+   "r": "拉丁语 operari“工作”",
+   "d": "have an operation 做手术；come into operation 开始运行、生效；in operation 运行中；military operation 军事行动；operate 动手术、操作；operational 运行的。",
+   "fam": [
+    "surgery 手术",
+    "functioning 运转",
+    "inactivity 不活动"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new law will come into operation at the beginning of next year.",
+    "src": "雅思风格",
+    "zh": "新法律将于明年年初开始实施。",
+    "ko": "새 법은 내년 초에 시행된다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "law": "n. 法律 | 법은",
+     "will": "aux. 将 | ~",
+     "come": "v. 进入（come into operation 生效）| 시행된다",
+     "operation": "n. 运行 | 시행된다",
+     "beginning": "n. 开始 | 초에",
+     "next": "adj. 下一个 | 내",
+     "year": "n. 年 | 년"
+    },
+    "kg": {
+     "새": "新",
+     "법은": "法 + 은",
+     "내년": "明年",
+     "초에": "初 + 에",
+     "시행된다": "施行 + 된다"
+    },
+    "gram": [
+     {
+      "t": "have an operation",
+      "d": "have an operation (on sth) = 做（某部位的）手术。",
+      "ex": [
+       {
+        "en": "He had an operation on his knee.",
+        "zh": "他做了膝盖手术。",
+        "ko": "그는 무릎 수술을 받았다."
+       },
+       {
+        "en": "The factory is in operation 24 hours a day.",
+        "zh": "工厂全天24小时运转。",
+        "ko": "그 공장은 하루 24시간 가동된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The operation was a success.",
+    "src": "",
+    "zh": "手术很成功。",
+    "ko": "수술은 성공적이었다.",
+    "g": {
+     "operation": "n. 手术 | 수술은",
+     "success": "n. 成功 | 성공적이었다"
+    },
+    "kg": {
+     "수술은": "手术 + 은",
+     "성공적이었다": "成功的 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have an operation",
+    "zh": "做手术",
+    "ko": "수술을 받다"
+   },
+   {
+    "en": "come into operation",
+    "zh": "开始运行",
+    "ko": "시행되다"
+   }
+  ]
+ },
+ {
+  "w": "cure",
+  "ipa": "/kjʊə(r)/",
+  "pos": "v./n.",
+  "zh": "治愈；治好；解决（问题）；腌制；疗法；药；解决办法",
+  "ko": "치료하다；고치다；（문제를）해결하다；（고기를）절이다；치료법；해결책",
+  "kor": "chiryobeop",
+  "mn": {
+   "r": "拉丁语 cura“照料”",
+   "d": "cure sb of sth 治好某人的……病；a cure for cancer 治疗癌症的方法；there is no cure 无法治愈；cured ham 腌火腿；curable 可治愈的；incurable 不治的。",
+   "fam": [
+    "heal 治愈",
+    "remedy 补救",
+    "cause 导致"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists are still searching for a cure for the common cold.",
+    "src": "雅思风格",
+    "zh": "科学家们仍在寻找治疗普通感冒的方法。",
+    "ko": "과학자들은 여전히 일반 감기 치료법을 찾고 있다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들은",
+     "still": "adv. 仍然 | 여전히",
+     "searching": "v. 寻找（现在分词）| 찾고 있다",
+     "cure": "n. 疗法 | 치료법을",
+     "common": "adj. 普通的 | 일반",
+     "cold": "n. 感冒 | 감기"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "여전히": "依然",
+     "일반": "一般",
+     "감기": "感冒",
+     "치료법을": "治疗法 + 을",
+     "찾고": "找 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "cure sb of sth",
+      "d": "cure sb of sth = 治好某人的病；也可指改掉坏习惯。",
+      "ex": [
+       {
+        "en": "The treatment cured him of his illness.",
+        "zh": "治疗治好了他的病。",
+        "ko": "그 치료로 그는 병이 나았다."
+       },
+       {
+        "en": "Nothing could cure her of her shyness.",
+        "zh": "什么都改不了她的害羞。",
+        "ko": "그 무엇도 그녀의 수줍음을 고칠 수 없었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "There is no cure yet.",
+    "src": "",
+    "zh": "目前尚无治愈方法。",
+    "ko": "아직 치료법이 없다.",
+    "g": {
+     "cure": "n. 疗法 | 치료법이",
+     "yet": "adv. 尚且 | 아직"
+    },
+    "kg": {
+     "아직": "还",
+     "치료법이": "治疗法 + 이",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a cure for",
+    "zh": "……的治疗方法",
+    "ko": "~의 치료법"
+   },
+   {
+    "en": "cure sb of",
+    "zh": "治好某人的……",
+    "ko": "~의 병을 고치다"
+   }
+  ]
+ },
+ {
+  "w": "heal",
+  "ipa": "/hiːl/",
+  "pos": "v.",
+  "zh": "（使）愈合；治愈；（使）和好；消除（分歧）",
+  "ko": "낫다；치유하다；（관계를）회복시키다；（불화를）해소하다",
+  "kor": "chiyu",
+  "mn": {
+   "r": "古英语 hǣlan（health/whole 同源）",
+   "d": "heal up 愈合；heal the wounds 抚平创伤；heal the rift 弥合裂痕；Time heals all wounds. 时间治愈一切；healer 治疗者；healing 治疗的。",
+   "fam": [
+    "cure 治愈",
+    "mend 修复",
+    "injure 伤害"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took years for the two countries to heal the rift caused by the war.",
+    "src": "雅思风格",
+    "zh": "两国花了多年时间才弥合战争造成的裂痕。",
+    "ko": "두 나라가 전쟁으로 생긴 불화를 해소하는 데 수년이 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "years": "n. 年（复数）| 수년이",
+     "two": "num. 两 | 두",
+     "countries": "n. 国家（复数）| 나라가",
+     "heal": "v. 弥合 | 해소하는",
+     "rift": "n. 裂痕 | 불화를",
+     "caused": "v. 造成（过去分词）| 생긴",
+     "war": "n. 战争 | 전쟁으로"
+    },
+    "kg": {
+     "두": "两",
+     "나라가": "国家 + 가",
+     "전쟁으로": "战争 + 으로",
+     "생긴": "产生的",
+     "불화를": "不和 + 를",
+     "해소하는": "解消 + 하는",
+     "데": "上",
+     "수년이": "数年 + 이",
+     "걸렸다": "花了"
+    },
+    "gram": [
+     {
+      "t": "heal vs cure",
+      "d": "heal 多指伤口愈合、情感修复；cure 多指治好疾病。",
+      "ex": [
+       {
+        "en": "The cut healed quickly.",
+        "zh": "伤口很快愈合了。",
+        "ko": "베인 상처가 금방 나았다."
+       },
+       {
+        "en": "Time heals all wounds.",
+        "zh": "时间能治愈一切创伤。",
+        "ko": "시간이 모든 상처를 치유한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The wound has healed.",
+    "src": "",
+    "zh": "伤口已经愈合了。",
+    "ko": "상처가 아물었다.",
+    "g": {
+     "wound": "n. 伤口 | 상처가",
+     "healed": "v. 愈合（过去分词）| 아물었다",
+     "has": "aux. 已经 | ~"
+    },
+    "kg": {
+     "상처가": "伤处 + 가",
+     "아물었다": "愈合了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "heal the rift",
+    "zh": "弥合裂痕",
+    "ko": "불화를 해소하다"
+   },
+   {
+    "en": "heal up",
+    "zh": "愈合",
+    "ko": "아물다"
+   }
+  ]
+ },
+ {
+  "w": "treatment",
+  "ipa": "/ˈtriːtmənt/",
+  "pos": "n.",
+  "zh": "治疗；疗法；对待；处理；（问题的）论述",
+  "ko": "치료；치료법；대우；처리；（문제의）다룸",
+  "kor": "chiryo",
+  "mn": {
+   "r": "treat 对待、治疗 + -ment",
+   "d": "medical treatment 医疗；receive treatment 接受治疗；preferential treatment 优待；special treatment 特殊待遇；waste water treatment 污水处理。",
+   "fam": [
+    "therapy 疗法",
+    "handling 处理",
+    "neglect 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Celebrities should not receive special treatment from the police.",
+    "src": "雅思风格",
+    "zh": "名人不应受到警方的特殊对待。",
+    "ko": "유명인이 경찰로부터 특별 대우를 받아서는 안 된다.",
+    "g": {
+     "celebrities": "n. 名人（复数）| 유명인이",
+     "should": "aux. 应该 | 안 된다",
+     "receive": "v. 接受 | 받아서는",
+     "special": "adj. 特殊的 | 특별",
+     "treatment": "n. 对待 | 대우를",
+     "police": "n. 警方 | 경찰로부터"
+    },
+    "kg": {
+     "유명인이": "有名人 + 이",
+     "경찰로부터": "警察 + 로부터",
+     "특별": "特别",
+     "대우를": "待遇 + 를",
+     "받아서는": "接受 + 아서는",
+     "안": "不",
+     "된다": "行"
+    },
+    "gram": [
+     {
+      "t": "treat sb for sth",
+      "d": "treat sb for + 疾病 = 为某人治疗……",
+      "ex": [
+       {
+        "en": "He was treated for burns.",
+        "zh": "他接受了烧伤治疗。",
+        "ko": "그는 화상 치료를 받았다."
+       },
+       {
+        "en": "She is receiving treatment for cancer.",
+        "zh": "她正在接受癌症治疗。",
+        "ko": "그녀는 암 치료를 받고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseoneun_andoeda",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The treatment worked well.",
+    "src": "",
+    "zh": "治疗效果很好。",
+    "ko": "치료가 잘 들었다.",
+    "g": {
+     "treatment": "n. 治疗 | 치료가",
+     "worked": "v. 起作用（过去式）| 들었다",
+     "well": "adv. 好 | 잘"
+    },
+    "kg": {
+     "치료가": "治疗 + 가",
+     "잘": "好",
+     "들었다": "见效了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "medical treatment",
+    "zh": "医疗",
+    "ko": "의료 치료"
+   },
+   {
+    "en": "special treatment",
+    "zh": "特殊待遇",
+    "ko": "특별 대우"
+   }
+  ]
+ }
+]
