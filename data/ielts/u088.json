@@ -1,0 +1,2815 @@
+[
+ {
+  "w": "bid",
+  "ipa": "/bɪd/",
+  "pos": "n./v.",
+  "zh": "出价；投标；努力；企图；出价；投标",
+  "ko": "입찰；호가；시도；입찰하다；값을 부르다",
+  "kor": "ipchal",
+  "mn": {
+   "r": "古英语 biddan“请求”",
+   "d": "过去式 bid。make a bid for 出价竞购；bid for a contract 竞标合同；in a bid to do 为了；Olympic bid 申奥；bidder 投标人。",
+   "fam": [
+    "offer 出价",
+    "attempt 尝试",
+    "tender 投标"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city made a bid to host the Olympic Games but lost to Paris.",
+    "src": "雅思风格",
+    "zh": "该市申办奥运会，但输给了巴黎。",
+    "ko": "그 도시는 올림픽 유치에 도전했지만 파리에 졌다.",
+    "g": {
+     "city": "n. 城市 | 도시는",
+     "made": "v. 做出（make 过去式）| 도전했지만",
+     "bid": "n. 申办 | 도전",
+     "host": "v. 主办 | 유치에",
+     "olympic": "adj. 奥运的 | 올림픽",
+     "games": "n. 运动会 | 올림픽",
+     "lost": "v. 输（lose 过去式）| 졌다",
+     "paris": "n. 巴黎 | 파리에"
+    },
+    "kg": {
+     "그": "那个",
+     "도시는": "都市 + 는",
+     "올림픽": "奥运",
+     "유치에": "诱致 + 에",
+     "도전했지만": "挑战 + 했지만",
+     "파리에": "巴黎 + 에",
+     "졌다": "지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "in a bid to do",
+      "d": "in a bid/an attempt to do = 为了、试图做……",
+      "ex": [
+       {
+        "en": "They cut prices in a bid to attract customers.",
+        "zh": "他们降价以吸引顾客。",
+        "ko": "그들은 고객을 끌기 위해 가격을 내렸다."
+       },
+       {
+        "en": "He bid $500 for the painting.",
+        "zh": "他出价 500 美元买那幅画。",
+        "ko": "그는 그 그림에 500달러를 불렀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "si",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The highest bid wins.",
+    "src": "",
+    "zh": "出价最高者得。",
+    "ko": "최고가 입찰자가 낙찰받는다.",
+    "g": {
+     "highest": "adj. 最高的 | 최고가",
+     "bid": "n. 出价 | 입찰자가",
+     "wins": "v. 获胜 | 낙찰받는다"
+    },
+    "kg": {
+     "최고가": "最高价",
+     "입찰자가": "入札者 + 가",
+     "낙찰받는다": "落札 + 받는다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "make a bid",
+    "zh": "出价",
+    "ko": "입찰하다"
+   },
+   {
+    "en": "in a bid to",
+    "zh": "为了",
+    "ko": "~하기 위해"
+   }
+  ]
+ },
+ {
+  "w": "deal",
+  "ipa": "/diːl/",
+  "pos": "n./v.",
+  "zh": "交易；协议；大量；待遇；发牌；处理；经营",
+  "ko": "거래；합의；많은 양；대우；（카드를）돌리다；처리하다",
+  "kor": "georae",
+  "mn": {
+   "r": "古英语 dǣlan“分配”",
+   "d": "过去式 dealt /delt/。a good deal 划算的交易；a great deal of 大量；deal with 处理；deal in 经营；It's a deal! 成交！；big deal 了不起/没什么大不了。",
+   "fam": [
+    "agreement 协议",
+    "handle 处理",
+    "trade 交易"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Learning how to deal with stress is an important life skill.",
+    "src": "雅思风格",
+    "zh": "学会应对压力是一项重要的生活技能。",
+    "ko": "스트레스에 대처하는 법을 배우는 것은 중요한 삶의 기술이다.",
+    "g": {
+     "learning": "v. 学习（动名词）| 배우는 것은",
+     "how": "adv. 如何 | 법을",
+     "deal": "v. 处理（deal with）| 대처하는",
+     "stress": "n. 压力 | 스트레스에",
+     "important": "adj. 重要的 | 중요한",
+     "life": "n. 生活 | 삶의",
+     "skill": "n. 技能 | 기술이다"
+    },
+    "kg": {
+     "스트레스에": "压力 + 에",
+     "대처하는": "对处 + 하는",
+     "법을": "方法 + 을",
+     "배우는": "배우다 + 는",
+     "것은": "事 + 은",
+     "중요한": "重要的",
+     "삶의": "生活 + 의",
+     "기술이다": "技术 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a great deal of",
+      "d": "a great/good deal of + 不可数名词 = 大量的。",
+      "ex": [
+       {
+        "en": "It took a great deal of time.",
+        "zh": "这花了大量时间。",
+        "ko": "그것은 많은 시간이 걸렸다."
+       },
+       {
+        "en": "That's a good deal!",
+        "zh": "真划算！",
+        "ko": "그거 정말 싸다!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "OK, it's a deal!",
+    "src": "",
+    "zh": "好，成交！",
+    "ko": "좋아 그렇게 하자!",
+    "g": {
+     "ok": "interj. 好 | 좋아",
+     "deal": "n. 交易 | 그렇게 하자"
+    },
+    "kg": {
+     "좋아": "好",
+     "그렇게": "那样",
+     "하자": "하다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "deal with",
+    "zh": "处理",
+    "ko": "~을 처리하다"
+   },
+   {
+    "en": "a great deal of",
+    "zh": "大量",
+    "ko": "많은 양의"
+   }
+  ]
+ },
+ {
+  "w": "transaction",
+  "ipa": "/trænˈzækʃn/",
+  "pos": "n.",
+  "zh": "交易；业务；办理；处理",
+  "ko": "거래；업무；처리",
+  "kor": "georae",
+  "mn": {
+   "r": "trans- + action 行为",
+   "d": "business transaction 商业交易；online transaction 网上交易；transaction fee 手续费；transact 办理。",
+   "fam": [
+    "deal 交易",
+    "exchange 交换",
+    "operation 操作"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Banks charge a small fee for each international transaction.",
+    "src": "雅思风格",
+    "zh": "银行对每笔国际交易收取小额手续费。",
+    "ko": "은행은 국제 거래 한 건마다 소액의 수수료를 부과한다.",
+    "g": {
+     "banks": "n. 银行（复数）| 은행은",
+     "charge": "v. 收费 | 부과한다",
+     "small": "adj. 小的 | 소액의",
+     "fee": "n. 费用 | 수수료를",
+     "each": "det. 每个 | ~마다",
+     "international": "adj. 国际的 | 국제",
+     "transaction": "n. 交易 | 거래"
+    },
+    "kg": {
+     "은행은": "银行 + 은",
+     "국제": "国际",
+     "거래": "去来（交易）",
+     "한": "一",
+     "건마다": "件 + 마다",
+     "소액의": "少额 + 의",
+     "수수료를": "手数料 + 를",
+     "부과한다": "赋课 + 한다"
+    },
+    "gram": [
+     {
+      "t": "charge (sb) a fee for",
+      "d": "charge (sb) + 金额 + for sth = 为……收取（某人）费用。",
+      "ex": [
+       {
+        "en": "They charged me $10 for delivery.",
+        "zh": "他们收了我 10 美元运费。",
+        "ko": "그들은 배송비로 10달러를 받았다."
+       },
+       {
+        "en": "All transactions are secure.",
+        "zh": "所有交易都是安全的。",
+        "ko": "모든 거래는 안전하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "mada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The transaction was declined.",
+    "src": "",
+    "zh": "交易被拒绝了。",
+    "ko": "거래가 거절되었다.",
+    "g": {
+     "transaction": "n. 交易 | 거래가",
+     "declined": "v. 拒绝（过去分词）| 거절되었다"
+    },
+    "kg": {
+     "거래가": "去来 + 가",
+     "거절되었다": "拒绝 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "online transaction",
+    "zh": "网上交易",
+    "ko": "온라인 거래"
+   },
+   {
+    "en": "transaction fee",
+    "zh": "手续费",
+    "ko": "거래 수수료"
+   }
+  ]
+ },
+ {
+  "w": "mover",
+  "ipa": "/ˈmuːvə(r)/",
+  "pos": "n.",
+  "zh": "搬家公司（工人）；推动者；移动者；（股市）涨跌股",
+  "ko": "이삿짐 업체；추진자；움직이는 것",
+  "kor": "isatjim",
+  "mn": {
+   "r": "move 移动 + -er",
+   "d": "movers and shakers 有影响力的人；prime mover 原动力、主要推动者；first-mover advantage 先发优势；the movers 搬家公司。",
+   "fam": [
+    "removal company 搬家公司",
+    "driving force 推动力",
+    "initiator 发起人"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She was the prime mover behind the campaign to save the old theatre.",
+    "src": "雅思风格",
+    "zh": "她是挽救老剧院运动的主要推动者。",
+    "ko": "그녀는 오래된 극장을 살리자는 캠페인의 주도자였다.",
+    "g": {
+     "prime": "adj. 主要的 | 주",
+     "mover": "n. 推动者 | 도자였다",
+     "behind": "prep. 在……背后 | ~의",
+     "campaign": "n. 运动 | 캠페인의",
+     "save": "v. 挽救 | 살리자는",
+     "old": "adj. 老的 | 오래된",
+     "theatre": "n. 剧院 | 극장을"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "오래된": "古老的",
+     "극장을": "剧场 + 을",
+     "살리자는": "救活 + 자는",
+     "캠페인의": "运动 + 의",
+     "주도자였다": "主导者 + 였다"
+    },
+    "gram": [
+     {
+      "t": "movers and shakers",
+      "d": "movers and shakers = 有影响力、能办成事的人。",
+      "ex": [
+       {
+        "en": "The event attracts movers and shakers.",
+        "zh": "这个活动吸引了各路名流。",
+        "ko": "그 행사에는 영향력 있는 인물들이 모인다."
+       },
+       {
+        "en": "The movers arrive at nine.",
+        "zh": "搬家工人九点到。",
+        "ko": "이삿짐 업체가 9시에 온다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We hired movers.",
+    "src": "",
+    "zh": "我们雇了搬家公司。",
+    "ko": "우리는 이삿짐 업체를 불렀다.",
+    "g": {
+     "hired": "v. 雇用（过去式）| 불렀다",
+     "movers": "n. 搬家工人（复数）| 이삿짐 업체를"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "이삿짐": "搬家行李",
+     "업체를": "业体 + 를",
+     "불렀다": "부르다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prime mover",
+    "zh": "主要推动者",
+    "ko": "주도자"
+   }
+  ]
+ },
+ {
+  "w": "export",
+  "ipa": "/ɪkˈspɔːt/",
+  "pos": "v./n.",
+  "zh": "出口；输出；导出（数据）；出口商品",
+  "ko": "수출하다；（데이터를）내보내다；수출；수출품",
+  "kor": "suchul",
+  "mn": {
+   "r": "ex- 出 + portare 运",
+   "d": "动词 /ɪkˈspɔːt/，名词 /ˈekspɔːt/。export goods to 向……出口货物；main exports 主要出口产品；export a file 导出文件；对比 import 进口。",
+   "fam": [
+    "sell abroad 销往国外",
+    "ship 运送",
+    "import 进口"
+   ]
+  },
+  "ex": [
+   {
+    "en": "South Korea exports cars, ships and semiconductors all over the world.",
+    "src": "雅思风格",
+    "zh": "韩国向全世界出口汽车、船舶和半导体。",
+    "ko": "한국은 자동차와 선박과 반도체를 전 세계에 수출한다.",
+    "g": {
+     "south": "adj. 南的 | 한",
+     "korea": "n. 韩国 | 국은",
+     "exports": "v. 出口 | 수출한다",
+     "cars": "n. 汽车（复数）| 자동차와",
+     "ships": "n. 船（复数）| 선박과",
+     "semiconductors": "n. 半导体（复数）| 반도체를",
+     "world": "n. 世界 | 세계에"
+    },
+    "kg": {
+     "한국은": "韩国 + 은",
+     "자동차와": "自动车 + 와",
+     "선박과": "船舶 + 과",
+     "반도체를": "半导体 + 를",
+     "전": "全",
+     "세계에": "世界 + 에",
+     "수출한다": "输出 + 한다"
+    },
+    "gram": [
+     {
+      "t": "export A to B",
+      "d": "export/import A to/from B = 把 A 出口到 B / 从 B 进口 A。",
+      "ex": [
+       {
+        "en": "Korea imports oil from the Middle East.",
+        "zh": "韩国从中东进口石油。",
+        "ko": "한국은 중동에서 석유를 수입한다."
+       },
+       {
+        "en": "Rice is the main export.",
+        "zh": "大米是主要出口产品。",
+        "ko": "쌀이 주요 수출품이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Export the file as a PDF.",
+    "src": "",
+    "zh": "把文件导出为 PDF。",
+    "ko": "파일을 PDF로 내보내라.",
+    "g": {
+     "export": "v. 导出 | 내보내라",
+     "file": "n. 文件 | 파일을",
+     "pdf": "n. PDF 格式 | PDF로"
+    },
+    "kg": {
+     "파일을": "文件 + 을",
+     "PDF로": "PDF + 로",
+     "내보내라": "导出 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "main exports",
+    "zh": "主要出口产品",
+    "ko": "주요 수출품"
+   },
+   {
+    "en": "export market",
+    "zh": "出口市场",
+    "ko": "수출 시장"
+   }
+  ]
+ },
+ {
+  "w": "dump",
+  "ipa": "/dʌmp/",
+  "pos": "v./n.",
+  "zh": "倾倒；丢弃；甩掉（恋人）；倾销；垃圾场；脏乱的地方",
+  "ko": "버리다；（연인을）차다；덤핑하다；쓰레기장；지저분한 곳",
+  "kor": "beorida",
+  "mn": {
+   "r": "北欧语 dumpa“砰然落下”",
+   "d": "dump rubbish 倒垃圾；dump waste into rivers 往河里倾倒废物；dump sb 甩掉某人；rubbish dump 垃圾场；This place is a dump. 这地方真脏乱；dumping 倾销。",
+   "fam": [
+    "discard 丢弃",
+    "tip 倾倒",
+    "landfill 垃圾填埋场"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Factories that dump toxic waste into rivers should face heavy fines.",
+    "src": "雅思风格",
+    "zh": "向河流倾倒有毒废物的工厂应受到重罚。",
+    "ko": "유독성 폐기물을 강에 버리는 공장은 무거운 벌금을 물어야 한다.",
+    "g": {
+     "factories": "n. 工厂（复数）| 공장은",
+     "dump": "v. 倾倒 | 버리는",
+     "toxic": "adj. 有毒的 | 유독성",
+     "waste": "n. 废物 | 폐기물을",
+     "rivers": "n. 河流（复数）| 강에",
+     "should": "aux. 应该 | ~야 한다",
+     "face": "v. 面临 | 물어야",
+     "heavy": "adj. 重的 | 무거운",
+     "fines": "n. 罚款（复数）| 벌금을"
+    },
+    "kg": {
+     "유독성": "有毒性",
+     "폐기물을": "废弃物 + 을",
+     "강에": "江 + 에",
+     "버리는": "버리다 + 는",
+     "공장은": "工厂 + 은",
+     "무거운": "重的",
+     "벌금을": "罚金 + 을",
+     "물어야": "물다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "dump 口语",
+      "d": "dump sb 甩掉某人；a dump 脏乱的地方。",
+      "ex": [
+       {
+        "en": "She dumped him by text.",
+        "zh": "她发短信把他甩了。",
+        "ko": "그녀는 문자로 그를 찼다."
+       },
+       {
+        "en": "This flat is a dump!",
+        "zh": "这公寓真破！",
+        "ko": "이 집 완전 엉망이다!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "eo_beorida",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't dump your bags here.",
+    "src": "",
+    "zh": "别把包扔这儿。",
+    "ko": "여기에 가방을 던져 놓지 마.",
+    "g": {
+     "dump": "v. 丢下 | 던져 놓지",
+     "bags": "n. 包（复数）| 가방을",
+     "here": "adv. 这里 | 여기에"
+    },
+    "kg": {
+     "여기에": "这里 + 에",
+     "가방을": "包 + 을",
+     "던져": "던지다 + 어",
+     "놓지": "놓다 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "eo_nota",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rubbish dump",
+    "zh": "垃圾场",
+    "ko": "쓰레기장"
+   },
+   {
+    "en": "dump waste",
+    "zh": "倾倒废物",
+    "ko": "폐기물을 버리다"
+   }
+  ]
+ },
+ {
+  "w": "quota",
+  "ipa": "/ˈkwəʊtə/",
+  "pos": "n.",
+  "zh": "配额；定额；限额；指标",
+  "ko": "할당량；쿼터；한도",
+  "kor": "haldangnyang",
+  "mn": {
+   "r": "拉丁语 quota pars“多少份”",
+   "d": "import quota 进口配额；fishing quota 捕鱼配额；meet a quota 完成指标；quota system 配额制。",
+   "fam": [
+    "allocation 分配",
+    "share 份额",
+    "limit 限额"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government introduced fishing quotas to protect declining fish stocks.",
+    "src": "雅思风格",
+    "zh": "政府推行捕鱼配额以保护日益减少的鱼类资源。",
+    "ko": "정부는 줄어드는 어족 자원을 보호하기 위해 어획 할당량을 도입했다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "introduced": "v. 推行（过去式）| 도입했다",
+     "fishing": "n. 捕鱼 | 어획",
+     "quotas": "n. 配额（复数）| 할당량을",
+     "protect": "v. 保护 | 보호하기",
+     "declining": "adj. 减少的 | 줄어드는",
+     "fish": "n. 鱼 | 어족",
+     "stocks": "n. 资源（复数）| 자원을"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "줄어드는": "减少的",
+     "어족": "鱼族",
+     "자원을": "资源 + 을",
+     "보호하기": "保护 + 하기",
+     "위해": "为了",
+     "어획": "渔获",
+     "할당량을": "割当量 + 을",
+     "도입했다": "导入 + 했다"
+    },
+    "gram": [
+     {
+      "t": "meet a quota",
+      "d": "meet/fill a quota = 完成配额/指标。",
+      "ex": [
+       {
+        "en": "Salespeople must meet a monthly quota.",
+        "zh": "销售员必须完成月度指标。",
+        "ko": "영업 사원은 월간 할당량을 채워야 한다."
+       },
+       {
+        "en": "There is a quota on imports.",
+        "zh": "进口有配额限制。",
+        "ko": "수입에는 쿼터가 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We exceeded our quota.",
+    "src": "",
+    "zh": "我们超额完成了指标。",
+    "ko": "우리는 할당량을 초과했다.",
+    "g": {
+     "exceeded": "v. 超过（过去式）| 초과했다",
+     "our": "pron. 我们的 | 우리는",
+     "quota": "n. 指标 | 할당량을"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "할당량을": "割当量 + 을",
+     "초과했다": "超过 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "import quota",
+    "zh": "进口配额",
+    "ko": "수입 할당량"
+   },
+   {
+    "en": "meet a quota",
+    "zh": "完成指标",
+    "ko": "할당량을 채우다"
+   }
+  ]
+ },
+ {
+  "w": "share",
+  "ipa": "/ʃeə(r)/",
+  "pos": "v./n.",
+  "zh": "分享；共用；分担；份额；股份",
+  "ko": "나누다；공유하다；분담하다；몫；주식",
+  "kor": "gongyu",
+  "mn": {
+   "r": "古英语 scearu“切分”",
+   "d": "share A with B 与 B 分享 A；share a flat 合租；share the cost 分摊费用；market share 市场份额；buy shares 买股票；shareholder 股东；fair share 应得的一份。",
+   "fam": [
+    "divide 分配",
+    "portion 部分",
+    "stock 股份"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I share a flat with three other students to save on rent.",
+    "src": "雅思风格",
+    "zh": "为了省房租，我和另外三个学生合租一套公寓。",
+    "ko": "나는 월세를 아끼려고 다른 학생 세 명과 집을 함께 쓴다.",
+    "g": {
+     "share": "v. 共用 | 함께 쓴다",
+     "flat": "n. 公寓 | 집을",
+     "three": "num. 三 | 세",
+     "other": "adj. 其他的 | 다른",
+     "students": "n. 学生（复数）| 학생",
+     "save": "v. 节省 | 아끼려고",
+     "rent": "n. 房租 | 월세를"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "월세를": "月税 + 를",
+     "아끼려고": "节省 + 려고",
+     "다른": "别的",
+     "학생": "学生",
+     "세": "三",
+     "명과": "名 + 과",
+     "집을": "房子 + 을",
+     "함께": "一起",
+     "쓴다": "쓰다"
+    },
+    "gram": [
+     {
+      "t": "share A with B",
+      "d": "share sth with sb = 和某人分享/共用某物。",
+      "ex": [
+       {
+        "en": "Can I share your table?",
+        "zh": "我能和你拼桌吗？",
+        "ko": "합석해도 될까요?"
+       },
+       {
+        "en": "She bought shares in Apple.",
+        "zh": "她买了苹果公司的股票。",
+        "ko": "그녀는 애플 주식을 샀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Thanks for sharing.",
+    "src": "",
+    "zh": "谢谢分享。",
+    "ko": "공유해 줘서 고마워.",
+    "g": {
+     "thanks": "n. 感谢 | 고마워",
+     "sharing": "v. 分享（动名词）| 공유해"
+    },
+    "kg": {
+     "공유해": "共有 + 해",
+     "줘서": "주다 + 어서",
+     "고마워": "谢谢"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "share a flat",
+    "zh": "合租",
+    "ko": "집을 함께 쓰다"
+   },
+   {
+    "en": "market share",
+    "zh": "市场份额",
+    "ko": "시장 점유율"
+   }
+  ]
+ },
+ {
+  "w": "benefit",
+  "ipa": "/ˈbenɪfɪt/",
+  "pos": "n./v.",
+  "zh": "好处；利益；福利；救济金；有益于；受益",
+  "ko": "이익；혜택；수당；이롭다；혜택을 받다",
+  "kor": "hyetaek",
+  "mn": {
+   "r": "拉丁语 bene 好 + facere 做",
+   "d": "the benefits of exercise 运动的好处；for the benefit of 为了……的利益；unemployment benefit 失业救济金；benefit from 从……中受益；beneficial 有益的。",
+   "fam": [
+    "advantage 优点",
+    "profit 利益",
+    "drawback 缺点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children benefit greatly from learning a second language at an early age.",
+    "src": "雅思风格",
+    "zh": "孩子们从小学第二语言获益良多。",
+    "ko": "아이들은 어린 나이에 제2외국어를 배우면 큰 혜택을 얻는다.",
+    "g": {
+     "children": "n. 孩子 | 아이들은",
+     "benefit": "v. 受益（benefit from）| 혜택을 얻는다",
+     "greatly": "adv. 大大地 | 큰",
+     "learning": "v. 学习（动名词）| 배우면",
+     "second": "adj. 第二的 | 제2",
+     "language": "n. 语言 | 외국어를",
+     "early": "adj. 早的 | 어린",
+     "age": "n. 年龄 | 나이에"
+    },
+    "kg": {
+     "아이들은": "孩子们 + 은",
+     "어린": "幼小的",
+     "나이에": "年龄 + 에",
+     "제2외국어를": "第二外国语 + 를",
+     "배우면": "배우다 + 면",
+     "큰": "大的",
+     "혜택을": "惠泽 + 을",
+     "얻는다": "얻다"
+    },
+    "gram": [
+     {
+      "t": "benefit from / benefit sb",
+      "d": "benefit from sth 从……受益；sth benefits sb ……对某人有益。",
+      "ex": [
+       {
+        "en": "The new law will benefit families.",
+        "zh": "新法律将惠及家庭。",
+        "ko": "새 법은 가정에 도움이 될 것이다."
+       },
+       {
+        "en": "What are the benefits of exercise?",
+        "zh": "运动有什么好处？",
+        "ko": "운동의 이점은 무엇인가?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The job has many benefits.",
+    "src": "",
+    "zh": "这份工作福利很多。",
+    "ko": "그 일은 복리후생이 많다.",
+    "g": {
+     "job": "n. 工作 | 일은",
+     "many": "det. 许多 | 많다",
+     "benefits": "n. 福利（复数）| 복리후생이"
+    },
+    "kg": {
+     "그": "那个",
+     "일은": "工作 + 은",
+     "복리후생이": "福利厚生 + 이",
+     "많다": "多"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "benefit from",
+    "zh": "从……受益",
+    "ko": "~으로부터 혜택을 받다"
+   },
+   {
+    "en": "unemployment benefit",
+    "zh": "失业救济金",
+    "ko": "실업 수당"
+   }
+  ]
+ },
+ {
+  "w": "interest",
+  "ipa": "/ˈɪntrəst/",
+  "pos": "n./v.",
+  "zh": "兴趣；爱好；利息；利益；使感兴趣",
+  "ko": "관심；흥미；취미；이자；이익；관심을 끌다",
+  "kor": "gwansim",
+  "mn": {
+   "r": "拉丁语 inter 之间 + esse 存在（与之有关）",
+   "d": "have an interest in 对……感兴趣；interest rate 利率；in the interest(s) of 为了……的利益；conflict of interest 利益冲突；interested 感兴趣的；interesting 有趣的。",
+   "fam": [
+    "curiosity 好奇",
+    "hobby 爱好",
+    "boredom 厌倦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Raising interest rates is one way central banks try to control inflation.",
+    "src": "雅思风格",
+    "zh": "提高利率是央行试图控制通胀的一种方式。",
+    "ko": "금리 인상은 중앙은행이 물가 상승을 억제하려는 한 가지 방법이다.",
+    "g": {
+     "raising": "v. 提高（动名词）| 인상은",
+     "interest": "n. 利息 | 금",
+     "rates": "n. 比率（复数）| 리",
+     "one": "num. 一 | 한 가지",
+     "way": "n. 方法 | 방법이다",
+     "central": "adj. 中央的 | 중앙",
+     "banks": "n. 银行（复数）| 은행이",
+     "control": "v. 控制 | 억제하려는",
+     "inflation": "n. 通胀 | 물가 상승을"
+    },
+    "kg": {
+     "금리": "金利",
+     "인상은": "引上 + 은",
+     "중앙은행이": "中央银行 + 이",
+     "물가": "物价",
+     "상승을": "上升 + 을",
+     "억제하려는": "抑制 + 하려는",
+     "한": "一",
+     "가지": "种",
+     "방법이다": "方法 + 이다"
+    },
+    "gram": [
+     {
+      "t": "interested / interesting",
+      "d": "interested 感兴趣的（人）+ in；interesting 有趣的（事）。",
+      "ex": [
+       {
+        "en": "I'm interested in history.",
+        "zh": "我对历史感兴趣。",
+        "ko": "나는 역사에 관심이 있다."
+       },
+       {
+        "en": "History is interesting.",
+        "zh": "历史很有趣。",
+        "ko": "역사는 재미있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She has many interests.",
+    "src": "",
+    "zh": "她兴趣广泛。",
+    "ko": "그녀는 관심사가 많다.",
+    "g": {
+     "many": "det. 许多 | 많다",
+     "interests": "n. 兴趣（复数）| 관심사가"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "관심사가": "关心事 + 가",
+     "많다": "多"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "interest rate",
+    "zh": "利率",
+    "ko": "금리"
+   },
+   {
+    "en": "in the interests of",
+    "zh": "为了……的利益",
+    "ko": "~을 위하여"
+   }
+  ]
+ },
+ {
+  "w": "stock",
+  "ipa": "/stɒk/",
+  "pos": "n./v./adj.",
+  "zh": "库存；存货；股票；储备；（汤）高汤；备货；常备的；老套的",
+  "ko": "재고；주식；비축；육수；（물건을）갖추다；흔한",
+  "kor": "jaego",
+  "mn": {
+   "r": "古英语 stocc“树干”",
+   "d": "in/out of stock 有货/缺货；the stock market 股市；take stock of 评估；stock up on 储备；chicken stock 鸡汤；stock phrase 陈词滥调。",
+   "fam": [
+    "supply 供应",
+    "inventory 库存",
+    "share 股份"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sorry, that size is out of stock, but we can order it for you.",
+    "src": "雅思风格",
+    "zh": "抱歉，那个尺码缺货了，但我们可以为您订货。",
+    "ko": "죄송하지만 그 사이즈는 품절이라 주문해 드릴 수 있습니다.",
+    "g": {
+     "sorry": "adj. 抱歉的 | 죄송하지만",
+     "size": "n. 尺码 | 사이즈는",
+     "stock": "n. 库存（out of stock 缺货）| 품절이라",
+     "order": "v. 订购 | 주문해",
+     "you": "pron. 你 | 드릴"
+    },
+    "kg": {
+     "죄송하지만": "抱歉 + 지만",
+     "그": "那个",
+     "사이즈는": "尺码 + 는",
+     "품절이라": "品切 + 이라",
+     "주문해": "注文 + 해",
+     "드릴": "드리다 + ㄹ",
+     "수": "可能",
+     "있습니다": "有（敬语）"
+    },
+    "gram": [
+     {
+      "t": "in stock / out of stock",
+      "d": "in stock 有货；out of stock 缺货；take stock 盘点、评估。",
+      "ex": [
+       {
+        "en": "Is this item in stock?",
+        "zh": "这件有货吗？",
+        "ko": "이 상품 재고 있나요?"
+       },
+       {
+        "en": "Let's stock up on water.",
+        "zh": "我们囤点水吧。",
+        "ko": "물을 좀 비축해 두자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "jiman",
+     "hamnida",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He invests in the stock market.",
+    "src": "",
+    "zh": "他投资股市。",
+    "ko": "그는 주식 시장에 투자한다.",
+    "g": {
+     "invests": "v. 投资 | 투자한다",
+     "stock": "n. 股票 | 주식",
+     "market": "n. 市场 | 시장에"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "주식": "株式",
+     "시장에": "市场 + 에",
+     "투자한다": "投资 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "out of stock",
+    "zh": "缺货",
+    "ko": "품절"
+   },
+   {
+    "en": "stock market",
+    "zh": "股市",
+    "ko": "주식 시장"
+   }
+  ]
+ },
+ {
+  "w": "account",
+  "ipa": "/əˈkaʊnt/",
+  "pos": "n./v.",
+  "zh": "账户；账目；描述；解释；考虑；（account for）占；解释",
+  "ko": "계좌；계정；설명；고려；（비율을）차지하다；설명하다",
+  "kor": "gyejwa",
+  "mn": {
+   "r": "古法语 aconter“计算”",
+   "d": "bank account 银行账户；open an account 开户；give an account of 叙述；take into account 考虑；on account of 由于；account for 占（比例）/解释；by all accounts 据说。",
+   "fam": [
+    "report 报告",
+    "explanation 解释",
+    "record 记录"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Young people account for nearly half of the country's unemployed.",
+    "src": "雅思风格",
+    "zh": "年轻人占该国失业人口的近一半。",
+    "ko": "젊은이들이 그 나라 실업자의 거의 절반을 차지한다.",
+    "g": {
+     "young": "adj. 年轻的 | 젊은이들이",
+     "people": "n. 人们 | 젊은이들",
+     "account": "v. 占（account for）| 차지한다",
+     "nearly": "adv. 几乎 | 거의",
+     "half": "n. 一半 | 절반을",
+     "country's": "n. 国家的 | 그 나라",
+     "unemployed": "n. 失业者 | 실업자의"
+    },
+    "kg": {
+     "젊은이들이": "年轻人们 + 이",
+     "그": "那个",
+     "나라": "国家",
+     "실업자의": "失业者 + 의",
+     "거의": "几乎",
+     "절반을": "折半 + 을",
+     "차지한다": "占据"
+    },
+    "gram": [
+     {
+      "t": "account for / take into account",
+      "d": "account for = ①占（比例）②解释；take sth into account = 考虑某事。",
+      "ex": [
+       {
+        "en": "How do you account for the delay?",
+        "zh": "你如何解释延误？",
+        "ko": "지연을 어떻게 설명할 건가요?"
+       },
+       {
+        "en": "Take the weather into account.",
+        "zh": "把天气考虑进去。",
+        "ko": "날씨를 고려해라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I opened a bank account.",
+    "src": "",
+    "zh": "我开了一个银行账户。",
+    "ko": "나는 은행 계좌를 개설했다.",
+    "g": {
+     "opened": "v. 开（过去式）| 개설했다",
+     "bank": "n. 银行 | 은행",
+     "account": "n. 账户 | 계좌를"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "은행": "银行",
+     "계좌를": "计座 + 를",
+     "개설했다": "开设 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bank account",
+    "zh": "银行账户",
+    "ko": "은행 계좌"
+   },
+   {
+    "en": "take into account",
+    "zh": "考虑",
+    "ko": "고려하다"
+   }
+  ]
+ },
+ {
+  "w": "deposit",
+  "ipa": "/dɪˈpɒzɪt/",
+  "pos": "n./v.",
+  "zh": "押金；定金；存款；沉积物；存入；放下；沉积",
+  "ko": "보증금；계약금；예금；퇴적물；예금하다；놓다；퇴적시키다",
+  "kor": "bojeunggeum",
+  "mn": {
+   "r": "拉丁语 de- 下 + ponere 放",
+   "d": "pay a deposit 付押金/定金；security deposit 保证金；deposit money in a bank 存钱；mineral deposits 矿藏；deposit account 存款账户。",
+   "fam": [
+    "down payment 首付",
+    "savings 存款",
+    "withdraw 取款"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most landlords ask tenants to pay a deposit of one month's rent.",
+    "src": "雅思风格",
+    "zh": "大多数房东要求租客支付一个月房租的押金。",
+    "ko": "대부분의 집주인은 세입자에게 한 달 치 월세를 보증금으로 내라고 요구한다.",
+    "g": {
+     "most": "det. 大多数 | 대부분의",
+     "landlords": "n. 房东（复数）| 집주인은",
+     "ask": "v. 要求 | 요구한다",
+     "tenants": "n. 租客（复数）| 세입자에게",
+     "pay": "v. 支付 | 내라고",
+     "deposit": "n. 押金 | 보증금으로",
+     "one": "num. 一 | 한",
+     "month's": "n. 一个月的 | 달 치",
+     "rent": "n. 房租 | 월세를"
+    },
+    "kg": {
+     "대부분의": "大部分 + 의",
+     "집주인은": "房主 + 은",
+     "세입자에게": "税入者 + 에게",
+     "한": "一",
+     "달": "月",
+     "치": "份",
+     "월세를": "月税 + 를",
+     "보증금으로": "保证金 + 으로",
+     "내라고": "내다 + 라고",
+     "요구한다": "要求 + 한다"
+    },
+    "gram": [
+     {
+      "t": "deposit vs withdraw",
+      "d": "deposit 存入；withdraw 取出（钱）。",
+      "ex": [
+       {
+        "en": "I deposited my salary.",
+        "zh": "我把工资存了。",
+        "ko": "나는 월급을 예금했다."
+       },
+       {
+        "en": "I need to withdraw some cash.",
+        "zh": "我需要取点现金。",
+        "ko": "현금을 좀 인출해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We paid a deposit on the car.",
+    "src": "",
+    "zh": "我们为这辆车付了定金。",
+    "ko": "우리는 차 계약금을 냈다.",
+    "g": {
+     "paid": "v. 支付（pay 过去式）| 냈다",
+     "deposit": "n. 定金 | 계약금을",
+     "car": "n. 汽车 | 차"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "차": "车",
+     "계약금을": "契约金 + 을",
+     "냈다": "내다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pay a deposit",
+    "zh": "付押金",
+    "ko": "보증금을 내다"
+   },
+   {
+    "en": "mineral deposits",
+    "zh": "矿藏",
+    "ko": "광물 매장층"
+   }
+  ]
+ },
+ {
+  "w": "instalment",
+  "ipa": "/ɪnˈstɔːlmənt/",
+  "pos": "n.",
+  "zh": "分期付款（的一期）；（连载的）一集",
+  "ko": "할부금；（연재물의）1회분",
+  "kor": "halbu",
+  "mn": {
+   "r": "install 安置 + -ment",
+   "d": "美式 installment。pay in instalments 分期付款；monthly instalments 月供；the final instalment 最后一集/期。",
+   "fam": [
+    "payment 付款",
+    "episode 一集",
+    "part 部分"
+   ]
+  },
+  "ex": [
+   {
+    "en": "We're paying for the new sofa in twelve monthly instalments.",
+    "src": "雅思风格",
+    "zh": "我们分十二个月分期付款买新沙发。",
+    "ko": "우리는 새 소파 값을 12개월 할부로 내고 있다.",
+    "g": {
+     "paying": "v. 支付（现在分词）| 내고 있다",
+     "new": "adj. 新的 | 새",
+     "sofa": "n. 沙发 | 소파",
+     "twelve": "num. 十二 | 12",
+     "monthly": "adj. 每月的 | 개월",
+     "instalments": "n. 分期付款（复数）| 할부로"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "새": "新",
+     "소파": "沙发",
+     "값을": "价 + 을",
+     "12개월": "12个月",
+     "할부로": "割赋 + 로",
+     "내고": "내다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "pay in instalments",
+      "d": "pay in instalments 分期付款；pay in full 全额付款。",
+      "ex": [
+       {
+        "en": "Can I pay in full?",
+        "zh": "我能全额付款吗？",
+        "ko": "일시불로 해도 될까요?"
+       },
+       {
+        "en": "The last instalment airs tonight.",
+        "zh": "最后一集今晚播出。",
+        "ko": "마지막 회가 오늘 밤 방송된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The first instalment is due today.",
+    "src": "",
+    "zh": "第一期款今天到期。",
+    "ko": "첫 할부금이 오늘 만기다.",
+    "g": {
+     "first": "adj. 第一的 | 첫",
+     "instalment": "n. 分期付款 | 할부금이",
+     "due": "adj. 到期的 | 만기다",
+     "today": "adv. 今天 | 오늘"
+    },
+    "kg": {
+     "첫": "第一",
+     "할부금이": "割赋金 + 이",
+     "오늘": "今天",
+     "만기다": "满期 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pay in instalments",
+    "zh": "分期付款",
+    "ko": "할부로 내다"
+   },
+   {
+    "en": "monthly instalments",
+    "zh": "月供",
+    "ko": "월 할부금"
+   }
+  ]
+ },
+ {
+  "w": "cheque",
+  "ipa": "/tʃek/",
+  "pos": "n.",
+  "zh": "（英）支票",
+  "ko": "수표",
+  "kor": "supyo",
+  "mn": {
+   "r": "与 check 同源",
+   "d": "美式 check。pay by cheque 用支票付款；write a cheque 开支票；cash a cheque 兑现支票；a blank cheque 空白支票；chequebook 支票簿。",
+   "fam": [
+    "check 支票（美）",
+    "draft 汇票",
+    "cash 现金"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Fewer people pay by cheque these days because bank transfers are quicker.",
+    "src": "雅思风格",
+    "zh": "如今用支票付款的人少了，因为银行转账更快。",
+    "ko": "요즘은 계좌 이체가 더 빨라서 수표로 지불하는 사람이 줄었다.",
+    "g": {
+     "fewer": "adj. 更少的 | 줄었다",
+     "people": "n. 人们 | 사람이",
+     "pay": "v. 支付 | 지불하는",
+     "cheque": "n. 支票 | 수표로",
+     "days": "n. 日子（these days 如今）| 요즘은",
+     "bank": "n. 银行 | 계좌",
+     "transfers": "n. 转账（复数）| 이체가",
+     "quicker": "adj. 更快的 | 더 빨라서"
+    },
+    "kg": {
+     "요즘은": "最近 + 은",
+     "계좌": "计座",
+     "이체가": "移替 + 가",
+     "더": "更",
+     "빨라서": "快 + 아서",
+     "수표로": "手票 + 로",
+     "지불하는": "支付 + 하는",
+     "사람이": "人 + 이",
+     "줄었다": "줄다 过去式"
+    },
+    "gram": [
+     {
+      "t": "fewer / less",
+      "d": "fewer + 可数复数；less + 不可数。",
+      "ex": [
+       {
+        "en": "Fewer students came this year.",
+        "zh": "今年来的学生少了。",
+        "ko": "올해는 학생이 덜 왔다."
+       },
+       {
+        "en": "I have less time now.",
+        "zh": "我现在时间更少了。",
+        "ko": "나는 이제 시간이 더 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Can I pay by cheque?",
+    "src": "",
+    "zh": "我能用支票付款吗？",
+    "ko": "수표로 지불해도 되나요?",
+    "g": {
+     "pay": "v. 支付 | 지불해도",
+     "cheque": "n. 支票 | 수표로"
+    },
+    "kg": {
+     "수표로": "手票 + 로",
+     "지불해도": "支付 + 해도",
+     "되나요": "可以吗"
+    },
+    "gram": [],
+    "kgr": [
+     "eodo_doeda",
+     "yo",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pay by cheque",
+    "zh": "用支票付款",
+    "ko": "수표로 지불하다"
+   },
+   {
+    "en": "blank cheque",
+    "zh": "空白支票",
+    "ko": "백지 수표"
+   }
+  ]
+ },
+ {
+  "w": "cash",
+  "ipa": "/kæʃ/",
+  "pos": "n./v.",
+  "zh": "现金；现款；钱；兑现",
+  "ko": "현금；돈；현금으로 바꾸다",
+  "kor": "hyeongeum",
+  "mn": {
+   "r": "法语 casse“钱箱”",
+   "d": "pay in cash 付现金；cash machine 取款机；be short of cash 缺钱；cash a cheque 兑现支票；cash in on 从……中牟利；cashless 无现金的。",
+   "fam": [
+    "money 钱",
+    "currency 货币",
+    "credit 信用"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many shops in Seoul no longer accept cash, only cards and mobile payments.",
+    "src": "雅思风格",
+    "zh": "首尔许多商店不再收现金，只接受刷卡和手机支付。",
+    "ko": "서울의 많은 가게는 더 이상 현금을 받지 않고 카드와 모바일 결제만 받는다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "shops": "n. 商店（复数）| 가게는",
+     "seoul": "n. 首尔 | 서울의",
+     "longer": "adv. 再（no longer 不再）| 더 이상",
+     "accept": "v. 接受 | 받지",
+     "cash": "n. 现金 | 현금을",
+     "cards": "n. 卡（复数）| 카드와",
+     "mobile": "adj. 移动的 | 모바일",
+     "payments": "n. 支付（复数）| 결제만"
+    },
+    "kg": {
+     "서울의": "首尔 + 의",
+     "많은": "多的",
+     "가게는": "店 + 는",
+     "더": "更",
+     "이상": "以上",
+     "현금을": "现金 + 을",
+     "받지": "받다 + 지",
+     "않고": "않다 + 고",
+     "카드와": "卡 + 와",
+     "모바일": "移动",
+     "결제만": "结算 + 만",
+     "받는다": "받다"
+    },
+    "gram": [
+     {
+      "t": "cash in on",
+      "d": "cash in on sth = 从……中赚钱、趁机牟利。",
+      "ex": [
+       {
+        "en": "Shops cashed in on the World Cup.",
+        "zh": "商家借世界杯赚钱。",
+        "ko": "가게들은 월드컵 특수를 누렸다."
+       },
+       {
+        "en": "Korea is becoming cashless.",
+        "zh": "韩国正走向无现金社会。",
+        "ko": "한국은 현금 없는 사회가 되고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "go",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Do you have any cash?",
+    "src": "",
+    "zh": "你有现金吗？",
+    "ko": "현금 있어?",
+    "g": {
+     "have": "v. 有 | 있어",
+     "any": "det. 一些 | ~",
+     "cash": "n. 现金 | 현금"
+    },
+    "kg": {
+     "현금": "现金",
+     "있어": "有吗"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "pay in cash",
+    "zh": "付现金",
+    "ko": "현금으로 내다"
+   },
+   {
+    "en": "cash machine",
+    "zh": "取款机",
+    "ko": "현금 인출기"
+   }
+  ]
+ },
+ {
+  "w": "coin",
+  "ipa": "/kɔɪn/",
+  "pos": "n./v.",
+  "zh": "硬币；钱币；创造（新词）",
+  "ko": "동전；주화；（새 말을）만들다",
+  "kor": "dongjeon",
+  "mn": {
+   "r": "拉丁语 cuneus“楔子”（铸币模）",
+   "d": "toss/flip a coin 抛硬币；the other side of the coin 问题的另一面；coin a phrase 创造一个说法；bitcoin 比特币。",
+   "fam": [
+    "money 钱",
+    "change 零钱",
+    "invent 创造"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The word \"selfie\" was coined in the early 2000s and quickly became popular.",
+    "src": "雅思风格",
+    "zh": "“自拍”一词创造于 21 世纪初，并迅速流行起来。",
+    "ko": "셀피라는 단어는 2000년대 초에 만들어져 빠르게 유행했다.",
+    "g": {
+     "word": "n. 单词 | 단어는",
+     "selfie": "n. 自拍 | 셀피라는",
+     "coined": "v. 创造（过去分词）| 만들어져",
+     "early": "adj. 初期的 | 초에",
+     "2000s": "n. 21 世纪头十年 | 2000년대",
+     "quickly": "adv. 迅速地 | 빠르게",
+     "became": "v. 变得（become 过去式）| 했다",
+     "popular": "adj. 流行的 | 유행"
+    },
+    "kg": {
+     "셀피라는": "自拍 + 라는",
+     "단어는": "单词 + 는",
+     "2000년대": "2000年代",
+     "초에": "初 + 에",
+     "만들어져": "被制造 + 어",
+     "빠르게": "快地",
+     "유행했다": "流行 + 했다"
+    },
+    "gram": [
+     {
+      "t": "the other side of the coin",
+      "d": "the other side of the coin = 问题的另一面。",
+      "ex": [
+       {
+        "en": "Fame is nice, but the other side of the coin is no privacy.",
+        "zh": "出名很好，但另一面是没有隐私。",
+        "ko": "유명해지면 좋지만 반대로 사생활이 없어진다."
+       },
+       {
+        "en": "Let's toss a coin.",
+        "zh": "我们抛硬币吧。",
+        "ko": "동전 던지기로 정하자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I need coins for the machine.",
+    "src": "",
+    "zh": "我需要硬币来用机器。",
+    "ko": "기계에 넣을 동전이 필요하다.",
+    "g": {
+     "need": "v. 需要 | 필요하다",
+     "coins": "n. 硬币（复数）| 동전이",
+     "machine": "n. 机器 | 기계에"
+    },
+    "kg": {
+     "기계에": "机械 + 에",
+     "넣을": "넣다 + 을",
+     "동전이": "铜钱 + 이",
+     "필요하다": "必要 + 하다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "toss a coin",
+    "zh": "抛硬币",
+    "ko": "동전을 던지다"
+   },
+   {
+    "en": "coin a phrase",
+    "zh": "创造一个说法",
+    "ko": "새 표현을 만들다"
+   }
+  ]
+ },
+ {
+  "w": "shilling",
+  "ipa": "/ˈʃɪlɪŋ/",
+  "pos": "n.",
+  "zh": "先令（英国旧币，1/20 英镑）；（东非）先令",
+  "ko": "실링",
+  "kor": "silling",
+  "mn": {
+   "r": "古英语 scilling",
+   "d": "1971 年前英国货币：1 pound = 20 shillings = 240 pence；肯尼亚、乌干达等国仍用先令。",
+   "fam": [
+    "penny 便士",
+    "pound 英镑",
+    "currency 货币"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Before 1971, there were twenty shillings in one British pound.",
+    "src": "雅思风格",
+    "zh": "1971 年以前，一英镑等于二十先令。",
+    "ko": "1971년 이전에는 1파운드가 20실링이었다.",
+    "g": {
+     "before": "prep. 在……之前 | 이전에는",
+     "1971": "num. 1971 年 | 1971년",
+     "twenty": "num. 二十 | 20",
+     "shillings": "n. 先令（复数）| 실링이었다",
+     "one": "num. 一 | 1",
+     "british": "adj. 英国的 | ~",
+     "pound": "n. 英镑 | 파운드가"
+    },
+    "kg": {
+     "1971년": "1971年",
+     "이전에는": "以前 + 에는",
+     "1파운드가": "1英镑 + 가",
+     "20실링이었다": "20先令 + 이었다"
+    },
+    "gram": [
+     {
+      "t": "there be 表数量换算",
+      "d": "There are + 数量 + in + 单位 = 一个……有……",
+      "ex": [
+       {
+        "en": "There are 100 cents in a dollar.",
+        "zh": "一美元有 100 美分。",
+        "ko": "1달러는 100센트이다."
+       },
+       {
+        "en": "There are 60 minutes in an hour.",
+        "zh": "一小时有 60 分钟。",
+        "ko": "한 시간은 60분이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It cost a shilling.",
+    "src": "",
+    "zh": "它值一先令。",
+    "ko": "그것은 1실링이었다.",
+    "g": {
+     "cost": "v. 花费 | ~이었다",
+     "shilling": "n. 先令 | 1실링"
+    },
+    "kg": {
+     "그것은": "那个 + 은",
+     "1실링이었다": "1先令 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "Kenyan shilling",
+    "zh": "肯尼亚先令",
+    "ko": "케냐 실링"
+   }
+  ]
+ },
+ {
+  "w": "copper",
+  "ipa": "/ˈkɒpə(r)/",
+  "pos": "n./adj.",
+  "zh": "铜；铜币；（英口）警察；铜色的",
+  "ko": "구리；동전；（영 구어）경찰；구릿빛의",
+  "kor": "guri",
+  "mn": {
+   "r": "拉丁语 cyprium“塞浦路斯的金属”",
+   "d": "化学符号 Cu。copper wire 铜线；copper coins 铜币；coppers 零钱（英）；copper-coloured 铜色的。",
+   "fam": [
+    "bronze 青铜",
+    "metal 金属",
+    "police 警察"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Copper is widely used in electrical wiring because it conducts electricity well.",
+    "src": "雅思风格",
+    "zh": "铜导电性好，因此广泛用于电线。",
+    "ko": "구리는 전기를 잘 전도하기 때문에 전기 배선에 널리 쓰인다.",
+    "g": {
+     "copper": "n. 铜 | 구리는",
+     "widely": "adv. 广泛地 | 널리",
+     "used": "v. 使用（过去分词）| 쓰인다",
+     "electrical": "adj. 电的 | 전기",
+     "wiring": "n. 布线 | 배선에",
+     "conducts": "v. 传导 | 전도하기",
+     "electricity": "n. 电 | 전기를",
+     "well": "adv. 好 | 잘"
+    },
+    "kg": {
+     "구리는": "铜 + 는",
+     "전기를": "电气 + 를",
+     "잘": "好好地",
+     "전도하기": "传导 + 하기",
+     "때문에": "因为",
+     "전기": "电气",
+     "배선에": "配线 + 에",
+     "널리": "广泛地",
+     "쓰인다": "쓰이다"
+    },
+    "gram": [
+     {
+      "t": "be used in / for",
+      "d": "be used in + 领域/产品；be used for + 用途/doing。",
+      "ex": [
+       {
+        "en": "Silver is used in jewellery.",
+        "zh": "银用于首饰。",
+        "ko": "은은 장신구에 쓰인다."
+       },
+       {
+        "en": "This knife is used for cutting bread.",
+        "zh": "这把刀用来切面包。",
+        "ko": "이 칼은 빵을 자르는 데 쓰인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The pot is made of copper.",
+    "src": "",
+    "zh": "这口锅是铜做的。",
+    "ko": "그 냄비는 구리로 만들어졌다.",
+    "g": {
+     "pot": "n. 锅 | 냄비는",
+     "made": "v. 制成（过去分词）| 만들어졌다",
+     "copper": "n. 铜 | 구리로"
+    },
+    "kg": {
+     "그": "那个",
+     "냄비는": "锅 + 는",
+     "구리로": "铜 + 로",
+     "만들어졌다": "被制造 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "copper wire",
+    "zh": "铜线",
+    "ko": "구리선"
+   }
+  ]
+ },
+ {
+  "w": "treasure",
+  "ipa": "/ˈtreʒə(r)/",
+  "pos": "n./v.",
+  "zh": "财宝；珍宝；珍品；宝贝；珍惜；珍藏",
+  "ko": "보물；귀중품；소중한 사람；소중히 여기다",
+  "kor": "bomul",
+  "mn": {
+   "r": "希腊语 thesauros“宝库”",
+   "d": "buried treasure 埋藏的宝藏；national treasure 国宝；treasure hunt 寻宝游戏；treasure memories 珍藏回忆；treasury 国库。",
+   "fam": [
+    "riches 财富",
+    "valuables 贵重物品",
+    "cherish 珍惜"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I will always treasure the memories of our summers by the sea.",
+    "src": "雅思风格",
+    "zh": "我将永远珍藏我们在海边度过的夏日回忆。",
+    "ko": "나는 바닷가에서 보낸 우리의 여름 추억을 언제나 소중히 간직할 것이다.",
+    "g": {
+     "always": "adv. 永远 | 언제나",
+     "treasure": "v. 珍藏 | 소중히 간직할",
+     "memories": "n. 回忆（复数）| 추억을",
+     "our": "pron. 我们的 | 우리의",
+     "summers": "n. 夏天（复数）| 여름",
+     "sea": "n. 海 | 바닷가에서"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "바닷가에서": "海边 + 에서",
+     "보낸": "度过的",
+     "우리의": "我们 + 의",
+     "여름": "夏天",
+     "추억을": "追忆 + 을",
+     "언제나": "总是",
+     "소중히": "珍贵地",
+     "간직할": "珍藏 + 할",
+     "것이다": "将会"
+    },
+    "gram": [
+     {
+      "t": "treasure / cherish",
+      "d": "treasure/cherish sth = 珍惜、珍藏（回忆、友谊等）。",
+      "ex": [
+       {
+        "en": "I cherish our friendship.",
+        "zh": "我珍惜我们的友谊。",
+        "ko": "나는 우리의 우정을 소중히 여긴다."
+       },
+       {
+        "en": "The temple is a national treasure.",
+        "zh": "这座寺庙是国宝。",
+        "ko": "그 사찰은 국보다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "They found buried treasure.",
+    "src": "",
+    "zh": "他们发现了埋藏的宝藏。",
+    "ko": "그들은 묻힌 보물을 찾았다.",
+    "g": {
+     "found": "v. 发现（find 过去式）| 찾았다",
+     "buried": "adj. 埋藏的 | 묻힌",
+     "treasure": "n. 宝藏 | 보물을"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "묻힌": "被埋的",
+     "보물을": "宝物 + 을",
+     "찾았다": "찾다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "national treasure",
+    "zh": "国宝",
+    "ko": "국보"
+   },
+   {
+    "en": "treasure hunt",
+    "zh": "寻宝游戏",
+    "ko": "보물찾기"
+   }
+  ]
+ },
+ {
+  "w": "wealth",
+  "ipa": "/welθ/",
+  "pos": "n.",
+  "zh": "财富；富有；大量；丰富",
+  "ko": "부；재산；풍부함；다량",
+  "kor": "bu",
+  "mn": {
+   "r": "well 好 + -th（同 health）",
+   "d": "accumulate wealth 积累财富；the distribution of wealth 财富分配；a wealth of 大量的；wealthy 富有的。",
+   "fam": [
+    "riches 财富",
+    "fortune 财产",
+    "poverty 贫穷"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The gap in wealth between the rich and the poor continues to grow.",
+    "src": "雅思风格",
+    "zh": "贫富之间的财富差距持续扩大。",
+    "ko": "부자와 가난한 사람 사이의 빈부 격차는 계속 커지고 있다.",
+    "g": {
+     "gap": "n. 差距 | 격차는",
+     "wealth": "n. 财富 | 빈부",
+     "between": "prep. 在……之间 | 사이의",
+     "rich": "n. 富人（the rich）| 부자와",
+     "poor": "n. 穷人（the poor）| 가난한 사람",
+     "continues": "v. 继续 | 계속",
+     "grow": "v. 增长 | 커지고 있다"
+    },
+    "kg": {
+     "부자와": "富者 + 와",
+     "가난한": "贫穷的",
+     "사람": "人",
+     "사이의": "之间 + 의",
+     "빈부": "贫富",
+     "격차는": "格差 + 는",
+     "계속": "继续",
+     "커지고": "变大 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "a wealth of",
+      "d": "a wealth of + n. = 大量的、丰富的（褒义）。",
+      "ex": [
+       {
+        "en": "She has a wealth of experience.",
+        "zh": "她经验丰富。",
+        "ko": "그녀는 경험이 풍부하다."
+       },
+       {
+        "en": "The website offers a wealth of information.",
+        "zh": "该网站提供大量信息。",
+        "ko": "그 웹사이트는 풍부한 정보를 제공한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "Health is better than wealth.",
+    "src": "",
+    "zh": "健康胜于财富。",
+    "ko": "건강이 재산보다 낫다.",
+    "g": {
+     "health": "n. 健康 | 건강이",
+     "better": "adj. 更好的 | 낫다",
+     "wealth": "n. 财富 | 재산보다"
+    },
+    "kg": {
+     "건강이": "健康 + 이",
+     "재산보다": "财产 + 보다",
+     "낫다": "更好"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_boda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a wealth of",
+    "zh": "大量的",
+    "ko": "풍부한"
+   },
+   {
+    "en": "distribution of wealth",
+    "zh": "财富分配",
+    "ko": "부의 분배"
+   }
+  ]
+ },
+ {
+  "w": "estate",
+  "ipa": "/ɪˈsteɪt/",
+  "pos": "n.",
+  "zh": "地产；庄园；遗产；（英）住宅区；工业区",
+  "ko": "사유지；장원；유산；주택 단지；공업 단지",
+  "kor": "yusan",
+  "mn": {
+   "r": "古法语 estat“状态”（同 state）",
+   "d": "real estate 房地产；estate agent 房产中介；housing estate 住宅区；industrial estate 工业区；leave one's estate to 把遗产留给。",
+   "fam": [
+    "property 财产",
+    "land 土地",
+    "inheritance 遗产"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She left her entire estate to a charity that helps homeless animals.",
+    "src": "雅思风格",
+    "zh": "她把全部遗产留给了一家救助流浪动物的慈善机构。",
+    "ko": "그녀는 전 재산을 유기 동물을 돕는 자선 단체에 남겼다.",
+    "g": {
+     "left": "v. 留下（leave 过去式）| 남겼다",
+     "entire": "adj. 全部的 | 전",
+     "estate": "n. 遗产 | 재산을",
+     "charity": "n. 慈善机构 | 자선 단체에",
+     "helps": "v. 帮助 | 돕는",
+     "homeless": "adj. 无家可归的 | 유기",
+     "animals": "n. 动物（复数）| 동물을"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "전": "全",
+     "재산을": "财产 + 을",
+     "유기": "遗弃",
+     "동물을": "动物 + 을",
+     "돕는": "돕다 + 는",
+     "자선": "慈善",
+     "단체에": "团体 + 에",
+     "남겼다": "남기다 过去式"
+    },
+    "gram": [
+     {
+      "t": "leave sth to sb",
+      "d": "leave sth to sb = 把某物遗赠给某人。",
+      "ex": [
+       {
+        "en": "He left his house to his son.",
+        "zh": "他把房子留给了儿子。",
+        "ko": "그는 집을 아들에게 물려주었다."
+       },
+       {
+        "en": "She works in real estate.",
+        "zh": "她从事房地产业。",
+        "ko": "그녀는 부동산업에 종사한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They own a large country estate.",
+    "src": "",
+    "zh": "他们拥有一座大庄园。",
+    "ko": "그들은 큰 시골 장원을 소유하고 있다.",
+    "g": {
+     "own": "v. 拥有 | 소유하고 있다",
+     "large": "adj. 大的 | 큰",
+     "country": "n. 乡村 | 시골",
+     "estate": "n. 庄园 | 장원을"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "큰": "大的",
+     "시골": "乡下",
+     "장원을": "庄园 + 을",
+     "소유하고": "所有 + 하고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "real estate",
+    "zh": "房地产",
+    "ko": "부동산"
+   },
+   {
+    "en": "housing estate",
+    "zh": "住宅区",
+    "ko": "주택 단지"
+   }
+  ]
+ },
+ {
+  "w": "possess",
+  "ipa": "/pəˈzes/",
+  "pos": "v.",
+  "zh": "拥有；具有；（情绪）控制；（鬼）附身",
+  "ko": "소유하다；지니다；（감정이）사로잡다；홀리다",
+  "kor": "soyu",
+  "mn": {
+   "r": "拉丁语 potis 能 + sedere 坐（坐拥）",
+   "d": "possess a skill 具备技能；possess a weapon 持有武器；What possessed you to...? 你怎么会想到……？；possession 拥有、财物；possessive 占有欲强的。",
+   "fam": [
+    "own 拥有",
+    "have 有",
+    "lack 缺乏"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Good leaders possess the ability to inspire and motivate others.",
+    "src": "雅思风格",
+    "zh": "优秀的领导者具有激励和鼓舞他人的能力。",
+    "ko": "훌륭한 지도자는 다른 사람들에게 영감을 주고 동기를 부여하는 능력을 지니고 있다.",
+    "g": {
+     "good": "adj. 优秀的 | 훌륭한",
+     "leaders": "n. 领导者（复数）| 지도자는",
+     "possess": "v. 具有 | 지니고 있다",
+     "ability": "n. 能力 | 능력을",
+     "inspire": "v. 鼓舞 | 영감을 주고",
+     "motivate": "v. 激励 | 동기를 부여하는",
+     "others": "pron. 他人 | 다른 사람들에게"
+    },
+    "kg": {
+     "훌륭한": "优秀的",
+     "지도자는": "指导者 + 는",
+     "다른": "别的",
+     "사람들에게": "人们 + 에게",
+     "영감을": "灵感 + 을",
+     "주고": "주다 + 고",
+     "동기를": "动机 + 를",
+     "부여하는": "赋予 + 하는",
+     "능력을": "能力 + 을",
+     "지니고": "具有 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "possess 不用进行时",
+      "d": "possess/own/belong 是状态动词，一般不用进行时。",
+      "ex": [
+       {
+        "en": "He possesses great talent.",
+        "zh": "他拥有过人的天赋。",
+        "ko": "그는 뛰어난 재능을 지니고 있다."
+       },
+       {
+        "en": "What possessed you to do that?",
+        "zh": "你怎么会做那种事？",
+        "ko": "대체 왜 그런 짓을 했어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "He possesses two houses.",
+    "src": "",
+    "zh": "他拥有两套房子。",
+    "ko": "그는 집을 두 채 소유하고 있다.",
+    "g": {
+     "possesses": "v. 拥有 | 소유하고 있다",
+     "two": "num. 两 | 두",
+     "houses": "n. 房子（复数）| 집을"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "집을": "房子 + 을",
+     "두": "两",
+     "채": "栋",
+     "소유하고": "所有 + 하고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "possess a skill",
+    "zh": "具备技能",
+    "ko": "기술을 지니다"
+   }
+  ]
+ },
+ {
+  "w": "legacy",
+  "ipa": "/ˈleɡəsi/",
+  "pos": "n.",
+  "zh": "遗产；遗赠；遗留问题；后果",
+  "ko": "유산；유물；남겨진 영향",
+  "kor": "yusan",
+  "mn": {
+   "r": "拉丁语 legatum“遗赠”",
+   "d": "leave a legacy 留下遗产/影响；cultural legacy 文化遗产；the legacy of war 战争的遗留问题；legacy system 遗留系统。",
+   "fam": [
+    "inheritance 遗产",
+    "heritage 传统",
+    "consequence 后果"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Olympic Games left a lasting legacy of sports facilities for the city.",
+    "src": "雅思风格",
+    "zh": "奥运会给该市留下了持久的体育设施遗产。",
+    "ko": "올림픽은 그 도시에 오래도록 남을 체육 시설이라는 유산을 남겼다.",
+    "g": {
+     "olympic": "adj. 奥运的 | 올림픽은",
+     "games": "n. 运动会 | 올림픽",
+     "left": "v. 留下（leave 过去式）| 남겼다",
+     "lasting": "adj. 持久的 | 오래도록 남을",
+     "legacy": "n. 遗产 | 유산을",
+     "sports": "n. 体育 | 체육",
+     "facilities": "n. 设施（复数）| 시설이라는",
+     "city": "n. 城市 | 도시에"
+    },
+    "kg": {
+     "올림픽은": "奥运 + 은",
+     "그": "那个",
+     "도시에": "都市 + 에",
+     "오래도록": "长久地",
+     "남을": "留下 + 을",
+     "체육": "体育",
+     "시설이라는": "设施 + 이라는",
+     "유산을": "遗产 + 을",
+     "남겼다": "남기다 过去式"
+    },
+    "gram": [
+     {
+      "t": "leave a legacy",
+      "d": "leave a legacy = 留下遗产/深远影响（褒贬皆可）。",
+      "ex": [
+       {
+        "en": "The war left a legacy of hatred.",
+        "zh": "战争留下了仇恨。",
+        "ko": "전쟁은 증오라는 유산을 남겼다."
+       },
+       {
+        "en": "Her legacy lives on.",
+        "zh": "她的影响延续至今。",
+        "ko": "그녀의 유산은 계속 이어지고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "His music is his legacy.",
+    "src": "",
+    "zh": "他的音乐就是他的遗产。",
+    "ko": "그의 음악이 그의 유산이다.",
+    "g": {
+     "his": "pron. 他的 | 그의",
+     "music": "n. 音乐 | 음악이",
+     "legacy": "n. 遗产 | 유산이다"
+    },
+    "kg": {
+     "그의": "他 + 의",
+     "음악이": "音乐 + 이",
+     "유산이다": "遗产 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "leave a legacy",
+    "zh": "留下遗产",
+    "ko": "유산을 남기다"
+   },
+   {
+    "en": "cultural legacy",
+    "zh": "文化遗产",
+    "ko": "문화 유산"
+   }
+  ]
+ },
+ {
+  "w": "descend",
+  "ipa": "/dɪˈsend/",
+  "pos": "v.",
+  "zh": "下降；下来；传下；（be descended from）是……的后裔；突然来访",
+  "ko": "내려가다；하강하다；전해지다；후손이다；들이닥치다",
+  "kor": "naeryeoga",
+  "mn": {
+   "r": "拉丁语 de- 下 + scandere 爬",
+   "d": "descend the stairs 下楼梯；the plane began to descend 飞机开始下降；be descended from 是……的后代；descend on 突然造访；descendant 后代；descent 下降、血统。",
+   "fam": [
+    "go down 下去",
+    "drop 下降",
+    "ascend 上升"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The plane began to descend as we approached the airport.",
+    "src": "雅思风格",
+    "zh": "我们接近机场时，飞机开始下降。",
+    "ko": "공항에 가까워지자 비행기가 하강하기 시작했다.",
+    "g": {
+     "plane": "n. 飞机 | 비행기가",
+     "began": "v. 开始（begin 过去式）| 시작했다",
+     "descend": "v. 下降 | 하강하기",
+     "approached": "v. 接近（过去式）| 가까워지자",
+     "airport": "n. 机场 | 공항에"
+    },
+    "kg": {
+     "공항에": "机场 + 에",
+     "가까워지자": "变近 + 자",
+     "비행기가": "飞机 + 가",
+     "하강하기": "下降 + 하기",
+     "시작했다": "开始 + 했다"
+    },
+    "gram": [
+     {
+      "t": "be descended from",
+      "d": "be descended from = 是……的后裔。",
+      "ex": [
+       {
+        "en": "She is descended from a royal family.",
+        "zh": "她是王室后裔。",
+        "ko": "그녀는 왕족의 후손이다."
+       },
+       {
+        "en": "Relatives descended on us at Christmas.",
+        "zh": "圣诞节亲戚们突然都来了。",
+        "ko": "크리스마스에 친척들이 들이닥쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_sijak",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We descended the mountain slowly.",
+    "src": "",
+    "zh": "我们慢慢下山。",
+    "ko": "우리는 천천히 산을 내려왔다.",
+    "g": {
+     "descended": "v. 下（过去式）| 내려왔다",
+     "mountain": "n. 山 | 산을",
+     "slowly": "adv. 慢慢地 | 천천히"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "천천히": "慢慢",
+     "산을": "山 + 을",
+     "내려왔다": "下来 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be descended from",
+    "zh": "是……的后裔",
+    "ko": "~의 후손이다"
+   }
+  ]
+ },
+ {
+  "w": "worthy",
+  "ipa": "/ˈwɜːði/",
+  "pos": "adj.",
+  "zh": "值得的；配得上的；可敬的；有价值的",
+  "ko": "~할 만한；가치 있는；훌륭한",
+  "kor": "gachi",
+  "mn": {
+   "r": "worth 价值 + -y",
+   "d": "be worthy of 值得；a worthy cause 值得支持的事业；a worthy winner 实至名归的获胜者；trustworthy 值得信赖的；newsworthy 有新闻价值的。",
+   "fam": [
+    "deserving 应得的",
+    "admirable 可敬的",
+    "unworthy 不值得的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Raising money for children's hospitals is a very worthy cause.",
+    "src": "雅思风格",
+    "zh": "为儿童医院筹款是非常有意义的事业。",
+    "ko": "어린이 병원을 위해 모금하는 것은 매우 가치 있는 일이다.",
+    "g": {
+     "raising": "v. 筹集（动名词）| 모금하는",
+     "money": "n. 钱 | 모금",
+     "children's": "n. 儿童的 | 어린이",
+     "hospitals": "n. 医院（复数）| 병원을",
+     "very": "adv. 非常 | 매우",
+     "worthy": "adj. 值得的 | 가치 있는",
+     "cause": "n. 事业 | 일이다"
+    },
+    "kg": {
+     "어린이": "儿童",
+     "병원을": "病院 + 을",
+     "위해": "为了",
+     "모금하는": "募金 + 하는",
+     "것은": "事 + 은",
+     "매우": "非常",
+     "가치": "价值",
+     "있는": "有的",
+     "일이다": "事 + 이다"
+    },
+    "gram": [
+     {
+      "t": "be worthy of / be worth",
+      "d": "be worthy of + n. 值得……；be worth + doing/金额。",
+      "ex": [
+       {
+        "en": "His effort is worthy of praise.",
+        "zh": "他的努力值得表扬。",
+        "ko": "그의 노력은 칭찬받을 만하다."
+       },
+       {
+        "en": "The film is worth seeing.",
+        "zh": "这部电影值得看。",
+        "ko": "그 영화는 볼 만하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "She was a worthy winner.",
+    "src": "",
+    "zh": "她是实至名归的获胜者。",
+    "ko": "그녀는 우승할 자격이 충분했다.",
+    "g": {
+     "worthy": "adj. 配得上的 | 자격이 충분했다",
+     "winner": "n. 获胜者 | 우승할"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "우승할": "优胜 + 할",
+     "자격이": "资格 + 이",
+     "충분했다": "充分 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "worthy cause",
+    "zh": "值得支持的事业",
+    "ko": "가치 있는 대의"
+   },
+   {
+    "en": "be worthy of",
+    "zh": "值得",
+    "ko": "~할 가치가 있다"
+   }
+  ]
+ },
+ {
+  "w": "valuable",
+  "ipa": "/ˈvæljuəbl/",
+  "pos": "adj./n.",
+  "zh": "贵重的；有价值的；宝贵的；（valuables）贵重物品",
+  "ko": "귀중한；가치 있는；소중한；귀중품",
+  "kor": "gwijung",
+  "mn": {
+   "r": "value 价值 + -able",
+   "d": "valuable experience 宝贵经验；valuable jewellery 贵重首饰；keep your valuables safe 保管好贵重物品；invaluable 极宝贵的（非“无价值”）。",
+   "fam": [
+    "precious 珍贵的",
+    "useful 有用的",
+    "worthless 无价值的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My part-time job gave me valuable experience of working with customers.",
+    "src": "雅思风格",
+    "zh": "兼职让我获得了与顾客打交道的宝贵经验。",
+    "ko": "아르바이트를 통해 고객을 대하는 소중한 경험을 얻었다.",
+    "g": {
+     "my": "pron. 我的 | ~",
+     "part-time": "adj. 兼职的 | 아르바이트",
+     "job": "n. 工作 | 아르바이트를",
+     "gave": "v. 给（give 过去式）| 얻었다",
+     "valuable": "adj. 宝贵的 | 소중한",
+     "experience": "n. 经验 | 경험을",
+     "working": "v. 打交道（动名词）| 대하는",
+     "customers": "n. 顾客（复数）| 고객을"
+    },
+    "kg": {
+     "아르바이트를": "兼职 + 를",
+     "통해": "通过",
+     "고객을": "顾客 + 을",
+     "대하는": "对待的",
+     "소중한": "珍贵的",
+     "경험을": "经验 + 을",
+     "얻었다": "얻다 过去式"
+    },
+    "gram": [
+     {
+      "t": "valuable / invaluable",
+      "d": "valuable 有价值的；invaluable 极其宝贵的（不是“没价值”）；worthless 没价值的。",
+      "ex": [
+       {
+        "en": "Your help was invaluable.",
+        "zh": "你的帮助太宝贵了。",
+        "ko": "네 도움은 정말 값졌다."
+       },
+       {
+        "en": "Leave your valuables in the safe.",
+        "zh": "把贵重物品放保险箱里。",
+        "ko": "귀중품은 금고에 보관하세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "This ring is very valuable.",
+    "src": "",
+    "zh": "这枚戒指很贵重。",
+    "ko": "이 반지는 매우 귀중하다.",
+    "g": {
+     "ring": "n. 戒指 | 반지는",
+     "very": "adv. 很 | 매우",
+     "valuable": "adj. 贵重的 | 귀중하다"
+    },
+    "kg": {
+     "이": "这个",
+     "반지는": "戒指 + 는",
+     "매우": "非常",
+     "귀중하다": "贵重"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "valuable experience",
+    "zh": "宝贵经验",
+    "ko": "소중한 경험"
+   },
+   {
+    "en": "valuables",
+    "zh": "贵重物品",
+    "ko": "귀중품"
+   }
+  ]
+ },
+ {
+  "w": "cheap",
+  "ipa": "/tʃiːp/",
+  "pos": "adj./adv.",
+  "zh": "便宜的；廉价的；劣质的；小气的；便宜地",
+  "ko": "싼；값싼；질 낮은；인색한；싸게",
+  "kor": "ssan",
+  "mn": {
+   "r": "古英语 cēap“交易”",
+   "d": "cheap flights 廉价航班；cheap and cheerful 便宜实惠；on the cheap 廉价地；cheap labour 廉价劳动力；Talk is cheap. 光说不练。",
+   "fam": [
+    "inexpensive 不贵的",
+    "low-cost 低成本的",
+    "expensive 贵的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Cheap clothes often fall apart after a few washes, so they are not good value.",
+    "src": "雅思风格",
+    "zh": "便宜的衣服洗几次就坏，所以并不划算。",
+    "ko": "싼 옷은 몇 번 빨면 금방 해져서 결코 싸게 산 게 아니다.",
+    "g": {
+     "cheap": "adj. 便宜的 | 싼",
+     "clothes": "n. 衣服 | 옷은",
+     "often": "adv. 经常 | 금방",
+     "fall": "v. 散开（fall apart 破碎）| 해져서",
+     "apart": "adv. 分开 | 해져서",
+     "few": "adj. 几个 | 몇",
+     "washes": "n. 洗涤（复数）| 번 빨면",
+     "good": "adj. 好的 | ~",
+     "value": "n. 价值（good value 划算）| 싸게 산 게 아니다"
+    },
+    "kg": {
+     "싼": "便宜的",
+     "옷은": "衣服 + 은",
+     "몇": "几",
+     "번": "次",
+     "빨면": "洗 + 면",
+     "금방": "马上",
+     "해져서": "破 + 어서",
+     "결코": "决不",
+     "싸게": "便宜地",
+     "산": "买的",
+     "게": "것이",
+     "아니다": "不是"
+    },
+    "gram": [
+     {
+      "t": "cheap vs good value",
+      "d": "cheap 便宜（可能劣质）；good value (for money) 物有所值。",
+      "ex": [
+       {
+        "en": "The meal was good value.",
+        "zh": "这顿饭很划算。",
+        "ko": "그 식사는 가성비가 좋았다."
+       },
+       {
+        "en": "Talk is cheap.",
+        "zh": "光说不练是没用的。",
+        "ko": "말은 쉽다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "eoseo",
+     "hamnida",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "This shop is really cheap.",
+    "src": "",
+    "zh": "这家店真便宜。",
+    "ko": "이 가게는 정말 싸다.",
+    "g": {
+     "shop": "n. 商店 | 가게는",
+     "really": "adv. 真 | 정말",
+     "cheap": "adj. 便宜的 | 싸다"
+    },
+    "kg": {
+     "이": "这个",
+     "가게는": "店 + 는",
+     "정말": "真",
+     "싸다": "便宜"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cheap labour",
+    "zh": "廉价劳动力",
+    "ko": "값싼 노동력"
+   },
+   {
+    "en": "on the cheap",
+    "zh": "廉价地",
+    "ko": "싸게"
+   }
+  ]
+ }
+]
