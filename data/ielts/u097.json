@@ -1,0 +1,2684 @@
+[
+ {
+  "w": "deprive",
+  "ipa": "/dɪˈpraɪv/",
+  "pos": "v.",
+  "zh": "剥夺；使丧失；使不能享有",
+  "ko": "빼앗다；박탈하다；~을 못 누리게 하다",
+  "kor": "bakthal",
+  "mn": {
+   "r": "拉丁语 de- 完全 + privare 夺走（同 private）",
+   "d": "deprive sb of sth 剥夺某人某物；sleep-deprived 睡眠不足的；deprived areas 贫困地区；deprivation 剥夺、匮乏。",
+   "fam": [
+    "strip 剥夺",
+    "rob 抢夺",
+    "provide 提供"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children who are deprived of sleep often find it hard to concentrate at school.",
+    "src": "雅思风格",
+    "zh": "睡眠不足的孩子在学校往往难以集中注意力。",
+    "ko": "잠이 부족한 아이들은 학교에서 집중하기 어려워하는 경우가 많다.",
+    "g": {
+     "children": "n. 儿童 | 아이들은",
+     "deprived": "v. 剥夺（be deprived of 缺乏）| 부족한",
+     "sleep": "n. 睡眠 | 잠이",
+     "often": "adv. 往往 | 경우가 많다",
+     "find": "v. 发觉 | 어려워하는",
+     "hard": "adj. 困难的 | 어려워하는",
+     "concentrate": "v. 集中注意力 | 집중하기",
+     "school": "n. 学校 | 학교에서"
+    },
+    "kg": {
+     "잠이": "睡眠 + 이",
+     "부족한": "不足的",
+     "아이들은": "孩子们 + 은",
+     "학교에서": "学校 + 에서",
+     "집중하기": "集中 + 하기",
+     "어려워하는": "觉得难的",
+     "경우가": "情况 + 가",
+     "많다": "多"
+    },
+    "gram": [
+     {
+      "t": "deprive sb of sth",
+      "d": "deprive/rob/strip sb of sth = 剥夺某人的……（of 引出被夺之物）。",
+      "ex": [
+       {
+        "en": "Prisoners are deprived of their freedom.",
+        "zh": "囚犯被剥夺了自由。",
+        "ko": "수감자는 자유를 박탈당한다."
+       },
+       {
+        "en": "She grew up in a deprived area.",
+        "zh": "她在贫困地区长大。",
+        "ko": "그녀는 낙후된 지역에서 자랐다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_swipda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I feel sleep-deprived.",
+    "src": "",
+    "zh": "我觉得睡眠不足。",
+    "ko": "나는 잠이 모자라다.",
+    "g": {
+     "feel": "v. 感觉 | ~",
+     "sleep-deprived": "adj. 睡眠不足的 | 잠이 모자라다"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "잠이": "睡眠 + 이",
+     "모자라다": "不够"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "deprive sb of",
+    "zh": "剥夺某人",
+    "ko": "~에게서 ~을 빼앗다"
+   },
+   {
+    "en": "deprived area",
+    "zh": "贫困地区",
+    "ko": "낙후 지역"
+   }
+  ]
+ },
+ {
+  "w": "seize",
+  "ipa": "/siːz/",
+  "pos": "v.",
+  "zh": "抓住；夺取；没收；（突然）侵袭；把握（机会）",
+  "ko": "붙잡다；장악하다；압수하다；（감정이）엄습하다；（기회를）잡다",
+  "kor": "japda",
+  "mn": {
+   "r": "古法语 seisir“占有”",
+   "d": "seize the opportunity 抓住机会；seize power 夺取政权；seize control of 控制；Police seized drugs. 警方缴获了毒品；seize up （机器）卡住；seizure 没收、癫痫发作。",
+   "fam": [
+    "grab 抓",
+    "capture 夺取",
+    "release 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She seized the opportunity to study in Seoul when her company offered it.",
+    "src": "雅思风格",
+    "zh": "公司提供去首尔学习的机会时，她立刻抓住了。",
+    "ko": "회사가 서울 연수 기회를 제안하자 그녀는 그 기회를 붙잡았다.",
+    "g": {
+     "seized": "v. 抓住（过去式）| 붙잡았다",
+     "opportunity": "n. 机会 | 기회를",
+     "study": "v. 学习 | 연수",
+     "seoul": "n. 首尔 | 서울",
+     "company": "n. 公司 | 회사가",
+     "offered": "v. 提供（过去式）| 제안하자"
+    },
+    "kg": {
+     "회사가": "会社 + 가",
+     "서울": "首尔",
+     "연수": "研修",
+     "기회를": "机会 + 를",
+     "제안하자": "提案 + 하자",
+     "그녀는": "她 + 는",
+     "그": "那个",
+     "붙잡았다": "抓住了"
+    },
+    "gram": [
+     {
+      "t": "seize the opportunity",
+      "d": "seize/grab the opportunity/chance (to do) = 抓住机会（做……）。",
+      "ex": [
+       {
+        "en": "Seize the day!",
+        "zh": "把握今天！",
+        "ko": "오늘을 잡아라!"
+       },
+       {
+        "en": "Police seized two tonnes of drugs.",
+        "zh": "警方缴获两吨毒品。",
+        "ko": "경찰은 마약 2톤을 압수했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The army seized power.",
+    "src": "",
+    "zh": "军队夺取了政权。",
+    "ko": "군부가 정권을 장악했다.",
+    "g": {
+     "army": "n. 军队 | 군부가",
+     "seized": "v. 夺取（过去式）| 장악했다",
+     "power": "n. 政权 | 정권을"
+    },
+    "kg": {
+     "군부가": "军部 + 가",
+     "정권을": "政权 + 을",
+     "장악했다": "掌握 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "seize the opportunity",
+    "zh": "抓住机会",
+    "ko": "기회를 잡다"
+   },
+   {
+    "en": "seize power",
+    "zh": "夺取政权",
+    "ko": "정권을 장악하다"
+   }
+  ]
+ },
+ {
+  "w": "pursue",
+  "ipa": "/pəˈsjuː/",
+  "pos": "v.",
+  "zh": "追求；从事；继续；追赶；追捕",
+  "ko": "추구하다；종사하다；계속하다；뒤쫓다；추적하다",
+  "kor": "chugu",
+  "mn": {
+   "r": "古法语 poursuir（拉丁 pro- + sequi 跟随）",
+   "d": "pursue a career 从事某职业；pursue a goal 追求目标；pursue one's dreams 追逐梦想；pursue a matter 追究某事；pursuit 追求；in pursuit of 追求、追捕。",
+   "fam": [
+    "chase 追赶",
+    "follow 追随",
+    "abandon 放弃"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After graduating, she decided to pursue a career in environmental law.",
+    "src": "雅思风格",
+    "zh": "毕业后，她决定从事环境法方面的工作。",
+    "ko": "졸업 후 그녀는 환경법 분야에서 경력을 쌓기로 했다.",
+    "g": {
+     "graduating": "v. 毕业（动名词）| 졸업",
+     "decided": "v. 决定（过去式）| 했다",
+     "pursue": "v. 从事 | 쌓기로",
+     "career": "n. 职业 | 경력을",
+     "environmental": "adj. 环境的 | 환경",
+     "law": "n. 法律 | 법 분야에서"
+    },
+    "kg": {
+     "졸업": "毕业",
+     "후": "后",
+     "그녀는": "她 + 는",
+     "환경법": "环境法",
+     "분야에서": "分野 + 에서",
+     "경력을": "经历 + 을",
+     "쌓기로": "积累 + 기로",
+     "했다": "决定了"
+    },
+    "gram": [
+     {
+      "t": "in pursuit of",
+      "d": "in pursuit of sth = 追求……；在追赶……",
+      "ex": [
+       {
+        "en": "Many people move to cities in pursuit of work.",
+        "zh": "许多人为找工作迁往城市。",
+        "ko": "많은 사람들이 일자리를 찾아 도시로 이주한다."
+       },
+       {
+        "en": "Police pursued the car for miles.",
+        "zh": "警察追了那辆车好几英里。",
+        "ko": "경찰은 그 차를 몇 마일이나 추격했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giro_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Pursue your dreams.",
+    "src": "",
+    "zh": "追逐你的梦想。",
+    "ko": "꿈을 좇아라.",
+    "g": {
+     "pursue": "v. 追逐 | 좇아라",
+     "dreams": "n. 梦想（复数）| 꿈을"
+    },
+    "kg": {
+     "꿈을": "梦 + 을",
+     "좇아라": "追"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pursue a career",
+    "zh": "从事某职业",
+    "ko": "경력을 쌓다"
+   },
+   {
+    "en": "in pursuit of",
+    "zh": "追求",
+    "ko": "~을 추구하여"
+   }
+  ]
+ },
+ {
+  "w": "threat",
+  "ipa": "/θret/",
+  "pos": "n.",
+  "zh": "威胁；恐吓；凶兆；构成威胁的人或事",
+  "ko": "위협；협박；조짐；위협 요소",
+  "kor": "wihyeop",
+  "mn": {
+   "r": "古英语 þrēat“压迫”",
+   "d": "pose a threat to 对……构成威胁；under threat 受到威胁；death threat 死亡威胁；a serious threat 严重威胁；threaten 威胁；threatening 威胁性的。",
+   "fam": [
+    "danger 危险",
+    "menace 威胁",
+    "safety 安全"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Rising sea levels pose a serious threat to low-lying coastal cities.",
+    "src": "雅思风格",
+    "zh": "海平面上升对低洼沿海城市构成严重威胁。",
+    "ko": "해수면 상승은 저지대 해안 도시에 심각한 위협이 된다.",
+    "g": {
+     "rising": "adj. 上升的 | 상승은",
+     "sea": "n. 海 | 해수",
+     "levels": "n. 水平面（复数）| 면",
+     "pose": "v. 构成 | 된다",
+     "serious": "adj. 严重的 | 심각한",
+     "threat": "n. 威胁 | 위협이",
+     "low-lying": "adj. 低洼的 | 저지대",
+     "coastal": "adj. 沿海的 | 해안",
+     "cities": "n. 城市（复数）| 도시에"
+    },
+    "kg": {
+     "해수면": "海水面",
+     "상승은": "上升 + 은",
+     "저지대": "低地带",
+     "해안": "海岸",
+     "도시에": "都市 + 에",
+     "심각한": "深刻的",
+     "위협이": "威胁 + 이",
+     "된다": "成为"
+    },
+    "gram": [
+     {
+      "t": "pose a threat to",
+      "d": "pose a threat/risk/danger to sb/sth = 对……构成威胁。",
+      "ex": [
+       {
+        "en": "Plastic poses a threat to marine life.",
+        "zh": "塑料对海洋生物构成威胁。",
+        "ko": "플라스틱은 해양 생물에 위협이 된다."
+       },
+       {
+        "en": "Many species are under threat.",
+        "zh": "许多物种受到威胁。",
+        "ko": "많은 종이 위협받고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He made threats against her.",
+    "src": "",
+    "zh": "他威胁过她。",
+    "ko": "그는 그녀를 협박했다.",
+    "g": {
+     "made": "v. 做出（make 过去式）| 협박했다",
+     "threats": "n. 威胁（复数）| 협박",
+     "against": "prep. 针对 | 그녀를"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "그녀를": "她 + 를",
+     "협박했다": "胁迫 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pose a threat",
+    "zh": "构成威胁",
+    "ko": "위협이 되다"
+   },
+   {
+    "en": "under threat",
+    "zh": "受到威胁",
+    "ko": "위협받는"
+   }
+  ]
+ },
+ {
+  "w": "offend",
+  "ipa": "/əˈfend/",
+  "pos": "v.",
+  "zh": "冒犯；得罪；使不快；违反；犯罪",
+  "ko": "기분을 상하게 하다；불쾌하게 하다；위반하다；범죄를 저지르다",
+  "kor": "bulkwae",
+  "mn": {
+   "r": "拉丁语 ob- 对着 + fendere 打击",
+   "d": "be offended by 被……冒犯；offend sb 得罪某人；No offence. 无意冒犯；offender 罪犯；offence 罪行、冒犯；offensive 冒犯的、进攻。",
+   "fam": [
+    "insult 侮辱",
+    "upset 使不快",
+    "please 使高兴"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I'm sorry if my comment offended you; that wasn't my intention.",
+    "src": "雅思风格",
+    "zh": "如果我的话冒犯了你，我很抱歉，那不是我的本意。",
+    "ko": "내 말이 기분을 상하게 했다면 미안해 그럴 의도는 아니었어.",
+    "g": {
+     "sorry": "adj. 抱歉的 | 미안해",
+     "comment": "n. 评论 | 말이",
+     "offended": "v. 冒犯（过去式）| 기분을 상하게 했다면",
+     "intention": "n. 意图 | 의도는"
+    },
+    "kg": {
+     "내": "我的",
+     "말이": "话 + 이",
+     "기분을": "心情 + 을",
+     "상하게": "伤 + 게",
+     "했다면": "如果做了",
+     "미안해": "抱歉",
+     "그럴": "那样的",
+     "의도는": "意图 + 는",
+     "아니었어": "不是"
+    },
+    "gram": [
+     {
+      "t": "be offended by / at",
+      "d": "be offended by/at sth = 因……感到被冒犯。",
+      "ex": [
+       {
+        "en": "She was offended by his rude joke.",
+        "zh": "她被他粗鲁的玩笑冒犯了。",
+        "ko": "그녀는 그의 무례한 농담에 기분이 상했다."
+       },
+       {
+        "en": "No offence, but I disagree.",
+        "zh": "无意冒犯，但我不同意。",
+        "ko": "기분 나빠하지 마 근데 난 반대야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "myeon",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't be offended.",
+    "src": "",
+    "zh": "别生气。",
+    "ko": "기분 나빠하지 마.",
+    "g": {
+     "offended": "adj. 被冒犯的 | 기분 나빠하지"
+    },
+    "kg": {
+     "기분": "心情",
+     "나빠하지": "觉得不好 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be offended by",
+    "zh": "被……冒犯",
+    "ko": "~에 기분이 상하다"
+   },
+   {
+    "en": "no offence",
+    "zh": "无意冒犯",
+    "ko": "악의는 없어"
+   }
+  ]
+ },
+ {
+  "w": "aggressive",
+  "ipa": "/əˈɡresɪv/",
+  "pos": "adj.",
+  "zh": "好斗的；有攻击性的；积极进取的；（疾病）侵袭性的",
+  "ko": "공격적인；적극적인；（병이）진행이 빠른",
+  "kor": "gonggyeok",
+  "mn": {
+   "r": "拉丁语 ad- + gradi 走（向前冲）",
+   "d": "aggressive behaviour 攻击性行为；aggressive marketing 激进的营销；aggressive driver 路怒司机；aggression 侵略、攻击性；passive-aggressive 被动攻击型的。",
+   "fam": [
+    "hostile 敌对的",
+    "assertive 坚定自信的",
+    "peaceful 平和的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The company's aggressive marketing helped it grow quickly, but some customers found it annoying.",
+    "src": "雅思风格",
+    "zh": "这家公司激进的营销帮助它迅速成长，但一些顾客觉得很烦。",
+    "ko": "그 회사의 공격적인 마케팅은 빠른 성장에 도움이 됐지만 일부 고객은 짜증스러워했다.",
+    "g": {
+     "company's": "n. 公司的 | 회사의",
+     "aggressive": "adj. 激进的 | 공격적인",
+     "marketing": "n. 营销 | 마케팅은",
+     "helped": "v. 帮助（过去式）| 도움이 됐지만",
+     "grow": "v. 成长 | 성장에",
+     "quickly": "adv. 迅速地 | 빠른",
+     "customers": "n. 顾客（复数）| 고객은",
+     "annoying": "adj. 烦人的 | 짜증스러워했다"
+    },
+    "kg": {
+     "그": "那个",
+     "회사의": "会社 + 의",
+     "공격적인": "攻击的",
+     "마케팅은": "营销 + 은",
+     "빠른": "快的",
+     "성장에": "成长 + 에",
+     "도움이": "帮助 + 이",
+     "됐지만": "成为了但",
+     "일부": "一部",
+     "고객은": "顾客 + 은",
+     "짜증스러워했다": "觉得烦了"
+    },
+    "gram": [
+     {
+      "t": "find sth + adj.",
+      "d": "find sth/sb + 形容词 = 觉得……怎样。",
+      "ex": [
+       {
+        "en": "I found the book boring.",
+        "zh": "我觉得这本书很无聊。",
+        "ko": "나는 그 책이 지루했다."
+       },
+       {
+        "en": "That dog can be aggressive.",
+        "zh": "那条狗可能会咬人。",
+        "ko": "저 개는 공격적일 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Don't be so aggressive.",
+    "src": "",
+    "zh": "别这么咄咄逼人。",
+    "ko": "그렇게 공격적으로 굴지 마.",
+    "g": {
+     "aggressive": "adj. 咄咄逼人的 | 공격적으로"
+    },
+    "kg": {
+     "그렇게": "那样",
+     "공격적으로": "攻击的 + 으로",
+     "굴지": "表现 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "aggressive behaviour",
+    "zh": "攻击性行为",
+    "ko": "공격적 행동"
+   }
+  ]
+ },
+ {
+  "w": "invade",
+  "ipa": "/ɪnˈveɪd/",
+  "pos": "v.",
+  "zh": "侵略；侵入；侵犯；涌入；干扰",
+  "ko": "침략하다；침입하다；침해하다；몰려들다",
+  "kor": "chimnyak",
+  "mn": {
+   "r": "拉丁语 in- 进 + vadere 走",
+   "d": "invade a country 入侵一个国家；invade sb's privacy 侵犯某人隐私；Tourists invade the town every summer. 每年夏天游客涌入小镇；invasion 入侵；invasive 侵入性的。",
+   "fam": [
+    "occupy 占领",
+    "intrude 闯入",
+    "withdraw 撤退"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many celebrities complain that photographers invade their privacy.",
+    "src": "雅思风格",
+    "zh": "许多名人抱怨摄影师侵犯他们的隐私。",
+    "ko": "많은 유명인이 사진기자들이 사생활을 침해한다고 불평한다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "celebrities": "n. 名人（复数）| 유명인이",
+     "complain": "v. 抱怨 | 불평한다",
+     "photographers": "n. 摄影师（复数）| 사진기자들이",
+     "invade": "v. 侵犯 | 침해한다고",
+     "privacy": "n. 隐私 | 사생활을"
+    },
+    "kg": {
+     "많은": "多的",
+     "유명인이": "有名人 + 이",
+     "사진기자들이": "照片记者们 + 이",
+     "사생활을": "私生活 + 을",
+     "침해한다고": "侵害 + 한다고",
+     "불평한다": "不平 + 한다"
+    },
+    "gram": [
+     {
+      "t": "invade sb's privacy",
+      "d": "invade/intrude on sb's privacy = 侵犯某人隐私。",
+      "ex": [
+       {
+        "en": "Reading her diary was an invasion of privacy.",
+        "zh": "偷看她的日记是侵犯隐私。",
+        "ko": "그녀의 일기를 읽은 것은 사생활 침해였다."
+       },
+       {
+        "en": "The army invaded the country in 1939.",
+        "zh": "军队于 1939 年入侵该国。",
+        "ko": "군대는 1939년에 그 나라를 침략했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Weeds invaded the garden.",
+    "src": "",
+    "zh": "杂草蔓延到了花园里。",
+    "ko": "잡초가 정원을 뒤덮었다.",
+    "g": {
+     "weeds": "n. 杂草（复数）| 잡초가",
+     "invaded": "v. 侵入（过去式）| 뒤덮었다",
+     "garden": "n. 花园 | 정원을"
+    },
+    "kg": {
+     "잡초가": "杂草 + 가",
+     "정원을": "庭园 + 을",
+     "뒤덮었다": "覆盖了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "invade privacy",
+    "zh": "侵犯隐私",
+    "ko": "사생활을 침해하다"
+   }
+  ]
+ },
+ {
+  "w": "trespass",
+  "ipa": "/ˈtrespəs/",
+  "pos": "v./n.",
+  "zh": "擅自进入（私人领地）；侵犯；非法侵入",
+  "ko": "무단 침입하다；침해하다；무단 침입",
+  "kor": "mudan",
+  "mn": {
+   "r": "古法语 trespasser“越过”",
+   "d": "trespass on private land 擅闯私人土地；No trespassing. 禁止擅入；Trespassers will be prosecuted. 擅入者将被起诉；trespasser 擅入者。",
+   "fam": [
+    "intrude 闯入",
+    "encroach 侵占",
+    "respect 尊重"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The sign on the gate warned hikers not to trespass on the farmer's land.",
+    "src": "雅思风格",
+    "zh": "大门上的告示警告徒步者不要擅自进入农场主的土地。",
+    "ko": "문에 붙은 표지판은 등산객들에게 농부의 땅에 무단으로 들어가지 말라고 경고했다.",
+    "g": {
+     "sign": "n. 告示 | 표지판은",
+     "gate": "n. 大门 | 문에",
+     "warned": "v. 警告（过去式）| 경고했다",
+     "hikers": "n. 徒步者（复数）| 등산객들에게",
+     "trespass": "v. 擅自进入 | 무단으로 들어가지",
+     "farmer's": "n. 农场主的 | 농부의",
+     "land": "n. 土地 | 땅에"
+    },
+    "kg": {
+     "문에": "门 + 에",
+     "붙은": "贴着的",
+     "표지판은": "标志板 + 은",
+     "등산객들에게": "登山客们 + 에게",
+     "농부의": "农夫 + 의",
+     "땅에": "土地 + 에",
+     "무단으로": "无断 + 으로",
+     "들어가지": "进入 + 지",
+     "말라고": "别 + 라고",
+     "경고했다": "警告 + 했다"
+    },
+    "gram": [
+     {
+      "t": "trespass on",
+      "d": "trespass on/upon + 地方/权利/时间 = 擅入；侵占。",
+      "ex": [
+       {
+        "en": "I don't want to trespass on your time.",
+        "zh": "我不想占用你的时间。",
+        "ko": "당신의 시간을 빼앗고 싶지 않아요."
+       },
+       {
+        "en": "No trespassing.",
+        "zh": "禁止擅入。",
+        "ko": "무단 출입 금지."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_mara",
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "You are trespassing.",
+    "src": "",
+    "zh": "你擅闯私人领地了。",
+    "ko": "당신은 무단 침입 중이다.",
+    "g": {
+     "trespassing": "v. 擅闯（现在分词）| 무단 침입 중이다"
+    },
+    "kg": {
+     "당신은": "您 + 은",
+     "무단": "无断",
+     "침입": "侵入",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "no trespassing",
+    "zh": "禁止擅入",
+    "ko": "무단 출입 금지"
+   }
+  ]
+ },
+ {
+  "w": "intrude",
+  "ipa": "/ɪnˈtruːd/",
+  "pos": "v.",
+  "zh": "闯入；侵扰；打扰；干涉",
+  "ko": "침범하다；방해하다；끼어들다",
+  "kor": "bang hae",
+  "mn": {
+   "r": "拉丁语 in- + trudere 推（推进去）",
+   "d": "intrude on/upon 打扰、侵扰；intrude into 侵入；I hope I'm not intruding. 希望我没打扰你；intruder 入侵者；intrusion 侵扰；intrusive 侵扰的。",
+   "fam": [
+    "interrupt 打断",
+    "invade 侵入",
+    "leave alone 不打扰"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I don't want to intrude on your family time, so I'll call back tomorrow.",
+    "src": "雅思风格",
+    "zh": "我不想打扰你们的家庭时光，我明天再打来。",
+    "ko": "가족끼리의 시간을 방해하고 싶지 않으니 내일 다시 전화할게.",
+    "g": {
+     "want": "v. 想要 | 싶지 않으니",
+     "intrude": "v. 打扰 | 방해하고",
+     "family": "n. 家庭 | 가족끼리의",
+     "time": "n. 时间 | 시간을",
+     "call": "v. 打电话 | 전화할게",
+     "back": "adv. 回 | 다시",
+     "tomorrow": "adv. 明天 | 내일"
+    },
+    "kg": {
+     "가족끼리의": "家人之间 + 의",
+     "시간을": "时间 + 을",
+     "방해하고": "妨害 + 하고",
+     "싶지": "想 + 지",
+     "않으니": "不 + 니",
+     "내일": "明天",
+     "다시": "再",
+     "전화할게": "打电话"
+    },
+    "gram": [
+     {
+      "t": "intrude on",
+      "d": "intrude on/upon sb/sth = 打扰、侵扰。",
+      "ex": [
+       {
+        "en": "Sorry to intrude, but there's a call for you.",
+        "zh": "抱歉打扰，有你的电话。",
+        "ko": "방해해서 죄송하지만 전화 왔어요."
+       },
+       {
+        "en": "An intruder broke into the house.",
+        "zh": "有入侵者闯入了房子。",
+        "ko": "침입자가 집에 들어왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_sipda",
+     "ji_anta",
+     "nikka",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I hope I'm not intruding.",
+    "src": "",
+    "zh": "希望我没打扰你。",
+    "ko": "방해가 안 됐으면 좋겠네요.",
+    "g": {
+     "hope": "v. 希望 | 좋겠네요",
+     "intruding": "v. 打扰（现在分词）| 방해가"
+    },
+    "kg": {
+     "방해가": "妨害 + 가",
+     "안": "不",
+     "됐으면": "成为了的话",
+     "좋겠네요": "就好了"
+    },
+    "gram": [],
+    "kgr": [
+     "myeon",
+     "gess",
+     "an_mot",
+     "yo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "intrude on",
+    "zh": "打扰",
+    "ko": "~을 방해하다"
+   }
+  ]
+ },
+ {
+  "w": "violate",
+  "ipa": "/ˈvaɪəleɪt/",
+  "pos": "v.",
+  "zh": "违反；违背；侵犯；亵渎",
+  "ko": "위반하다；어기다；침해하다；모독하다",
+  "kor": "wiban",
+  "mn": {
+   "r": "拉丁语 violare“施暴”（同 violent）",
+   "d": "violate the law 违法；violate human rights 侵犯人权；violate an agreement 违反协议；violate privacy 侵犯隐私；violation 违反、侵犯。",
+   "fam": [
+    "break 违反",
+    "breach 违背",
+    "obey 遵守"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The company was fined for violating environmental regulations.",
+    "src": "雅思风格",
+    "zh": "该公司因违反环保法规被罚款。",
+    "ko": "그 회사는 환경 규정을 위반해서 벌금을 물었다.",
+    "g": {
+     "company": "n. 公司 | 회사는",
+     "fined": "v. 罚款（过去分词）| 벌금을 물었다",
+     "violating": "v. 违反（动名词）| 위반해서",
+     "environmental": "adj. 环境的 | 환경",
+     "regulations": "n. 法规（复数）| 규정을"
+    },
+    "kg": {
+     "그": "那个",
+     "회사는": "会社 + 는",
+     "환경": "环境",
+     "규정을": "规定 + 을",
+     "위반해서": "违反 + 해서",
+     "벌금을": "罚金 + 을",
+     "물었다": "缴了"
+    },
+    "gram": [
+     {
+      "t": "violate rights",
+      "d": "violate (human) rights = 侵犯（人）权；a violation of = 对……的违反/侵犯。",
+      "ex": [
+       {
+        "en": "This is a clear violation of the rules.",
+        "zh": "这明显违反了规定。",
+        "ko": "이것은 명백한 규칙 위반이다."
+       },
+       {
+        "en": "The policy violates basic rights.",
+        "zh": "该政策侵犯了基本权利。",
+        "ko": "그 정책은 기본권을 침해한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He violated the agreement.",
+    "src": "",
+    "zh": "他违反了协议。",
+    "ko": "그는 합의를 어겼다.",
+    "g": {
+     "violated": "v. 违反（过去式）| 어겼다",
+     "agreement": "n. 协议 | 합의를"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "합의를": "合意 + 를",
+     "어겼다": "违反了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "violate the law",
+    "zh": "违法",
+    "ko": "법을 위반하다"
+   },
+   {
+    "en": "violate human rights",
+    "zh": "侵犯人权",
+    "ko": "인권을 침해하다"
+   }
+  ]
+ },
+ {
+  "w": "attack",
+  "ipa": "/əˈtæk/",
+  "pos": "n./v.",
+  "zh": "攻击；袭击；抨击；（疾病）发作；进攻；攻击；抨击；（疾病）侵袭",
+  "ko": "공격；습격；비난；（병의）발작；공격하다；비난하다；（병이）침범하다",
+  "kor": "gonggyeok",
+  "mn": {
+   "r": "意大利语 attaccare“系上、开战”",
+   "d": "launch an attack 发起攻击；heart attack 心脏病发作；panic attack 惊恐发作；be under attack 受到攻击/抨击；attack sb for 因……抨击某人；attacker 袭击者。",
+   "fam": [
+    "assault 袭击",
+    "criticize 批评",
+    "defend 防守"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new policy has come under attack from teachers and parents alike.",
+    "src": "雅思风格",
+    "zh": "新政策受到了教师和家长的一致抨击。",
+    "ko": "새 정책은 교사와 학부모 모두로부터 비난을 받았다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "policy": "n. 政策 | 정책은",
+     "come": "v. 遭到（come under attack）| 받았다",
+     "attack": "n. 抨击 | 비난을",
+     "teachers": "n. 教师（复数）| 교사와",
+     "parents": "n. 家长 | 학부모",
+     "alike": "adv. 同样地 | 모두로부터"
+    },
+    "kg": {
+     "새": "新",
+     "정책은": "政策 + 은",
+     "교사와": "教师 + 와",
+     "학부모": "学父母（家长）",
+     "모두로부터": "全都 + 로부터",
+     "비난을": "非难 + 을",
+     "받았다": "받다 过去式"
+    },
+    "gram": [
+     {
+      "t": "come under attack",
+      "d": "come under attack/fire/criticism (from) = 受到……的攻击/批评。",
+      "ex": [
+       {
+        "en": "The plan came under fire from critics.",
+        "zh": "该计划遭到批评者的猛烈抨击。",
+        "ko": "그 계획은 비평가들의 집중 포화를 받았다."
+       },
+       {
+        "en": "He had a heart attack at 50.",
+        "zh": "他 50 岁时心脏病发作。",
+        "ko": "그는 50세에 심장마비를 겪었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The best defence is attack.",
+    "src": "",
+    "zh": "进攻是最好的防守。",
+    "ko": "최선의 방어는 공격이다.",
+    "g": {
+     "best": "adj. 最好的 | 최선의",
+     "defence": "n. 防守 | 방어는",
+     "attack": "n. 进攻 | 공격이다"
+    },
+    "kg": {
+     "최선의": "最善 + 의",
+     "방어는": "防御 + 는",
+     "공격이다": "攻击 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "heart attack",
+    "zh": "心脏病发作",
+    "ko": "심장마비"
+   },
+   {
+    "en": "under attack",
+    "zh": "受到攻击",
+    "ko": "공격을 받는"
+   }
+  ]
+ },
+ {
+  "w": "assault",
+  "ipa": "/əˈsɔːlt/",
+  "pos": "n./v.",
+  "zh": "袭击；殴打；人身侵犯；（军事）攻击；冲击；袭击；殴打",
+  "ko": "폭행；공격；습격；맹공；폭행하다；공격하다",
+  "kor": "pokhaeng",
+  "mn": {
+   "r": "拉丁语 ad- + saltare 跳（扑上去）",
+   "d": "physical assault 人身攻击；sexual assault 性侵犯；be charged with assault 被控殴打罪；launch an assault 发起攻击；an assault on the senses 对感官的冲击。",
+   "fam": [
+    "attack 攻击",
+    "battery 殴打",
+    "defence 防御"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The man was arrested and charged with assault after a fight outside a bar.",
+    "src": "雅思风格",
+    "zh": "该男子在酒吧外打架后被捕，并被控殴打罪。",
+    "ko": "그 남자는 술집 밖에서 싸움을 벌인 뒤 체포되어 폭행 혐의로 기소되었다.",
+    "g": {
+     "man": "n. 男子 | 남자는",
+     "arrested": "v. 逮捕（过去分词）| 체포되어",
+     "charged": "v. 指控（过去分词）| 기소되었다",
+     "assault": "n. 殴打 | 폭행",
+     "fight": "n. 打架 | 싸움을",
+     "outside": "prep. 在……外面 | 밖에서",
+     "bar": "n. 酒吧 | 술집"
+    },
+    "kg": {
+     "그": "那个",
+     "남자는": "男子 + 는",
+     "술집": "酒馆",
+     "밖에서": "外面 + 에서",
+     "싸움을": "打架 + 을",
+     "벌인": "展开的",
+     "뒤": "后",
+     "체포되어": "逮捕 + 되어",
+     "폭행": "暴行",
+     "혐의로": "嫌疑 + 로",
+     "기소되었다": "起诉 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "an assault on",
+      "d": "an assault on sb/sth = 对……的攻击/冲击（可比喻）。",
+      "ex": [
+       {
+        "en": "The market was an assault on the senses.",
+        "zh": "集市对感官是一场冲击。",
+        "ko": "그 시장은 감각을 압도했다."
+       },
+       {
+        "en": "Troops launched an assault on the city.",
+        "zh": "部队向城市发起进攻。",
+        "ko": "군대가 도시에 맹공을 퍼부었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "doeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She reported the assault to police.",
+    "src": "",
+    "zh": "她向警方报了案。",
+    "ko": "그녀는 경찰에 폭행을 신고했다.",
+    "g": {
+     "reported": "v. 报告（过去式）| 신고했다",
+     "assault": "n. 袭击 | 폭행을",
+     "police": "n. 警察 | 경찰에"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "경찰에": "警察 + 에",
+     "폭행을": "暴行 + 을",
+     "신고했다": "申告 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "charged with assault",
+    "zh": "被控殴打罪",
+    "ko": "폭행 혐의로 기소된"
+   }
+  ]
+ },
+ {
+  "w": "challenge",
+  "ipa": "/ˈtʃælɪndʒ/",
+  "pos": "n./v.",
+  "zh": "挑战；艰巨任务；质疑；挑战；向……挑战；质疑；考验",
+  "ko": "도전；과제；이의 제기；도전하다；이의를 제기하다；시험하다",
+  "kor": "dojeon",
+  "mn": {
+   "r": "古法语 chalenge“指控”",
+   "d": "face a challenge 面临挑战；rise to the challenge 迎接挑战；meet a challenge 应对挑战；challenge sb to do 激某人做；challenge an idea 质疑观点；challenging 有挑战性的。",
+   "fam": [
+    "difficulty 困难",
+    "test 考验",
+    "accept 接受"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Climate change is one of the greatest challenges facing humanity today.",
+    "src": "雅思风格",
+    "zh": "气候变化是当今人类面临的最大挑战之一。",
+    "ko": "기후 변화는 오늘날 인류가 직면한 가장 큰 과제 중 하나다.",
+    "g": {
+     "climate": "n. 气候 | 기후",
+     "change": "n. 变化 | 변화는",
+     "greatest": "adj. 最大的 | 가장 큰",
+     "challenges": "n. 挑战（复数）| 과제",
+     "facing": "v. 面临（现在分词）| 직면한",
+     "humanity": "n. 人类 | 인류가",
+     "today": "adv. 如今 | 오늘날"
+    },
+    "kg": {
+     "기후": "气候",
+     "변화는": "变化 + 는",
+     "오늘날": "如今",
+     "인류가": "人类 + 가",
+     "직면한": "直面的",
+     "가장": "最",
+     "큰": "大的",
+     "과제": "课题",
+     "중": "中",
+     "하나다": "一个 + 다"
+    },
+    "gram": [
+     {
+      "t": "rise to the challenge",
+      "d": "rise to the challenge/occasion = 勇于迎接挑战、不负众望。",
+      "ex": [
+       {
+        "en": "The team rose to the challenge.",
+        "zh": "团队迎难而上。",
+        "ko": "팀은 도전에 잘 대응했다."
+       },
+       {
+        "en": "She challenged me to a game of chess.",
+        "zh": "她向我挑战下一盘棋。",
+        "ko": "그녀는 나에게 체스 한 판을 겨루자고 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I love a challenge.",
+    "src": "",
+    "zh": "我喜欢挑战。",
+    "ko": "나는 도전을 좋아한다.",
+    "g": {
+     "love": "v. 喜爱 | 좋아한다",
+     "challenge": "n. 挑战 | 도전을"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "도전을": "挑战 + 을",
+     "좋아한다": "喜欢"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "face a challenge",
+    "zh": "面临挑战",
+    "ko": "도전에 직면하다"
+   },
+   {
+    "en": "rise to the challenge",
+    "zh": "迎接挑战",
+    "ko": "도전에 맞서다"
+   }
+  ]
+ },
+ {
+  "w": "siege",
+  "ipa": "/siːdʒ/",
+  "pos": "n.",
+  "zh": "围困；围攻；包围；（警察的）围捕",
+  "ko": "포위；포위 공격；（경찰의）포위 작전",
+  "kor": "powi",
+  "mn": {
+   "r": "古法语 sege“座位”（军队驻扎不动）",
+   "d": "under siege 被围困；lay siege to 围攻；siege mentality 被围心态（总觉得被敌视）；a ten-day siege 长达十天的围困。",
+   "fam": [
+    "blockade 封锁",
+    "encirclement 包围",
+    "release 解围"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The castle remained under siege for six months before its defenders finally surrendered.",
+    "src": "雅思风格",
+    "zh": "城堡被围困了六个月，守军最终投降。",
+    "ko": "그 성은 6개월 동안 포위되었다가 수비군이 마침내 항복했다.",
+    "g": {
+     "castle": "n. 城堡 | 성은",
+     "remained": "v. 保持（过去式）| 되었다가",
+     "siege": "n. 围困（under siege）| 포위",
+     "six": "num. 六 | 6",
+     "months": "n. 月（复数）| 개월 동안",
+     "defenders": "n. 守军（复数）| 수비군이",
+     "finally": "adv. 最终 | 마침내",
+     "surrendered": "v. 投降（过去式）| 항복했다"
+    },
+    "kg": {
+     "그": "那个",
+     "성은": "城 + 은",
+     "6개월": "6个月",
+     "동안": "期间",
+     "포위되었다가": "包围 + 되었다가",
+     "수비군이": "守备军 + 이",
+     "마침내": "终于",
+     "항복했다": "降伏 + 했다"
+    },
+    "gram": [
+     {
+      "t": "under siege",
+      "d": "be under siege = 被围困；比喻“受到猛烈攻击/压力”。",
+      "ex": [
+       {
+        "en": "The minister is under siege from the press.",
+        "zh": "部长正受到媒体围攻。",
+        "ko": "장관은 언론의 집중 공세를 받고 있다."
+       },
+       {
+        "en": "The army laid siege to the city.",
+        "zh": "军队围攻了城市。",
+        "ko": "군대가 그 도시를 포위 공격했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "daga",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The siege ended peacefully.",
+    "src": "",
+    "zh": "围困和平结束了。",
+    "ko": "포위 작전은 평화롭게 끝났다.",
+    "g": {
+     "siege": "n. 围困 | 포위 작전은",
+     "ended": "v. 结束（过去式）| 끝났다",
+     "peacefully": "adv. 和平地 | 평화롭게"
+    },
+    "kg": {
+     "포위": "包围",
+     "작전은": "作战 + 은",
+     "평화롭게": "和平地",
+     "끝났다": "结束了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under siege",
+    "zh": "被围困",
+    "ko": "포위된"
+   },
+   {
+    "en": "lay siege to",
+    "zh": "围攻",
+    "ko": "~을 포위 공격하다"
+   }
+  ]
+ },
+ {
+  "w": "surround",
+  "ipa": "/səˈraʊnd/",
+  "pos": "v./n.",
+  "zh": "围绕；环绕；包围；与……有关；围绕物；环绕的边框",
+  "ko": "둘러싸다；에워싸다；포위하다；관련되다；주변；테두리",
+  "kor": "dulleossada",
+  "mn": {
+   "r": "古法语 suronder“漫溢”",
+   "d": "be surrounded by 被……环绕；the surrounding area 周边地区；surroundings 环境；controversy surrounding 围绕……的争议；surround sound 环绕立体声。",
+   "fam": [
+    "encircle 环绕",
+    "enclose 围住",
+    "centre 中心"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The village is surrounded by mountains, which makes it very peaceful.",
+    "src": "雅思风格",
+    "zh": "这个村子群山环绕，非常宁静。",
+    "ko": "그 마을은 산으로 둘러싸여 있어 매우 평화롭다.",
+    "g": {
+     "village": "n. 村子 | 마을은",
+     "surrounded": "v. 环绕（过去分词）| 둘러싸여 있어",
+     "mountains": "n. 山（复数）| 산으로",
+     "makes": "v. 使 | ~",
+     "very": "adv. 非常 | 매우",
+     "peaceful": "adj. 宁静的 | 평화롭다"
+    },
+    "kg": {
+     "그": "那个",
+     "마을은": "村子 + 은",
+     "산으로": "山 + 으로",
+     "둘러싸여": "被环绕 + 여",
+     "있어": "在 + 어",
+     "매우": "非常",
+     "평화롭다": "和平"
+    },
+    "gram": [
+     {
+      "t": "surroundings vs surrounding",
+      "d": "surroundings 名词复数（环境）；surrounding 形容词（周围的）。",
+      "ex": [
+       {
+        "en": "Children need familiar surroundings.",
+        "zh": "孩子需要熟悉的环境。",
+        "ko": "아이들에게는 익숙한 환경이 필요하다."
+       },
+       {
+        "en": "There is controversy surrounding the decision.",
+        "zh": "这一决定引发争议。",
+        "ko": "그 결정을 둘러싼 논란이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Police surrounded the building.",
+    "src": "",
+    "zh": "警察包围了大楼。",
+    "ko": "경찰이 건물을 포위했다.",
+    "g": {
+     "police": "n. 警察 | 경찰이",
+     "surrounded": "v. 包围（过去式）| 포위했다",
+     "building": "n. 大楼 | 건물을"
+    },
+    "kg": {
+     "경찰이": "警察 + 이",
+     "건물을": "建物 + 을",
+     "포위했다": "包围 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be surrounded by",
+    "zh": "被……环绕",
+    "ko": "~에 둘러싸이다"
+   },
+   {
+    "en": "surrounding area",
+    "zh": "周边地区",
+    "ko": "주변 지역"
+   }
+  ]
+ },
+ {
+  "w": "enclose",
+  "ipa": "/ɪnˈkləʊz/",
+  "pos": "v.",
+  "zh": "围住；围起；（随信）附上；装入",
+  "ko": "둘러싸다；울타리를 치다；동봉하다；넣다",
+  "kor": "dongbong",
+  "mn": {
+   "r": "en- 使 + close 关闭",
+   "d": "enclose a garden with a fence 用篱笆围住花园；Please find enclosed ... 随函附上……；enclosed space 封闭空间；enclosure 围场、附件。",
+   "fam": [
+    "surround 环绕",
+    "attach 附上",
+    "open 打开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Please find enclosed a copy of my CV and two letters of reference.",
+    "src": "雅思风格",
+    "zh": "随函附上我的简历一份及推荐信两封。",
+    "ko": "제 이력서 사본 한 부와 추천서 두 통을 동봉합니다.",
+    "g": {
+     "please": "adv. 请 | ~",
+     "find": "v. 查收 | 동봉합니다",
+     "enclosed": "adj. 附上的 | 동봉합니다",
+     "copy": "n. 副本 | 사본",
+     "cv": "n. 简历 | 이력서",
+     "two": "num. 两 | 두",
+     "letters": "n. 信（复数）| 통을",
+     "reference": "n. 推荐 | 추천서"
+    },
+    "kg": {
+     "제": "我的（谦）",
+     "이력서": "履历书",
+     "사본": "写本",
+     "한": "一",
+     "부와": "份 + 와",
+     "추천서": "推荐书",
+     "두": "两",
+     "통을": "封 + 을",
+     "동봉합니다": "同封 + 합니다"
+    },
+    "gram": [
+     {
+      "t": "Please find enclosed",
+      "d": "正式书信套语：Please find enclosed/attached ... = 随函附上……（倒装）。",
+      "ex": [
+       {
+        "en": "Please find attached the report.",
+        "zh": "附件为报告，请查收。",
+        "ko": "보고서를 첨부합니다."
+       },
+       {
+        "en": "The garden is enclosed by a wall.",
+        "zh": "花园四周有墙围着。",
+        "ko": "정원은 담으로 둘러싸여 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "hamnida",
+     "p_obj",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "Avoid enclosed spaces.",
+    "src": "",
+    "zh": "避开封闭空间。",
+    "ko": "밀폐된 공간을 피하라.",
+    "g": {
+     "avoid": "v. 避开 | 피하라",
+     "enclosed": "adj. 封闭的 | 밀폐된",
+     "spaces": "n. 空间（复数）| 공간을"
+    },
+    "kg": {
+     "밀폐된": "密闭的",
+     "공간을": "空间 + 을",
+     "피하라": "避开"
+    },
+    "gram": [],
+    "kgr": [
+     "doeda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "please find enclosed",
+    "zh": "随函附上",
+    "ko": "~을 동봉합니다"
+   },
+   {
+    "en": "enclosed space",
+    "zh": "封闭空间",
+    "ko": "밀폐된 공간"
+   }
+  ]
+ },
+ {
+  "w": "pause",
+  "ipa": "/pɔːz/",
+  "pos": "n./v.",
+  "zh": "暂停；停顿；间歇；暂停；停顿",
+  "ko": "멈춤；잠시 중단；일시 정지；멈추다；잠시 쉬다",
+  "kor": "meomchum",
+  "mn": {
+   "r": "希腊语 pausis“停止”",
+   "d": "pause for breath 停下来喘口气；pause for thought 停下来思考；a brief pause 短暂停顿；without a pause 不停地；press pause 按暂停。",
+   "fam": [
+    "break 休息",
+    "halt 停止",
+    "continue 继续"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She paused for a moment before answering, as if she was choosing her words carefully.",
+    "src": "雅思风格",
+    "zh": "她停顿了片刻才回答，仿佛在仔细斟酌用词。",
+    "ko": "그녀는 대답하기 전에 잠시 멈췄다 마치 단어를 신중하게 고르는 것처럼.",
+    "g": {
+     "paused": "v. 停顿（过去式）| 멈췄다",
+     "moment": "n. 片刻 | 잠시",
+     "answering": "v. 回答（动名词）| 대답하기",
+     "choosing": "v. 选择（现在分词）| 고르는",
+     "words": "n. 词语（复数）| 단어를",
+     "carefully": "adv. 仔细地 | 신중하게"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "대답하기": "对答 + 하기",
+     "전에": "前 + 에",
+     "잠시": "暂时",
+     "멈췄다": "停了",
+     "마치": "仿佛",
+     "단어를": "单词 + 를",
+     "신중하게": "慎重地",
+     "고르는": "挑选的",
+     "것처럼": "像那样"
+    },
+    "gram": [
+     {
+      "t": "as if",
+      "d": "as if + 从句 = 仿佛、好像（可用虚拟）。",
+      "ex": [
+       {
+        "en": "He talks as if he knew everything.",
+        "zh": "他说起话来好像什么都知道。",
+        "ko": "그는 마치 모든 걸 아는 것처럼 말한다."
+       },
+       {
+        "en": "Press pause on the video.",
+        "zh": "把视频暂停。",
+        "ko": "영상을 일시 정지하라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "cheoreom",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "There was a long pause.",
+    "src": "",
+    "zh": "出现了长时间的沉默。",
+    "ko": "긴 침묵이 흘렀다.",
+    "g": {
+     "long": "adj. 长的 | 긴",
+     "pause": "n. 停顿 | 침묵이"
+    },
+    "kg": {
+     "긴": "长的",
+     "침묵이": "沉默 + 이",
+     "흘렀다": "流过"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pause for thought",
+    "zh": "停下思考",
+    "ko": "잠시 생각하다"
+   },
+   {
+    "en": "a brief pause",
+    "zh": "短暂停顿",
+    "ko": "짧은 멈춤"
+   }
+  ]
+ },
+ {
+  "w": "halt",
+  "ipa": "/hɔːlt/",
+  "pos": "n./v.",
+  "zh": "停止；暂停；中止；（使）停止；止住",
+  "ko": "정지；중단；멈추다；중단시키다",
+  "kor": "jeongji",
+  "mn": {
+   "r": "德语 halten“停住”",
+   "d": "come to a halt 停下来；bring sth to a halt 使……停止；grind to a halt 慢慢停下、陷入停顿；call a halt to 叫停；halt production 停产。",
+   "fam": [
+    "stop 停止",
+    "cease 终止",
+    "start 开始"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Heavy snow brought traffic to a halt across much of the country.",
+    "src": "雅思风格",
+    "zh": "大雪使全国大部分地区交通陷入停顿。",
+    "ko": "폭설로 전국 대부분 지역의 교통이 마비되었다.",
+    "g": {
+     "heavy": "adj. 大的 | 폭",
+     "snow": "n. 雪 | 설로",
+     "brought": "v. 使（bring to a halt 使停止）| 마비되었다",
+     "traffic": "n. 交通 | 교통이",
+     "halt": "n. 停止 | 마비",
+     "across": "prep. 遍及 | 전국",
+     "much": "pron. 大部分 | 대부분",
+     "country": "n. 国家 | 지역의"
+    },
+    "kg": {
+     "폭설로": "暴雪 + 로",
+     "전국": "全国",
+     "대부분": "大部分",
+     "지역의": "地域 + 의",
+     "교통이": "交通 + 이",
+     "마비되었다": "麻痹 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "come to a halt / grind to a halt",
+      "d": "come to a halt 停下；grind to a halt 渐渐停顿。",
+      "ex": [
+       {
+        "en": "The bus came to a sudden halt.",
+        "zh": "公交车突然停住了。",
+        "ko": "버스가 갑자기 멈춰 섰다."
+       },
+       {
+        "en": "Talks have ground to a halt.",
+        "zh": "谈判陷入僵局。",
+        "ko": "협상이 교착 상태에 빠졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Halt! Who goes there?",
+    "src": "",
+    "zh": "站住！是谁？",
+    "ko": "멈춰! 누구냐?",
+    "g": {
+     "halt": "v. 站住 | 멈춰",
+     "goes": "v. 去 | 누구냐"
+    },
+    "kg": {
+     "멈춰": "停下",
+     "누구냐": "是谁"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "come to a halt",
+    "zh": "停下",
+    "ko": "멈추다"
+   },
+   {
+    "en": "grind to a halt",
+    "zh": "陷入停顿",
+    "ko": "서서히 멈추다"
+   }
+  ]
+ },
+ {
+  "w": "cease",
+  "ipa": "/siːs/",
+  "pos": "v./n.",
+  "zh": "停止；终止；不再；停止",
+  "ko": "그치다；중지하다；멈추다",
+  "kor": "geuchida",
+  "mn": {
+   "r": "拉丁语 cessare“停止”",
+   "d": "正式用语。cease to do / cease doing 停止做；cease to exist 不复存在；ceasefire 停火；without cease 不停地；never cease to amaze 总是令人惊讶；ceaseless 不停的。",
+   "fam": [
+    "stop 停止",
+    "end 结束",
+    "begin 开始"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Her ability to learn new languages never ceases to amaze me.",
+    "src": "雅思风格",
+    "zh": "她学习新语言的能力总是令我惊叹。",
+    "ko": "새로운 언어를 배우는 그녀의 능력은 언제나 나를 놀라게 한다.",
+    "g": {
+     "ability": "n. 能力 | 능력은",
+     "learn": "v. 学习 | 배우는",
+     "new": "adj. 新的 | 새로운",
+     "languages": "n. 语言（复数）| 언어를",
+     "never": "adv. 从不 | 언제나",
+     "ceases": "v. 停止 | ~",
+     "amaze": "v. 使惊叹 | 놀라게 한다"
+    },
+    "kg": {
+     "새로운": "新的",
+     "언어를": "语言 + 를",
+     "배우는": "学习的",
+     "그녀의": "她 + 의",
+     "능력은": "能力 + 은",
+     "언제나": "总是",
+     "나를": "我 + 를",
+     "놀라게": "吃惊 + 게",
+     "한다": "使"
+    },
+    "gram": [
+     {
+      "t": "never cease to amaze",
+      "d": "never cease to amaze/surprise sb = 总是让某人惊讶。",
+      "ex": [
+       {
+        "en": "The company ceased trading in 2020.",
+        "zh": "该公司于 2020 年停业。",
+        "ko": "그 회사는 2020년에 영업을 중단했다."
+       },
+       {
+        "en": "Both sides agreed to a ceasefire.",
+        "zh": "双方同意停火。",
+        "ko": "양측은 휴전에 합의했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The rain finally ceased.",
+    "src": "",
+    "zh": "雨终于停了。",
+    "ko": "비가 마침내 그쳤다.",
+    "g": {
+     "rain": "n. 雨 | 비가",
+     "finally": "adv. 终于 | 마침내",
+     "ceased": "v. 停止（过去式）| 그쳤다"
+    },
+    "kg": {
+     "비가": "雨 + 가",
+     "마침내": "终于",
+     "그쳤다": "停了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cease to exist",
+    "zh": "不复存在",
+    "ko": "존재하지 않게 되다"
+   },
+   {
+    "en": "ceasefire",
+    "zh": "停火",
+    "ko": "휴전"
+   }
+  ]
+ },
+ {
+  "w": "oppose",
+  "ipa": "/əˈpəʊz/",
+  "pos": "v.",
+  "zh": "反对；抵制；与……对抗",
+  "ko": "반대하다；대항하다；맞서다",
+  "kor": "bandae",
+  "mn": {
+   "r": "拉丁语 ob- 对着 + ponere 放",
+   "d": "oppose a plan 反对计划；be opposed to (doing) 反对（做）；as opposed to 而不是；opposing 对立的；opposite 相反的；opposition 反对、反对派。",
+   "fam": [
+    "object to 反对",
+    "resist 抵制",
+    "support 支持"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many local residents are strongly opposed to the plan to build a new motorway.",
+    "src": "雅思风格",
+    "zh": "许多当地居民强烈反对修建新高速公路的计划。",
+    "ko": "많은 지역 주민들이 새 고속도로 건설 계획에 강하게 반대하고 있다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "local": "adj. 当地的 | 지역",
+     "residents": "n. 居民（复数）| 주민들이",
+     "strongly": "adv. 强烈地 | 강하게",
+     "opposed": "adj. 反对的（be opposed to）| 반대하고 있다",
+     "plan": "n. 计划 | 계획에",
+     "build": "v. 修建 | 건설",
+     "new": "adj. 新的 | 새",
+     "motorway": "n. 高速公路 | 고속도로"
+    },
+    "kg": {
+     "많은": "多的",
+     "지역": "地域",
+     "주민들이": "住民们 + 이",
+     "새": "新",
+     "고속도로": "高速道路",
+     "건설": "建设",
+     "계획에": "计划 + 에",
+     "강하게": "强烈地",
+     "반대하고": "反对 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be opposed to doing / as opposed to",
+      "d": "be opposed to + n./doing（to 是介词）；as opposed to = 而不是。",
+      "ex": [
+       {
+        "en": "I'm opposed to hunting.",
+        "zh": "我反对打猎。",
+        "ko": "나는 사냥에 반대한다."
+       },
+       {
+        "en": "He prefers tea, as opposed to coffee.",
+        "zh": "他喜欢茶，而不是咖啡。",
+        "ko": "그는 커피보다는 차를 좋아한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Who opposes the motion?",
+    "src": "",
+    "zh": "谁反对这项提议？",
+    "ko": "이 안건에 누가 반대하나요?",
+    "g": {
+     "opposes": "v. 反对 | 반대하나요",
+     "motion": "n. 提议 | 안건에"
+    },
+    "kg": {
+     "이": "这",
+     "안건에": "案件 + 에",
+     "누가": "谁",
+     "반대하나요": "反对 + 하나요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be opposed to",
+    "zh": "反对",
+    "ko": "~에 반대하다"
+   },
+   {
+    "en": "as opposed to",
+    "zh": "而不是",
+    "ko": "~와는 대조적으로"
+   }
+  ]
+ },
+ {
+  "w": "oppress",
+  "ipa": "/əˈpres/",
+  "pos": "v.",
+  "zh": "压迫；欺压；使压抑；使烦恼",
+  "ko": "억압하다；압박하다；（마음을）짓누르다",
+  "kor": "eogap",
+  "mn": {
+   "r": "拉丁语 ob- 对着 + premere 压",
+   "d": "oppress the poor 压迫穷人；the oppressed 被压迫者；oppression 压迫；oppressive 压迫的、闷热的；oppressor 压迫者。",
+   "fam": [
+    "persecute 迫害",
+    "suppress 镇压",
+    "liberate 解放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "For centuries, the people were oppressed by a series of cruel rulers.",
+    "src": "雅思风格",
+    "zh": "几个世纪以来，人民一直受到一系列残暴统治者的压迫。",
+    "ko": "수세기 동안 백성들은 잔인한 통치자들에게 잇따라 억압받았다.",
+    "g": {
+     "centuries": "n. 世纪（复数）| 수세기 동안",
+     "people": "n. 人民 | 백성들은",
+     "oppressed": "v. 压迫（过去分词）| 억압받았다",
+     "series": "n. 一系列 | 잇따라",
+     "cruel": "adj. 残暴的 | 잔인한",
+     "rulers": "n. 统治者（复数）| 통치자들에게"
+    },
+    "kg": {
+     "수세기": "数世纪",
+     "동안": "期间",
+     "백성들은": "百姓们 + 은",
+     "잔인한": "残忍的",
+     "통치자들에게": "统治者们 + 에게",
+     "잇따라": "接连",
+     "억압받았다": "抑压 + 받았다"
+    },
+    "gram": [
+     {
+      "t": "oppressive",
+      "d": "oppressive = ①压迫性的（政权）②闷热的（天气）。",
+      "ex": [
+       {
+        "en": "The heat was oppressive.",
+        "zh": "天气闷热难耐。",
+        "ko": "더위가 숨 막힐 듯했다."
+       },
+       {
+        "en": "They fought against oppression.",
+        "zh": "他们反抗压迫。",
+        "ko": "그들은 억압에 맞서 싸웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "No one should be oppressed.",
+    "src": "",
+    "zh": "任何人都不应受压迫。",
+    "ko": "누구도 억압받아서는 안 된다.",
+    "g": {
+     "one": "pron. 人（no one 没有人）| 누구도",
+     "should": "aux. 应该 | 안 된다",
+     "oppressed": "v. 压迫（过去分词）| 억압받아서는"
+    },
+    "kg": {
+     "누구도": "谁也",
+     "억압받아서는": "抑压 + 받아서는",
+     "안": "不",
+     "된다": "可以"
+    },
+    "gram": [],
+    "kgr": [
+     "eoseoneun_andoeda",
+     "handa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the oppressed",
+    "zh": "被压迫者",
+    "ko": "억압받는 사람들"
+   }
+  ]
+ },
+ {
+  "w": "counter",
+  "ipa": "/ˈkaʊntə(r)/",
+  "pos": "n./v./adv./adj.",
+  "zh": "柜台；计数器；筹码；反驳；抵消；反击；相反地；相反的",
+  "ko": "계산대；카운터；계수기；반박하다；대응하다；반대로；반대의",
+  "kor": "gyesandae",
+  "mn": {
+   "r": "柜台义源于 count 计数；反向义源于拉丁 contra 相反",
+   "d": "over the counter 非处方（药）；checkout counter 收银台；counter an argument 反驳论点；counter the effects of 抵消……的影响；run counter to 与……背道而驰；counterpart 对应的人或物。",
+   "fam": [
+    "desk 柜台",
+    "oppose 反对",
+    "support 支持"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government launched a campaign to counter false information about vaccines.",
+    "src": "雅思风格",
+    "zh": "政府发起一场运动，以反驳有关疫苗的虚假信息。",
+    "ko": "정부는 백신에 관한 허위 정보에 대응하기 위한 캠페인을 시작했다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "launched": "v. 发起（过去式）| 시작했다",
+     "campaign": "n. 运动 | 캠페인을",
+     "counter": "v. 反驳 | 대응하기",
+     "false": "adj. 虚假的 | 허위",
+     "information": "n. 信息 | 정보에",
+     "vaccines": "n. 疫苗（复数）| 백신에"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "백신에": "疫苗 + 에",
+     "관한": "关于的",
+     "허위": "虚伪",
+     "정보에": "情报 + 에",
+     "대응하기": "对应 + 하기",
+     "위한": "为了的",
+     "캠페인을": "运动 + 을",
+     "시작했다": "开始 + 했다"
+    },
+    "gram": [
+     {
+      "t": "run counter to",
+      "d": "run counter to sth = 与……背道而驰、相违背。",
+      "ex": [
+       {
+        "en": "The results run counter to expectations.",
+        "zh": "结果与预期相反。",
+        "ko": "결과는 예상과 정반대다."
+       },
+       {
+        "en": "You can buy it over the counter.",
+        "zh": "这药不需处方即可购买。",
+        "ko": "그 약은 처방전 없이 살 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "e_gwanhan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Please pay at the counter.",
+    "src": "",
+    "zh": "请在柜台付款。",
+    "ko": "계산대에서 계산해 주세요.",
+    "g": {
+     "pay": "v. 付款 | 계산해",
+     "counter": "n. 柜台 | 계산대에서"
+    },
+    "kg": {
+     "계산대에서": "计算台 + 에서",
+     "계산해": "计算 + 해",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "over the counter",
+    "zh": "非处方",
+    "ko": "처방전 없이"
+   },
+   {
+    "en": "run counter to",
+    "zh": "与……相违背",
+    "ko": "~에 역행하다"
+   }
+  ]
+ },
+ {
+  "w": "deter",
+  "ipa": "/dɪˈtɜː(r)/",
+  "pos": "v.",
+  "zh": "阻止；威慑；使不敢；吓住",
+  "ko": "단념시키다；억제하다；막다",
+  "kor": "eokje",
+  "mn": {
+   "r": "拉丁语 de- 离开 + terrere 吓（同 terror）",
+   "d": "deter sb from doing 阻止某人做；deter crime 遏制犯罪；deterrent 威慑物；nuclear deterrent 核威慑。过去式 deterred（双写 r）。",
+   "fam": [
+    "discourage 劝阻",
+    "prevent 防止",
+    "encourage 鼓励"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Higher fines are intended to deter drivers from using their phones while driving.",
+    "src": "雅思风格",
+    "zh": "提高罚款旨在阻止司机开车时使用手机。",
+    "ko": "벌금 인상은 운전자가 운전 중 휴대폰을 사용하지 못하도록 억제하기 위한 것이다.",
+    "g": {
+     "higher": "adj. 更高的 | 인상은",
+     "fines": "n. 罚款（复数）| 벌금",
+     "intended": "v. 打算（过去分词）| 위한 것이다",
+     "deter": "v. 阻止 | 억제하기",
+     "drivers": "n. 司机（复数）| 운전자가",
+     "using": "v. 使用（动名词）| 사용하지",
+     "phones": "n. 手机（复数）| 휴대폰을",
+     "driving": "v. 驾驶（现在分词）| 운전 중"
+    },
+    "kg": {
+     "벌금": "罚金",
+     "인상은": "引上 + 은",
+     "운전자가": "运转者 + 가",
+     "운전": "运转",
+     "중": "中",
+     "휴대폰을": "手机 + 을",
+     "사용하지": "使用 + 하지",
+     "못하도록": "不能 + 도록",
+     "억제하기": "抑制 + 하기",
+     "위한": "为了的",
+     "것이다": "是"
+    },
+    "gram": [
+     {
+      "t": "deter sb from doing",
+      "d": "deter/discourage/stop sb from doing = 阻止某人做……",
+      "ex": [
+       {
+        "en": "The rain didn't deter fans from coming.",
+        "zh": "下雨也没能阻止球迷前来。",
+        "ko": "비도 팬들이 오는 걸 막지 못했다."
+       },
+       {
+        "en": "CCTV cameras act as a deterrent.",
+        "zh": "监控摄像头起到威慑作用。",
+        "ko": "CCTV는 범죄 억제 효과가 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "ji_motada",
+     "neun_geot",
+     "doro"
+    ]
+   },
+   {
+    "en": "Nothing could deter her.",
+    "src": "",
+    "zh": "什么都阻止不了她。",
+    "ko": "그 무엇도 그녀를 막을 수 없었다.",
+    "g": {
+     "nothing": "pron. 没有什么 | 그 무엇도",
+     "deter": "v. 阻止 | 막을"
+    },
+    "kg": {
+     "그": "那",
+     "무엇도": "什么 + 도",
+     "그녀를": "她 + 를",
+     "막을": "阻止 + 을",
+     "수": "可能",
+     "없었다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "deter crime",
+    "zh": "遏制犯罪",
+    "ko": "범죄를 억제하다"
+   },
+   {
+    "en": "deter sb from",
+    "zh": "阻止某人",
+    "ko": "~을 단념시키다"
+   }
+  ]
+ },
+ {
+  "w": "forbid",
+  "ipa": "/fəˈbɪd/",
+  "pos": "v.",
+  "zh": "禁止；不许；阻止",
+  "ko": "금지하다；허락하지 않다",
+  "kor": "geumji",
+  "mn": {
+   "r": "古英语 forbēodan",
+   "d": "过去式 forbade，过去分词 forbidden。forbid sb to do / forbid sb from doing 禁止某人做；God forbid! 但愿不会！；forbidden fruit 禁果；strictly forbidden 严禁。",
+   "fam": [
+    "ban 禁止",
+    "prohibit 禁止",
+    "allow 允许"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My parents forbade me to go out on school nights when I was a teenager.",
+    "src": "雅思风格",
+    "zh": "我十几岁时，父母不许我在上学日的晚上出门。",
+    "ko": "십 대 시절 부모님은 학교 가는 날 밤에는 내가 외출하지 못하게 하셨다.",
+    "g": {
+     "parents": "n. 父母 | 부모님은",
+     "forbade": "v. 禁止（forbid 过去式）| 못하게 하셨다",
+     "go": "v. 去（go out 外出）| 외출하지",
+     "out": "adv. 外出 | 외출하지",
+     "school": "n. 学校 | 학교 가는",
+     "nights": "n. 夜晚（复数）| 날 밤에는",
+     "teenager": "n. 青少年 | 십 대 시절"
+    },
+    "kg": {
+     "십": "十",
+     "대": "代",
+     "시절": "时节",
+     "부모님은": "父母 + 님은",
+     "학교": "学校",
+     "가는": "去的",
+     "날": "日子",
+     "밤에는": "夜 + 에는",
+     "내가": "我 + 가",
+     "외출하지": "外出 + 하지",
+     "못하게": "不能 + 게",
+     "하셨다": "使（敬语）"
+    },
+    "gram": [
+     {
+      "t": "forbid sb to do / from doing",
+      "d": "forbid sb to do sth = forbid sb from doing sth = 禁止某人做。",
+      "ex": [
+       {
+        "en": "Smoking is strictly forbidden here.",
+        "zh": "此处严禁吸烟。",
+        "ko": "이곳에서는 흡연이 엄격히 금지된다."
+       },
+       {
+        "en": "God forbid anything should happen to her.",
+        "zh": "但愿她别出什么事。",
+        "ko": "그녀에게 아무 일도 없기를 바란다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "ji_motada",
+     "si",
+     "past"
+    ]
+   },
+   {
+    "en": "Entry is forbidden.",
+    "src": "",
+    "zh": "禁止入内。",
+    "ko": "출입 금지.",
+    "g": {
+     "entry": "n. 进入 | 출입",
+     "forbidden": "v. 禁止（过去分词）| 금지"
+    },
+    "kg": {
+     "출입": "出入",
+     "금지": "禁止"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "strictly forbidden",
+    "zh": "严禁",
+    "ko": "엄격히 금지된"
+   },
+   {
+    "en": "forbidden fruit",
+    "zh": "禁果",
+    "ko": "금단의 열매"
+   }
+  ]
+ },
+ {
+  "w": "this",
+  "ipa": "/ðɪs/",
+  "pos": "det./pron./adv.",
+  "zh": "这；这个；此；这样；这么",
+  "ko": "이；이것；이렇게；이만큼",
+  "kor": "igeot",
+  "mn": {
+   "r": "古英语 þis",
+   "d": "复数 these。this morning 今天早上；this time 这次；this is ... 这是……（介绍/打电话）；this much 这么多；like this 像这样；这些 vs 那些：this/these 近指，that/those 远指。",
+   "fam": [
+    "that 那",
+    "these 这些",
+    "the present 当前的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "This is the first time I have ever travelled abroad on my own.",
+    "src": "雅思风格",
+    "zh": "这是我第一次独自出国旅行。",
+    "ko": "이번이 내가 혼자 해외여행을 한 첫 번째다.",
+    "g": {
+     "this": "pron. 这 | 이번이",
+     "first": "adj. 第一的 | 첫 번째다",
+     "time": "n. 次 | 번째다",
+     "ever": "adv. 曾经 | ~",
+     "travelled": "v. 旅行（过去分词）| 해외여행을 한",
+     "abroad": "adv. 在国外 | 해외",
+     "own": "adj. 自己的（on my own 独自）| 혼자"
+    },
+    "kg": {
+     "이번이": "这次 + 이",
+     "내가": "我 + 가",
+     "혼자": "独自",
+     "해외여행을": "海外旅行 + 을",
+     "한": "做的",
+     "첫": "第一",
+     "번째다": "次 + 다"
+    },
+    "gram": [
+     {
+      "t": "This is the first time + 现在完成时",
+      "d": "This/It is the first time (that) + 现在完成时 = 这是第一次……",
+      "ex": [
+       {
+        "en": "This is the first time I've seen snow.",
+        "zh": "这是我第一次看见雪。",
+        "ko": "눈을 보는 건 이번이 처음이다."
+       },
+       {
+        "en": "Hello, this is Mina speaking.",
+        "zh": "你好，我是米娜。",
+        "ko": "여보세요 저 미나예요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I didn't know it was this hard.",
+    "src": "",
+    "zh": "我不知道会这么难。",
+    "ko": "이렇게 어려운 줄 몰랐다.",
+    "g": {
+     "know": "v. 知道 | 몰랐다",
+     "this": "adv. 这么 | 이렇게",
+     "hard": "adj. 难的 | 어려운"
+    },
+    "kg": {
+     "이렇게": "这么",
+     "어려운": "难的",
+     "줄": "这事",
+     "몰랐다": "不知道"
+    },
+    "gram": [],
+    "kgr": [
+     "jul_alda",
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "this time",
+    "zh": "这次",
+    "ko": "이번에"
+   },
+   {
+    "en": "like this",
+    "zh": "像这样",
+    "ko": "이렇게"
+   }
+  ]
+ },
+ {
+  "w": "prohibit",
+  "ipa": "/prəˈhɪbɪt/",
+  "pos": "v.",
+  "zh": "（以法令）禁止；阻止；使不可能",
+  "ko": "（법으로）금지하다；막다；불가능하게 하다",
+  "kor": "geumji",
+  "mn": {
+   "r": "拉丁语 pro- 前 + habere 持（挡在前面）",
+   "d": "prohibit sb from doing 禁止某人做；be strictly prohibited 严禁；prohibited items 违禁物品；prohibition 禁令；prohibitive （价格）高得令人望而却步的。比 forbid 更正式、多指法规。",
+   "fam": [
+    "ban 禁止",
+    "forbid 禁止",
+    "permit 允许"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The law prohibits companies from selling alcohol to anyone under nineteen.",
+    "src": "雅思风格",
+    "zh": "法律禁止企业向十九岁以下的人出售酒类。",
+    "ko": "법은 기업이 19세 미만에게 술을 판매하는 것을 금지한다.",
+    "g": {
+     "law": "n. 法律 | 법은",
+     "prohibits": "v. 禁止 | 금지한다",
+     "companies": "n. 企业（复数）| 기업이",
+     "selling": "v. 出售（动名词）| 판매하는",
+     "alcohol": "n. 酒 | 술을",
+     "anyone": "pron. 任何人 | ~에게",
+     "under": "prep. 低于 | 미만에게",
+     "nineteen": "num. 十九 | 19세"
+    },
+    "kg": {
+     "법은": "法 + 은",
+     "기업이": "企业 + 이",
+     "19세": "19岁",
+     "미만에게": "未满 + 에게",
+     "술을": "酒 + 을",
+     "판매하는": "贩卖 + 하는",
+     "것을": "事 + 을",
+     "금지한다": "禁止 + 한다"
+    },
+    "gram": [
+     {
+      "t": "prohibit sb from doing",
+      "d": "prohibit/ban/stop sb from doing = 禁止某人做（prohibit 不用 to do）。",
+      "ex": [
+       {
+        "en": "Visitors are prohibited from taking photos.",
+        "zh": "游客禁止拍照。",
+        "ko": "방문객은 사진 촬영이 금지된다."
+       },
+       {
+        "en": "The cost is prohibitive.",
+        "zh": "费用高得令人望而却步。",
+        "ko": "비용이 엄두를 못 낼 정도로 비싸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Smoking is prohibited.",
+    "src": "",
+    "zh": "禁止吸烟。",
+    "ko": "흡연 금지.",
+    "g": {
+     "smoking": "n. 吸烟 | 흡연",
+     "prohibited": "v. 禁止（过去分词）| 금지"
+    },
+    "kg": {
+     "흡연": "吸烟",
+     "금지": "禁止"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "prohibit sb from",
+    "zh": "禁止某人",
+    "ko": "~하는 것을 금지하다"
+   },
+   {
+    "en": "prohibited items",
+    "zh": "违禁物品",
+    "ko": "반입 금지 물품"
+   }
+  ]
+ },
+ {
+  "w": "prevent",
+  "ipa": "/prɪˈvent/",
+  "pos": "v.",
+  "zh": "防止；预防；阻止；阻挠",
+  "ko": "막다；예방하다；방지하다；저지하다",
+  "kor": "yebang",
+  "mn": {
+   "r": "拉丁语 prae- 前 + venire 来（抢先来到）",
+   "d": "prevent sb (from) doing 阻止某人做；prevent disease 预防疾病；prevent accidents 防止事故；Prevention is better than cure. 预防胜于治疗；preventive 预防的。",
+   "fam": [
+    "stop 阻止",
+    "avoid 避免",
+    "allow 允许"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Washing your hands regularly is one of the best ways to prevent the spread of illness.",
+    "src": "雅思风格",
+    "zh": "勤洗手是防止疾病传播的最佳方法之一。",
+    "ko": "손을 자주 씻는 것은 질병 확산을 막는 가장 좋은 방법 중 하나다.",
+    "g": {
+     "washing": "v. 洗（动名词）| 씻는 것은",
+     "hands": "n. 手（复数）| 손을",
+     "regularly": "adv. 经常 | 자주",
+     "best": "adj. 最好的 | 가장 좋은",
+     "ways": "n. 方法（复数）| 방법",
+     "prevent": "v. 防止 | 막는",
+     "spread": "n. 传播 | 확산을",
+     "illness": "n. 疾病 | 질병"
+    },
+    "kg": {
+     "손을": "手 + 을",
+     "자주": "经常",
+     "씻는": "洗的",
+     "것은": "事 + 은",
+     "질병": "疾病",
+     "확산을": "扩散 + 을",
+     "막는": "阻止的",
+     "가장": "最",
+     "좋은": "好的",
+     "방법": "方法",
+     "중": "中",
+     "하나다": "一个 + 다"
+    },
+    "gram": [
+     {
+      "t": "prevent sb (from) doing",
+      "d": "prevent sb (from) doing（from 可省）；stop sb (from) doing 同；prevent 不接 to do。",
+      "ex": [
+       {
+        "en": "The rain prevented us from going out.",
+        "zh": "下雨让我们没法出门。",
+        "ko": "비 때문에 우리는 나가지 못했다."
+       },
+       {
+        "en": "Prevention is better than cure.",
+        "zh": "预防胜于治疗。",
+        "ko": "예방이 치료보다 낫다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "How can we prevent this?",
+    "src": "",
+    "zh": "我们怎样才能防止这种情况？",
+    "ko": "어떻게 하면 이걸 막을 수 있을까?",
+    "g": {
+     "how": "adv. 怎样 | 어떻게",
+     "prevent": "v. 防止 | 막을",
+     "this": "pron. 这 | 이걸"
+    },
+    "kg": {
+     "어떻게": "怎样",
+     "하면": "做的话",
+     "이걸": "这个 + 를",
+     "막을": "阻止 + 을",
+     "수": "可能",
+     "있을까": "能吗"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "ge_hada",
+     "kka",
+     "myeon"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prevent sb from",
+    "zh": "阻止某人",
+    "ko": "~하지 못하게 막다"
+   },
+   {
+    "en": "prevent disease",
+    "zh": "预防疾病",
+    "ko": "질병을 예방하다"
+   }
+  ]
+ }
+]
