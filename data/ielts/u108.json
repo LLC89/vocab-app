@@ -1,0 +1,2881 @@
+[
+ {
+  "w": "notify",
+  "ipa": "/ˈnəʊtɪfaɪ/",
+  "pos": "v.",
+  "zh": "通知；告知；报告",
+  "ko": "통지하다；알리다；신고하다",
+  "kor": "tongji",
+  "mn": {
+   "r": "拉丁语 notus 已知 + facere 使",
+   "d": "notify sb of/about sth 通知某人某事；notify the police 报警；notification 通知；push notification 推送通知。",
+   "fam": [
+    "inform 告知",
+    "tell 告诉",
+    "conceal 隐瞒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Successful applicants will be notified by email within two weeks.",
+    "src": "雅思风格",
+    "zh": "成功的申请者将在两周内收到邮件通知。",
+    "ko": "합격자에게는 2주 이내에 이메일로 통지된다.",
+    "g": {
+     "successful": "adj. 成功的 | 합격",
+     "applicants": "n. 申请者（复数）| 자에게는",
+     "notified": "v. 通知（过去分词）| 통지된다",
+     "email": "n. 电子邮件 | 이메일로",
+     "within": "prep. 在……之内 | 이내에",
+     "two": "num. 两 | 2주",
+     "weeks": "n. 周（复数）| 주"
+    },
+    "kg": {
+     "합격자에게는": "合格者 + 에게는",
+     "2주": "2周",
+     "이내에": "以内 + 에",
+     "이메일로": "邮件 + 로",
+     "통지된다": "通知 + 된다"
+    },
+    "gram": [
+     {
+      "t": "notify sb of sth",
+      "d": "notify sb of/about sth = inform sb of sth = 通知某人某事。",
+      "ex": [
+       {
+        "en": "Please notify us of any change of address.",
+        "zh": "地址如有变更请通知我们。",
+        "ko": "주소가 바뀌면 알려 주세요."
+       },
+       {
+        "en": "Turn off notifications at night.",
+        "zh": "晚上关掉通知。",
+        "ko": "밤에는 알림을 꺼 두세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Notify the police at once.",
+    "src": "",
+    "zh": "立即报警。",
+    "ko": "즉시 경찰에 신고하세요.",
+    "g": {
+     "notify": "v. 报告 | 신고하세요",
+     "police": "n. 警察 | 경찰에",
+     "once": "adv. 立刻（at once）| 즉시"
+    },
+    "kg": {
+     "즉시": "即时",
+     "경찰에": "警察 + 에",
+     "신고하세요": "申告 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "notify sb of",
+    "zh": "通知某人",
+    "ko": "~에게 ~을 알리다"
+   },
+   {
+    "en": "push notification",
+    "zh": "推送通知",
+    "ko": "푸시 알림"
+   }
+  ]
+ },
+ {
+  "w": "assert",
+  "ipa": "/əˈsɜːt/",
+  "pos": "v.",
+  "zh": "断言；声称；坚持；维护（权利等）；表现（自己）",
+  "ko": "주장하다；단언하다；（권리를）내세우다；자기주장을 하다",
+  "kor": "jujang",
+  "mn": {
+   "r": "拉丁语 ad- + serere 连接",
+   "d": "assert that 断言；assert one's rights 维护权利；assert oneself 坚持己见、表现自己；assertion 断言；assertive 自信果断的。",
+   "fam": [
+    "claim 声称",
+    "maintain 坚持",
+    "deny 否认"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The study asserts that regular exercise can improve memory in older adults.",
+    "src": "雅思风格",
+    "zh": "该研究断言，经常锻炼能改善老年人的记忆力。",
+    "ko": "그 연구는 규칙적인 운동이 노인의 기억력을 향상시킬 수 있다고 주장한다.",
+    "g": {
+     "study": "n. 研究 | 연구는",
+     "asserts": "v. 断言 | 주장한다",
+     "regular": "adj. 规律的 | 규칙적인",
+     "exercise": "n. 锻炼 | 운동이",
+     "improve": "v. 改善 | 향상시킬",
+     "memory": "n. 记忆力 | 기억력을",
+     "older": "adj. 年长的 | 노",
+     "adults": "n. 成年人（复数）| 인의"
+    },
+    "kg": {
+     "그": "那个",
+     "연구는": "研究 + 는",
+     "규칙적인": "规则的",
+     "운동이": "运动 + 이",
+     "노인의": "老人 + 의",
+     "기억력을": "记忆力 + 을",
+     "향상시킬": "向上 + 시킬",
+     "수": "可能",
+     "있다고": "有 + 다고",
+     "주장한다": "主张 + 한다"
+    },
+    "gram": [
+     {
+      "t": "assertive",
+      "d": "assertive = 自信果断的、敢于表达的（褒义）；aggressive = 咄咄逼人的。",
+      "ex": [
+       {
+        "en": "You need to be more assertive at work.",
+        "zh": "你在工作中需要更果断些。",
+        "ko": "직장에서 좀 더 자기주장을 해야 한다."
+       },
+       {
+        "en": "She asserted her right to speak.",
+        "zh": "她坚持自己的发言权。",
+        "ko": "그녀는 발언할 권리를 내세웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "dago",
+     "sikida",
+     "handa"
+    ]
+   },
+   {
+    "en": "He asserted his innocence.",
+    "src": "",
+    "zh": "他坚称自己无辜。",
+    "ko": "그는 무죄를 주장했다.",
+    "g": {
+     "asserted": "v. 坚称（过去式）| 주장했다",
+     "innocence": "n. 无辜 | 무죄를"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "무죄를": "无罪 + 를",
+     "주장했다": "主张 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "assert one's rights",
+    "zh": "维护权利",
+    "ko": "권리를 주장하다"
+   },
+   {
+    "en": "assert oneself",
+    "zh": "坚持己见",
+    "ko": "자기주장을 하다"
+   }
+  ]
+ },
+ {
+  "w": "explain",
+  "ipa": "/ɪkˈspleɪn/",
+  "pos": "v.",
+  "zh": "解释；说明；阐明；（explain oneself）为自己辩解",
+  "ko": "설명하다；해명하다；이유를 대다",
+  "kor": "seolmyeong",
+  "mn": {
+   "r": "拉丁语 ex- + planare 使平展",
+   "d": "explain sth to sb（不说 explain sb sth）向某人解释；explain why/how 解释为什么/如何；explain away 搪塞过去；explanation 解释；explanatory 解释性的。",
+   "fam": [
+    "clarify 阐明",
+    "describe 描述",
+    "confuse 使困惑"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Could you explain to me why the train was cancelled?",
+    "src": "雅思风格",
+    "zh": "你能向我解释一下火车为什么取消了吗？",
+    "ko": "기차가 왜 취소되었는지 설명해 주시겠어요?",
+    "g": {
+     "explain": "v. 解释 | 설명해",
+     "train": "n. 火车 | 기차가",
+     "cancelled": "v. 取消（过去分词）| 취소되었는지"
+    },
+    "kg": {
+     "기차가": "汽车（火车）+ 가",
+     "왜": "为什么",
+     "취소되었는지": "取消 + 되었는지",
+     "설명해": "说明 + 해",
+     "주시겠어요": "能给吗"
+    },
+    "gram": [
+     {
+      "t": "explain sth to sb",
+      "d": "explain sth to sb ✓；explain sb sth ✗（不接双宾语）。",
+      "ex": [
+       {
+        "en": "She explained the rules to the children.",
+        "zh": "她向孩子们解释了规则。",
+        "ko": "그녀는 아이들에게 규칙을 설명했다."
+       },
+       {
+        "en": "That explains why he was late.",
+        "zh": "这就解释了他为什么迟到。",
+        "ko": "그래서 그가 늦었구나."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "ji_whether",
+     "gess",
+     "yo"
+    ]
+   },
+   {
+    "en": "Let me explain.",
+    "src": "",
+    "zh": "我来解释一下。",
+    "ko": "내가 설명할게.",
+    "g": {
+     "let": "v. 让 | ~ㄹ게",
+     "explain": "v. 解释 | 설명할게"
+    },
+    "kg": {
+     "내가": "我 + 가",
+     "설명할게": "说明 + 할게"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "explain sth to sb",
+    "zh": "向某人解释",
+    "ko": "~에게 ~을 설명하다"
+   },
+   {
+    "en": "explain away",
+    "zh": "搪塞过去",
+    "ko": "변명으로 넘기다"
+   }
+  ]
+ },
+ {
+  "w": "quarrel",
+  "ipa": "/ˈkwɒrəl/",
+  "pos": "n./v.",
+  "zh": "争吵；吵架；不满；争吵；吵架",
+  "ko": "말다툼；싸움；불만；말다툼하다；다투다",
+  "kor": "malttatum",
+  "mn": {
+   "r": "拉丁语 querela“抱怨”",
+   "d": "have a quarrel with sb 与某人吵架；quarrel about/over sth 为某事争吵；I have no quarrel with that. 我对此没意见。英式过去式 quarrelled。",
+   "fam": [
+    "argument 争论",
+    "row 吵架",
+    "agreement 一致"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The two brothers quarrelled over who should inherit the family house.",
+    "src": "雅思风格",
+    "zh": "兄弟俩为谁该继承祖宅而争吵。",
+    "ko": "두 형제는 누가 집을 물려받을지를 두고 다투었다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "brothers": "n. 兄弟（复数）| 형제는",
+     "quarrelled": "v. 争吵（过去式）| 다투었다",
+     "over": "prep. 为了 | 두고",
+     "inherit": "v. 继承 | 물려받을지를",
+     "family": "n. 家族 | 집을",
+     "house": "n. 房子 | 집을"
+    },
+    "kg": {
+     "두": "两",
+     "형제는": "兄弟 + 는",
+     "누가": "谁 + 가",
+     "집을": "房子 + 을",
+     "물려받을지를": "继承 + 을지를",
+     "두고": "围绕",
+     "다투었다": "争吵了"
+    },
+    "gram": [
+     {
+      "t": "have no quarrel with",
+      "d": "have no quarrel with sth = 对……没有异议。",
+      "ex": [
+       {
+        "en": "I have no quarrel with the decision.",
+        "zh": "我对这个决定没有异议。",
+        "ko": "나는 그 결정에 불만이 없다."
+       },
+       {
+        "en": "They had a quarrel about money.",
+        "zh": "他们为钱吵了一架。",
+        "ko": "그들은 돈 문제로 말다툼을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_whether",
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's not quarrel.",
+    "src": "",
+    "zh": "我们别吵了。",
+    "ko": "우리 다투지 말자.",
+    "g": {
+     "quarrel": "v. 争吵 | 다투지"
+    },
+    "kg": {
+     "우리": "我们",
+     "다투지": "争吵 + 지",
+     "말자": "别吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have a quarrel",
+    "zh": "吵架",
+    "ko": "말다툼하다"
+   },
+   {
+    "en": "quarrel over",
+    "zh": "为……争吵",
+    "ko": "~을 두고 다투다"
+   }
+  ]
+ },
+ {
+  "w": "dispute",
+  "ipa": "/dɪˈspjuːt/",
+  "pos": "n./v.",
+  "zh": "争端；纠纷；争论；对……提出质疑；争论；争夺",
+  "ko": "분쟁；논쟁；이의를 제기하다；논쟁하다；다투다",
+  "kor": "bunjaeng",
+  "mn": {
+   "r": "拉丁语 dis- 分开 + putare 思考",
+   "d": "in dispute 在争议中；beyond dispute 无可争议；a pay dispute 薪资纠纷；border dispute 边界争端；settle a dispute 解决争端；dispute a claim 质疑某说法。",
+   "fam": [
+    "argument 争论",
+    "conflict 冲突",
+    "agreement 协议"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The two countries have been involved in a border dispute for decades.",
+    "src": "雅思风格",
+    "zh": "两国几十年来一直卷入边界争端。",
+    "ko": "두 나라는 수십 년 동안 국경 분쟁을 겪어 왔다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "countries": "n. 国家（复数）| 나라는",
+     "involved": "adj. 卷入的 | 겪어 왔다",
+     "border": "n. 边界 | 국경",
+     "dispute": "n. 争端 | 분쟁을",
+     "decades": "n. 几十年（复数）| 수십 년"
+    },
+    "kg": {
+     "두": "两",
+     "나라는": "国家 + 는",
+     "수십": "数十",
+     "년": "年",
+     "동안": "期间",
+     "국경": "国境",
+     "분쟁을": "纷争 + 을",
+     "겪어": "经历 + 어",
+     "왔다": "来了"
+    },
+    "gram": [
+     {
+      "t": "beyond dispute",
+      "d": "beyond dispute = 无可争议；be in dispute = 有争议。",
+      "ex": [
+       {
+        "en": "Her talent is beyond dispute.",
+        "zh": "她的才华无可争议。",
+        "ko": "그녀의 재능은 의심의 여지가 없다."
+       },
+       {
+        "en": "Nobody disputes the facts.",
+        "zh": "没人质疑这些事实。",
+        "ko": "아무도 그 사실에 이의를 제기하지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The matter is still in dispute.",
+    "src": "",
+    "zh": "这件事仍有争议。",
+    "ko": "그 문제는 아직 논란 중이다.",
+    "g": {
+     "matter": "n. 事情 | 문제는",
+     "still": "adv. 仍然 | 아직",
+     "dispute": "n. 争议 | 논란 중이다"
+    },
+    "kg": {
+     "그": "那个",
+     "문제는": "问题 + 는",
+     "아직": "还",
+     "논란": "论难",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "jung",
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "settle a dispute",
+    "zh": "解决争端",
+    "ko": "분쟁을 해결하다"
+   },
+   {
+    "en": "beyond dispute",
+    "zh": "无可争议",
+    "ko": "논란의 여지가 없는"
+   }
+  ]
+ },
+ {
+  "w": "argument",
+  "ipa": "/ˈɑːɡjumənt/",
+  "pos": "n.",
+  "zh": "争论；争吵；论点；论据；理由",
+  "ko": "논쟁；말다툼；논거；주장",
+  "kor": "nongeo",
+  "mn": {
+   "r": "argue 争论 + -ment（注意去掉 e）",
+   "d": "have an argument with sb 与某人争吵；a strong argument for/against 支持/反对的有力论据；the main argument 主要论点；argumentative 好争论的。拼写：argument 无 e。",
+   "fam": [
+    "debate 辩论",
+    "reason 理由",
+    "agreement 一致"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a strong argument for making public transport free for students.",
+    "src": "雅思风格",
+    "zh": "对学生免费开放公共交通有充分的理由。",
+    "ko": "학생들에게 대중교통을 무료로 해야 한다는 강력한 논거가 있다.",
+    "g": {
+     "strong": "adj. 有力的 | 강력한",
+     "argument": "n. 论据 | 논거가",
+     "making": "v. 使（动名词）| 해야 한다는",
+     "public": "adj. 公共的 | 대중",
+     "transport": "n. 交通 | 교통을",
+     "free": "adj. 免费的 | 무료로",
+     "students": "n. 学生（复数）| 학생들에게"
+    },
+    "kg": {
+     "학생들에게": "学生们 + 에게",
+     "대중교통을": "大众交通 + 을",
+     "무료로": "无料 + 로",
+     "해야": "做 + 야",
+     "한다는": "必须的",
+     "강력한": "强力的",
+     "논거가": "论据 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "argument for/against",
+      "d": "an argument for/against sth = 支持/反对……的论据（IELTS 写作核心）。",
+      "ex": [
+       {
+        "en": "The main argument against the plan is cost.",
+        "zh": "反对该计划的主要论据是成本。",
+        "ko": "그 계획에 반대하는 주된 논거는 비용이다."
+       },
+       {
+        "en": "They had a heated argument.",
+        "zh": "他们激烈地争吵了一番。",
+        "ko": "그들은 격렬한 말다툼을 벌였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "daneun",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I don't want an argument.",
+    "src": "",
+    "zh": "我不想吵架。",
+    "ko": "싸우고 싶지 않아.",
+    "g": {
+     "want": "v. 想要 | 싶지",
+     "argument": "n. 争吵 | 싸우고"
+    },
+    "kg": {
+     "싸우고": "吵架 + 고",
+     "싶지": "想 + 지",
+     "않아": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "go_sipda",
+     "ji_anta"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "argument for",
+    "zh": "支持……的论据",
+    "ko": "~을 지지하는 논거"
+   },
+   {
+    "en": "have an argument",
+    "zh": "吵架",
+    "ko": "말다툼하다"
+   }
+  ]
+ },
+ {
+  "w": "mention",
+  "ipa": "/ˈmenʃn/",
+  "pos": "v./n.",
+  "zh": "提到；提及；说起；提及；提名表扬",
+  "ko": "언급하다；말하다；언급；거론",
+  "kor": "eongeup",
+  "mn": {
+   "r": "拉丁语 mentio（mens 心智）",
+   "d": "mention sth to sb 向某人提起；not to mention 更不必说；Don't mention it. 不客气；make no mention of 只字未提；honourable mention 荣誉奖。mention 及物，不加 about。",
+   "fam": [
+    "refer to 提及",
+    "note 提到",
+    "omit 省略"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The flat is close to the station, not to mention several good restaurants.",
+    "src": "雅思风格",
+    "zh": "这套公寓离车站近，更别提附近还有几家好餐馆。",
+    "ko": "그 아파트는 역에서 가깝고 좋은 식당이 여러 곳 있는 것은 말할 것도 없다.",
+    "g": {
+     "flat": "n. 公寓 | 아파트는",
+     "close": "adj. 近的 | 가깝고",
+     "station": "n. 车站 | 역에서",
+     "mention": "v. 提到（not to mention 更不必说）| 말할 것도 없다",
+     "several": "det. 几个 | 여러 곳",
+     "good": "adj. 好的 | 좋은",
+     "restaurants": "n. 餐馆（复数）| 식당이"
+    },
+    "kg": {
+     "그": "那个",
+     "아파트는": "公寓 + 는",
+     "역에서": "站 + 에서",
+     "가깝고": "近 + 고",
+     "좋은": "好的",
+     "식당이": "食堂 + 이",
+     "여러": "几个",
+     "곳": "处",
+     "있는": "有的",
+     "것은": "事 + 은",
+     "말할": "说 + ㄹ",
+     "것도": "事 + 도",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "mention sth（不加 about）",
+      "d": "mention sth ✓；mention about sth ✗。",
+      "ex": [
+       {
+        "en": "He mentioned the problem at the meeting.",
+        "zh": "他在会上提到了这个问题。",
+        "ko": "그는 회의에서 그 문제를 언급했다."
+       },
+       {
+        "en": "Thanks! — Don't mention it.",
+        "zh": "谢谢！——不客气。",
+        "ko": "고마워! 천만에."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "go",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Don't mention it to anyone.",
+    "src": "",
+    "zh": "别跟任何人提这事。",
+    "ko": "아무한테도 말하지 마.",
+    "g": {
+     "mention": "v. 提起 | 말하지",
+     "anyone": "pron. 任何人 | 아무한테도"
+    },
+    "kg": {
+     "아무한테도": "任何人 + 한테도",
+     "말하지": "说 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "not to mention",
+    "zh": "更不必说",
+    "ko": "~은 말할 것도 없고"
+   },
+   {
+    "en": "Don't mention it",
+    "zh": "不客气",
+    "ko": "천만에요"
+   }
+  ]
+ },
+ {
+  "w": "hurry",
+  "ipa": "/ˈhʌri/",
+  "pos": "v./n.",
+  "zh": "赶紧；匆忙；催促；仓促；急忙；匆忙",
+  "ko": "서두르다；재촉하다；서두름；급함",
+  "kor": "seoduruda",
+  "mn": {
+   "r": "中古英语 horyed（拟声）",
+   "d": "hurry up 快点；be in a hurry 赶时间；in a hurry to do 急于做；There's no hurry. 不着急；hurried 匆忙的；hurriedly 匆忙地。",
+   "fam": [
+    "rush 赶紧",
+    "hasten 加速",
+    "dawdle 磨蹭"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Don't make an important decision in a hurry; take time to think it over.",
+    "src": "雅思风格",
+    "zh": "不要匆忙做重要决定，花点时间仔细考虑。",
+    "ko": "중요한 결정을 서둘러 내리지 말고 시간을 두고 곰곰이 생각해라.",
+    "g": {
+     "make": "v. 做 | 내리지",
+     "important": "adj. 重要的 | 중요한",
+     "decision": "n. 决定 | 결정을",
+     "hurry": "n. 匆忙（in a hurry）| 서둘러",
+     "take": "v. 花 | 두고",
+     "time": "n. 时间 | 시간을",
+     "think": "v. 考虑（think over）| 생각해라",
+     "over": "adv. 仔细地 | 곰곰이"
+    },
+    "kg": {
+     "중요한": "重要的",
+     "결정을": "决定 + 을",
+     "서둘러": "急忙地",
+     "내리지": "做出 + 지",
+     "말고": "别 + 고",
+     "시간을": "时间 + 을",
+     "두고": "留着",
+     "곰곰이": "仔细地",
+     "생각해라": "想吧"
+    },
+    "gram": [
+     {
+      "t": "be in a hurry",
+      "d": "be in a hurry (to do) = 赶时间、急于（做）。",
+      "ex": [
+       {
+        "en": "Sorry, I'm in a hurry.",
+        "zh": "抱歉，我赶时间。",
+        "ko": "미안 나 급해."
+       },
+       {
+        "en": "There's no hurry — take your time.",
+        "zh": "不着急，慢慢来。",
+        "ko": "급할 거 없어 천천히 해."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_mara",
+     "go",
+     "ga_ra",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Hurry up!",
+    "src": "",
+    "zh": "快点！",
+    "ko": "서둘러!",
+    "g": {
+     "hurry": "v. 赶紧（hurry up）| 서둘러"
+    },
+    "kg": {
+     "서둘러": "快点"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "in a hurry",
+    "zh": "匆忙",
+    "ko": "서둘러"
+   },
+   {
+    "en": "hurry up",
+    "zh": "快点",
+    "ko": "서두르다"
+   }
+  ]
+ },
+ {
+  "w": "hasten",
+  "ipa": "/ˈheɪsn/",
+  "pos": "v.",
+  "zh": "加速；促进；赶紧（做）；急忙赶往",
+  "ko": "재촉하다；앞당기다；서둘러 ~하다",
+  "kor": "apdanggida",
+  "mn": {
+   "r": "haste 匆忙 + -en（使动）",
+   "d": "t 不发音。hasten the process 加快进程；hasten to do 赶紧做（常用于赶紧补充说明）；haste 匆忙；More haste, less speed. 欲速则不达。",
+   "fam": [
+    "accelerate 加速",
+    "speed up 加快",
+    "delay 推迟"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new policy may hasten the decline of small local shops.",
+    "src": "雅思风格",
+    "zh": "新政策可能加速当地小商店的衰落。",
+    "ko": "새 정책은 지역 소규모 상점들의 쇠퇴를 앞당길 수 있다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "policy": "n. 政策 | 정책은",
+     "hasten": "v. 加速 | 앞당길",
+     "decline": "n. 衰落 | 쇠퇴를",
+     "small": "adj. 小的 | 소규모",
+     "local": "adj. 当地的 | 지역",
+     "shops": "n. 商店（复数）| 상점들의"
+    },
+    "kg": {
+     "새": "新",
+     "정책은": "政策 + 은",
+     "지역": "地域",
+     "소규모": "小规模",
+     "상점들의": "商店们 + 의",
+     "쇠퇴를": "衰退 + 를",
+     "앞당길": "提前 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "hasten to add",
+      "d": "I hasten to add ... = 我得赶紧补充一句……（澄清以免误解）。",
+      "ex": [
+       {
+        "en": "He failed the test — though, I hasten to add, he was ill.",
+        "zh": "他考砸了——不过得补充一句，他当时病了。",
+        "ko": "그는 시험에 떨어졌다 덧붙이자면 그는 아팠다."
+       },
+       {
+        "en": "More haste, less speed.",
+        "zh": "欲速则不达。",
+        "ko": "급할수록 돌아가라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "We hastened home.",
+    "src": "",
+    "zh": "我们赶紧回家。",
+    "ko": "우리는 서둘러 집으로 갔다.",
+    "g": {
+     "hastened": "v. 赶紧（过去式）| 서둘러 갔다",
+     "home": "adv. 回家 | 집으로"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "서둘러": "急忙地",
+     "집으로": "家 + 으로",
+     "갔다": "去了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hasten the process",
+    "zh": "加快进程",
+    "ko": "과정을 앞당기다"
+   },
+   {
+    "en": "hasten to add",
+    "zh": "赶紧补充",
+    "ko": "서둘러 덧붙이다"
+   }
+  ]
+ },
+ {
+  "w": "urge",
+  "ipa": "/ɜːdʒ/",
+  "pos": "v./n.",
+  "zh": "敦促；力劝；催促；竭力主张；强烈欲望；冲动",
+  "ko": "촉구하다；강력히 권하다；재촉하다；충동；강한 욕구",
+  "kor": "chokgu",
+  "mn": {
+   "r": "拉丁语 urgere“推动”（urgent 同源）",
+   "d": "urge sb to do 敦促某人做；urge that 主张；urge caution 呼吁谨慎；an urge to do 想做……的冲动；resist the urge 抵制冲动；urgent 紧急的。",
+   "fam": [
+    "encourage 鼓励",
+    "push 推动",
+    "discourage 劝阻"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Health experts urge people to drink at least two litres of water a day.",
+    "src": "雅思风格",
+    "zh": "健康专家敦促人们每天至少喝两升水。",
+    "ko": "건강 전문가들은 하루에 최소 2리터의 물을 마시라고 권고한다.",
+    "g": {
+     "health": "n. 健康 | 건강",
+     "experts": "n. 专家（复数）| 전문가들은",
+     "urge": "v. 敦促 | 권고한다",
+     "people": "n. 人们 | ~",
+     "drink": "v. 喝 | 마시라고",
+     "least": "adj. 最少（at least）| 최소",
+     "two": "num. 两 | 2리터의",
+     "litres": "n. 升（复数）| 리터의",
+     "water": "n. 水 | 물을",
+     "day": "n. 天 | 하루에"
+    },
+    "kg": {
+     "건강": "健康",
+     "전문가들은": "专门家们 + 은",
+     "하루에": "一天 + 에",
+     "최소": "最少",
+     "2리터의": "2升 + 의",
+     "물을": "水 + 을",
+     "마시라고": "喝 + 라고",
+     "권고한다": "劝告 + 한다"
+    },
+    "gram": [
+     {
+      "t": "an urge to do",
+      "d": "have/feel an urge to do = 有做……的冲动；resist the urge 抵制冲动。",
+      "ex": [
+       {
+        "en": "I had a sudden urge to laugh.",
+        "zh": "我突然想笑。",
+        "ko": "갑자기 웃고 싶은 충동이 들었다."
+       },
+       {
+        "en": "Police urged drivers to stay off the roads.",
+        "zh": "警方敦促司机不要上路。",
+        "ko": "경찰은 운전자들에게 도로에 나오지 말 것을 촉구했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I urge you to reconsider.",
+    "src": "",
+    "zh": "我恳请你重新考虑。",
+    "ko": "다시 생각해 보시길 간곡히 권합니다.",
+    "g": {
+     "urge": "v. 恳请 | 간곡히 권합니다",
+     "reconsider": "v. 重新考虑 | 다시 생각해 보시길"
+    },
+    "kg": {
+     "다시": "再",
+     "생각해": "想 + 해",
+     "보시길": "看看（敬语）+ 길",
+     "간곡히": "恳切地",
+     "권합니다": "劝"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "hamnida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "urge sb to do",
+    "zh": "敦促某人做",
+    "ko": "~하도록 촉구하다"
+   },
+   {
+    "en": "resist the urge",
+    "zh": "抵制冲动",
+    "ko": "충동을 참다"
+   }
+  ]
+ },
+ {
+  "w": "scold",
+  "ipa": "/skəʊld/",
+  "pos": "v.",
+  "zh": "责骂；训斥",
+  "ko": "꾸짖다；야단치다",
+  "kor": "kkujitda",
+  "mn": {
+   "r": "古北欧语 skáld“诗人（讽刺诗）”",
+   "d": "scold sb for (doing) sth 因某事责骂某人；get scolded 挨骂；scolding 责骂。比 tell off 更正式、略旧。",
+   "fam": [
+    "tell off 训斥",
+    "reprimand 斥责",
+    "praise 表扬"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The teacher scolded the boys for running in the corridor.",
+    "src": "雅思风格",
+    "zh": "老师因男孩们在走廊奔跑而训斥了他们。",
+    "ko": "선생님은 복도에서 뛰었다고 남자아이들을 꾸짖었다.",
+    "g": {
+     "teacher": "n. 老师 | 선생님은",
+     "scolded": "v. 责骂（过去式）| 꾸짖었다",
+     "boys": "n. 男孩（复数）| 남자아이들을",
+     "running": "v. 跑（动名词）| 뛰었다고",
+     "corridor": "n. 走廊 | 복도에서"
+    },
+    "kg": {
+     "선생님은": "老师 + 님은",
+     "복도에서": "复道 + 에서",
+     "뛰었다고": "跑了 + 다고",
+     "남자아이들을": "男孩们 + 을",
+     "꾸짖었다": "训斥了"
+    },
+    "gram": [
+     {
+      "t": "scold sb for doing",
+      "d": "scold/blame/punish sb for doing sth = 因做某事责骂/责怪/惩罚某人。",
+      "ex": [
+       {
+        "en": "Mum scolded me for coming home late.",
+        "zh": "妈妈因我晚归骂了我。",
+        "ko": "엄마는 늦게 들어왔다고 나를 혼냈다."
+       },
+       {
+        "en": "He got a scolding from his boss.",
+        "zh": "他挨了老板一顿骂。",
+        "ko": "그는 상사에게 한 소리 들었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Don't scold the child.",
+    "src": "",
+    "zh": "别骂孩子。",
+    "ko": "아이를 야단치지 마.",
+    "g": {
+     "scold": "v. 责骂 | 야단치지",
+     "child": "n. 孩子 | 아이를"
+    },
+    "kg": {
+     "아이를": "孩子 + 를",
+     "야단치지": "惹端（训斥）+ 치지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "scold sb for",
+    "zh": "因……责骂某人",
+    "ko": "~했다고 꾸짖다"
+   }
+  ]
+ },
+ {
+  "w": "curse",
+  "ipa": "/kɜːs/",
+  "pos": "v./n.",
+  "zh": "咒骂；诅咒；骂人；咒语；祸根；脏话",
+  "ko": "욕하다；저주하다；저주；재앙；욕설",
+  "kor": "jeoju",
+  "mn": {
+   "r": "古英语 curs",
+   "d": "curse at sb 咒骂某人；put a curse on 对……下咒；the curse of ……的祸害；be cursed with 深受……之苦；a blessing and a curse 有利有弊。",
+   "fam": [
+    "swear 骂人",
+    "damn 诅咒",
+    "bless 祝福"
+   ]
+  },
+  "ex": [
+   {
+    "en": "For many people, the smartphone is both a blessing and a curse.",
+    "src": "雅思风格",
+    "zh": "对许多人来说，智能手机有利也有弊。",
+    "ko": "많은 사람들에게 스마트폰은 축복이자 저주다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "people": "n. 人 | 사람들에게",
+     "smartphone": "n. 智能手机 | 스마트폰은",
+     "both": "det. 既……又 | ~이자",
+     "blessing": "n. 福 | 축복이자",
+     "curse": "n. 祸害 | 저주다"
+    },
+    "kg": {
+     "많은": "多的",
+     "사람들에게": "人们 + 에게",
+     "스마트폰은": "智能手机 + 은",
+     "축복이자": "祝福 + 이자",
+     "저주다": "诅咒 + 다"
+    },
+    "gram": [
+     {
+      "t": "be cursed with",
+      "d": "be cursed with sth = 深受……之苦（与 be blessed with 相对）。",
+      "ex": [
+       {
+        "en": "The region is cursed with frequent droughts.",
+        "zh": "这个地区饱受频繁干旱之苦。",
+        "ko": "그 지역은 잦은 가뭄에 시달린다."
+       },
+       {
+        "en": "He cursed when he dropped his phone.",
+        "zh": "他手机掉了时骂了一句。",
+        "ko": "그는 휴대폰을 떨어뜨리자 욕을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ege"
+    ]
+   },
+   {
+    "en": "Stop cursing!",
+    "src": "",
+    "zh": "别骂人了！",
+    "ko": "욕 좀 그만해!",
+    "g": {
+     "stop": "v. 停止 | 그만해",
+     "cursing": "v. 骂人（动名词）| 욕"
+    },
+    "kg": {
+     "욕": "辱（骂）",
+     "좀": "稍微",
+     "그만해": "停下"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "a blessing and a curse",
+    "zh": "有利有弊",
+    "ko": "축복이자 저주"
+   },
+   {
+    "en": "put a curse on",
+    "zh": "对……下咒",
+    "ko": "~에게 저주를 걸다"
+   }
+  ]
+ },
+ {
+  "w": "swear",
+  "ipa": "/sweə(r)/",
+  "pos": "v.",
+  "zh": "发誓；宣誓；保证；骂人；说脏话",
+  "ko": "맹세하다；선서하다；단언하다；욕하다",
+  "kor": "yokhada",
+  "mn": {
+   "r": "古英语 swerian",
+   "d": "过去式 swore，过去分词 sworn。swear to do 发誓做；swear that 发誓说；swear at sb 骂某人；swear by 极力推荐；swear word 脏话；sworn enemy 死敌。",
+   "fam": [
+    "vow 发誓",
+    "curse 咒骂",
+    "praise 赞扬"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My grandmother swears by honey and lemon as a cure for a sore throat.",
+    "src": "雅思风格",
+    "zh": "我奶奶极力推荐用蜂蜜柠檬治嗓子疼。",
+    "ko": "할머니는 목이 아플 때 꿀과 레몬이 최고라고 굳게 믿으신다.",
+    "g": {
+     "grandmother": "n. 祖母 | 할머니는",
+     "swears": "v. 极力推荐（swear by）| 굳게 믿으신다",
+     "honey": "n. 蜂蜜 | 꿀과",
+     "lemon": "n. 柠檬 | 레몬이",
+     "cure": "n. 疗法 | 최고라고",
+     "sore": "adj. 疼痛的 | 아플",
+     "throat": "n. 喉咙 | 목이"
+    },
+    "kg": {
+     "할머니는": "奶奶 + 는",
+     "목이": "喉咙 + 이",
+     "아플": "疼 + ㄹ",
+     "때": "时",
+     "꿀과": "蜂蜜 + 과",
+     "레몬이": "柠檬 + 이",
+     "최고라고": "最高 + 라고",
+     "굳게": "坚定地",
+     "믿으신다": "相信（敬语）"
+    },
+    "gram": [
+     {
+      "t": "swear by",
+      "d": "swear by sth = 极力推崇（某方法/产品）。",
+      "ex": [
+       {
+        "en": "Many runners swear by these shoes.",
+        "zh": "很多跑者对这款鞋赞不绝口。",
+        "ko": "많은 러너들이 이 신발을 극찬한다."
+       },
+       {
+        "en": "I swear I didn't take it.",
+        "zh": "我发誓没拿。",
+        "ko": "맹세코 내가 가져가지 않았어."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "dago",
+     "si",
+     "handa"
+    ]
+   },
+   {
+    "en": "Don't swear in front of the kids.",
+    "src": "",
+    "zh": "别在孩子面前说脏话。",
+    "ko": "아이들 앞에서 욕하지 마.",
+    "g": {
+     "swear": "v. 说脏话 | 욕하지",
+     "front": "n. 前面（in front of）| 앞에서",
+     "kids": "n. 孩子（复数）| 아이들"
+    },
+    "kg": {
+     "아이들": "孩子们",
+     "앞에서": "前面 + 에서",
+     "욕하지": "骂 + 하지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "swear by",
+    "zh": "极力推崇",
+    "ko": "~을 극찬하다"
+   },
+   {
+    "en": "swear word",
+    "zh": "脏话",
+    "ko": "욕설"
+   }
+  ]
+ },
+ {
+  "w": "provoke",
+  "ipa": "/prəˈvəʊk/",
+  "pos": "v.",
+  "zh": "激起；引起；挑衅；激怒",
+  "ko": "불러일으키다；유발하다；도발하다；화나게 하다",
+  "kor": "dobal",
+  "mn": {
+   "r": "拉丁语 pro- 向前 + vocare 叫",
+   "d": "provoke a reaction 引起反应；provoke debate 引发辩论；provoke sb into doing 激怒某人做；provocation 挑衅；provocative 挑衅的、引发思考的。",
+   "fam": [
+    "cause 引起",
+    "trigger 触发",
+    "calm 平息"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The minister's comments provoked anger among teachers across the country.",
+    "src": "雅思风格",
+    "zh": "部长的言论激起了全国教师的愤怒。",
+    "ko": "장관의 발언은 전국 교사들 사이에서 분노를 불러일으켰다.",
+    "g": {
+     "minister's": "n. 部长的 | 장관의",
+     "comments": "n. 言论（复数）| 발언은",
+     "provoked": "v. 激起（过去式）| 불러일으켰다",
+     "anger": "n. 愤怒 | 분노를",
+     "among": "prep. 在……之中 | 사이에서",
+     "teachers": "n. 教师（复数）| 교사들",
+     "across": "prep. 遍及 | 전국",
+     "country": "n. 国家 | 전국"
+    },
+    "kg": {
+     "장관의": "长官 + 의",
+     "발언은": "发言 + 은",
+     "전국": "全国",
+     "교사들": "教师们",
+     "사이에서": "之间 + 에서",
+     "분노를": "愤怒 + 를",
+     "불러일으켰다": "引起了"
+    },
+    "gram": [
+     {
+      "t": "provocative",
+      "d": "provocative = 挑衅的；引人深思的（a provocative question）。",
+      "ex": [
+       {
+        "en": "The article raises some provocative questions.",
+        "zh": "文章提出了一些发人深省的问题。",
+        "ko": "그 기사는 도발적인 질문을 던진다."
+       },
+       {
+        "en": "Don't provoke the dog.",
+        "zh": "别招惹那条狗。",
+        "ko": "개를 자극하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He was trying to provoke me.",
+    "src": "",
+    "zh": "他在故意激怒我。",
+    "ko": "그는 나를 도발하려 했다.",
+    "g": {
+     "trying": "v. 试图（现在分词）| 하려 했다",
+     "provoke": "v. 激怒 | 도발하려"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "나를": "我 + 를",
+     "도발하려": "挑拨 + 하려",
+     "했다": "做了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "provoke debate",
+    "zh": "引发辩论",
+    "ko": "논쟁을 불러일으키다"
+   },
+   {
+    "en": "provoke anger",
+    "zh": "激起愤怒",
+    "ko": "분노를 유발하다"
+   }
+  ]
+ },
+ {
+  "w": "preach",
+  "ipa": "/priːtʃ/",
+  "pos": "v.",
+  "zh": "布道；传道；宣扬；说教",
+  "ko": "설교하다；전도하다；설파하다；잔소리하다",
+  "kor": "seolgyo",
+  "mn": {
+   "r": "拉丁语 praedicare“公开宣布”",
+   "d": "preach to sb 向某人布道；practise what you preach 言行一致；preach to the converted 对同道说教（多此一举）；preacher 传教士；preachy 爱说教的。",
+   "fam": [
+    "lecture 训诫",
+    "advocate 倡导",
+    "listen 听"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If you want your kids to read more, you have to practise what you preach.",
+    "src": "雅思风格",
+    "zh": "如果你想让孩子多读书，你自己得以身作则。",
+    "ko": "아이들이 책을 더 읽기를 바란다면 말한 대로 직접 실천해야 한다.",
+    "g": {
+     "want": "v. 想要 | 바란다면",
+     "kids": "n. 孩子（复数）| 아이들이",
+     "read": "v. 读 | 읽기를",
+     "more": "adv. 更多 | 더",
+     "practise": "v. 实践 | 실천해야",
+     "preach": "v. 宣扬 | 말한 대로"
+    },
+    "kg": {
+     "아이들이": "孩子们 + 이",
+     "책을": "书 + 을",
+     "더": "更",
+     "읽기를": "读 + 기를",
+     "바란다면": "希望 + ㄴ다면",
+     "말한": "说过的",
+     "대로": "照着",
+     "직접": "直接",
+     "실천해야": "实践 + 해야",
+     "한다": "必须"
+    },
+    "gram": [
+     {
+      "t": "practise what you preach",
+      "d": "practise what you preach = 言行一致、以身作则。",
+      "ex": [
+       {
+        "en": "He tells us to save money but never practises what he preaches.",
+        "zh": "他叫我们省钱，自己却从不做到。",
+        "ko": "그는 우리에게 저축하라면서 정작 본인은 실천하지 않는다."
+       },
+       {
+        "en": "The priest preached about forgiveness.",
+        "zh": "牧师讲了关于宽恕的道。",
+        "ko": "목사는 용서에 대해 설교했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "myeon",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Stop preaching at me.",
+    "src": "",
+    "zh": "别对我说教了。",
+    "ko": "나한테 설교 좀 그만해.",
+    "g": {
+     "stop": "v. 停止 | 그만해",
+     "preaching": "v. 说教（动名词）| 설교"
+    },
+    "kg": {
+     "나한테": "我 + 한테",
+     "설교": "说教",
+     "좀": "稍微",
+     "그만해": "停下"
+    },
+    "gram": [],
+    "kgr": [
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "practise what you preach",
+    "zh": "言行一致",
+    "ko": "말한 대로 실천하다"
+   }
+  ]
+ },
+ {
+  "w": "boast",
+  "ipa": "/bəʊst/",
+  "pos": "v./n.",
+  "zh": "自夸；吹嘘；以拥有……而自豪；自夸的话",
+  "ko": "자랑하다；뽐내다；（자랑할 만한 것을）갖고 있다；자랑",
+  "kor": "jarang",
+  "mn": {
+   "r": "中古英语 bost",
+   "d": "boast about/of 吹嘘；boast that 夸口说；The city boasts ... 该市拥有（值得骄傲的）……；boastful 自夸的。",
+   "fam": [
+    "brag 吹牛",
+    "show off 炫耀",
+    "modest 谦虚的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The small town boasts three excellent museums and a beautiful old castle.",
+    "src": "雅思风格",
+    "zh": "这个小镇拥有三座出色的博物馆和一座美丽的古堡。",
+    "ko": "그 작은 마을에는 훌륭한 박물관 세 곳과 아름다운 옛 성이 있다.",
+    "g": {
+     "small": "adj. 小的 | 작은",
+     "town": "n. 小镇 | 마을에는",
+     "boasts": "v. 拥有（值得骄傲的）| 있다",
+     "three": "num. 三 | 세 곳과",
+     "excellent": "adj. 出色的 | 훌륭한",
+     "museums": "n. 博物馆（复数）| 박물관",
+     "beautiful": "adj. 美丽的 | 아름다운",
+     "old": "adj. 古老的 | 옛",
+     "castle": "n. 城堡 | 성이"
+    },
+    "kg": {
+     "그": "那个",
+     "작은": "小的",
+     "마을에는": "村 + 에는",
+     "훌륭한": "出色的",
+     "박물관": "博物馆",
+     "세": "三",
+     "곳과": "处 + 과",
+     "아름다운": "美丽的",
+     "옛": "古",
+     "성이": "城 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "boast 表“拥有”",
+      "d": "主语为地方/机构时，boast sth = 拥有（值得骄傲的）……",
+      "ex": [
+       {
+        "en": "The hotel boasts a rooftop pool.",
+        "zh": "这家酒店拥有屋顶泳池。",
+        "ko": "그 호텔에는 옥상 수영장이 있다."
+       },
+       {
+        "en": "He's always boasting about his car.",
+        "zh": "他总在吹嘘他的车。",
+        "ko": "그는 늘 자기 차 자랑을 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_subj",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "Stop boasting!",
+    "src": "",
+    "zh": "别吹了！",
+    "ko": "자랑 좀 그만해!",
+    "g": {
+     "stop": "v. 停止 | 그만해",
+     "boasting": "v. 吹嘘（动名词）| 자랑"
+    },
+    "kg": {
+     "자랑": "炫耀",
+     "좀": "稍微",
+     "그만해": "停下"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "boast about",
+    "zh": "吹嘘",
+    "ko": "~을 자랑하다"
+   }
+  ]
+ },
+ {
+  "w": "tease",
+  "ipa": "/tiːz/",
+  "pos": "v./n.",
+  "zh": "取笑；戏弄；逗弄；挑逗；爱戏弄人的人",
+  "ko": "놀리다；장난치다；애태우다；놀리기 좋아하는 사람",
+  "kor": "nollida",
+  "mn": {
+   "r": "古英语 tǣsan“梳理”",
+   "d": "tease sb about sth 拿某事取笑某人；only teasing 只是开玩笑；teaser 预告片、难题；brain-teaser 脑筋急转弯。",
+   "fam": [
+    "mock 嘲弄",
+    "joke 开玩笑",
+    "respect 尊重"
+   ]
+  },
+  "ex": [
+   {
+    "en": "His older sisters used to tease him about his curly hair.",
+    "src": "雅思风格",
+    "zh": "他的姐姐们以前常拿他的卷发取笑他。",
+    "ko": "누나들은 예전에 그의 곱슬머리를 두고 그를 놀리곤 했다.",
+    "g": {
+     "older": "adj. 年长的 | 누나들은",
+     "sisters": "n. 姐妹（复数）| 누나들은",
+     "used": "v. 过去常常（used to）| ~곤 했다",
+     "tease": "v. 取笑 | 놀리곤",
+     "curly": "adj. 卷曲的 | 곱슬",
+     "hair": "n. 头发 | 머리를"
+    },
+    "kg": {
+     "누나들은": "姐姐们 + 은",
+     "예전에": "以前 + 에",
+     "그의": "他 + 의",
+     "곱슬머리를": "卷发 + 를",
+     "두고": "围绕",
+     "그를": "他 + 를",
+     "놀리곤": "取笑 + 곤",
+     "했다": "做了"
+    },
+    "gram": [
+     {
+      "t": "used to do",
+      "d": "used to do = 过去常常做（现在不了）；be used to doing = 习惯于做。",
+      "ex": [
+       {
+        "en": "I used to live in Seoul.",
+        "zh": "我以前住在首尔。",
+        "ko": "나는 예전에 서울에 살았다."
+       },
+       {
+        "en": "Don't worry, I'm only teasing.",
+        "zh": "别担心，我只是开玩笑。",
+        "ko": "걱정 마 그냥 장난이야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Stop teasing your brother.",
+    "src": "",
+    "zh": "别再逗你弟弟了。",
+    "ko": "동생 좀 그만 놀려.",
+    "g": {
+     "stop": "v. 停止 | 그만",
+     "teasing": "v. 逗弄（动名词）| 놀려",
+     "brother": "n. 弟弟 | 동생"
+    },
+    "kg": {
+     "동생": "弟弟",
+     "좀": "稍微",
+     "그만": "停止",
+     "놀려": "取笑"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "tease sb about",
+    "zh": "拿……取笑某人",
+    "ko": "~을 두고 놀리다"
+   },
+   {
+    "en": "brain-teaser",
+    "zh": "脑筋急转弯",
+    "ko": "두뇌 퍼즐"
+   }
+  ]
+ },
+ {
+  "w": "mock",
+  "ipa": "/mɒk/",
+  "pos": "v./adj./n.",
+  "zh": "嘲笑；模仿嘲弄；模拟的；仿制的；模拟考试",
+  "ko": "조롱하다；흉내 내며 놀리다；모의의；가짜의；모의고사",
+  "kor": "moui",
+  "mn": {
+   "r": "古法语 mocquer",
+   "d": "mock exam 模拟考试；mock interview 模拟面试；mock leather 人造革；mockery 嘲弄；make a mockery of 使显得荒唐。",
+   "fam": [
+    "ridicule 嘲笑",
+    "imitation 仿制的",
+    "genuine 真的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Taking a mock exam is a good way to find out which areas you need to work on.",
+    "src": "雅思风格",
+    "zh": "参加模拟考试是找出需要加强哪些方面的好方法。",
+    "ko": "모의고사를 보는 것은 어떤 부분을 보완해야 하는지 알아내는 좋은 방법이다.",
+    "g": {
+     "taking": "v. 参加（动名词）| 보는",
+     "mock": "adj. 模拟的 | 모의",
+     "exam": "n. 考试 | 고사를",
+     "good": "adj. 好的 | 좋은",
+     "way": "n. 方法 | 방법이다",
+     "find": "v. 找出（find out）| 알아내는",
+     "areas": "n. 方面（复数）| 부분을",
+     "need": "v. 需要 | 해야 하는지",
+     "work": "v. 改进（work on）| 보완해야"
+    },
+    "kg": {
+     "모의고사를": "模拟考查 + 를",
+     "보는": "考的",
+     "것은": "事 + 은",
+     "어떤": "哪些",
+     "부분을": "部分 + 을",
+     "보완해야": "补完 + 해야",
+     "하는지": "做 + 는지",
+     "알아내는": "找出的",
+     "좋은": "好的",
+     "방법이다": "方法 + 이다"
+    },
+    "gram": [
+     {
+      "t": "make a mockery of",
+      "d": "make a mockery of sth = 使……显得荒谬可笑。",
+      "ex": [
+       {
+        "en": "The verdict made a mockery of justice.",
+        "zh": "这个判决让司法公正成了笑话。",
+        "ko": "그 판결은 정의를 조롱거리로 만들었다."
+       },
+       {
+        "en": "Don't mock him for his accent.",
+        "zh": "别嘲笑他的口音。",
+        "ko": "그의 억양을 조롱하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "neun_geot",
+     "ji_whether",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They mocked his idea.",
+    "src": "",
+    "zh": "他们嘲笑他的想法。",
+    "ko": "그들은 그의 아이디어를 비웃었다.",
+    "g": {
+     "mocked": "v. 嘲笑（过去式）| 비웃었다",
+     "idea": "n. 想法 | 아이디어를"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "그의": "他 + 의",
+     "아이디어를": "想法 + 를",
+     "비웃었다": "嘲笑了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mock exam",
+    "zh": "模拟考试",
+    "ko": "모의고사"
+   },
+   {
+    "en": "mock interview",
+    "zh": "模拟面试",
+    "ko": "모의 면접"
+   }
+  ]
+ },
+ {
+  "w": "hug",
+  "ipa": "/hʌɡ/",
+  "pos": "v./n.",
+  "zh": "拥抱；紧抱；紧靠（沿着走）；拥抱",
+  "ko": "껴안다；포옹하다；（~을）끼고 가다；포옹",
+  "kor": "poong",
+  "mn": {
+   "r": "古北欧语 hugga“安慰”",
+   "d": "give sb a hug 拥抱某人；hug each other 相互拥抱；bear hug 熊抱；hug the coast 沿海岸航行。",
+   "fam": [
+    "embrace 拥抱",
+    "cuddle 搂抱",
+    "push away 推开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The road hugs the coastline for twenty kilometres, offering stunning sea views.",
+    "src": "雅思风格",
+    "zh": "这条路沿海岸线延伸二十公里，海景壮丽。",
+    "ko": "그 도로는 20킬로미터 동안 해안선을 따라 이어져 멋진 바다 풍경을 보여 준다.",
+    "g": {
+     "road": "n. 道路 | 도로는",
+     "hugs": "v. 紧靠 | 따라 이어져",
+     "coastline": "n. 海岸线 | 해안선을",
+     "twenty": "num. 二十 | 20킬로미터",
+     "kilometres": "n. 公里（复数）| 킬로미터",
+     "offering": "v. 提供（现在分词）| 보여 준다",
+     "stunning": "adj. 极美的 | 멋진",
+     "sea": "n. 大海 | 바다",
+     "views": "n. 景色（复数）| 풍경을"
+    },
+    "kg": {
+     "그": "那个",
+     "도로는": "道路 + 는",
+     "20킬로미터": "20公里",
+     "동안": "期间",
+     "해안선을": "海岸线 + 을",
+     "따라": "沿着",
+     "이어져": "连接 + 어",
+     "멋진": "帅气的",
+     "바다": "海",
+     "풍경을": "风景 + 을",
+     "보여": "展示 + 어",
+     "준다": "给"
+    },
+    "gram": [
+     {
+      "t": "give sb a hug",
+      "d": "give sb a hug/kiss/call = 拥抱/亲/打电话给某人。",
+      "ex": [
+       {
+        "en": "She gave her mum a big hug.",
+        "zh": "她给了妈妈一个大大的拥抱。",
+        "ko": "그녀는 엄마를 꼭 안아 드렸다."
+       },
+       {
+        "en": "They hugged each other goodbye.",
+        "zh": "他们拥抱道别。",
+        "ko": "그들은 서로 안으며 작별했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "dongan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Come here and give me a hug.",
+    "src": "",
+    "zh": "过来抱一下。",
+    "ko": "이리 와서 안아 줘.",
+    "g": {
+     "come": "v. 来 | 와서",
+     "give": "v. 给 | 줘",
+     "hug": "n. 拥抱 | 안아"
+    },
+    "kg": {
+     "이리": "这边",
+     "와서": "来 + 서",
+     "안아": "抱 + 아",
+     "줘": "给"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "eoseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "give sb a hug",
+    "zh": "拥抱某人",
+    "ko": "~을 안아 주다"
+   },
+   {
+    "en": "bear hug",
+    "zh": "熊抱",
+    "ko": "꽉 껴안기"
+   }
+  ]
+ },
+ {
+  "w": "clap",
+  "ipa": "/klæp/",
+  "pos": "v./n.",
+  "zh": "拍手；鼓掌；轻拍；拍手；一声巨响",
+  "ko": "박수 치다；손뼉 치다；가볍게 두드리다；박수；쾅 하는 소리",
+  "kor": "baksu",
+  "mn": {
+   "r": "古英语 clappan（拟声）",
+   "d": "过去式 clapped。clap one's hands 拍手；clap sb on the back 拍某人的背；a clap of thunder 一声雷响；give sb a clap 给某人鼓掌。",
+   "fam": [
+    "applaud 鼓掌",
+    "pat 轻拍",
+    "boo 喝倒彩"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The audience clapped and cheered for several minutes after the final song.",
+    "src": "雅思风格",
+    "zh": "最后一首歌结束后，观众鼓掌欢呼了好几分钟。",
+    "ko": "마지막 곡이 끝나자 관객들은 몇 분 동안 박수를 치며 환호했다.",
+    "g": {
+     "audience": "n. 观众 | 관객들은",
+     "clapped": "v. 鼓掌（过去式）| 박수를 치며",
+     "cheered": "v. 欢呼（过去式）| 환호했다",
+     "several": "det. 几个 | 몇",
+     "minutes": "n. 分钟（复数）| 분 동안",
+     "final": "adj. 最后的 | 마지막",
+     "song": "n. 歌 | 곡이"
+    },
+    "kg": {
+     "마지막": "最后",
+     "곡이": "曲 + 이",
+     "끝나자": "结束 + 자",
+     "관객들은": "观客们 + 은",
+     "몇": "几",
+     "분": "分",
+     "동안": "期间",
+     "박수를": "拍手 + 를",
+     "치며": "打 + 며",
+     "환호했다": "欢呼 + 했다"
+    },
+    "gram": [
+     {
+      "t": "a clap of thunder",
+      "d": "a clap/crash of thunder = 一声雷响。",
+      "ex": [
+       {
+        "en": "A clap of thunder woke the baby.",
+        "zh": "一声雷响惊醒了婴儿。",
+        "ko": "천둥소리에 아기가 깼다."
+       },
+       {
+        "en": "Let's give him a big clap!",
+        "zh": "让我们热烈鼓掌！",
+        "ko": "큰 박수 부탁드립니다!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Clap your hands!",
+    "src": "",
+    "zh": "拍拍手！",
+    "ko": "손뼉을 쳐요!",
+    "g": {
+     "clap": "v. 拍 | 쳐요",
+     "hands": "n. 手（复数）| 손뼉을"
+    },
+    "kg": {
+     "손뼉을": "手掌 + 을",
+     "쳐요": "拍"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "clap one's hands",
+    "zh": "拍手",
+    "ko": "손뼉을 치다"
+   },
+   {
+    "en": "a clap of thunder",
+    "zh": "一声雷响",
+    "ko": "천둥소리"
+   }
+  ]
+ },
+ {
+  "w": "applaud",
+  "ipa": "/əˈplɔːd/",
+  "pos": "v.",
+  "zh": "鼓掌；喝彩；称赞；赞许",
+  "ko": "박수갈채를 보내다；칭찬하다；찬성하다",
+  "kor": "galchae",
+  "mn": {
+   "r": "拉丁语 ad- + plaudere 拍手",
+   "d": "applaud sb for sth 因某事称赞某人；applaud a decision 赞同决定；applause 掌声（不可数）；a round of applause 一阵掌声。",
+   "fam": [
+    "clap 鼓掌",
+    "praise 赞扬",
+    "criticise 批评"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Environmental groups applauded the government's decision to ban plastic straws.",
+    "src": "雅思风格",
+    "zh": "环保组织称赞政府禁止塑料吸管的决定。",
+    "ko": "환경 단체들은 플라스틱 빨대를 금지하기로 한 정부의 결정을 환영했다.",
+    "g": {
+     "environmental": "adj. 环境的 | 환경",
+     "groups": "n. 组织（复数）| 단체들은",
+     "applauded": "v. 称赞（过去式）| 환영했다",
+     "government's": "n. 政府的 | 정부의",
+     "decision": "n. 决定 | 결정을",
+     "ban": "v. 禁止 | 금지하기로",
+     "plastic": "n. 塑料 | 플라스틱",
+     "straws": "n. 吸管（复数）| 빨대를"
+    },
+    "kg": {
+     "환경": "环境",
+     "단체들은": "团体们 + 은",
+     "플라스틱": "塑料",
+     "빨대를": "吸管 + 를",
+     "금지하기로": "禁止 + 하기로",
+     "한": "做了的",
+     "정부의": "政府 + 의",
+     "결정을": "决定 + 을",
+     "환영했다": "欢迎 + 했다"
+    },
+    "gram": [
+     {
+      "t": "applause",
+      "d": "applause 不可数：a round of applause 一阵掌声（不说 an applause）。",
+      "ex": [
+       {
+        "en": "Let's have a round of applause for our speaker.",
+        "zh": "让我们为演讲者鼓掌。",
+        "ko": "연사님께 큰 박수 부탁드립니다."
+       },
+       {
+        "en": "The crowd applauded loudly.",
+        "zh": "人群热烈鼓掌。",
+        "ko": "관중은 크게 박수를 쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giro_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Everyone applauded.",
+    "src": "",
+    "zh": "大家都鼓掌了。",
+    "ko": "모두가 박수를 보냈다.",
+    "g": {
+     "everyone": "pron. 每个人 | 모두가",
+     "applauded": "v. 鼓掌（过去式）| 박수를 보냈다"
+    },
+    "kg": {
+     "모두가": "大家 + 가",
+     "박수를": "拍手 + 를",
+     "보냈다": "送了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a round of applause",
+    "zh": "一阵掌声",
+    "ko": "박수갈채"
+   },
+   {
+    "en": "applaud a decision",
+    "zh": "赞同决定",
+    "ko": "결정을 환영하다"
+   }
+  ]
+ },
+ {
+  "w": "kneel",
+  "ipa": "/niːl/",
+  "pos": "v.",
+  "zh": "跪下；跪着",
+  "ko": "무릎을 꿇다；꿇어앉다",
+  "kor": "mureup",
+  "mn": {
+   "r": "古英语 cnēowlian（knee 同源）",
+   "d": "k 不发音。过去式 knelt/kneeled。kneel down 跪下；on one's knees 跪着；kneel before 跪在……面前。",
+   "fam": [
+    "bow 鞠躬",
+    "crouch 蹲",
+    "stand 站立"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He knelt down on one knee and asked her to marry him.",
+    "src": "雅思风格",
+    "zh": "他单膝跪下向她求婚。",
+    "ko": "그는 한쪽 무릎을 꿇고 그녀에게 청혼했다.",
+    "g": {
+     "knelt": "v. 跪（kneel 过去式）| 꿇고",
+     "down": "adv. 向下 | ~",
+     "one": "num. 一 | 한쪽",
+     "knee": "n. 膝盖 | 무릎을",
+     "asked": "v. 请求（过去式）| 청혼했다",
+     "marry": "v. 嫁 | 청혼했다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "한쪽": "一边",
+     "무릎을": "膝盖 + 을",
+     "꿇고": "跪 + 고",
+     "그녀에게": "她 + 에게",
+     "청혼했다": "请婚 + 했다"
+    },
+    "gram": [
+     {
+      "t": "不发音的 k",
+      "d": "kn- 开头的 k 不发音：kneel, knee, knife, know, knock。",
+      "ex": [
+       {
+        "en": "She knocked on the door.",
+        "zh": "她敲了敲门。",
+        "ko": "그녀는 문을 두드렸다."
+       },
+       {
+        "en": "The children knelt to pray.",
+        "zh": "孩子们跪下祈祷。",
+        "ko": "아이들은 무릎을 꿇고 기도했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Please kneel down.",
+    "src": "",
+    "zh": "请跪下。",
+    "ko": "무릎을 꿇으세요.",
+    "g": {
+     "kneel": "v. 跪 | 꿇으세요",
+     "down": "adv. 向下 | ~"
+    },
+    "kg": {
+     "무릎을": "膝盖 + 을",
+     "꿇으세요": "请跪"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "kneel down",
+    "zh": "跪下",
+    "ko": "무릎을 꿇다"
+   }
+  ]
+ },
+ {
+  "w": "catch",
+  "ipa": "/kætʃ/",
+  "pos": "v./n.",
+  "zh": "抓住；接住；赶上；染上（病）；听清；当场发现；抓；捕获量；隐患",
+  "ko": "잡다；받다；（차를）타다；（병에）걸리다；알아듣다；들키다；포획량；함정",
+  "kor": "japda",
+  "mn": {
+   "r": "古法语 cachier（chase 同源）",
+   "d": "过去式 caught。catch a bus 赶车；catch a cold 感冒；catch sb's eye 引起注意；catch up with 赶上；catch sb doing 撞见某人做；What's the catch? 有什么猫腻？",
+   "fam": [
+    "seize 抓住",
+    "grab 抓",
+    "miss 错过"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The offer seems too good to be true — there must be a catch.",
+    "src": "雅思风格",
+    "zh": "这个优惠好得令人难以置信——肯定有猫腻。",
+    "ko": "그 제안은 믿기 어려울 만큼 좋아 보인다 분명 함정이 있을 것이다.",
+    "g": {
+     "offer": "n. 优惠 | 제안은",
+     "seems": "v. 似乎 | 보인다",
+     "good": "adj. 好的 | 좋아",
+     "true": "adj. 真的 | 믿기 어려울 만큼",
+     "must": "aux. 一定 | 분명",
+     "catch": "n. 隐患 | 함정이"
+    },
+    "kg": {
+     "그": "那个",
+     "제안은": "提案 + 은",
+     "믿기": "相信 + 기",
+     "어려울": "难 + ㄹ",
+     "만큼": "程度",
+     "좋아": "好 + 아",
+     "보인다": "看起来",
+     "분명": "分明",
+     "함정이": "陷阱 + 이",
+     "있을": "有 + 을",
+     "것이다": "会的"
+    },
+    "gram": [
+     {
+      "t": "catch sb doing",
+      "d": "catch sb doing sth = 撞见某人（正在）做某事（多为坏事）。",
+      "ex": [
+       {
+        "en": "The teacher caught him cheating.",
+        "zh": "老师抓到他作弊。",
+        "ko": "선생님이 그가 부정행위를 하는 것을 잡았다."
+       },
+       {
+        "en": "Sorry, I didn't catch your name.",
+        "zh": "抱歉，我没听清您的名字。",
+        "ko": "죄송한데 성함을 못 알아들었어요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "eo_boda",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I need to catch the train.",
+    "src": "",
+    "zh": "我得赶火车。",
+    "ko": "기차를 타야 해.",
+    "g": {
+     "need": "v. 需要 | ~야 해",
+     "catch": "v. 赶上 | 타야",
+     "train": "n. 火车 | 기차를"
+    },
+    "kg": {
+     "기차를": "汽车（火车）+ 를",
+     "타야": "乘 + 아야",
+     "해": "必须"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "catch a cold",
+    "zh": "感冒",
+    "ko": "감기에 걸리다"
+   },
+   {
+    "en": "catch up with",
+    "zh": "赶上",
+    "ko": "~을 따라잡다"
+   }
+  ]
+ },
+ {
+  "w": "snatch",
+  "ipa": "/snætʃ/",
+  "pos": "v./n.",
+  "zh": "抢夺；夺走；一把抓起；抓住（机会）；抢夺；片段",
+  "ko": "낚아채다；빼앗다；재빨리 잡다；（기회를）잡다；날치기；단편",
+  "kor": "nakkachaeda",
+  "mn": {
+   "r": "中古英语 snacchen",
+   "d": "snatch sth from sb 从某人手中抢走；snatch a bag 抢包；bag snatcher 抢包贼；snatch some sleep 抓紧时间睡一会儿；snatches of conversation 只言片语。",
+   "fam": [
+    "grab 抓",
+    "seize 夺取",
+    "release 放开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A thief snatched her bag as she was walking to the bus stop.",
+    "src": "雅思风格",
+    "zh": "她走向公交车站时，一个小偷抢走了她的包。",
+    "ko": "그녀가 버스 정류장으로 걸어가던 중 도둑이 가방을 낚아챘다.",
+    "g": {
+     "thief": "n. 小偷 | 도둑이",
+     "snatched": "v. 抢夺（过去式）| 낚아챘다",
+     "bag": "n. 包 | 가방을",
+     "walking": "v. 走（现在分词）| 걸어가던",
+     "bus": "n. 公交车 | 버스",
+     "stop": "n. 车站 | 정류장으로"
+    },
+    "kg": {
+     "그녀가": "她 + 가",
+     "버스": "公交车",
+     "정류장으로": "停留场 + 으로",
+     "걸어가던": "走着的",
+     "중": "中",
+     "도둑이": "小偷 + 이",
+     "가방을": "包 + 을",
+     "낚아챘다": "抢走了"
+    },
+    "gram": [
+     {
+      "t": "snatches of",
+      "d": "snatches of conversation/music = 断断续续的谈话/音乐片段。",
+      "ex": [
+       {
+        "en": "I heard snatches of their conversation.",
+        "zh": "我听到他们断断续续的谈话。",
+        "ko": "그들의 대화가 띄엄띄엄 들렸다."
+       },
+       {
+        "en": "She snatched a few hours of sleep.",
+        "zh": "她抓紧睡了几个小时。",
+        "ko": "그녀는 짬을 내 몇 시간 잤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "deon",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He snatched the letter from me.",
+    "src": "",
+    "zh": "他从我手里抢走了信。",
+    "ko": "그가 내게서 편지를 낚아챘다.",
+    "g": {
+     "snatched": "v. 抢走（过去式）| 낚아챘다",
+     "letter": "n. 信 | 편지를"
+    },
+    "kg": {
+     "그가": "他 + 가",
+     "내게서": "我这里 + 서",
+     "편지를": "便纸 + 를",
+     "낚아챘다": "抢走了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bag snatcher",
+    "zh": "抢包贼",
+    "ko": "날치기범"
+   },
+   {
+    "en": "snatch some sleep",
+    "zh": "抓紧睡会儿",
+    "ko": "잠깐 눈을 붙이다"
+   }
+  ]
+ },
+ {
+  "w": "grab",
+  "ipa": "/ɡræb/",
+  "pos": "v./n.",
+  "zh": "抓住；攫取；匆匆拿/吃；吸引；抓取",
+  "ko": "움켜잡다；잡아채다；급히 먹다·잡다；（관심을）끌다；움켜잡기",
+  "kor": "umkyeojapda",
+  "mn": {
+   "r": "中古低地德语 grabben",
+   "d": "过去式 grabbed。grab sb's arm 抓住某人胳膊；grab a bite 随便吃点；grab attention 吸引注意；How does that grab you? 你觉得怎么样？up for grabs 谁都可争取的。",
+   "fam": [
+    "seize 抓住",
+    "snatch 抢",
+    "release 松开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Let's grab a quick coffee before the meeting starts.",
+    "src": "雅思风格",
+    "zh": "会议开始前我们去匆匆喝杯咖啡吧。",
+    "ko": "회의가 시작되기 전에 커피 한잔 빨리 마시자.",
+    "g": {
+     "let's": "v. 让我们 | ~자",
+     "grab": "v. 匆匆喝 | 마시자",
+     "quick": "adj. 快的 | 빨리",
+     "coffee": "n. 咖啡 | 커피 한잔",
+     "meeting": "n. 会议 | 회의가",
+     "starts": "v. 开始 | 시작되기"
+    },
+    "kg": {
+     "회의가": "会议 + 가",
+     "시작되기": "开始 + 되기",
+     "전에": "前 + 에",
+     "커피": "咖啡",
+     "한잔": "一杯",
+     "빨리": "快",
+     "마시자": "喝吧"
+    },
+    "gram": [
+     {
+      "t": "up for grabs",
+      "d": "be up for grabs = 人人都可争取的（奖品、职位等）。",
+      "ex": [
+       {
+        "en": "Three prizes are up for grabs.",
+        "zh": "有三个奖品等你来拿。",
+        "ko": "상품 세 개가 걸려 있다."
+       },
+       {
+        "en": "The headline grabbed my attention.",
+        "zh": "这个标题吸引了我的注意。",
+        "ko": "그 헤드라인이 내 관심을 끌었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "doeda",
+     "p_subj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Grab my hand!",
+    "src": "",
+    "zh": "抓住我的手！",
+    "ko": "내 손 잡아!",
+    "g": {
+     "grab": "v. 抓住 | 잡아",
+     "hand": "n. 手 | 손"
+    },
+    "kg": {
+     "내": "我的",
+     "손": "手",
+     "잡아": "抓住"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "grab a bite",
+    "zh": "随便吃点",
+    "ko": "간단히 먹다"
+   },
+   {
+    "en": "grab attention",
+    "zh": "吸引注意",
+    "ko": "관심을 끌다"
+   }
+  ]
+ },
+ {
+  "w": "grasp",
+  "ipa": "/ɡrɑːsp/",
+  "pos": "v./n.",
+  "zh": "抓紧；握住；理解；领会；抓住（机会）；紧握；理解；能力范围",
+  "ko": "꽉 잡다；이해하다；파악하다；（기회를）잡다；움켜쥠；이해；손이 닿는 범위",
+  "kor": "paak",
+  "mn": {
+   "r": "中古英语 graspen",
+   "d": "grasp the concept 理解概念；grasp the opportunity 抓住机会；have a good grasp of 对……很了解；beyond one's grasp 力所不及；within one's grasp 唾手可得。",
+   "fam": [
+    "understand 理解",
+    "seize 抓住",
+    "misunderstand 误解"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students need a good grasp of basic grammar before they can write well.",
+    "src": "雅思风格",
+    "zh": "学生需要很好地掌握基础语法才能写好文章。",
+    "ko": "학생들은 글을 잘 쓰기 전에 기초 문법을 잘 이해하고 있어야 한다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들은",
+     "need": "v. 需要 | ~야 한다",
+     "good": "adj. 好的 | 잘",
+     "grasp": "n. 理解 | 이해하고",
+     "basic": "adj. 基础的 | 기초",
+     "grammar": "n. 语法 | 문법을",
+     "write": "v. 写 | 쓰기",
+     "well": "adv. 好 | 잘"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "글을": "文章 + 을",
+     "잘": "好",
+     "쓰기": "写 + 기",
+     "전에": "前 + 에",
+     "기초": "基础",
+     "문법을": "文法 + 을",
+     "이해하고": "理解 + 하고",
+     "있어야": "在 + 어야",
+     "한다": "必须"
+    },
+    "gram": [
+     {
+      "t": "within/beyond one's grasp",
+      "d": "within one's grasp = 唾手可得；beyond one's grasp = 力所不及。",
+      "ex": [
+       {
+        "en": "Victory was within their grasp.",
+        "zh": "胜利近在咫尺。",
+        "ko": "승리가 눈앞에 있었다."
+       },
+       {
+        "en": "She grasped the rope tightly.",
+        "zh": "她紧紧抓住绳子。",
+        "ko": "그녀는 밧줄을 꽉 잡았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "go_itda",
+     "gi_jeone",
+     "handa"
+    ]
+   },
+   {
+    "en": "I can't grasp this idea.",
+    "src": "",
+    "zh": "我理解不了这个概念。",
+    "ko": "이 개념을 이해할 수 없다.",
+    "g": {
+     "grasp": "v. 理解 | 이해할",
+     "idea": "n. 概念 | 개념을"
+    },
+    "kg": {
+     "이": "这",
+     "개념을": "概念 + 을",
+     "이해할": "理解 + 할",
+     "수": "可能",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "grasp the opportunity",
+    "zh": "抓住机会",
+    "ko": "기회를 잡다"
+   },
+   {
+    "en": "a good grasp of",
+    "zh": "对……很了解",
+    "ko": "~에 대한 깊은 이해"
+   }
+  ]
+ },
+ {
+  "w": "overtake",
+  "ipa": "/ˌəʊvəˈteɪk/",
+  "pos": "v.",
+  "zh": "超过；赶上；超车；突然降临；压倒",
+  "ko": "추월하다；앞지르다；（갑자기）닥치다；압도하다",
+  "kor": "chuwol",
+  "mn": {
+   "r": "over 越过 + take",
+   "d": "过去式 overtook，过去分词 overtaken。overtake a car 超车；be overtaken by events 被形势变化打乱；No overtaking 禁止超车。",
+   "fam": [
+    "pass 超过",
+    "outstrip 超过",
+    "fall behind 落后"
+   ]
+  },
+  "ex": [
+   {
+    "en": "China is expected to overtake the US as the world's largest economy.",
+    "src": "雅思风格",
+    "zh": "中国预计将超过美国成为世界最大经济体。",
+    "ko": "중국은 미국을 제치고 세계 최대 경제 대국이 될 것으로 예상된다.",
+    "g": {
+     "china": "n. 中国 | 중국은",
+     "expected": "v. 预计（过去分词）| 예상된다",
+     "overtake": "v. 超过 | 제치고",
+     "us": "n. 美国 | 미국을",
+     "world's": "n. 世界的 | 세계",
+     "largest": "adj. 最大的 | 최대",
+     "economy": "n. 经济体 | 경제 대국이"
+    },
+    "kg": {
+     "중국은": "中国 + 은",
+     "미국을": "美国 + 을",
+     "제치고": "超过 + 고",
+     "세계": "世界",
+     "최대": "最大",
+     "경제": "经济",
+     "대국이": "大国 + 이",
+     "될": "成为 + ㄹ",
+     "것으로": "事 + 으로",
+     "예상된다": "预想 + 된다"
+    },
+    "gram": [
+     {
+      "t": "be overtaken by events",
+      "d": "be overtaken by events = 计划被形势变化打乱/变得过时。",
+      "ex": [
+       {
+        "en": "Our plans were overtaken by events.",
+        "zh": "我们的计划被突发情况打乱了。",
+        "ko": "우리 계획은 상황 변화로 무의미해졌다."
+       },
+       {
+        "en": "Never overtake on a bend.",
+        "zh": "切勿在弯道超车。",
+        "ko": "커브길에서는 절대 추월하지 마라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "go",
+     "doeda",
+     "handa"
+    ]
+   },
+   {
+    "en": "He overtook the leader.",
+    "src": "",
+    "zh": "他超过了领先者。",
+    "ko": "그는 선두를 추월했다.",
+    "g": {
+     "overtook": "v. 超过（过去式）| 추월했다",
+     "leader": "n. 领先者 | 선두를"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "선두를": "先头 + 를",
+     "추월했다": "追越 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "No overtaking",
+    "zh": "禁止超车",
+    "ko": "추월 금지"
+   },
+   {
+    "en": "overtaken by events",
+    "zh": "被形势打乱",
+    "ko": "상황 변화에 밀리다"
+   }
+  ]
+ },
+ {
+  "w": "follow",
+  "ipa": "/ˈfɒləʊ/",
+  "pos": "v.",
+  "zh": "跟随；遵循；接着发生；理解；关注；从事",
+  "ko": "따라가다；따르다；뒤이어 일어나다；이해하다；팔로우하다；종사하다",
+  "kor": "ttareuda",
+  "mn": {
+   "r": "古英语 folgian",
+   "d": "follow sb 跟着某人；follow the rules/advice 遵守规则/听从建议；as follows 如下；follow suit 跟着做；Do you follow me? 你听懂了吗？following 以下的、在……之后；follower 追随者、粉丝。",
+   "fam": [
+    "pursue 追随",
+    "obey 服从",
+    "lead 带领"
+   ]
+  },
+  "ex": [
+   {
+    "en": "If one airline cuts its prices, the others usually follow suit.",
+    "src": "雅思风格",
+    "zh": "如果一家航空公司降价，其他公司通常会跟进。",
+    "ko": "한 항공사가 가격을 내리면 다른 항공사들도 대개 그 뒤를 따른다.",
+    "g": {
+     "one": "num. 一 | 한",
+     "airline": "n. 航空公司 | 항공사가",
+     "cuts": "v. 削减 | 내리면",
+     "prices": "n. 价格（复数）| 가격을",
+     "others": "pron. 其他的 | 다른 항공사들도",
+     "usually": "adv. 通常 | 대개",
+     "follow": "v. 跟随（follow suit 跟着做）| 뒤를 따른다",
+     "suit": "n. 同花色（牌戏）| 뒤를"
+    },
+    "kg": {
+     "한": "一",
+     "항공사가": "航空社 + 가",
+     "가격을": "价格 + 을",
+     "내리면": "降低 + 면",
+     "다른": "其他的",
+     "항공사들도": "航空社们 + 도",
+     "대개": "大概",
+     "그": "那",
+     "뒤를": "后面 + 를",
+     "따른다": "跟随"
+    },
+    "gram": [
+     {
+      "t": "as follows",
+      "d": "as follows = 如下（后接列举，常用冒号）。",
+      "ex": [
+       {
+        "en": "The results are as follows: ...",
+        "zh": "结果如下：……",
+        "ko": "결과는 다음과 같다."
+       },
+       {
+        "en": "Sorry, I don't quite follow you.",
+        "zh": "抱歉，我没太听懂。",
+        "ko": "죄송한데 잘 이해가 안 돼요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Follow me, please.",
+    "src": "",
+    "zh": "请跟我来。",
+    "ko": "저를 따라오세요.",
+    "g": {
+     "follow": "v. 跟随 | 따라오세요"
+    },
+    "kg": {
+     "저를": "我 + 를",
+     "따라오세요": "请跟来"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "follow suit",
+    "zh": "跟着做",
+    "ko": "뒤를 따르다"
+   },
+   {
+    "en": "as follows",
+    "zh": "如下",
+    "ko": "다음과 같이"
+   }
+  ]
+ },
+ {
+  "w": "grip",
+  "ipa": "/ɡrɪp/",
+  "pos": "n./v.",
+  "zh": "紧握；抓牢；控制；理解；把手；紧握；抓牢；吸引",
+  "ko": "꽉 쥠；통제；이해；손잡이；꽉 잡다；사로잡다",
+  "kor": "kkwak",
+  "mn": {
+   "r": "古英语 gripe（grab, grasp 同源）",
+   "d": "get a grip (on yourself) 镇定下来；lose one's grip 失去控制；come to grips with 着手解决、开始理解；in the grip of 处于……的控制下；gripping 扣人心弦的。",
+   "fam": [
+    "grasp 抓住",
+    "hold 握",
+    "release 松开"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took me a while to come to grips with the new software.",
+    "src": "雅思风格",
+    "zh": "我花了一段时间才弄懂这个新软件。",
+    "ko": "새 소프트웨어를 익히는 데 시간이 좀 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "while": "n. 一段时间 | 시간이 좀",
+     "come": "v. 来（come to grips with 着手应对）| 익히는",
+     "grips": "n. 紧握（复数）| 익히는",
+     "new": "adj. 新的 | 새",
+     "software": "n. 软件 | 소프트웨어를"
+    },
+    "kg": {
+     "새": "新",
+     "소프트웨어를": "软件 + 를",
+     "익히는": "熟悉的",
+     "데": "方面",
+     "시간이": "时间 + 이",
+     "좀": "稍微",
+     "걸렸다": "花了"
+    },
+    "gram": [
+     {
+      "t": "get a grip",
+      "d": "Get a grip (on yourself)! = 镇定点！振作起来！",
+      "ex": [
+       {
+        "en": "Get a grip — it's only a spider!",
+        "zh": "镇定点，不过是只蜘蛛！",
+        "ko": "정신 차려 그냥 거미잖아!"
+       },
+       {
+        "en": "The country is in the grip of a heatwave.",
+        "zh": "这个国家正被热浪笼罩。",
+        "ko": "그 나라는 폭염에 휩싸여 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The book is gripping.",
+    "src": "",
+    "zh": "这本书扣人心弦。",
+    "ko": "그 책은 손에서 놓을 수 없을 만큼 재미있다.",
+    "g": {
+     "book": "n. 书 | 책은",
+     "gripping": "adj. 扣人心弦的 | 손에서 놓을 수 없을 만큼"
+    },
+    "kg": {
+     "그": "那个",
+     "책은": "书 + 은",
+     "손에서": "手 + 에서",
+     "놓을": "放下 + 을",
+     "수": "可能",
+     "없을": "没有 + 을",
+     "만큼": "程度",
+     "재미있다": "有趣"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "get a grip",
+    "zh": "镇定下来",
+    "ko": "정신 차리다"
+   },
+   {
+    "en": "come to grips with",
+    "zh": "着手应对",
+    "ko": "~와 씨름하다"
+   }
+  ]
+ }
+]
