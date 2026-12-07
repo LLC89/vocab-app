@@ -1,0 +1,2906 @@
+[
+ {
+  "w": "usual",
+  "ipa": "/ˈjuːʒuəl/",
+  "pos": "adj.",
+  "zh": "通常的；惯常的；平常的",
+  "ko": "보통의；평소의；늘 하는",
+  "kor": "pyeongso",
+  "mn": {
+   "r": "拉丁语 usus“使用”（use 同源）",
+   "d": "as usual 照常；than usual 比平时；business as usual 一切照常；usually 通常；unusual 不寻常的；the usual（口）老样子（常点的东西）。",
+   "fam": [
+    "normal 正常的",
+    "customary 惯常的",
+    "unusual 不寻常的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The roads were much busier than usual because of the holiday.",
+    "src": "雅思风格",
+    "zh": "因为假期，道路比平时繁忙得多。",
+    "ko": "휴일이라 도로가 평소보다 훨씬 붐볐다.",
+    "g": {
+     "roads": "n. 道路（复数）| 도로가",
+     "much": "adv. 得多 | 훨씬",
+     "busier": "adj. 更繁忙的 | 붐볐다",
+     "than": "conj. 比 | ~보다",
+     "usual": "adj. 平常的 | 평소보다",
+     "because": "adv. 因为（because of）| ~라",
+     "holiday": "n. 假期 | 휴일이라"
+    },
+    "kg": {
+     "휴일이라": "休日 + 이라",
+     "도로가": "道路 + 가",
+     "평소보다": "平素 + 보다",
+     "훨씬": "远远",
+     "붐볐다": "拥挤"
+    },
+    "gram": [
+     {
+      "t": "as usual",
+      "d": "as usual = 照常、像往常一样。",
+      "ex": [
+       {
+        "en": "As usual, he was late.",
+        "zh": "他像往常一样又迟到了。",
+        "ko": "늘 그렇듯 그는 늦었다."
+       },
+       {
+        "en": "I'll have the usual, please.",
+        "zh": "老样子，谢谢。",
+        "ko": "늘 먹던 걸로 주세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She arrived later than usual.",
+    "src": "",
+    "zh": "她比平时到得晚。",
+    "ko": "그녀는 평소보다 늦게 도착했다.",
+    "g": {
+     "arrived": "v. 到达（过去式）| 도착했다",
+     "later": "adv. 更晚 | 늦게",
+     "than": "conj. 比 | ~보다",
+     "usual": "adj. 平常的 | 평소보다"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "평소보다": "平素 + 보다",
+     "늦게": "晚",
+     "도착했다": "到着 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "as usual",
+    "zh": "照常",
+    "ko": "평소처럼"
+   },
+   {
+    "en": "than usual",
+    "zh": "比平时",
+    "ko": "평소보다"
+   }
+  ]
+ },
+ {
+  "w": "optimistic",
+  "ipa": "/ˌɒptɪˈmɪstɪk/",
+  "pos": "adj.",
+  "zh": "乐观的；乐观主义的",
+  "ko": "낙관적인；낙천적인",
+  "kor": "nakgwanjeok",
+  "mn": {
+   "r": "拉丁语 optimus“最好的”",
+   "d": "be optimistic about 对……乐观；cautiously optimistic 谨慎乐观；optimism 乐观；optimist 乐观者；optimistically 乐观地。",
+   "fam": [
+    "hopeful 有希望的",
+    "positive 积极的",
+    "pessimistic 悲观的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Economists are cautiously optimistic about the country's prospects for next year.",
+    "src": "雅思风格",
+    "zh": "经济学家对该国明年的前景持谨慎乐观态度。",
+    "ko": "경제학자들은 그 나라의 내년 전망에 대해 조심스럽게 낙관하고 있다.",
+    "g": {
+     "economists": "n. 经济学家（复数）| 경제학자들은",
+     "cautiously": "adv. 谨慎地 | 조심스럽게",
+     "optimistic": "adj. 乐观的 | 낙관하고",
+     "country's": "n. 国家的 | 나라의",
+     "prospects": "n. 前景（复数）| 전망에",
+     "next": "adj. 下一个 | 내",
+     "year": "n. 年 | 년"
+    },
+    "kg": {
+     "경제학자들은": "经济学者们 + 은",
+     "그": "那个",
+     "나라의": "国家 + 의",
+     "내년": "明年",
+     "전망에": "展望 + 에",
+     "대해": "关于",
+     "조심스럽게": "小心地",
+     "낙관하고": "乐观 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be optimistic about",
+      "d": "be optimistic/pessimistic about sth = 对……乐观/悲观。",
+      "ex": [
+       {
+        "en": "I'm optimistic about our chances.",
+        "zh": "我对我们的机会很乐观。",
+        "ko": "나는 우리의 가능성에 낙관적이다."
+       },
+       {
+        "en": "Her optimism is infectious.",
+        "zh": "她的乐观很有感染力。",
+        "ko": "그녀의 낙관주의는 전염성이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "e_daehan",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Try to stay optimistic.",
+    "src": "",
+    "zh": "尽量保持乐观。",
+    "ko": "낙관적인 태도를 유지해 봐.",
+    "g": {
+     "try": "v. 尽量 | 봐",
+     "stay": "v. 保持 | 유지해",
+     "optimistic": "adj. 乐观的 | 낙관적인"
+    },
+    "kg": {
+     "낙관적인": "乐观的",
+     "태도를": "态度 + 를",
+     "유지해": "维持 + 해",
+     "봐": "试试"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cautiously optimistic",
+    "zh": "谨慎乐观",
+    "ko": "조심스럽게 낙관적인"
+   }
+  ]
+ },
+ {
+  "w": "pessimistic",
+  "ipa": "/ˌpesɪˈmɪstɪk/",
+  "pos": "adj.",
+  "zh": "悲观的；悲观主义的",
+  "ko": "비관적인；염세적인",
+  "kor": "bigwanjeok",
+  "mn": {
+   "r": "拉丁语 pessimus“最坏的”",
+   "d": "be pessimistic about 对……悲观；a pessimistic view 悲观看法；pessimism 悲观；pessimist 悲观者。",
+   "fam": [
+    "gloomy 忧郁的",
+    "negative 消极的",
+    "optimistic 乐观的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many young people are pessimistic about their chances of buying a home.",
+    "src": "雅思风格",
+    "zh": "许多年轻人对自己买房的机会感到悲观。",
+    "ko": "많은 젊은이들이 집을 살 가능성에 대해 비관적이다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "young": "adj. 年轻的 | 젊은이들이",
+     "people": "n. 人们 | 젊은이들이",
+     "pessimistic": "adj. 悲观的 | 비관적이다",
+     "chances": "n. 机会（复数）| 가능성에",
+     "buying": "v. 买（动名词）| 살",
+     "home": "n. 房子 | 집을",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "많은": "多的",
+     "젊은이들이": "年轻人们 + 이",
+     "집을": "房子 + 을",
+     "살": "买 + ㄹ",
+     "가능성에": "可能性 + 에",
+     "대해": "关于",
+     "비관적이다": "悲观的 + 이다"
+    },
+    "gram": [
+     {
+      "t": "optimist vs pessimist",
+      "d": "optimist 乐观者看到杯子半满；pessimist 悲观者看到半空。",
+      "ex": [
+       {
+        "en": "An optimist sees the glass as half full.",
+        "zh": "乐观者认为杯子是半满的。",
+        "ko": "낙관주의자는 컵에 물이 반이나 있다고 본다."
+       },
+       {
+        "en": "Don't be so pessimistic.",
+        "zh": "别那么悲观。",
+        "ko": "너무 비관하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "He's a born pessimist.",
+    "src": "",
+    "zh": "他天生悲观。",
+    "ko": "그는 타고난 비관주의자다.",
+    "g": {
+     "born": "adj. 天生的 | 타고난",
+     "pessimist": "n. 悲观者 | 비관주의자다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "타고난": "天生的",
+     "비관주의자다": "悲观主义者 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pessimistic view",
+    "zh": "悲观看法",
+    "ko": "비관적 견해"
+   }
+  ]
+ },
+ {
+  "w": "positive",
+  "ipa": "/ˈpɒzətɪv/",
+  "pos": "adj.",
+  "zh": "积极的；正面的；确定的；有把握的；（检测）阳性的；正数的",
+  "ko": "긍정적인；적극적인；확신하는；（검사）양성의；양수의",
+  "kor": "geungjeongjeok",
+  "mn": {
+   "r": "拉丁语 positivus“确定的”",
+   "d": "positive attitude 积极态度；have a positive effect on 对……有积极影响；be positive that 确信；test positive 检测呈阳性；positively 积极地、绝对地。",
+   "fam": [
+    "optimistic 乐观的",
+    "certain 确定的",
+    "negative 消极的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Regular exercise has a positive effect on both physical and mental health.",
+    "src": "雅思风格",
+    "zh": "经常锻炼对身心健康都有积极影响。",
+    "ko": "규칙적인 운동은 신체와 정신 건강 모두에 긍정적인 영향을 미친다.",
+    "g": {
+     "regular": "adj. 有规律的 | 규칙적인",
+     "exercise": "n. 锻炼 | 운동은",
+     "has": "v. 有 | 미친다",
+     "positive": "adj. 积极的 | 긍정적인",
+     "effect": "n. 影响 | 영향을",
+     "both": "det. 两者都 | 모두에",
+     "physical": "adj. 身体的 | 신체와",
+     "mental": "adj. 精神的 | 정신",
+     "health": "n. 健康 | 건강"
+    },
+    "kg": {
+     "규칙적인": "规则的",
+     "운동은": "运动 + 은",
+     "신체와": "身体 + 와",
+     "정신": "精神",
+     "건강": "健康",
+     "모두에": "全部 + 에",
+     "긍정적인": "肯定的",
+     "영향을": "影响 + 을",
+     "미친다": "施加"
+    },
+    "gram": [
+     {
+      "t": "have an effect on",
+      "d": "have a positive/negative effect/impact on sth = 对……有积极/消极影响。",
+      "ex": [
+       {
+        "en": "Social media can have a negative impact on teenagers.",
+        "zh": "社交媒体会对青少年产生负面影响。",
+        "ko": "소셜 미디어는 십대에게 부정적인 영향을 줄 수 있다."
+       },
+       {
+        "en": "Are you positive about that?",
+        "zh": "你确定吗？",
+        "ko": "그거 확실해?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He tested positive for the virus.",
+    "src": "",
+    "zh": "他病毒检测呈阳性。",
+    "ko": "그는 바이러스 검사에서 양성 판정을 받았다.",
+    "g": {
+     "tested": "v. 检测（过去式）| 검사에서",
+     "positive": "adj. 阳性的 | 양성 판정을 받았다",
+     "virus": "n. 病毒 | 바이러스"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "바이러스": "病毒",
+     "검사에서": "检查 + 에서",
+     "양성": "阳性",
+     "판정을": "判定 + 을",
+     "받았다": "得到了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "positive attitude",
+    "zh": "积极态度",
+    "ko": "긍정적인 태도"
+   },
+   {
+    "en": "test positive",
+    "zh": "检测呈阳性",
+    "ko": "양성 판정을 받다"
+   }
+  ]
+ },
+ {
+  "w": "negative",
+  "ipa": "/ˈneɡətɪv/",
+  "pos": "adj./n.",
+  "zh": "消极的；负面的；否定的；（检测）阴性的；负数的；否定；底片",
+  "ko": "부정적인；소극적인；부정의；（검사）음성의；음수의；부정；음화",
+  "kor": "bujeongjeok",
+  "mn": {
+   "r": "拉丁语 negare“否认”（deny 同源）",
+   "d": "negative impact 负面影响；negative attitude 消极态度；test negative 检测呈阴性；in the negative 否定地；negatively 消极地。",
+   "fam": [
+    "pessimistic 悲观的",
+    "harmful 有害的",
+    "positive 积极的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Excessive screen time may have a negative impact on children's sleep.",
+    "src": "雅思风格",
+    "zh": "过长的屏幕时间可能对孩子的睡眠产生负面影响。",
+    "ko": "과도한 화면 사용 시간은 아이들의 수면에 부정적인 영향을 줄 수 있다.",
+    "g": {
+     "excessive": "adj. 过度的 | 과도한",
+     "screen": "n. 屏幕 | 화면",
+     "time": "n. 时间 | 사용 시간은",
+     "may": "aux. 可能 | 수 있다",
+     "have": "v. 有 | 줄",
+     "negative": "adj. 负面的 | 부정적인",
+     "impact": "n. 影响 | 영향을",
+     "children's": "n. 孩子们的 | 아이들의",
+     "sleep": "n. 睡眠 | 수면에"
+    },
+    "kg": {
+     "과도한": "过度的",
+     "화면": "画面",
+     "사용": "使用",
+     "시간은": "时间 + 은",
+     "아이들의": "孩子们 + 의",
+     "수면에": "睡眠 + 에",
+     "부정적인": "否定的",
+     "영향을": "影响 + 을",
+     "줄": "给 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "answer in the negative",
+      "d": "answer/reply in the negative = 作否定回答（正式）。",
+      "ex": [
+       {
+        "en": "She replied in the negative.",
+        "zh": "她作了否定回答。",
+        "ko": "그녀는 부정적으로 대답했다."
+       },
+       {
+        "en": "All the tests came back negative.",
+        "zh": "所有检测结果都是阴性。",
+        "ko": "모든 검사 결과가 음성으로 나왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Don't be so negative.",
+    "src": "",
+    "zh": "别那么消极。",
+    "ko": "너무 부정적으로 생각하지 마.",
+    "g": {
+     "so": "adv. 如此 | 너무",
+     "negative": "adj. 消极的 | 부정적으로"
+    },
+    "kg": {
+     "너무": "太",
+     "부정적으로": "否定的 + 으로",
+     "생각하지": "想 + 하지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "negative impact",
+    "zh": "负面影响",
+    "ko": "부정적인 영향"
+   },
+   {
+    "en": "test negative",
+    "zh": "检测呈阴性",
+    "ko": "음성 판정을 받다"
+   }
+  ]
+ },
+ {
+  "w": "passive",
+  "ipa": "/ˈpæsɪv/",
+  "pos": "adj./n.",
+  "zh": "被动的；消极的；顺从的；（语法）被动语态",
+  "ko": "수동적인；소극적인；순종적인；（문법）수동태",
+  "kor": "sudongjeok",
+  "mn": {
+   "r": "拉丁语 pati“忍受”（patient 同源）",
+   "d": "passive smoking 被动吸烟；passive role 被动角色；passive voice 被动语态；passive income 被动收入；passively 被动地。",
+   "fam": [
+    "inactive 不活跃的",
+    "submissive 顺从的",
+    "active 主动的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Passive smoking can be just as harmful as smoking yourself.",
+    "src": "雅思风格",
+    "zh": "被动吸烟可能和自己吸烟一样有害。",
+    "ko": "간접흡연은 직접 흡연하는 것만큼 해로울 수 있다.",
+    "g": {
+     "passive": "adj. 被动的 | 간접",
+     "smoking": "n. 吸烟 | 흡연은",
+     "can": "aux. 可能 | 수 있다",
+     "just": "adv. 恰好 | ~",
+     "harmful": "adj. 有害的 | 해로울",
+     "yourself": "pron. 你自己 | 직접"
+    },
+    "kg": {
+     "간접흡연은": "间接吸烟 + 은",
+     "직접": "直接",
+     "흡연하는": "吸烟 + 하는",
+     "것만큼": "事 + 만큼",
+     "해로울": "有害 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "as ... as",
+      "d": "as + adj. + as = 和……一样；just as 完全一样。",
+      "ex": [
+       {
+        "en": "He is just as tall as his father.",
+        "zh": "他和他父亲一样高。",
+        "ko": "그는 아버지만큼 키가 크다."
+       },
+       {
+        "en": "Students shouldn't be passive learners.",
+        "zh": "学生不应做被动的学习者。",
+        "ko": "학생들은 수동적인 학습자가 되어서는 안 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Change it into the passive voice.",
+    "src": "",
+    "zh": "把它改成被动语态。",
+    "ko": "그것을 수동태로 바꿔라.",
+    "g": {
+     "change": "v. 改变 | 바꿔라",
+     "passive": "adj. 被动的 | 수동",
+     "voice": "n. 语态 | 태로"
+    },
+    "kg": {
+     "그것을": "那个 + 을",
+     "수동태로": "受动态 + 로",
+     "바꿔라": "改吧"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "passive smoking",
+    "zh": "被动吸烟",
+    "ko": "간접흡연"
+   },
+   {
+    "en": "passive voice",
+    "zh": "被动语态",
+    "ko": "수동태"
+   }
+  ]
+ },
+ {
+  "w": "enthusiastic",
+  "ipa": "/ɪnˌθjuːziˈæstɪk/",
+  "pos": "adj.",
+  "zh": "热情的；热心的；热衷的",
+  "ko": "열정적인；열성적인；열광적인",
+  "kor": "yeoljeongjeok",
+  "mn": {
+   "r": "希腊语 en 在内 + theos 神（被神附身）",
+   "d": "be enthusiastic about 对……热心；an enthusiastic welcome 热烈欢迎；enthusiasm 热情；enthusiast 爱好者；enthusiastically 热情地。",
+   "fam": [
+    "keen 热衷的",
+    "eager 渴望的",
+    "apathetic 冷漠的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The students were very enthusiastic about the idea of a school trip abroad.",
+    "src": "雅思风格",
+    "zh": "学生们对出国研学的想法非常热心。",
+    "ko": "학생들은 해외 수학여행 아이디어에 매우 열광했다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들은",
+     "very": "adv. 非常 | 매우",
+     "enthusiastic": "adj. 热心的 | 열광했다",
+     "idea": "n. 想法 | 아이디어에",
+     "school": "n. 学校 | 수학",
+     "trip": "n. 旅行 | 여행",
+     "abroad": "adv. 在国外 | 해외"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "해외": "海外",
+     "수학여행": "修学旅行",
+     "아이디어에": "主意 + 에",
+     "매우": "非常",
+     "열광했다": "热狂 + 했다"
+    },
+    "gram": [
+     {
+      "t": "enthusiasm",
+      "d": "show/lose enthusiasm for = 对……表现出/失去热情。",
+      "ex": [
+       {
+        "en": "He soon lost his enthusiasm for the job.",
+        "zh": "他很快对这份工作失去了热情。",
+        "ko": "그는 곧 그 일에 대한 열정을 잃었다."
+       },
+       {
+        "en": "She is a keen football enthusiast.",
+        "zh": "她是狂热的足球迷。",
+        "ko": "그녀는 열렬한 축구 팬이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The crowd was enthusiastic.",
+    "src": "",
+    "zh": "人群很热情。",
+    "ko": "관중은 열광적이었다.",
+    "g": {
+     "crowd": "n. 人群 | 관중은",
+     "enthusiastic": "adj. 热情的 | 열광적이었다"
+    },
+    "kg": {
+     "관중은": "观众 + 은",
+     "열광적이었다": "热狂的 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be enthusiastic about",
+    "zh": "对……热心",
+    "ko": "~에 열성적이다"
+   },
+   {
+    "en": "enthusiastic welcome",
+    "zh": "热烈欢迎",
+    "ko": "열렬한 환영"
+   }
+  ]
+ },
+ {
+  "w": "indifferent",
+  "ipa": "/ɪnˈdɪfrənt/",
+  "pos": "adj.",
+  "zh": "漠不关心的；冷淡的；一般的；平庸的",
+  "ko": "무관심한；냉담한；그저 그런；평범한",
+  "kor": "mugwansim",
+  "mn": {
+   "r": "in- 不 + different（原义“无区别的”）",
+   "d": "be indifferent to 对……漠不关心；indifferent quality 质量一般；indifference 冷漠。",
+   "fam": [
+    "unconcerned 不关心的",
+    "mediocre 平庸的",
+    "interested 感兴趣的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many young people seem indifferent to politics and rarely vote.",
+    "src": "雅思风格",
+    "zh": "许多年轻人似乎对政治漠不关心，很少投票。",
+    "ko": "많은 젊은이들이 정치에 무관심한 것 같고 투표도 거의 하지 않는다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "young": "adj. 年轻的 | 젊은이들이",
+     "people": "n. 人们 | 젊은이들이",
+     "seem": "v. 似乎 | 것 같고",
+     "indifferent": "adj. 漠不关心的 | 무관심한",
+     "politics": "n. 政治 | 정치에",
+     "rarely": "adv. 很少 | 거의 하지 않는다",
+     "vote": "v. 投票 | 투표도"
+    },
+    "kg": {
+     "많은": "多的",
+     "젊은이들이": "年轻人们 + 이",
+     "정치에": "政治 + 에",
+     "무관심한": "无关心的",
+     "것": "事",
+     "같고": "好像 + 고",
+     "투표도": "投票 + 도",
+     "거의": "几乎",
+     "하지": "做 + 지",
+     "않는다": "不"
+    },
+    "gram": [
+     {
+      "t": "be indifferent to",
+      "d": "be indifferent to sth = 对……漠不关心（介词 to）。",
+      "ex": [
+       {
+        "en": "He seemed indifferent to her suffering.",
+        "zh": "他似乎对她的痛苦无动于衷。",
+        "ko": "그는 그녀의 고통에 무관심해 보였다."
+       },
+       {
+        "en": "The food was indifferent.",
+        "zh": "饭菜很一般。",
+        "ko": "음식은 그저 그랬다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_gatda",
+     "ji_anta",
+     "go",
+     "handa"
+    ]
+   },
+   {
+    "en": "She was indifferent to praise.",
+    "src": "",
+    "zh": "她对赞美不以为意。",
+    "ko": "그녀는 칭찬에 무덤덤했다.",
+    "g": {
+     "indifferent": "adj. 不在乎的 | 무덤덤했다",
+     "praise": "n. 赞美 | 칭찬에"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "칭찬에": "称赞 + 에",
+     "무덤덤했다": "无动于衷"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be indifferent to",
+    "zh": "对……漠不关心",
+    "ko": "~에 무관심하다"
+   }
+  ]
+ },
+ {
+  "w": "apathetic",
+  "ipa": "/ˌæpəˈθetɪk/",
+  "pos": "adj.",
+  "zh": "冷漠的；无动于衷的；缺乏兴趣的",
+  "ko": "무감각한；냉담한；무관심한",
+  "kor": "mugamgak",
+  "mn": {
+   "r": "a- 无 + pathos 情感（sympathy 同情同源）",
+   "d": "apathetic voters 冷漠的选民；apathy 冷漠、淡漠；voter apathy 选民冷漠。",
+   "fam": [
+    "indifferent 冷淡的",
+    "uninterested 不感兴趣的",
+    "enthusiastic 热情的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Low turnout suggests that voters have become apathetic about the election.",
+    "src": "雅思风格",
+    "zh": "低投票率表明选民对选举已变得冷漠。",
+    "ko": "낮은 투표율은 유권자들이 선거에 무관심해졌다는 것을 보여 준다.",
+    "g": {
+     "low": "adj. 低的 | 낮은",
+     "turnout": "n. 投票率 | 투표율은",
+     "suggests": "v. 表明 | 보여 준다",
+     "voters": "n. 选民（复数）| 유권자들이",
+     "become": "v. 变得（过去分词）| 무관심해졌다는",
+     "apathetic": "adj. 冷漠的 | 무관심해졌다는",
+     "election": "n. 选举 | 선거에"
+    },
+    "kg": {
+     "낮은": "低的",
+     "투표율은": "投票率 + 은",
+     "유권자들이": "有权者们 + 이",
+     "선거에": "选举 + 에",
+     "무관심해졌다는": "无关心 + 해졌다는",
+     "것을": "事 + 을",
+     "보여": "显示 + 어",
+     "준다": "给"
+    },
+    "gram": [
+     {
+      "t": "apathy",
+      "d": "apathy = 冷漠、无兴趣；voter/public apathy 选民/公众的冷漠。",
+      "ex": [
+       {
+        "en": "Public apathy is a serious problem.",
+        "zh": "公众冷漠是个严重问题。",
+        "ko": "대중의 무관심은 심각한 문제다."
+       },
+       {
+        "en": "Don't be so apathetic!",
+        "zh": "别那么冷漠！",
+        "ko": "그렇게 무관심하지 마!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "neun_geot",
+     "daneun",
+     "handa"
+    ]
+   },
+   {
+    "en": "The students seemed apathetic.",
+    "src": "",
+    "zh": "学生们看上去无精打采。",
+    "ko": "학생들은 무기력해 보였다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들은",
+     "seemed": "v. 似乎（过去式）| 보였다",
+     "apathetic": "adj. 冷漠的 | 무기력해"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "무기력해": "无气力 + 해",
+     "보였다": "看起来"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "voter apathy",
+    "zh": "选民冷漠",
+    "ko": "유권자의 무관심"
+   }
+  ]
+ },
+ {
+  "w": "negligible",
+  "ipa": "/ˈneɡlɪdʒəbl/",
+  "pos": "adj.",
+  "zh": "微不足道的；可以忽略的；极小的",
+  "ko": "무시해도 될 정도의；하찮은；극히 적은",
+  "kor": "misihal",
+  "mn": {
+   "r": "neglect 忽视 + -ible 可……的",
+   "d": "negligible effect/impact 微不足道的影响；negligible risk 可忽略的风险；negligent 疏忽的（勿混）。雅思图表题常用：The difference was negligible.",
+   "fam": [
+    "insignificant 不重要的",
+    "trivial 琐碎的",
+    "significant 显著的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The difference in price between the two models is negligible.",
+    "src": "雅思风格",
+    "zh": "两种型号的价格差异微不足道。",
+    "ko": "두 모델 간의 가격 차이는 무시해도 될 정도다.",
+    "g": {
+     "difference": "n. 差异 | 차이는",
+     "price": "n. 价格 | 가격",
+     "between": "prep. 在……之间 | 간의",
+     "two": "num. 两 | 두",
+     "models": "n. 型号（复数）| 모델",
+     "negligible": "adj. 微不足道的 | 무시해도 될 정도다"
+    },
+    "kg": {
+     "두": "两",
+     "모델": "型号",
+     "간의": "间 + 의",
+     "가격": "价格",
+     "차이는": "差异 + 는",
+     "무시해도": "无视 + 해도",
+     "될": "可以的",
+     "정도다": "程度 + 다"
+    },
+    "gram": [
+     {
+      "t": "negligible vs negligent",
+      "d": "negligible 微不足道的；negligent 疏忽的、玩忽职守的。",
+      "ex": [
+       {
+        "en": "The doctor was found negligent.",
+        "zh": "那名医生被判定玩忽职守。",
+        "ko": "그 의사는 과실이 인정되었다."
+       },
+       {
+        "en": "The risk is negligible.",
+        "zh": "风险可以忽略不计。",
+        "ko": "위험은 무시할 만하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eodo",
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "The cost is negligible.",
+    "src": "",
+    "zh": "费用微乎其微。",
+    "ko": "비용은 미미하다.",
+    "g": {
+     "cost": "n. 费用 | 비용은",
+     "negligible": "adj. 微不足道的 | 미미하다"
+    },
+    "kg": {
+     "비용은": "费用 + 은",
+     "미미하다": "微微"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "negligible effect",
+    "zh": "微不足道的影响",
+    "ko": "미미한 영향"
+   },
+   {
+    "en": "negligible risk",
+    "zh": "可忽略的风险",
+    "ko": "무시할 만한 위험"
+   }
+  ]
+ },
+ {
+  "w": "happiness",
+  "ipa": "/ˈhæpinəs/",
+  "pos": "n.",
+  "zh": "幸福；快乐；愉快",
+  "ko": "행복；기쁨；즐거움",
+  "kor": "haengbok",
+  "mn": {
+   "r": "happy + -ness",
+   "d": "bring happiness 带来幸福；pursuit of happiness 追求幸福；true happiness 真正的幸福；Money can't buy happiness. 金钱买不到幸福。",
+   "fam": [
+    "joy 喜悦",
+    "contentment 满足",
+    "misery 痛苦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Research shows that strong relationships are the key to long-term happiness.",
+    "src": "雅思风格",
+    "zh": "研究表明，牢固的人际关系是长久幸福的关键。",
+    "ko": "연구에 따르면 끈끈한 인간관계가 장기적인 행복의 열쇠다.",
+    "g": {
+     "research": "n. 研究 | 연구에",
+     "shows": "v. 表明 | 따르면",
+     "strong": "adj. 牢固的 | 끈끈한",
+     "relationships": "n. 关系（复数）| 인간관계가",
+     "key": "n. 关键 | 열쇠다",
+     "long-term": "adj. 长期的 | 장기적인",
+     "long": "adj. 长的 | 장기",
+     "term": "n. 期限 | 적인",
+     "happiness": "n. 幸福 | 행복의"
+    },
+    "kg": {
+     "연구에": "研究 + 에",
+     "따르면": "根据",
+     "끈끈한": "紧密的",
+     "인간관계가": "人间关系 + 가",
+     "장기적인": "长期的",
+     "행복의": "幸福 + 의",
+     "열쇠다": "钥匙 + 다"
+    },
+    "gram": [
+     {
+      "t": "the key to",
+      "d": "the key to sth/doing = ……的关键（to 是介词）。",
+      "ex": [
+       {
+        "en": "Practice is the key to success.",
+        "zh": "练习是成功的关键。",
+        "ko": "연습이 성공의 열쇠다."
+       },
+       {
+        "en": "Money can't buy happiness.",
+        "zh": "金钱买不到幸福。",
+        "ko": "돈으로 행복을 살 수 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "p_subj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "I wish you happiness.",
+    "src": "",
+    "zh": "祝你幸福。",
+    "ko": "행복을 빌어요.",
+    "g": {
+     "wish": "v. 祝愿 | 빌어요",
+     "happiness": "n. 幸福 | 행복을"
+    },
+    "kg": {
+     "행복을": "幸福 + 을",
+     "빌어요": "祝愿"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pursuit of happiness",
+    "zh": "追求幸福",
+    "ko": "행복 추구"
+   }
+  ]
+ },
+ {
+  "w": "delight",
+  "ipa": "/dɪˈlaɪt/",
+  "pos": "n./v.",
+  "zh": "高兴；愉快；乐事；使高兴；使愉快",
+  "ko": "기쁨；즐거움；기쁨을 주는 것；기쁘게 하다",
+  "kor": "gippeum",
+  "mn": {
+   "r": "古法语 delitier（拉丁语 delectare）",
+   "d": "to one's delight 令某人高兴的是；take delight in 以……为乐；be delighted to/with 很高兴；delightful 令人愉快的。",
+   "fam": [
+    "joy 喜悦",
+    "pleasure 愉快",
+    "disappointment 失望"
+   ]
+  },
+  "ex": [
+   {
+    "en": "To the delight of the fans, the band played their most famous song again.",
+    "src": "雅思风格",
+    "zh": "令歌迷高兴的是，乐队再次演奏了他们最著名的歌。",
+    "ko": "팬들이 기뻐하게도 밴드는 가장 유명한 노래를 다시 연주했다.",
+    "g": {
+     "delight": "n. 高兴 | 기뻐하게도",
+     "fans": "n. 粉丝（复数）| 팬들이",
+     "band": "n. 乐队 | 밴드는",
+     "played": "v. 演奏（过去式）| 연주했다",
+     "most": "adv. 最 | 가장",
+     "famous": "adj. 著名的 | 유명한",
+     "song": "n. 歌曲 | 노래를",
+     "again": "adv. 再次 | 다시",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "팬들이": "粉丝们 + 이",
+     "기뻐하게도": "高兴 + 하게도",
+     "밴드는": "乐队 + 는",
+     "가장": "最",
+     "유명한": "有名的",
+     "노래를": "歌 + 를",
+     "다시": "再",
+     "연주했다": "演奏 + 했다"
+    },
+    "gram": [
+     {
+      "t": "be delighted",
+      "d": "be delighted to do / with sth / that ... = 非常高兴。",
+      "ex": [
+       {
+        "en": "I'd be delighted to come.",
+        "zh": "我很乐意来。",
+        "ko": "기꺼이 가겠습니다."
+       },
+       {
+        "en": "He takes delight in teasing his sister.",
+        "zh": "他以捉弄妹妹为乐。",
+        "ko": "그는 여동생을 놀리는 것을 즐긴다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "What a delightful evening!",
+    "src": "",
+    "zh": "多么愉快的夜晚！",
+    "ko": "정말 즐거운 저녁이야!",
+    "g": {
+     "delightful": "adj. 令人愉快的 | 즐거운",
+     "evening": "n. 夜晚 | 저녁이야"
+    },
+    "kg": {
+     "정말": "真的",
+     "즐거운": "愉快的",
+     "저녁이야": "晚上 + 이야"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "to one's delight",
+    "zh": "令某人高兴的是",
+    "ko": "기쁘게도"
+   },
+   {
+    "en": "take delight in",
+    "zh": "以……为乐",
+    "ko": "~을 즐기다"
+   }
+  ]
+ },
+ {
+  "w": "merry",
+  "ipa": "/ˈmeri/",
+  "pos": "adj.",
+  "zh": "欢乐的；愉快的；（口）微醉的",
+  "ko": "즐거운；명랑한；（구어）얼큰한",
+  "kor": "jeulgeoun",
+  "mn": {
+   "r": "古英语 myrige",
+   "d": "Merry Christmas! 圣诞快乐！；make merry 欢宴作乐；the more the merrier 人越多越热闹；merrily 快乐地；merriment 欢乐。",
+   "fam": [
+    "cheerful 愉快的",
+    "jolly 欢乐的",
+    "gloomy 忧郁的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Bring your friends to the party — the more the merrier!",
+    "src": "雅思风格",
+    "zh": "带朋友来聚会吧——人越多越热闹！",
+    "ko": "친구들도 파티에 데려와 사람이 많을수록 더 즐거우니까!",
+    "g": {
+     "bring": "v. 带来 | 데려와",
+     "friends": "n. 朋友（复数）| 친구들도",
+     "party": "n. 聚会 | 파티에",
+     "more": "adj. 更多（the more the merrier）| 많을수록",
+     "merrier": "adj. 更快乐的 | 더 즐거우니까",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "친구들도": "朋友们 + 도",
+     "파티에": "派对 + 에",
+     "데려와": "带来",
+     "사람이": "人 + 이",
+     "많을수록": "越多",
+     "더": "更",
+     "즐거우니까": "愉快 + 니까"
+    },
+    "gram": [
+     {
+      "t": "the + 比较级, the + 比较级",
+      "d": "the more ..., the more ... = 越……越……",
+      "ex": [
+       {
+        "en": "The sooner, the better.",
+        "zh": "越快越好。",
+        "ko": "빠를수록 좋다."
+       },
+       {
+        "en": "Merry Christmas and a happy New Year!",
+        "zh": "圣诞快乐，新年快乐！",
+        "ko": "메리 크리스마스 그리고 새해 복 많이 받으세요!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "surok",
+     "nikka",
+     "p_subj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "They had a merry time.",
+    "src": "",
+    "zh": "他们玩得很开心。",
+    "ko": "그들은 즐거운 시간을 보냈다.",
+    "g": {
+     "had": "v. 度过（过去式）| 보냈다",
+     "merry": "adj. 欢乐的 | 즐거운",
+     "time": "n. 时光 | 시간을"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "즐거운": "愉快的",
+     "시간을": "时间 + 을",
+     "보냈다": "度过了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the more the merrier",
+    "zh": "人越多越热闹",
+    "ko": "많을수록 좋다"
+   },
+   {
+    "en": "Merry Christmas",
+    "zh": "圣诞快乐",
+    "ko": "메리 크리스마스"
+   }
+  ]
+ },
+ {
+  "w": "fun",
+  "ipa": "/fʌn/",
+  "pos": "n./adj.",
+  "zh": "乐趣；娱乐；有趣的人或事；有趣的",
+  "ko": "재미；즐거움；재미있는 사람·일；재미있는",
+  "kor": "jaemi",
+  "mn": {
+   "r": "中古英语 fon“愚弄”",
+   "d": "have fun 玩得开心；for fun 为了好玩；make fun of 取笑；fun and games 嬉戏；funny 好笑的（≠ fun 有趣的）。fun 是不可数名词：It's great fun（不说 a fun）。",
+   "fam": [
+    "enjoyment 享受",
+    "amusement 娱乐",
+    "boredom 无聊"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It is wrong to make fun of people because of the way they look.",
+    "src": "雅思风格",
+    "zh": "因为长相而取笑别人是不对的。",
+    "ko": "외모 때문에 사람을 놀리는 것은 잘못이다.",
+    "g": {
+     "wrong": "adj. 错误的 | 잘못이다",
+     "make": "v. 做（make fun of 取笑）| 놀리는",
+     "fun": "n. 取笑 | 놀리는",
+     "people": "n. 人 | 사람을",
+     "because": "adv. 因为（because of）| 때문에",
+     "way": "n. 样子 | 외모",
+     "look": "v. 看起来 | 외모"
+    },
+    "kg": {
+     "외모": "外貌",
+     "때문에": "因为",
+     "사람을": "人 + 을",
+     "놀리는": "嘲弄的",
+     "것은": "事 + 은",
+     "잘못이다": "错误"
+    },
+    "gram": [
+     {
+      "t": "fun vs funny",
+      "d": "fun 有趣的、好玩的；funny 好笑的、奇怪的。",
+      "ex": [
+       {
+        "en": "The party was fun.",
+        "zh": "聚会很好玩。",
+        "ko": "파티는 재미있었다."
+       },
+       {
+        "en": "He told a funny joke.",
+        "zh": "他讲了个好笑的笑话。",
+        "ko": "그는 웃긴 농담을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Have fun!",
+    "src": "",
+    "zh": "玩得开心！",
+    "ko": "재미있게 놀아!",
+    "g": {
+     "have": "v. 享有 | 놀아",
+     "fun": "n. 乐趣 | 재미있게"
+    },
+    "kg": {
+     "재미있게": "有趣地",
+     "놀아": "玩吧"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "have fun",
+    "zh": "玩得开心",
+    "ko": "즐겁게 놀다"
+   },
+   {
+    "en": "make fun of",
+    "zh": "取笑",
+    "ko": "놀리다"
+   }
+  ]
+ },
+ {
+  "w": "joke",
+  "ipa": "/dʒəʊk/",
+  "pos": "n./v.",
+  "zh": "笑话；玩笑；笑柄；开玩笑",
+  "ko": "농담；우스갯소리；웃음거리；농담하다",
+  "kor": "nongdam",
+  "mn": {
+   "r": "拉丁语 jocus“玩笑”",
+   "d": "tell/crack a joke 讲笑话；play a joke on 捉弄；It's no joke. 这可不是闹着玩的；beyond a joke 过分了；You must be joking! 你开玩笑吧！；jokingly 开玩笑地。",
+   "fam": [
+    "jest 玩笑",
+    "gag 笑话",
+    "seriousness 严肃"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Finding a job in the current economic climate is no joke.",
+    "src": "雅思风格",
+    "zh": "在当前经济形势下找工作可不是闹着玩的。",
+    "ko": "현재 경제 상황에서 일자리를 구하는 것은 장난이 아니다.",
+    "g": {
+     "finding": "v. 找到（动名词）| 구하는",
+     "job": "n. 工作 | 일자리를",
+     "current": "adj. 当前的 | 현재",
+     "economic": "adj. 经济的 | 경제",
+     "climate": "n. 形势 | 상황에서",
+     "joke": "n. 玩笑（no joke 不是闹着玩的）| 장난이"
+    },
+    "kg": {
+     "현재": "现在",
+     "경제": "经济",
+     "상황에서": "状况 + 에서",
+     "일자리를": "工作 + 를",
+     "구하는": "求的",
+     "것은": "事 + 은",
+     "장난이": "玩笑 + 이",
+     "아니다": "不是"
+    },
+    "gram": [
+     {
+      "t": "play a joke on",
+      "d": "play a joke/trick on sb = 捉弄某人。",
+      "ex": [
+       {
+        "en": "They played a joke on their teacher.",
+        "zh": "他们捉弄了老师。",
+        "ko": "그들은 선생님에게 장난을 쳤다."
+       },
+       {
+        "en": "You must be joking!",
+        "zh": "你一定是在开玩笑！",
+        "ko": "농담이지!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "hamnida",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I was only joking.",
+    "src": "",
+    "zh": "我只是开玩笑。",
+    "ko": "그냥 농담이었어.",
+    "g": {
+     "only": "adv. 只是 | 그냥",
+     "joking": "v. 开玩笑（现在分词）| 농담이었어"
+    },
+    "kg": {
+     "그냥": "只是",
+     "농담이었어": "弄谈 + 이었어"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tell a joke",
+    "zh": "讲笑话",
+    "ko": "농담을 하다"
+   },
+   {
+    "en": "no joke",
+    "zh": "不是闹着玩的",
+    "ko": "장난이 아니다"
+   }
+  ]
+ },
+ {
+  "w": "laughter",
+  "ipa": "/ˈlɑːftə(r)/",
+  "pos": "n.",
+  "zh": "笑；笑声",
+  "ko": "웃음；웃음소리",
+  "kor": "useum",
+  "mn": {
+   "r": "laugh 笑 + -ter",
+   "d": "burst into laughter 突然大笑；roar with laughter 哄堂大笑；Laughter is the best medicine. 笑是最好的良药；laughable 可笑的。",
+   "fam": [
+    "giggle 咯咯笑",
+    "amusement 乐趣",
+    "tears 眼泪"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The whole audience burst into laughter when the actor fell off the stage.",
+    "src": "雅思风格",
+    "zh": "演员从舞台上摔下来时，全场观众哄堂大笑。",
+    "ko": "배우가 무대에서 떨어지자 관객 전체가 웃음을 터뜨렸다.",
+    "g": {
+     "whole": "adj. 整个的 | 전체가",
+     "audience": "n. 观众 | 관객",
+     "burst": "v. 突然（burst into）| 터뜨렸다",
+     "laughter": "n. 笑声 | 웃음을",
+     "actor": "n. 演员 | 배우가",
+     "fell": "v. 摔落（fall 过去式）| 떨어지자",
+     "stage": "n. 舞台 | 무대에서",
+     "off": "prep. 从……掉下 | ~에서"
+    },
+    "kg": {
+     "배우가": "俳优 + 가",
+     "무대에서": "舞台 + 에서",
+     "떨어지자": "一掉下",
+     "관객": "观客",
+     "전체가": "全体 + 가",
+     "웃음을": "笑 + 을",
+     "터뜨렸다": "爆发"
+    },
+    "gram": [
+     {
+      "t": "burst into",
+      "d": "burst into tears/laughter/song = 突然哭/笑/唱起来；burst out laughing 同义。",
+      "ex": [
+       {
+        "en": "She burst into tears.",
+        "zh": "她突然大哭起来。",
+        "ko": "그녀는 울음을 터뜨렸다."
+       },
+       {
+        "en": "They burst out laughing.",
+        "zh": "他们突然大笑起来。",
+        "ko": "그들은 웃음을 터뜨렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The room was full of laughter.",
+    "src": "",
+    "zh": "房间里充满了笑声。",
+    "ko": "방 안은 웃음소리로 가득했다.",
+    "g": {
+     "room": "n. 房间 | 방 안은",
+     "full": "adj. 充满的 | 가득했다",
+     "laughter": "n. 笑声 | 웃음소리로"
+    },
+    "kg": {
+     "방": "房",
+     "안은": "里面 + 은",
+     "웃음소리로": "笑声 + 로",
+     "가득했다": "充满了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "burst into laughter",
+    "zh": "突然大笑",
+    "ko": "웃음을 터뜨리다"
+   }
+  ]
+ },
+ {
+  "w": "joy",
+  "ipa": "/dʒɔɪ/",
+  "pos": "n.",
+  "zh": "欢乐；喜悦；乐趣；（英口）成功",
+  "ko": "기쁨；환희；즐거움；（영국 구어）성과",
+  "kor": "hwanhui",
+  "mn": {
+   "r": "古法语 joie（拉丁语 gaudium）",
+   "d": "jump for joy 欢欣雀跃；tears of joy 喜极而泣；the joys of 的乐趣；pride and joy 宝贝；joyful 快乐的；enjoy 享受；No joy.（英口）没成功。",
+   "fam": [
+    "delight 高兴",
+    "happiness 幸福",
+    "sorrow 悲伤"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She wept tears of joy when she heard that she had passed the exam.",
+    "src": "雅思风格",
+    "zh": "听说考试通过，她喜极而泣。",
+    "ko": "시험에 합격했다는 소식을 듣고 그녀는 기쁨의 눈물을 흘렸다.",
+    "g": {
+     "wept": "v. 哭泣（weep 过去式）| 흘렸다",
+     "tears": "n. 眼泪（复数）| 눈물을",
+     "joy": "n. 喜悦 | 기쁨의",
+     "heard": "v. 听说（hear 过去式）| 듣고",
+     "passed": "v. 通过（过去分词）| 합격했다는",
+     "exam": "n. 考试 | 시험에"
+    },
+    "kg": {
+     "시험에": "考试 + 에",
+     "합격했다는": "合格 + 했다는",
+     "소식을": "消息 + 을",
+     "듣고": "听 + 고",
+     "그녀는": "她 + 는",
+     "기쁨의": "喜悦 + 의",
+     "눈물을": "眼泪 + 을",
+     "흘렸다": "流了"
+    },
+    "gram": [
+     {
+      "t": "jump for joy",
+      "d": "jump for joy = 高兴得跳起来。",
+      "ex": [
+       {
+        "en": "The children jumped for joy.",
+        "zh": "孩子们高兴得跳起来。",
+        "ko": "아이들은 기뻐서 펄쩍 뛰었다."
+       },
+       {
+        "en": "This garden is my pride and joy.",
+        "zh": "这个花园是我的骄傲。",
+        "ko": "이 정원은 나의 자랑이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It was a joy to watch.",
+    "src": "",
+    "zh": "看着真是一种享受。",
+    "ko": "보는 것만으로도 즐거웠다.",
+    "g": {
+     "joy": "n. 乐事 | 즐거웠다",
+     "watch": "v. 观看 | 보는"
+    },
+    "kg": {
+     "보는": "看的",
+     "것만으로도": "事 + 만으로도",
+     "즐거웠다": "愉快"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tears of joy",
+    "zh": "喜极而泣",
+    "ko": "기쁨의 눈물"
+   },
+   {
+    "en": "jump for joy",
+    "zh": "欢欣雀跃",
+    "ko": "기뻐 날뛰다"
+   }
+  ]
+ },
+ {
+  "w": "please",
+  "ipa": "/pliːz/",
+  "pos": "v./adv.",
+  "zh": "使高兴；使满意；愿意；请",
+  "ko": "기쁘게 하다；만족시키다；원하다；부디",
+  "kor": "manjok",
+  "mn": {
+   "r": "拉丁语 placere“使满意”",
+   "d": "be pleased with 对……满意；be pleased to do 乐意做；hard to please 难以取悦；do as you please 随你便；pleasant 令人愉快的；pleasing 令人满意的。",
+   "fam": [
+    "satisfy 使满意",
+    "delight 使高兴",
+    "annoy 惹恼"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The manager was very pleased with the results of the survey.",
+    "src": "雅思风格",
+    "zh": "经理对调查结果非常满意。",
+    "ko": "매니저는 설문 조사 결과에 매우 만족했다.",
+    "g": {
+     "manager": "n. 经理 | 매니저는",
+     "very": "adv. 非常 | 매우",
+     "pleased": "adj. 满意的 | 만족했다",
+     "results": "n. 结果（复数）| 결과에",
+     "survey": "n. 调查 | 설문 조사"
+    },
+    "kg": {
+     "매니저는": "经理 + 는",
+     "설문": "设问",
+     "조사": "调查",
+     "결과에": "结果 + 에",
+     "매우": "非常",
+     "만족했다": "满足 + 했다"
+    },
+    "gram": [
+     {
+      "t": "hard to please",
+      "d": "be hard/difficult to please = 很难取悦（主动形式表被动）。",
+      "ex": [
+       {
+        "en": "My boss is hard to please.",
+        "zh": "我老板很难伺候。",
+        "ko": "우리 상사는 비위 맞추기 어렵다."
+       },
+       {
+        "en": "Pleased to meet you.",
+        "zh": "很高兴见到你。",
+        "ko": "만나서 반갑습니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Do as you please.",
+    "src": "",
+    "zh": "随你便。",
+    "ko": "마음대로 해.",
+    "g": {
+     "do": "v. 做 | 해",
+     "please": "v. 愿意 | 마음대로"
+    },
+    "kg": {
+     "마음대로": "随心",
+     "해": "做吧"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "be pleased with",
+    "zh": "对……满意",
+    "ko": "~에 만족하다"
+   },
+   {
+    "en": "hard to please",
+    "zh": "难以取悦",
+    "ko": "비위 맞추기 어렵다"
+   }
+  ]
+ },
+ {
+  "w": "rejoice",
+  "ipa": "/rɪˈdʒɔɪs/",
+  "pos": "v.",
+  "zh": "欣喜；高兴；庆祝",
+  "ko": "크게 기뻐하다；환호하다；축하하다",
+  "kor": "hwanho",
+  "mn": {
+   "r": "古法语 rejoir（re 加强 + joir 欢喜）",
+   "d": "rejoice at/over 为……欢欣；rejoice in 以……为乐；rejoicing 欢庆。比 be happy 正式、文学化。",
+   "fam": [
+    "celebrate 庆祝",
+    "exult 狂喜",
+    "mourn 哀悼"
+   ]
+  },
+  "ex": [
+   {
+    "en": "People danced in the streets, rejoicing at the end of the war.",
+    "src": "雅思风格",
+    "zh": "人们在街上跳舞，欢庆战争结束。",
+    "ko": "사람들은 전쟁이 끝난 것을 기뻐하며 거리에서 춤을 추었다.",
+    "g": {
+     "people": "n. 人们 | 사람들은",
+     "danced": "v. 跳舞（过去式）| 춤을 추었다",
+     "streets": "n. 街道（复数）| 거리에서",
+     "rejoicing": "v. 欢欣（现在分词）| 기뻐하며",
+     "end": "n. 结束 | 끝난",
+     "war": "n. 战争 | 전쟁이"
+    },
+    "kg": {
+     "사람들은": "人们 + 은",
+     "전쟁이": "战争 + 이",
+     "끝난": "结束的",
+     "것을": "事 + 을",
+     "기뻐하며": "高兴 + 하며",
+     "거리에서": "街上 + 에서",
+     "춤을": "舞 + 을",
+     "추었다": "跳了"
+    },
+    "gram": [
+     {
+      "t": "现在分词作伴随状语",
+      "d": "v-ing 短语表示同时发生的动作：rejoicing at ... 一边欢庆……",
+      "ex": [
+       {
+        "en": "She sat by the window, reading a book.",
+        "zh": "她坐在窗边看书。",
+        "ko": "그녀는 창가에 앉아 책을 읽었다."
+       },
+       {
+        "en": "The nation rejoiced at the news.",
+        "zh": "举国为这消息欢欣。",
+        "ko": "온 국민이 그 소식에 환호했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We rejoiced at his success.",
+    "src": "",
+    "zh": "我们为他的成功而高兴。",
+    "ko": "우리는 그의 성공을 기뻐했다.",
+    "g": {
+     "rejoiced": "v. 欣喜（过去式）| 기뻐했다",
+     "success": "n. 成功 | 성공을",
+     "his": "det. 他的 | 그의"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "그의": "他的",
+     "성공을": "成功 + 을",
+     "기뻐했다": "高兴了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "rejoice at",
+    "zh": "为……欢欣",
+    "ko": "~을 기뻐하다"
+   }
+  ]
+ },
+ {
+  "w": "thrill",
+  "ipa": "/θrɪl/",
+  "pos": "n./v.",
+  "zh": "兴奋；激动；令人兴奋的经历；（使）非常兴奋",
+  "ko": "전율；짜릿함；짜릿한 경험；몹시 흥분시키다",
+  "kor": "jjaritam",
+  "mn": {
+   "r": "古英语 thyrlian“刺穿”",
+   "d": "the thrill of 的刺激；thrill seeker 寻求刺激者；be thrilled to 非常激动；thrilling 惊险的；thriller 惊悚片/小说。",
+   "fam": [
+    "excitement 兴奋",
+    "buzz 兴奋",
+    "boredom 无聊"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I was thrilled to hear that I had been offered the job.",
+    "src": "雅思风格",
+    "zh": "听说我得到了那份工作，我激动极了。",
+    "ko": "그 일자리를 제안받았다는 소식을 듣고 무척 기뻤다.",
+    "g": {
+     "thrilled": "adj. 非常激动的 | 무척 기뻤다",
+     "hear": "v. 听说 | 듣고",
+     "offered": "v. 提供（过去分词）| 제안받았다는",
+     "job": "n. 工作 | 일자리를",
+     "had": "aux. 已经 | ~",
+     "been": "aux. 被 | ~"
+    },
+    "kg": {
+     "그": "那个",
+     "일자리를": "工作 + 를",
+     "제안받았다는": "提案 + 받았다는",
+     "소식을": "消息 + 을",
+     "듣고": "听 + 고",
+     "무척": "非常",
+     "기뻤다": "高兴"
+    },
+    "gram": [
+     {
+      "t": "thrilled to bits",
+      "d": "be thrilled (to bits) = 非常高兴（英口）。",
+      "ex": [
+       {
+        "en": "She was thrilled to bits with her present.",
+        "zh": "她对礼物高兴坏了。",
+        "ko": "그녀는 선물을 받고 너무 기뻐했다."
+       },
+       {
+        "en": "He loves the thrill of speed.",
+        "zh": "他喜欢速度的刺激。",
+        "ko": "그는 속도의 짜릿함을 좋아한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "daneun",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "What a thrill!",
+    "src": "",
+    "zh": "真刺激！",
+    "ko": "정말 짜릿해!",
+    "g": {
+     "thrill": "n. 刺激 | 짜릿해"
+    },
+    "kg": {
+     "정말": "真的",
+     "짜릿해": "刺激"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "the thrill of",
+    "zh": "……的刺激",
+    "ko": "~의 짜릿함"
+   },
+   {
+    "en": "be thrilled to",
+    "zh": "非常激动",
+    "ko": "몹시 기쁘다"
+   }
+  ]
+ },
+ {
+  "w": "cheer",
+  "ipa": "/tʃɪə(r)/",
+  "pos": "v./n.",
+  "zh": "欢呼；喝彩；鼓舞；使振奋；欢呼声；（Cheers）干杯",
+  "ko": "환호하다；응원하다；격려하다；기운 나게 하다；환호성；（Cheers）건배",
+  "kor": "hwanho",
+  "mn": {
+   "r": "古法语 chiere“脸”（好脸色）",
+   "d": "cheer sb up 使某人振作；cheer on 为……加油；Cheer up! 振作点！；three cheers for 为……欢呼三声；cheerful 快乐的；Cheers!（英口）干杯/谢谢。",
+   "fam": [
+    "applaud 鼓掌",
+    "encourage 鼓励",
+    "boo 喝倒彩"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Thousands of fans lined the streets to cheer on the runners.",
+    "src": "雅思风格",
+    "zh": "成千上万的粉丝在街道两旁为跑者加油。",
+    "ko": "수천 명의 팬들이 거리에 줄지어 서서 주자들을 응원했다.",
+    "g": {
+     "thousands": "n. 成千上万 | 수천",
+     "fans": "n. 粉丝（复数）| 팬들이",
+     "lined": "v. 沿……排列（过去式）| 줄지어 서서",
+     "streets": "n. 街道（复数）| 거리에",
+     "cheer": "v. 加油（cheer on）| 응원했다",
+     "on": "adv. 继续地 | ~",
+     "runners": "n. 跑者（复数）| 주자들을"
+    },
+    "kg": {
+     "수천": "数千",
+     "명의": "名 + 의",
+     "팬들이": "粉丝们 + 이",
+     "거리에": "街上 + 에",
+     "줄지어": "排成行",
+     "서서": "站着",
+     "주자들을": "走者们 + 을",
+     "응원했다": "应援 + 했다"
+    },
+    "gram": [
+     {
+      "t": "cheer up",
+      "d": "cheer (sb) up = （使）振作起来。",
+      "ex": [
+       {
+        "en": "Cheer up! It's not the end of the world.",
+        "zh": "振作点！又不是世界末日。",
+        "ko": "힘내! 세상이 끝난 것도 아니잖아."
+       },
+       {
+        "en": "Flowers always cheer me up.",
+        "zh": "花总能让我心情变好。",
+        "ko": "꽃은 항상 내 기분을 좋게 해 준다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The crowd cheered loudly.",
+    "src": "",
+    "zh": "人群大声欢呼。",
+    "ko": "관중이 크게 환호했다.",
+    "g": {
+     "crowd": "n. 人群 | 관중이",
+     "cheered": "v. 欢呼（过去式）| 환호했다",
+     "loudly": "adv. 大声地 | 크게"
+    },
+    "kg": {
+     "관중이": "观众 + 이",
+     "크게": "大声地",
+     "환호했다": "欢呼 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cheer up",
+    "zh": "振作",
+    "ko": "힘내다"
+   },
+   {
+    "en": "cheer on",
+    "zh": "为……加油",
+    "ko": "응원하다"
+   }
+  ]
+ },
+ {
+  "w": "pleasure",
+  "ipa": "/ˈpleʒə(r)/",
+  "pos": "n.",
+  "zh": "愉快；快乐；乐事；荣幸；享乐",
+  "ko": "즐거움；기쁨；즐거운 일；영광；쾌락",
+  "kor": "jeulgeoum",
+  "mn": {
+   "r": "please + -ure",
+   "d": "with pleasure 乐意；It's a pleasure. / My pleasure. 不客气；take pleasure in 以……为乐；for pleasure 为了消遣；business or pleasure 出差还是游玩。",
+   "fam": [
+    "enjoyment 享受",
+    "delight 高兴",
+    "pain 痛苦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Reading for pleasure can improve children's vocabulary and imagination.",
+    "src": "雅思风格",
+    "zh": "为乐趣而阅读能提升孩子的词汇量和想象力。",
+    "ko": "즐거움을 위한 독서는 아이들의 어휘력과 상상력을 높일 수 있다.",
+    "g": {
+     "reading": "n. 阅读 | 독서는",
+     "pleasure": "n. 乐趣 | 즐거움을",
+     "can": "aux. 能 | 수 있다",
+     "improve": "v. 提升 | 높일",
+     "children's": "n. 孩子们的 | 아이들의",
+     "vocabulary": "n. 词汇量 | 어휘력과",
+     "imagination": "n. 想象力 | 상상력을"
+    },
+    "kg": {
+     "즐거움을": "乐趣 + 을",
+     "위한": "为了的",
+     "독서는": "读书 + 는",
+     "아이들의": "孩子们 + 의",
+     "어휘력과": "语汇力 + 과",
+     "상상력을": "想象力 + 을",
+     "높일": "提高 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "My pleasure",
+      "d": "My pleasure. / It's a pleasure. = 不客气（回应感谢，比 You're welcome 更礼貌）。",
+      "ex": [
+       {
+        "en": "Thanks for your help. — My pleasure.",
+        "zh": "谢谢帮忙。——不客气。",
+        "ko": "도와줘서 고마워요. 천만에요."
+       },
+       {
+        "en": "Is your trip for business or pleasure?",
+        "zh": "你此行是出差还是游玩？",
+        "ko": "출장이세요 아니면 여행이세요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "giwihae",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "It's a pleasure to meet you.",
+    "src": "",
+    "zh": "很荣幸见到你。",
+    "ko": "만나서 반갑습니다.",
+    "g": {
+     "pleasure": "n. 荣幸 | 반갑습니다",
+     "meet": "v. 见面 | 만나서"
+    },
+    "kg": {
+     "만나서": "见面 + 서",
+     "반갑습니다": "高兴"
+    },
+    "gram": [],
+    "kgr": [
+     "eoseo",
+     "hamnida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "with pleasure",
+    "zh": "乐意",
+    "ko": "기꺼이"
+   },
+   {
+    "en": "take pleasure in",
+    "zh": "以……为乐",
+    "ko": "~을 즐기다"
+   }
+  ]
+ },
+ {
+  "w": "agreeable",
+  "ipa": "/əˈɡriːəbl/",
+  "pos": "adj.",
+  "zh": "令人愉快的；宜人的；欣然同意的；可接受的",
+  "ko": "기분 좋은；쾌적한；기꺼이 동의하는；받아들일 수 있는",
+  "kor": "kwaejeok",
+  "mn": {
+   "r": "agree + -able",
+   "d": "an agreeable evening 愉快的夜晚；be agreeable to 同意……；mutually agreeable 双方都能接受的；disagreeable 令人不快的。",
+   "fam": [
+    "pleasant 令人愉快的",
+    "acceptable 可接受的",
+    "disagreeable 讨厌的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "We need to find a solution that is agreeable to both sides.",
+    "src": "雅思风格",
+    "zh": "我们需要找到一个双方都能接受的解决方案。",
+    "ko": "우리는 양측 모두 받아들일 수 있는 해결책을 찾아야 한다.",
+    "g": {
+     "need": "v. 需要 | 해야 한다",
+     "find": "v. 找到 | 찾아야",
+     "solution": "n. 解决方案 | 해결책을",
+     "agreeable": "adj. 可接受的 | 받아들일 수 있는",
+     "both": "det. 双方 | 모두",
+     "sides": "n. 方（复数）| 양측"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "양측": "两侧",
+     "모두": "全部",
+     "받아들일": "接受 + ㄹ",
+     "수": "可能",
+     "있는": "有的",
+     "해결책을": "解决策 + 을",
+     "찾아야": "找 + 아야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "be agreeable to",
+      "d": "be agreeable to sth = 同意、能接受（正式）。",
+      "ex": [
+       {
+        "en": "Is the plan agreeable to you?",
+        "zh": "你同意这个计划吗？",
+        "ko": "그 계획에 동의하세요?"
+       },
+       {
+        "en": "We spent an agreeable afternoon in the garden.",
+        "zh": "我们在花园度过了愉快的下午。",
+        "ko": "우리는 정원에서 기분 좋은 오후를 보냈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The weather was agreeable.",
+    "src": "",
+    "zh": "天气宜人。",
+    "ko": "날씨가 쾌적했다.",
+    "g": {
+     "weather": "n. 天气 | 날씨가",
+     "agreeable": "adj. 宜人的 | 쾌적했다"
+    },
+    "kg": {
+     "날씨가": "天气 + 가",
+     "쾌적했다": "快适 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mutually agreeable",
+    "zh": "双方都能接受的",
+    "ko": "서로 받아들일 수 있는"
+   }
+  ]
+ },
+ {
+  "w": "exhilarate",
+  "ipa": "/ɪɡˈzɪləreɪt/",
+  "pos": "v.",
+  "zh": "使高兴；使振奋；使兴奋",
+  "ko": "들뜨게 하다；기운을 북돋우다；신나게 하다",
+  "kor": "sinnage",
+  "mn": {
+   "r": "拉丁语 ex 加强 + hilaris 快乐的（hilarious 同源）",
+   "d": "exhilarating 令人振奋的；exhilarated 兴奋的；exhilaration 兴奋；an exhilarating ride 令人兴奋的骑行。",
+   "fam": [
+    "thrill 使激动",
+    "elate 使兴高采烈",
+    "depress 使沮丧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Skiing down the mountain for the first time was an exhilarating experience.",
+    "src": "雅思风格",
+    "zh": "第一次从山上滑雪下来是一次令人兴奋的经历。",
+    "ko": "처음으로 산에서 스키를 타고 내려온 것은 짜릿한 경험이었다.",
+    "g": {
+     "skiing": "v. 滑雪（动名词）| 스키를 타고",
+     "down": "prep. 向下 | 내려온",
+     "mountain": "n. 山 | 산에서",
+     "first": "adj. 第一的 | 처음으로",
+     "time": "n. 次 | 처음으로",
+     "exhilarating": "adj. 令人振奋的 | 짜릿한",
+     "experience": "n. 经历 | 경험이었다"
+    },
+    "kg": {
+     "처음으로": "第一次",
+     "산에서": "山 + 에서",
+     "스키를": "滑雪 + 를",
+     "타고": "乘 + 고",
+     "내려온": "下来的",
+     "것은": "事 + 은",
+     "짜릿한": "刺激的",
+     "경험이었다": "经验 + 이었다"
+    },
+    "gram": [
+     {
+      "t": "-ing / -ed 形容词",
+      "d": "exhilarating 令人振奋的（物）；exhilarated 感到兴奋的（人）。",
+      "ex": [
+       {
+        "en": "I felt exhilarated after the race.",
+        "zh": "比赛后我感到很兴奋。",
+        "ko": "경주 후에 나는 들뜬 기분이었다."
+       },
+       {
+        "en": "The view from the top was exhilarating.",
+        "zh": "山顶的景色令人振奋。",
+        "ko": "정상에서 본 경치는 가슴 벅찼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The fresh air exhilarated us.",
+    "src": "",
+    "zh": "新鲜空气使我们精神一振。",
+    "ko": "신선한 공기가 우리를 상쾌하게 했다.",
+    "g": {
+     "fresh": "adj. 新鲜的 | 신선한",
+     "air": "n. 空气 | 공기가",
+     "exhilarated": "v. 使振奋（过去式）| 상쾌하게 했다"
+    },
+    "kg": {
+     "신선한": "新鲜的",
+     "공기가": "空气 + 가",
+     "우리를": "我们 + 를",
+     "상쾌하게": "爽快地",
+     "했다": "使"
+    },
+    "gram": [],
+    "kgr": [
+     "ge_hada",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "exhilarating experience",
+    "zh": "令人振奋的经历",
+    "ko": "짜릿한 경험"
+   }
+  ]
+ },
+ {
+  "w": "satisfactory",
+  "ipa": "/ˌsætɪsˈfæktəri/",
+  "pos": "adj.",
+  "zh": "令人满意的；符合要求的；尚可的",
+  "ko": "만족스러운；충분한；괜찮은",
+  "kor": "manjokseureoun",
+  "mn": {
+   "r": "satisfy 满足 + -ory",
+   "d": "a satisfactory answer 令人满意的答复；satisfactory progress 令人满意的进展；unsatisfactory 不令人满意的；satisfied 满意的（人）；satisfying 令人满足的。",
+   "fam": [
+    "acceptable 可接受的",
+    "adequate 足够的",
+    "unsatisfactory 不满意的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The student's work this term has been satisfactory but not outstanding.",
+    "src": "雅思风格",
+    "zh": "这名学生本学期的表现令人满意但不突出。",
+    "ko": "그 학생의 이번 학기 성적은 만족스럽지만 뛰어나지는 않다.",
+    "g": {
+     "student's": "n. 学生的 | 학생의",
+     "work": "n. 学业 | 성적은",
+     "term": "n. 学期 | 학기",
+     "satisfactory": "adj. 令人满意的 | 만족스럽지만",
+     "outstanding": "adj. 杰出的 | 뛰어나지는",
+     "has": "aux. 已经 | ~",
+     "been": "v. 是 | ~"
+    },
+    "kg": {
+     "그": "那个",
+     "학생의": "学生 + 의",
+     "이번": "这次",
+     "학기": "学期",
+     "성적은": "成绩 + 은",
+     "만족스럽지만": "满足 + 스럽지만",
+     "뛰어나지는": "出色 + 지는",
+     "않다": "不"
+    },
+    "gram": [
+     {
+      "t": "satisfied / satisfying / satisfactory",
+      "d": "satisfied 满意的（人）；satisfying 令人满足的；satisfactory 合格、令人满意的（正式评价）。",
+      "ex": [
+       {
+        "en": "I'm satisfied with the result.",
+        "zh": "我对结果满意。",
+        "ko": "나는 결과에 만족한다."
+       },
+       {
+        "en": "It was a satisfying meal.",
+        "zh": "那是一顿令人满足的饭。",
+        "ko": "든든한 식사였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "p_topic",
+     "p_ui"
+    ]
+   },
+   {
+    "en": "The results were satisfactory.",
+    "src": "",
+    "zh": "结果令人满意。",
+    "ko": "결과는 만족스러웠다.",
+    "g": {
+     "results": "n. 结果（复数）| 결과는",
+     "satisfactory": "adj. 令人满意的 | 만족스러웠다"
+    },
+    "kg": {
+     "결과는": "结果 + 는",
+     "만족스러웠다": "满足 + 스러웠다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "satisfactory progress",
+    "zh": "令人满意的进展",
+    "ko": "만족스러운 진전"
+   }
+  ]
+ },
+ {
+  "w": "desirable",
+  "ipa": "/dɪˈzaɪərəbl/",
+  "pos": "adj.",
+  "zh": "可取的；值得拥有的；令人向往的；有魅力的",
+  "ko": "바람직한；탐나는；매력적인",
+  "kor": "baramjikan",
+  "mn": {
+   "r": "desire 渴望 + -able",
+   "d": "highly desirable 非常理想的；desirable area 理想的居住区；desirable qualities 可取的品质；undesirable 不受欢迎的；desirability 可取性。",
+   "fam": [
+    "advisable 明智的",
+    "attractive 有吸引力的",
+    "undesirable 不受欢迎的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Experience in teaching is desirable but not essential for this position.",
+    "src": "雅思风格",
+    "zh": "该职位希望有教学经验，但不是必需的。",
+    "ko": "이 직책에는 교육 경험이 있으면 좋지만 필수는 아니다.",
+    "g": {
+     "experience": "n. 经验 | 경험이",
+     "teaching": "n. 教学 | 교육",
+     "desirable": "adj. 可取的 | 있으면 좋지만",
+     "essential": "adj. 必需的 | 필수는",
+     "position": "n. 职位 | 직책에는"
+    },
+    "kg": {
+     "이": "这",
+     "직책에는": "职责 + 에는",
+     "교육": "教育",
+     "경험이": "经验 + 이",
+     "있으면": "有的话",
+     "좋지만": "好但",
+     "필수는": "必须 + 는",
+     "아니다": "不是"
+    },
+    "gram": [
+     {
+      "t": "desirable vs essential",
+      "d": "招聘常用：essential 必须具备；desirable 优先考虑。",
+      "ex": [
+       {
+        "en": "A degree is essential.",
+        "zh": "学位是必需的。",
+        "ko": "학위는 필수다."
+       },
+       {
+        "en": "They live in a very desirable area.",
+        "zh": "他们住在非常理想的地段。",
+        "ko": "그들은 아주 살기 좋은 동네에 산다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "jiman",
+     "hamnida",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It is desirable to book early.",
+    "src": "",
+    "zh": "最好提早预订。",
+    "ko": "일찍 예약하는 것이 바람직하다.",
+    "g": {
+     "desirable": "adj. 可取的 | 바람직하다",
+     "book": "v. 预订 | 예약하는",
+     "early": "adv. 早 | 일찍"
+    },
+    "kg": {
+     "일찍": "早",
+     "예약하는": "预约 + 하는",
+     "것이": "事 + 이",
+     "바람직하다": "可取"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_geot",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "highly desirable",
+    "zh": "非常理想的",
+    "ko": "매우 바람직한"
+   },
+   {
+    "en": "desirable area",
+    "zh": "理想地段",
+    "ko": "살기 좋은 지역"
+   }
+  ]
+ },
+ {
+  "w": "exciting",
+  "ipa": "/ɪkˈsaɪtɪŋ/",
+  "pos": "adj.",
+  "zh": "令人兴奋的；令人激动的；刺激的",
+  "ko": "흥미진진한；신나는；자극적인",
+  "kor": "sinnaneun",
+  "mn": {
+   "r": "excite 激发 + -ing",
+   "d": "an exciting opportunity 激动人心的机会；exciting news 令人兴奋的消息；excited 兴奋的（人）；excitement 兴奋；unexciting 平淡无奇的。",
+   "fam": [
+    "thrilling 惊险的",
+    "stimulating 激励的",
+    "boring 无聊的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Moving to a new country can be both exciting and frightening.",
+    "src": "雅思风格",
+    "zh": "搬到一个新国家可能既令人兴奋又令人害怕。",
+    "ko": "새로운 나라로 이주하는 것은 설레면서도 두려울 수 있다.",
+    "g": {
+     "moving": "v. 搬迁（动名词）| 이주하는",
+     "new": "adj. 新的 | 새로운",
+     "country": "n. 国家 | 나라로",
+     "can": "aux. 可能 | 수 있다",
+     "both": "conj. 既……又…… | ~면서도",
+     "exciting": "adj. 令人兴奋的 | 설레면서도",
+     "frightening": "adj. 令人害怕的 | 두려울"
+    },
+    "kg": {
+     "새로운": "新的",
+     "나라로": "国家 + 로",
+     "이주하는": "移住 + 하는",
+     "것은": "事 + 은",
+     "설레면서도": "激动 + 면서도",
+     "두려울": "害怕 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "both A and B",
+      "d": "both A and B = 既A又B（连接并列成分）。",
+      "ex": [
+       {
+        "en": "She is both smart and kind.",
+        "zh": "她既聪明又善良。",
+        "ko": "그녀는 똑똑하면서도 친절하다."
+       },
+       {
+        "en": "I'm so excited about the trip!",
+        "zh": "我对这次旅行太兴奋了！",
+        "ko": "여행이 너무 기대돼!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "myeonseo",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "That sounds exciting!",
+    "src": "",
+    "zh": "听起来很刺激！",
+    "ko": "신나겠다!",
+    "g": {
+     "sounds": "v. 听起来 | ~겠다",
+     "exciting": "adj. 令人兴奋的 | 신나겠다"
+    },
+    "kg": {
+     "신나겠다": "会很兴奋"
+    },
+    "gram": [],
+    "kgr": [
+     "gess"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "exciting opportunity",
+    "zh": "激动人心的机会",
+    "ko": "흥미진진한 기회"
+   }
+  ]
+ },
+ {
+  "w": "keen",
+  "ipa": "/kiːn/",
+  "pos": "adj.",
+  "zh": "热衷的；渴望的；敏锐的；激烈的；锋利的",
+  "ko": "열심인；간절히 원하는；예리한；치열한；날카로운",
+  "kor": "yeolsim",
+  "mn": {
+   "r": "古英语 cēne“勇敢的”",
+   "d": "be keen on 热衷于；be keen to do 渴望做；keen interest 浓厚兴趣；keen eyesight 敏锐的视力；keen competition 激烈竞争；keenly 强烈地。",
+   "fam": [
+    "eager 渴望的",
+    "enthusiastic 热情的",
+    "reluctant 不情愿的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Competition for places at top universities is extremely keen.",
+    "src": "雅思风格",
+    "zh": "顶尖大学的入学竞争极其激烈。",
+    "ko": "명문 대학 입학 경쟁은 극도로 치열하다.",
+    "g": {
+     "competition": "n. 竞争 | 경쟁은",
+     "places": "n. 名额（复数）| 입학",
+     "top": "adj. 顶尖的 | 명문",
+     "universities": "n. 大学（复数）| 대학",
+     "extremely": "adv. 极其 | 극도로",
+     "keen": "adj. 激烈的 | 치열하다"
+    },
+    "kg": {
+     "명문": "名门",
+     "대학": "大学",
+     "입학": "入学",
+     "경쟁은": "竞争 + 은",
+     "극도로": "极度 + 로",
+     "치열하다": "炽烈"
+    },
+    "gram": [
+     {
+      "t": "be keen on / keen to",
+      "d": "be keen on sth/doing 热衷于；be keen to do 渴望做。",
+      "ex": [
+       {
+        "en": "He's keen on photography.",
+        "zh": "他热衷摄影。",
+        "ko": "그는 사진에 열중하고 있다."
+       },
+       {
+        "en": "She's keen to start work.",
+        "zh": "她急于开始工作。",
+        "ko": "그녀는 일을 빨리 시작하고 싶어 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Dogs have a keen sense of smell.",
+    "src": "",
+    "zh": "狗的嗅觉很灵敏。",
+    "ko": "개는 후각이 예민하다.",
+    "g": {
+     "dogs": "n. 狗（复数）| 개는",
+     "have": "v. 有 | ~",
+     "keen": "adj. 敏锐的 | 예민하다",
+     "sense": "n. 感觉 | 후각이",
+     "smell": "n. 嗅觉 | 후각이"
+    },
+    "kg": {
+     "개는": "狗 + 는",
+     "후각이": "嗅觉 + 이",
+     "예민하다": "锐敏"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be keen on",
+    "zh": "热衷于",
+    "ko": "~을 좋아하다"
+   },
+   {
+    "en": "keen competition",
+    "zh": "激烈竞争",
+    "ko": "치열한 경쟁"
+   }
+  ]
+ },
+ {
+  "w": "zeal",
+  "ipa": "/ziːl/",
+  "pos": "n.",
+  "zh": "热情；热忱；狂热",
+  "ko": "열의；열성；열광",
+  "kor": "yeorui",
+  "mn": {
+   "r": "希腊语 zēlos“热心”（jealous 同源）",
+   "d": "with great zeal 满怀热情；religious zeal 宗教狂热；zealous 热心的；zealot 狂热分子。",
+   "fam": [
+    "passion 激情",
+    "enthusiasm 热情",
+    "apathy 冷漠"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new manager tackled the problems with great zeal and energy.",
+    "src": "雅思风格",
+    "zh": "新经理满怀热情和干劲地处理这些问题。",
+    "ko": "새 매니저는 엄청난 열의와 에너지로 문제들에 대처했다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "manager": "n. 经理 | 매니저는",
+     "tackled": "v. 处理（过去式）| 대처했다",
+     "problems": "n. 问题（复数）| 문제들에",
+     "great": "adj. 极大的 | 엄청난",
+     "zeal": "n. 热情 | 열의와",
+     "energy": "n. 干劲 | 에너지로"
+    },
+    "kg": {
+     "새": "新",
+     "매니저는": "经理 + 는",
+     "엄청난": "巨大的",
+     "열의와": "热意 + 와",
+     "에너지로": "能量 + 로",
+     "문제들에": "问题们 + 에",
+     "대처했다": "对处 + 했다"
+    },
+    "gram": [
+     {
+      "t": "zealous",
+      "d": "zealous = 热心的、狂热的；zealot = 狂热者（贬）。",
+      "ex": [
+       {
+        "en": "He is a zealous supporter of the party.",
+        "zh": "他是该党的热心支持者。",
+        "ko": "그는 그 정당의 열렬한 지지자다."
+       },
+       {
+        "en": "Her zeal for reform impressed everyone.",
+        "zh": "她的改革热情打动了所有人。",
+        "ko": "개혁에 대한 그녀의 열의는 모두에게 감명을 주었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He worked with zeal.",
+    "src": "",
+    "zh": "他热情地工作。",
+    "ko": "그는 열정적으로 일했다.",
+    "g": {
+     "worked": "v. 工作（过去式）| 일했다",
+     "zeal": "n. 热情 | 열정적으로"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "열정적으로": "热情地",
+     "일했다": "工作了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "with great zeal",
+    "zh": "满怀热情",
+    "ko": "대단한 열의로"
+   }
+  ]
+ },
+ {
+  "w": "lively",
+  "ipa": "/ˈlaɪvli/",
+  "pos": "adj.",
+  "zh": "活泼的；充满活力的；热闹的；（讨论）热烈的；鲜艳的",
+  "ko": "활발한；생기 넘치는；떠들썩한；（토론이）열띤；선명한",
+  "kor": "hwalbal",
+  "mn": {
+   "r": "live + -ly（形容词，非副词）",
+   "d": "a lively debate 热烈辩论；a lively town 热闹的城镇；lively imagination 丰富的想象力；liveliness 活力。注意 lively 是形容词：She danced in a lively way.",
+   "fam": [
+    "energetic 精力充沛的",
+    "vibrant 充满活力的",
+    "dull 沉闷的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The proposal sparked a lively debate among members of the committee.",
+    "src": "雅思风格",
+    "zh": "该提议在委员会成员间引发了热烈的辩论。",
+    "ko": "그 제안은 위원회 위원들 사이에서 열띤 토론을 불러일으켰다.",
+    "g": {
+     "proposal": "n. 提议 | 제안은",
+     "sparked": "v. 引发（过去式）| 불러일으켰다",
+     "lively": "adj. 热烈的 | 열띤",
+     "debate": "n. 辩论 | 토론을",
+     "among": "prep. 在……之间 | 사이에서",
+     "members": "n. 成员（复数）| 위원들",
+     "committee": "n. 委员会 | 위원회"
+    },
+    "kg": {
+     "그": "那个",
+     "제안은": "提案 + 은",
+     "위원회": "委员会",
+     "위원들": "委员们",
+     "사이에서": "之间 + 에서",
+     "열띤": "热烈的",
+     "토론을": "讨论 + 을",
+     "불러일으켰다": "引起了"
+    },
+    "gram": [
+     {
+      "t": "-ly 形容词",
+      "d": "lively, friendly, lovely, lonely, costly 是形容词，不是副词。",
+      "ex": [
+       {
+        "en": "She spoke to me in a friendly way.",
+        "zh": "她友好地跟我说话。",
+        "ko": "그녀는 나에게 친절하게 말했다."
+       },
+       {
+        "en": "It's a lively seaside town.",
+        "zh": "那是个热闹的海滨小镇。",
+        "ko": "그곳은 활기찬 해변 마을이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The children are very lively.",
+    "src": "",
+    "zh": "孩子们很活泼。",
+    "ko": "아이들이 아주 활발하다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들이",
+     "very": "adv. 非常 | 아주",
+     "lively": "adj. 活泼的 | 활발하다"
+    },
+    "kg": {
+     "아이들이": "孩子们 + 이",
+     "아주": "很",
+     "활발하다": "活泼"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lively debate",
+    "zh": "热烈辩论",
+    "ko": "열띤 토론"
+   },
+   {
+    "en": "lively atmosphere",
+    "zh": "热闹的气氛",
+    "ko": "활기찬 분위기"
+   }
+  ]
+ }
+]

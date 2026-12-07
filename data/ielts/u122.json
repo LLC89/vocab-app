@@ -1,0 +1,3009 @@
+[
+ {
+  "w": "check",
+  "ipa": "/tʃek/",
+  "pos": "v./n.",
+  "zh": "检查；核对；阻止；控制；（美）勾选；检查；支票（美）；账单（美）",
+  "ko": "확인하다；점검하다；억제하다；（미）체크 표시하다；점검；수표；계산서",
+  "kor": "hwagin",
+  "mn": {
+   "r": "古法语 eschec“将军（国际象棋）”",
+   "d": "check in/out 登记入住/退房；check up on 调查；keep sth in check 控制住；health check 体检；checkup 体检；double-check 复核。",
+   "fam": [
+    "examine 检查",
+    "verify 核实",
+    "ignore 忽略"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government must take action to keep inflation in check.",
+    "src": "雅思风格",
+    "zh": "政府必须采取行动控制通货膨胀。",
+    "ko": "정부는 인플레이션을 억제하기 위해 조치를 취해야 한다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "must": "aux. 必须 | 해야 한다",
+     "take": "v. 采取 | 취해야",
+     "action": "n. 行动 | 조치를",
+     "keep": "v. 保持 | 억제하기",
+     "inflation": "n. 通货膨胀 | 인플레이션을",
+     "check": "n. 控制（keep in check）| 억제하기"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "인플레이션을": "通胀 + 을",
+     "억제하기": "抑制 + 하기",
+     "위해": "为了",
+     "조치를": "措施 + 를",
+     "취해야": "采取 + 해야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "keep in check",
+      "d": "keep/hold sth in check = 控制、遏制。",
+      "ex": [
+       {
+        "en": "Try to keep your anger in check.",
+        "zh": "尽量控制你的怒气。",
+        "ko": "화를 억누르도록 해라."
+       },
+       {
+        "en": "Can I have the check, please?",
+        "zh": "请给我账单好吗？（美）",
+        "ko": "계산서 주시겠어요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Please check your answers.",
+    "src": "",
+    "zh": "请检查你的答案。",
+    "ko": "답을 확인해 주세요.",
+    "g": {
+     "check": "v. 检查 | 확인해",
+     "answers": "n. 答案（复数）| 답을",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "답을": "答 + 을",
+     "확인해": "确认 + 해",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "check in",
+    "zh": "登记入住",
+    "ko": "체크인하다"
+   },
+   {
+    "en": "keep in check",
+    "zh": "控制",
+    "ko": "억제하다"
+   }
+  ]
+ },
+ {
+  "w": "prescription",
+  "ipa": "/prɪˈskrɪpʃn/",
+  "pos": "n.",
+  "zh": "处方；药方；处方药；（解决问题的）方法",
+  "ko": "처방；처방전；처방약；（문제 해결의）방책",
+  "kor": "cheobang",
+  "mn": {
+   "r": "pre 预先 + scribe 写 + -tion",
+   "d": "write a prescription 开处方；on prescription 凭处方；prescription drugs 处方药；prescribe 开药方、规定；a prescription for success 成功的秘诀。",
+   "fam": [
+    "remedy 疗法",
+    "formula 方案",
+    "over-the-counter 非处方的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "This medicine is only available on prescription from a doctor.",
+    "src": "雅思风格",
+    "zh": "这种药只能凭医生处方购买。",
+    "ko": "이 약은 의사의 처방이 있어야만 구할 수 있다.",
+    "g": {
+     "medicine": "n. 药 | 약은",
+     "only": "adv. 只 | ~만",
+     "available": "adj. 可获得的 | 구할 수 있다",
+     "prescription": "n. 处方 | 처방이",
+     "doctor": "n. 医生 | 의사의"
+    },
+    "kg": {
+     "이": "这",
+     "약은": "药 + 은",
+     "의사의": "医师 + 의",
+     "처방이": "处方 + 이",
+     "있어야만": "要有 + 야만",
+     "구할": "求 + 할",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "prescribe",
+      "d": "prescribe sth for sb = 给某人开……药；也指（规则）规定。",
+      "ex": [
+       {
+        "en": "The doctor prescribed antibiotics.",
+        "zh": "医生开了抗生素。",
+        "ko": "의사가 항생제를 처방했다."
+       },
+       {
+        "en": "There is no simple prescription for happiness.",
+        "zh": "幸福没有简单的秘方。",
+        "ko": "행복에 대한 간단한 처방은 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I need to fill this prescription.",
+    "src": "",
+    "zh": "我得去配这张处方的药。",
+    "ko": "이 처방전으로 약을 지어야 한다.",
+    "g": {
+     "need": "v. 需要 | 해야 한다",
+     "fill": "v. 配药 | 지어야",
+     "prescription": "n. 处方 | 처방전으로"
+    },
+    "kg": {
+     "이": "这",
+     "처방전으로": "处方笺 + 으로",
+     "약을": "药 + 을",
+     "지어야": "配 + 어야",
+     "한다": "要"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "on prescription",
+    "zh": "凭处方",
+    "ko": "처방전으로"
+   },
+   {
+    "en": "prescription drugs",
+    "zh": "处方药",
+    "ko": "처방약"
+   }
+  ]
+ },
+ {
+  "w": "transplant",
+  "ipa": "/trænsˈplɑːnt/",
+  "pos": "v./n.",
+  "zh": "移植（器官）；移栽；迁移；（器官）移植",
+  "ko": "이식하다；옮겨 심다；이주시키다；（장기）이식",
+  "kor": "isik",
+  "mn": {
+   "r": "trans 转移 + plant 种植",
+   "d": "heart/kidney transplant 心脏/肾移植；organ transplant 器官移植；transplant seedlings 移栽幼苗；donor 捐献者。",
+   "fam": [
+    "graft 移植",
+    "relocate 迁移",
+    "remove 移除"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Thousands of patients are waiting for a kidney transplant.",
+    "src": "雅思风格",
+    "zh": "成千上万的病人正在等待肾移植。",
+    "ko": "수천 명의 환자가 신장 이식을 기다리고 있다.",
+    "g": {
+     "thousands": "n. 成千上万 | 수천",
+     "patients": "n. 病人（复数）| 환자가",
+     "waiting": "v. 等待（现在分词）| 기다리고",
+     "kidney": "n. 肾 | 신장",
+     "transplant": "n. 移植 | 이식을"
+    },
+    "kg": {
+     "수천": "数千",
+     "명의": "名 + 의",
+     "환자가": "患者 + 가",
+     "신장": "肾脏",
+     "이식을": "移植 + 을",
+     "기다리고": "等 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "organ donor",
+      "d": "organ donor 器官捐献者；donate 捐献；recipient 接受者。",
+      "ex": [
+       {
+        "en": "She carries an organ donor card.",
+        "zh": "她随身带着器官捐献卡。",
+        "ko": "그녀는 장기 기증 카드를 지니고 있다."
+       },
+       {
+        "en": "The seedlings were transplanted into the garden.",
+        "zh": "幼苗被移栽到花园里。",
+        "ko": "모종을 정원에 옮겨 심었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "He had a heart transplant.",
+    "src": "",
+    "zh": "他做了心脏移植。",
+    "ko": "그는 심장 이식을 받았다.",
+    "g": {
+     "had": "v. 接受（过去式）| 받았다",
+     "heart": "n. 心脏 | 심장",
+     "transplant": "n. 移植 | 이식을"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "심장": "心脏",
+     "이식을": "移植 + 을",
+     "받았다": "接受了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "organ transplant",
+    "zh": "器官移植",
+    "ko": "장기 이식"
+   },
+   {
+    "en": "kidney transplant",
+    "zh": "肾移植",
+    "ko": "신장 이식"
+   }
+  ]
+ },
+ {
+  "w": "X-ray",
+  "ipa": "/ˈeks reɪ/",
+  "pos": "n./v.",
+  "zh": "X光；X射线；X光片；用X光检查",
+  "ko": "엑스레이；엑스선；엑스레이 사진；엑스레이로 검사하다",
+  "kor": "ekseurei",
+  "mn": {
+   "r": "X 表示“未知” + ray 射线（伦琴命名）",
+   "d": "have an X-ray 拍X光片；chest X-ray 胸片；X-ray machine X光机；airport X-ray scanner 机场X光安检机。",
+   "fam": [
+    "scan 扫描",
+    "radiograph X光照片",
+    "ultrasound 超声"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The doctor sent her for an X-ray to check whether her arm was broken.",
+    "src": "雅思风格",
+    "zh": "医生让她去拍X光片，检查手臂是否骨折。",
+    "ko": "의사는 그녀의 팔이 부러졌는지 확인하려고 엑스레이 촬영을 보냈다.",
+    "g": {
+     "doctor": "n. 医生 | 의사는",
+     "sent": "v. 派去（send 过去式）| 보냈다",
+     "x-ray": "n. X光 | 엑스레이",
+     "check": "v. 检查 | 확인하려고",
+     "whether": "conj. 是否 | ~는지",
+     "arm": "n. 手臂 | 팔이",
+     "broken": "adj. 骨折的 | 부러졌는지",
+     "her": "det. 她的 | 그녀의",
+     "an": "det. 一个 | ~",
+     "x": "n. X | 엑스",
+     "ray": "n. 射线 | 레이"
+    },
+    "kg": {
+     "의사는": "医师 + 는",
+     "그녀의": "她的",
+     "팔이": "手臂 + 이",
+     "부러졌는지": "断了 + 는지",
+     "확인하려고": "确认 + 하려고",
+     "엑스레이": "X光",
+     "촬영을": "摄影 + 을",
+     "보냈다": "派去"
+    },
+    "gram": [
+     {
+      "t": "whether",
+      "d": "whether ... (or not) = 是否；介词后、不定式前只能用 whether 不用 if。",
+      "ex": [
+       {
+        "en": "I can't decide whether to go.",
+        "zh": "我拿不定主意去不去。",
+        "ko": "갈지 말지 결정을 못 하겠다."
+       },
+       {
+        "en": "Your bag must go through the X-ray machine.",
+        "zh": "你的包必须过X光机。",
+        "ko": "가방은 엑스레이 검색대를 통과해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "ji_whether",
+     "go",
+     "past"
+    ]
+   },
+   {
+    "en": "I need a chest X-ray.",
+    "src": "",
+    "zh": "我需要拍胸片。",
+    "ko": "흉부 엑스레이를 찍어야 한다.",
+    "g": {
+     "need": "v. 需要 | 해야 한다",
+     "chest": "n. 胸部 | 흉부",
+     "x-ray": "n. X光 | 엑스레이를",
+     "x": "n. X | 엑스",
+     "ray": "n. 射线 | 레이를"
+    },
+    "kg": {
+     "흉부": "胸部",
+     "엑스레이를": "X光 + 를",
+     "찍어야": "拍 + 어야",
+     "한다": "要"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have an X-ray",
+    "zh": "拍X光片",
+    "ko": "엑스레이를 찍다"
+   },
+   {
+    "en": "chest X-ray",
+    "zh": "胸片",
+    "ko": "흉부 엑스레이"
+   }
+  ]
+ },
+ {
+  "w": "injection",
+  "ipa": "/ɪnˈdʒekʃn/",
+  "pos": "n.",
+  "zh": "注射；打针；（资金的）注入；投入",
+  "ko": "주사；주입；（자금의）투입",
+  "kor": "jusa",
+  "mn": {
+   "r": "in 进入 + ject 投掷 + -ion",
+   "d": "give sb an injection 给某人打针；have an injection 打针；an injection of cash 资金注入；inject 注射、注入。",
+   "fam": [
+    "shot 打针",
+    "jab 注射",
+    "withdrawal 撤出"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The local economy badly needs an injection of investment.",
+    "src": "雅思风格",
+    "zh": "当地经济急需注入投资。",
+    "ko": "지역 경제는 투자 유입이 절실히 필요하다.",
+    "g": {
+     "local": "adj. 当地的 | 지역",
+     "economy": "n. 经济 | 경제는",
+     "badly": "adv. 非常 | 절실히",
+     "needs": "v. 需要 | 필요하다",
+     "injection": "n. 注入 | 유입이",
+     "investment": "n. 投资 | 투자"
+    },
+    "kg": {
+     "지역": "地域",
+     "경제는": "经济 + 는",
+     "투자": "投资",
+     "유입이": "流入 + 이",
+     "절실히": "切实地",
+     "필요하다": "必要"
+    },
+    "gram": [
+     {
+      "t": "-ject 词根",
+      "d": "-ject = 投掷：inject 注入、reject 拒绝、project 投射、eject 弹出。",
+      "ex": [
+       {
+        "en": "Her application was rejected.",
+        "zh": "她的申请被拒了。",
+        "ko": "그녀의 지원서는 거절되었다."
+       },
+       {
+        "en": "The nurse gave him an injection.",
+        "zh": "护士给他打了一针。",
+        "ko": "간호사가 그에게 주사를 놓았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I hate injections.",
+    "src": "",
+    "zh": "我讨厌打针。",
+    "ko": "나는 주사가 싫다.",
+    "g": {
+     "hate": "v. 讨厌 | 싫다",
+     "injections": "n. 打针（复数）| 주사가"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "주사가": "注射 + 가",
+     "싫다": "讨厌"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "give an injection",
+    "zh": "打针",
+    "ko": "주사를 놓다"
+   },
+   {
+    "en": "an injection of cash",
+    "zh": "资金注入",
+    "ko": "자금 투입"
+   }
+  ]
+ },
+ {
+  "w": "precaution",
+  "ipa": "/prɪˈkɔːʃn/",
+  "pos": "n.",
+  "zh": "预防措施；防范；预防",
+  "ko": "예방 조치；조심；대비",
+  "kor": "yebang",
+  "mn": {
+   "r": "pre 预先 + caution 小心",
+   "d": "take precautions 采取预防措施；as a precaution 作为预防；safety precautions 安全措施；precautionary 预防的；precautionary measure 预防措施。",
+   "fam": [
+    "safeguard 保护措施",
+    "prevention 预防",
+    "carelessness 粗心"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As a precaution, all passengers were asked to leave the building.",
+    "src": "雅思风格",
+    "zh": "作为预防措施，所有乘客都被要求离开大楼。",
+    "ko": "예방 차원에서 모든 승객에게 건물을 떠나 달라고 요청했다.",
+    "g": {
+     "precaution": "n. 预防措施 | 예방 차원에서",
+     "all": "det. 所有 | 모든",
+     "passengers": "n. 乘客（复数）| 승객에게",
+     "asked": "v. 要求（过去分词）| 요청했다",
+     "leave": "v. 离开 | 떠나",
+     "building": "n. 大楼 | 건물을"
+    },
+    "kg": {
+     "예방": "预防",
+     "차원에서": "层面 + 에서",
+     "모든": "所有的",
+     "승객에게": "乘客 + 에게",
+     "건물을": "建筑 + 을",
+     "떠나": "离开",
+     "달라고": "请求 + 고",
+     "요청했다": "要请 + 했다"
+    },
+    "gram": [
+     {
+      "t": "take precautions",
+      "d": "take precautions (against sth) = 采取措施防范……",
+      "ex": [
+       {
+        "en": "Take precautions against theft.",
+        "zh": "要防范盗窃。",
+        "ko": "도난에 대비하라."
+       },
+       {
+        "en": "Wear a helmet as a safety precaution.",
+        "zh": "为安全起见戴头盔。",
+        "ko": "안전을 위해 헬멧을 써라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Take every precaution.",
+    "src": "",
+    "zh": "要做好一切防范。",
+    "ko": "모든 예방 조치를 취해라.",
+    "g": {
+     "take": "v. 采取 | 취해라",
+     "every": "det. 每个 | 모든",
+     "precaution": "n. 预防措施 | 예방 조치를"
+    },
+    "kg": {
+     "모든": "所有的",
+     "예방": "预防",
+     "조치를": "措施 + 를",
+     "취해라": "采取吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take precautions",
+    "zh": "采取预防措施",
+    "ko": "예방 조치를 취하다"
+   },
+   {
+    "en": "as a precaution",
+    "zh": "作为预防",
+    "ko": "예방 차원에서"
+   }
+  ]
+ },
+ {
+  "w": "vaccinate",
+  "ipa": "/ˈvæksɪneɪt/",
+  "pos": "v.",
+  "zh": "给……接种疫苗；打预防针",
+  "ko": "예방 접종을 하다；백신을 맞히다",
+  "kor": "jeopjong",
+  "mn": {
+   "r": "拉丁语 vacca“母牛”（牛痘疫苗）",
+   "d": "be vaccinated against 接种……疫苗；vaccine 疫苗；vaccination 接种；vaccination programme 疫苗接种计划；anti-vaxxer 反疫苗者。",
+   "fam": [
+    "immunise 使免疫",
+    "inoculate 接种",
+    "infect 感染"
+   ]
+  },
+  "ex": [
+   {
+    "en": "All children should be vaccinated against measles before starting school.",
+    "src": "雅思风格",
+    "zh": "所有孩子在入学前都应接种麻疹疫苗。",
+    "ko": "모든 아이들은 입학 전에 홍역 예방 접종을 받아야 한다.",
+    "g": {
+     "all": "det. 所有 | 모든",
+     "children": "n. 孩子（复数）| 아이들은",
+     "should": "aux. 应该 | 받아야 한다",
+     "vaccinated": "v. 接种（过去分词）| 예방 접종을",
+     "against": "prep. 防……（vaccinate against）| ~",
+     "measles": "n. 麻疹 | 홍역",
+     "before": "prep. 在……之前 | 전에",
+     "starting": "v. 开始（动名词）| 입학",
+     "school": "n. 学校 | 입학"
+    },
+    "kg": {
+     "모든": "所有的",
+     "아이들은": "孩子们 + 은",
+     "입학": "入学",
+     "전에": "前 + 에",
+     "홍역": "红疫（麻疹）",
+     "예방": "预防",
+     "접종을": "接种 + 을",
+     "받아야": "接受 + 아야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "vaccinate against",
+      "d": "vaccinate/immunise sb against + 疾病 = 给某人接种……疫苗。",
+      "ex": [
+       {
+        "en": "Have you been vaccinated against flu?",
+        "zh": "你打过流感疫苗吗？",
+        "ko": "독감 예방 접종 했어요?"
+       },
+       {
+        "en": "A new vaccine has been developed.",
+        "zh": "一种新疫苗已被研制出来。",
+        "ko": "새 백신이 개발되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Get your dog vaccinated.",
+    "src": "",
+    "zh": "给你的狗打疫苗。",
+    "ko": "개에게 예방 접종을 시켜라.",
+    "g": {
+     "get": "v. 使 | 시켜라",
+     "dog": "n. 狗 | 개에게",
+     "vaccinated": "v. 接种（过去分词）| 예방 접종을",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "개에게": "狗 + 에게",
+     "예방": "预防",
+     "접종을": "接种 + 을",
+     "시켜라": "让做吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "sikida",
+     "p_obj",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be vaccinated against",
+    "zh": "接种……疫苗",
+    "ko": "~ 예방 접종을 받다"
+   }
+  ]
+ },
+ {
+  "w": "quarantine",
+  "ipa": "/ˈkwɒrəntiːn/",
+  "pos": "n./v.",
+  "zh": "隔离；检疫；隔离期；对……进行隔离",
+  "ko": "격리；검역；격리 기간；격리하다",
+  "kor": "gyeongni",
+  "mn": {
+   "r": "意大利语 quaranta giorni“四十天”（船只隔离期）",
+   "d": "be in quarantine 处于隔离中；be put in quarantine 被隔离；quarantine period 隔离期；quarantine regulations 检疫规定。",
+   "fam": [
+    "isolation 隔离",
+    "confinement 限制",
+    "release 释放"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Travellers arriving from affected areas had to spend two weeks in quarantine.",
+    "src": "雅思风格",
+    "zh": "从疫区抵达的旅客必须隔离两周。",
+    "ko": "감염 지역에서 온 여행객들은 2주 동안 격리되어야 했다.",
+    "g": {
+     "travellers": "n. 旅客（复数）| 여행객들은",
+     "arriving": "v. 抵达（现在分词）| 온",
+     "affected": "adj. 受影响的 | 감염",
+     "areas": "n. 地区（复数）| 지역에서",
+     "had": "v. 不得不（have to）| 해야 했다",
+     "spend": "v. 度过 | 동안",
+     "two": "num. 两 | 2",
+     "weeks": "n. 周（复数）| 주",
+     "quarantine": "n. 隔离 | 격리되어야"
+    },
+    "kg": {
+     "감염": "感染",
+     "지역에서": "地域 + 에서",
+     "온": "来的",
+     "여행객들은": "旅行客们 + 은",
+     "2주": "两周",
+     "동안": "期间",
+     "격리되어야": "隔离 + 되어야",
+     "했다": "做了"
+    },
+    "gram": [
+     {
+      "t": "quarantine vs isolation",
+      "d": "quarantine 隔离可能被感染的健康人；isolation 隔离已确诊者。",
+      "ex": [
+       {
+        "en": "Infected patients are kept in isolation.",
+        "zh": "感染者被隔离。",
+        "ko": "감염 환자는 격리 병동에 있다."
+       },
+       {
+        "en": "Imported animals must go into quarantine.",
+        "zh": "进口动物须接受检疫隔离。",
+        "ko": "수입 동물은 검역을 거쳐야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The ship was quarantined.",
+    "src": "",
+    "zh": "那艘船被隔离检疫了。",
+    "ko": "그 배는 격리되었다.",
+    "g": {
+     "ship": "n. 船 | 배는",
+     "quarantined": "v. 隔离（过去分词）| 격리되었다"
+    },
+    "kg": {
+     "그": "那个",
+     "배는": "船 + 는",
+     "격리되었다": "隔离 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in quarantine",
+    "zh": "隔离中",
+    "ko": "격리 중"
+   },
+   {
+    "en": "quarantine period",
+    "zh": "隔离期",
+    "ko": "격리 기간"
+   }
+  ]
+ },
+ {
+  "w": "segregate",
+  "ipa": "/ˈseɡrɪɡeɪt/",
+  "pos": "v.",
+  "zh": "隔离；分开；（按种族、性别等）实行隔离",
+  "ko": "분리하다；격리하다；（인종·성별로）차별하여 분리하다",
+  "kor": "bunri",
+  "mn": {
+   "r": "拉丁语 se 分离 + grex 群（gregarious 群居的）",
+   "d": "segregate A from B 把A和B隔开；racial segregation 种族隔离；segregated schools 隔离学校；反义 integrate 融合。",
+   "fam": [
+    "separate 分开",
+    "isolate 隔离",
+    "integrate 整合"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In some schools, boys and girls are segregated for physical education classes.",
+    "src": "雅思风格",
+    "zh": "在一些学校，男生和女生上体育课时是分开的。",
+    "ko": "일부 학교에서는 체육 수업 때 남학생과 여학생을 분리한다.",
+    "g": {
+     "some": "det. 一些 | 일부",
+     "schools": "n. 学校（复数）| 학교에서는",
+     "boys": "n. 男孩（复数）| 남학생과",
+     "girls": "n. 女孩（复数）| 여학생을",
+     "segregated": "v. 隔离（过去分词）| 분리한다",
+     "physical": "adj. 身体的 | 체",
+     "education": "n. 教育 | 육",
+     "classes": "n. 课（复数）| 수업"
+    },
+    "kg": {
+     "일부": "一部",
+     "학교에서는": "学校 + 에서는",
+     "체육": "体育",
+     "수업": "授业",
+     "때": "时",
+     "남학생과": "男学生 + 과",
+     "여학생을": "女学生 + 을",
+     "분리한다": "分离 + 한다"
+    },
+    "gram": [
+     {
+      "t": "segregation",
+      "d": "racial segregation = 种族隔离；desegregation 废除隔离。",
+      "ex": [
+       {
+        "en": "Racial segregation was abolished in 1964.",
+        "zh": "种族隔离于1964年被废除。",
+        "ko": "인종 분리는 1964년에 폐지되었다."
+       },
+       {
+        "en": "Waste should be segregated for recycling.",
+        "zh": "垃圾应分类以便回收。",
+        "ko": "쓰레기는 재활용을 위해 분리해야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Keep the patients segregated.",
+    "src": "",
+    "zh": "把病人隔开。",
+    "ko": "환자들을 분리해 두어라.",
+    "g": {
+     "keep": "v. 保持 | 두어라",
+     "patients": "n. 病人（复数）| 환자들을",
+     "segregated": "adj. 隔离的 | 분리해"
+    },
+    "kg": {
+     "환자들을": "患者们 + 을",
+     "분리해": "分离 + 해",
+     "두어라": "放着吧"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_nota",
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "racial segregation",
+    "zh": "种族隔离",
+    "ko": "인종 분리"
+   },
+   {
+    "en": "segregate from",
+    "zh": "与……隔离",
+    "ko": "~에서 분리하다"
+   }
+  ]
+ },
+ {
+  "w": "isolate",
+  "ipa": "/ˈaɪsəleɪt/",
+  "pos": "v.",
+  "zh": "使隔离；使孤立；分离出；找出（问题）",
+  "ko": "고립시키다；격리하다；분리하다；（원인을）찾아내다",
+  "kor": "gorip",
+  "mn": {
+   "r": "意大利语 isola“岛”（像岛一样孤立）",
+   "d": "isolate oneself 孤立自己；isolated 孤立的、偏远的；isolation 孤立、隔离；an isolated case 个别事件；feel isolated 感到孤独。",
+   "fam": [
+    "separate 分开",
+    "cut off 隔绝",
+    "connect 连接"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Elderly people living alone can feel isolated from the rest of society.",
+    "src": "雅思风格",
+    "zh": "独居老人可能会感到与社会其他部分隔绝。",
+    "ko": "혼자 사는 노인들은 사회로부터 고립감을 느낄 수 있다.",
+    "g": {
+     "elderly": "adj. 年长的 | 노인들은",
+     "people": "n. 人们 | 노인들은",
+     "living": "v. 生活（现在分词）| 사는",
+     "alone": "adv. 独自 | 혼자",
+     "can": "aux. 可能 | 수 있다",
+     "feel": "v. 感到 | 느낄",
+     "isolated": "adj. 孤立的 | 고립감을",
+     "rest": "n. 其余部分 | ~",
+     "society": "n. 社会 | 사회로부터"
+    },
+    "kg": {
+     "혼자": "独自",
+     "사는": "生活的",
+     "노인들은": "老人们 + 은",
+     "사회로부터": "社会 + 로부터",
+     "고립감을": "孤立感 + 을",
+     "느낄": "感到 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "an isolated case",
+      "d": "an isolated case/incident = 个别情况、孤立事件。",
+      "ex": [
+       {
+        "en": "Police say it was an isolated incident.",
+        "zh": "警方称这是孤立事件。",
+        "ko": "경찰은 그것이 단발성 사건이라고 밝혔다."
+       },
+       {
+        "en": "Scientists isolated the virus.",
+        "zh": "科学家分离出了病毒。",
+        "ko": "과학자들이 바이러스를 분리해 냈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The village is very isolated.",
+    "src": "",
+    "zh": "那个村庄非常偏僻。",
+    "ko": "그 마을은 매우 외지다.",
+    "g": {
+     "village": "n. 村庄 | 마을은",
+     "very": "adv. 非常 | 매우",
+     "isolated": "adj. 偏僻的 | 외지다"
+    },
+    "kg": {
+     "그": "那个",
+     "마을은": "村庄 + 은",
+     "매우": "非常",
+     "외지다": "偏僻"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "feel isolated",
+    "zh": "感到孤立",
+    "ko": "고립감을 느끼다"
+   },
+   {
+    "en": "isolated case",
+    "zh": "个别情况",
+    "ko": "단발성 사례"
+   }
+  ]
+ },
+ {
+  "w": "pharmacy",
+  "ipa": "/ˈfɑːməsi/",
+  "pos": "n.",
+  "zh": "药房；药店；药剂学；配药学",
+  "ko": "약국；약학；조제학",
+  "kor": "yakguk",
+  "mn": {
+   "r": "希腊语 pharmakon“药”",
+   "d": "pharmacist 药剂师；pharmaceutical 制药的；pharmaceutical company 制药公司；英式也说 chemist's，美式 drugstore。",
+   "fam": [
+    "chemist's 药店（英）",
+    "drugstore 药店（美）",
+    "dispensary 药房"
+   ]
+  },
+  "ex": [
+   {
+    "en": "You can buy painkillers at any pharmacy without a prescription.",
+    "src": "雅思风格",
+    "zh": "你可以在任何药房无需处方购买止痛药。",
+    "ko": "진통제는 처방전 없이 어느 약국에서나 살 수 있다.",
+    "g": {
+     "can": "aux. 能 | 수 있다",
+     "buy": "v. 买 | 살",
+     "painkillers": "n. 止痛药（复数）| 진통제는",
+     "any": "det. 任何 | 어느",
+     "pharmacy": "n. 药房 | 약국에서나",
+     "without": "prep. 没有 | 없이",
+     "prescription": "n. 处方 | 처방전"
+    },
+    "kg": {
+     "진통제는": "镇痛剂 + 는",
+     "처방전": "处方笺",
+     "없이": "没有",
+     "어느": "任何",
+     "약국에서나": "药局 + 에서나",
+     "살": "买 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "pharmaceutical",
+      "d": "pharmaceutical = 制药的；the pharmaceutical industry 制药业。",
+      "ex": [
+       {
+        "en": "He works for a pharmaceutical company.",
+        "zh": "他在一家制药公司工作。",
+        "ko": "그는 제약 회사에서 일한다."
+       },
+       {
+        "en": "Ask the pharmacist for advice.",
+        "zh": "向药剂师咨询。",
+        "ko": "약사에게 조언을 구하세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Is there a pharmacy nearby?",
+    "src": "",
+    "zh": "附近有药店吗？",
+    "ko": "근처에 약국 있어요?",
+    "g": {
+     "pharmacy": "n. 药店 | 약국",
+     "nearby": "adv. 附近 | 근처에"
+    },
+    "kg": {
+     "근처에": "附近 + 에",
+     "약국": "药局",
+     "있어요": "有吗"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pharmaceutical company",
+    "zh": "制药公司",
+    "ko": "제약 회사"
+   }
+  ]
+ },
+ {
+  "w": "medicine",
+  "ipa": "/ˈmedsn/",
+  "pos": "n.",
+  "zh": "药；医学；医术；内科",
+  "ko": "약；의학；의술；내과",
+  "kor": "yak",
+  "mn": {
+   "r": "拉丁语 medicina“医术”",
+   "d": "take medicine 吃药；study medicine 学医；traditional Chinese medicine 中医；a taste of one's own medicine 以其人之道还治其人之身；medicinal 药用的。",
+   "fam": [
+    "drug 药",
+    "remedy 药物",
+    "poison 毒药"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Laughter is often said to be the best medicine.",
+    "src": "雅思风格",
+    "zh": "人们常说笑是最好的良药。",
+    "ko": "웃음은 흔히 최고의 명약이라고 한다.",
+    "g": {
+     "laughter": "n. 笑 | 웃음은",
+     "often": "adv. 常常 | 흔히",
+     "said": "v. 说（过去分词）| 한다",
+     "best": "adj. 最好的 | 최고의",
+     "medicine": "n. 药 | 명약이라고"
+    },
+    "kg": {
+     "웃음은": "笑 + 은",
+     "흔히": "常常",
+     "최고의": "最高 + 의",
+     "명약이라고": "名药 + 이라고",
+     "한다": "说"
+    },
+    "gram": [
+     {
+      "t": "a taste of one's own medicine",
+      "d": "give sb a taste of their own medicine = 以其人之道还治其人之身。",
+      "ex": [
+       {
+        "en": "Let's give him a taste of his own medicine.",
+        "zh": "让他也尝尝这滋味。",
+        "ko": "그에게 똑같이 갚아 주자."
+       },
+       {
+        "en": "She wants to study medicine.",
+        "zh": "她想学医。",
+        "ko": "그녀는 의학을 공부하고 싶어 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Take this medicine twice a day.",
+    "src": "",
+    "zh": "这药每天吃两次。",
+    "ko": "이 약을 하루에 두 번 드세요.",
+    "g": {
+     "take": "v. 服用 | 드세요",
+     "medicine": "n. 药 | 약을",
+     "twice": "adv. 两次 | 두 번",
+     "day": "n. 天 | 하루에"
+    },
+    "kg": {
+     "이": "这",
+     "약을": "药 + 을",
+     "하루에": "一天 + 에",
+     "두": "两",
+     "번": "次",
+     "드세요": "请服用"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take medicine",
+    "zh": "吃药",
+    "ko": "약을 먹다"
+   },
+   {
+    "en": "study medicine",
+    "zh": "学医",
+    "ko": "의학을 공부하다"
+   }
+  ]
+ },
+ {
+  "w": "remedy",
+  "ipa": "/ˈremədi/",
+  "pos": "n./v.",
+  "zh": "疗法；药物；补救办法；纠正；补救",
+  "ko": "치료법；약；해결책；바로잡다；개선하다",
+  "kor": "haegyeolchaek",
+  "mn": {
+   "r": "拉丁语 re 再 + mederi 治疗",
+   "d": "herbal remedy 草药疗法；home remedy 家庭偏方；a remedy for 治疗/解决……的办法；remedy the situation 纠正局面；remedial 补救的。",
+   "fam": [
+    "cure 疗法",
+    "solution 解决办法",
+    "worsen 恶化"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government has promised to remedy the shortage of teachers in rural areas.",
+    "src": "雅思风格",
+    "zh": "政府承诺解决农村地区教师短缺问题。",
+    "ko": "정부는 농촌 지역의 교사 부족 문제를 해결하겠다고 약속했다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "promised": "v. 承诺（过去分词）| 약속했다",
+     "remedy": "v. 补救 | 해결하겠다고",
+     "shortage": "n. 短缺 | 부족 문제를",
+     "teachers": "n. 教师（复数）| 교사",
+     "rural": "adj. 农村的 | 농촌",
+     "areas": "n. 地区（复数）| 지역의",
+     "has": "aux. 已经 | ~"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "농촌": "农村",
+     "지역의": "地域 + 의",
+     "교사": "教师",
+     "부족": "不足",
+     "문제를": "问题 + 를",
+     "해결하겠다고": "解决 + 하겠다고",
+     "약속했다": "约束 + 했다"
+    },
+    "gram": [
+     {
+      "t": "a remedy for",
+      "d": "a remedy/cure/solution for sth = ……的疗法/解决办法。",
+      "ex": [
+       {
+        "en": "Honey is a good remedy for sore throats.",
+        "zh": "蜂蜜对嗓子疼很管用。",
+        "ko": "꿀은 인후통에 좋은 치료제다."
+       },
+       {
+        "en": "Remedial classes help weaker students.",
+        "zh": "补习课帮助成绩差的学生。",
+        "ko": "보충 수업은 뒤처진 학생들을 돕는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "gess",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Try this home remedy.",
+    "src": "",
+    "zh": "试试这个偏方。",
+    "ko": "이 민간요법을 써 봐.",
+    "g": {
+     "try": "v. 尝试 | 써 봐",
+     "home": "n. 家庭 | 민간",
+     "remedy": "n. 疗法 | 요법을"
+    },
+    "kg": {
+     "이": "这",
+     "민간요법을": "民间疗法 + 을",
+     "써": "用 + 어",
+     "봐": "试试"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "herbal remedy",
+    "zh": "草药疗法",
+    "ko": "약초 치료"
+   },
+   {
+    "en": "remedy the situation",
+    "zh": "纠正局面",
+    "ko": "상황을 바로잡다"
+   }
+  ]
+ },
+ {
+  "w": "drug",
+  "ipa": "/drʌɡ/",
+  "pos": "n./v.",
+  "zh": "药；药物；毒品；麻醉；下药",
+  "ko": "약；약물；마약；마취시키다；약을 타다",
+  "kor": "yangmul",
+  "mn": {
+   "r": "古法语 drogue（词源不详）",
+   "d": "take drugs 吸毒；drug abuse 滥用药物；drug addict 吸毒者；drug dealer 毒贩；prescription drug 处方药；drugstore（美）药店。",
+   "fam": [
+    "medicine 药",
+    "narcotic 麻醉品",
+    "antidote 解药"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Drug abuse among young people is a growing concern in many countries.",
+    "src": "雅思风格",
+    "zh": "年轻人滥用药物在许多国家日益受到关注。",
+    "ko": "젊은이들의 약물 남용은 많은 나라에서 점점 커지는 우려 사항이다.",
+    "g": {
+     "drug": "n. 药物 | 약물",
+     "abuse": "n. 滥用 | 남용은",
+     "among": "prep. 在……之中 | ~의",
+     "young": "adj. 年轻的 | 젊은이들의",
+     "people": "n. 人们 | 젊은이들의",
+     "growing": "adj. 日益增长的 | 점점 커지는",
+     "concern": "n. 担忧 | 우려 사항이다",
+     "many": "det. 许多 | 많은",
+     "countries": "n. 国家（复数）| 나라에서"
+    },
+    "kg": {
+     "젊은이들의": "年轻人们 + 의",
+     "약물": "药物",
+     "남용은": "滥用 + 은",
+     "많은": "多的",
+     "나라에서": "国家 + 에서",
+     "점점": "渐渐",
+     "커지는": "变大的",
+     "우려": "忧虑",
+     "사항이다": "事项 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a growing concern",
+      "d": "a growing concern/problem = 日益严重的问题。",
+      "ex": [
+       {
+        "en": "Obesity is a growing problem.",
+        "zh": "肥胖是日益严重的问题。",
+        "ko": "비만은 점점 심각해지는 문제다."
+       },
+       {
+        "en": "He was arrested for selling drugs.",
+        "zh": "他因贩毒被捕。",
+        "ko": "그는 마약 판매로 체포되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "This drug has side effects.",
+    "src": "",
+    "zh": "这种药有副作用。",
+    "ko": "이 약에는 부작용이 있다.",
+    "g": {
+     "drug": "n. 药 | 약에는",
+     "has": "v. 有 | 있다",
+     "side": "n. 副 | 부",
+     "effects": "n. 作用（复数）| 작용이"
+    },
+    "kg": {
+     "이": "这",
+     "약에는": "药 + 에는",
+     "부작용이": "副作用 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drug abuse",
+    "zh": "药物滥用",
+    "ko": "약물 남용"
+   },
+   {
+    "en": "side effects",
+    "zh": "副作用",
+    "ko": "부작용"
+   }
+  ]
+ },
+ {
+  "w": "pill",
+  "ipa": "/pɪl/",
+  "pos": "n.",
+  "zh": "药丸；药片；（the pill）避孕药",
+  "ko": "알약；정제；（the pill）피임약",
+  "kor": "aryak",
+  "mn": {
+   "r": "拉丁语 pilula“小球”",
+   "d": "take a pill 吃药片；sleeping pill 安眠药；a bitter pill to swallow 不得不接受的苦果；sugar the pill 使不愉快的事易于接受。",
+   "fam": [
+    "tablet 药片",
+    "capsule 胶囊",
+    "syrup 糖浆"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Losing the final was a bitter pill to swallow for the young team.",
+    "src": "雅思风格",
+    "zh": "输掉决赛对这支年轻球队来说是难以接受的苦果。",
+    "ko": "결승전 패배는 젊은 팀에게 받아들이기 힘든 쓴 약이었다.",
+    "g": {
+     "losing": "v. 输掉（动名词）| 패배는",
+     "final": "n. 决赛 | 결승전",
+     "bitter": "adj. 苦的 | 쓴",
+     "pill": "n. 药丸 | 약이었다",
+     "swallow": "v. 吞下 | 받아들이기",
+     "young": "adj. 年轻的 | 젊은",
+     "team": "n. 球队 | 팀에게"
+    },
+    "kg": {
+     "결승전": "决胜战",
+     "패배는": "败北 + 는",
+     "젊은": "年轻的",
+     "팀에게": "队 + 에게",
+     "받아들이기": "接受 + 기",
+     "힘든": "难的",
+     "쓴": "苦的",
+     "약이었다": "药 + 이었다"
+    },
+    "gram": [
+     {
+      "t": "a bitter pill to swallow",
+      "d": "a bitter pill (to swallow) = 不得不接受的痛苦事实。",
+      "ex": [
+       {
+        "en": "Being fired was a bitter pill to swallow.",
+        "zh": "被解雇让人难以接受。",
+        "ko": "해고는 받아들이기 힘든 일이었다."
+       },
+       {
+        "en": "She takes sleeping pills.",
+        "zh": "她吃安眠药。",
+        "ko": "그녀는 수면제를 먹는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_swipda",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Swallow the pill with water.",
+    "src": "",
+    "zh": "用水把药片吞下。",
+    "ko": "알약을 물과 함께 삼켜라.",
+    "g": {
+     "swallow": "v. 吞下 | 삼켜라",
+     "pill": "n. 药片 | 알약을",
+     "water": "n. 水 | 물과"
+    },
+    "kg": {
+     "알약을": "药丸 + 을",
+     "물과": "水 + 과",
+     "함께": "一起",
+     "삼켜라": "吞下吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "sleeping pill",
+    "zh": "安眠药",
+    "ko": "수면제"
+   },
+   {
+    "en": "a bitter pill to swallow",
+    "zh": "难以接受的苦果",
+    "ko": "받아들이기 힘든 일"
+   }
+  ]
+ },
+ {
+  "w": "antibiotic",
+  "ipa": "/ˌæntibaɪˈɒtɪk/",
+  "pos": "n./adj.",
+  "zh": "抗生素；抗菌的",
+  "ko": "항생제；항생의",
+  "kor": "hangsaengje",
+  "mn": {
+   "r": "anti 反 + bio 生命 + -tic",
+   "d": "be on antibiotics 正在服抗生素；a course of antibiotics 一个疗程的抗生素；antibiotic resistance 抗生素耐药性；antibacterial 抗菌的。",
+   "fam": [
+    "penicillin 青霉素",
+    "antiviral 抗病毒药",
+    "bacteria 细菌"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The overuse of antibiotics has led to the rise of resistant bacteria.",
+    "src": "雅思风格",
+    "zh": "抗生素的过度使用导致了耐药细菌的增加。",
+    "ko": "항생제의 과다 사용은 내성균의 증가를 초래했다.",
+    "g": {
+     "overuse": "n. 过度使用 | 과다 사용은",
+     "antibiotics": "n. 抗生素（复数）| 항생제의",
+     "led": "v. 导致（lead 过去分词）| 초래했다",
+     "rise": "n. 增加 | 증가를",
+     "resistant": "adj. 有抵抗力的 | 내성",
+     "bacteria": "n. 细菌（复数）| 균의",
+     "has": "aux. 已经 | ~"
+    },
+    "kg": {
+     "항생제의": "抗生剂 + 의",
+     "과다": "过多",
+     "사용은": "使用 + 은",
+     "내성균의": "耐性菌 + 의",
+     "증가를": "增加 + 를",
+     "초래했다": "招来 + 했다"
+    },
+    "gram": [
+     {
+      "t": "anti- 前缀",
+      "d": "anti- = 反、抗：antibiotic, antivirus, antisocial, anticlockwise。",
+      "ex": [
+       {
+        "en": "Install antivirus software.",
+        "zh": "安装杀毒软件。",
+        "ko": "백신 프로그램을 설치하세요."
+       },
+       {
+        "en": "Finish the whole course of antibiotics.",
+        "zh": "要把抗生素疗程吃完。",
+        "ko": "항생제는 처방받은 대로 끝까지 먹어라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Antibiotics don't work on viruses.",
+    "src": "",
+    "zh": "抗生素对病毒无效。",
+    "ko": "항생제는 바이러스에 효과가 없다.",
+    "g": {
+     "antibiotics": "n. 抗生素（复数）| 항생제는",
+     "work": "v. 起作用 | 효과가",
+     "viruses": "n. 病毒（复数）| 바이러스에"
+    },
+    "kg": {
+     "항생제는": "抗生剂 + 는",
+     "바이러스에": "病毒 + 에",
+     "효과가": "效果 + 가",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "antibiotic resistance",
+    "zh": "抗生素耐药性",
+    "ko": "항생제 내성"
+   },
+   {
+    "en": "on antibiotics",
+    "zh": "服用抗生素",
+    "ko": "항생제 복용 중"
+   }
+  ]
+ },
+ {
+  "w": "acupuncture",
+  "ipa": "/ˈækjupʌŋktʃə(r)/",
+  "pos": "n.",
+  "zh": "针灸；针刺疗法",
+  "ko": "침술；침 치료",
+  "kor": "chimsul",
+  "mn": {
+   "r": "拉丁语 acus 针 + punctura 刺",
+   "d": "have acupuncture 做针灸；acupuncturist 针灸师；acupressure 指压；alternative medicine 替代医学。",
+   "fam": [
+    "alternative therapy 替代疗法",
+    "massage 按摩",
+    "surgery 手术"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Some patients find that acupuncture helps relieve their back pain.",
+    "src": "雅思风格",
+    "zh": "一些患者发现针灸有助于缓解背痛。",
+    "ko": "일부 환자들은 침술이 요통 완화에 도움이 된다고 느낀다.",
+    "g": {
+     "some": "det. 一些 | 일부",
+     "patients": "n. 患者（复数）| 환자들은",
+     "find": "v. 发现 | 느낀다",
+     "acupuncture": "n. 针灸 | 침술이",
+     "helps": "v. 有助于 | 도움이 된다고",
+     "relieve": "v. 缓解 | 완화에",
+     "back": "n. 背 | 요",
+     "pain": "n. 疼痛 | 통",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "일부": "一部",
+     "환자들은": "患者们 + 은",
+     "침술이": "针术 + 이",
+     "요통": "腰痛",
+     "완화에": "缓和 + 에",
+     "도움이": "帮助 + 이",
+     "된다고": "成为 + 다고",
+     "느낀다": "感到"
+    },
+    "gram": [
+     {
+      "t": "alternative medicine",
+      "d": "alternative/complementary medicine = 替代/补充医学（针灸、草药等）。",
+      "ex": [
+       {
+        "en": "Many people turn to alternative medicine.",
+        "zh": "许多人转向替代医学。",
+        "ko": "많은 사람들이 대체 의학에 의존한다."
+       },
+       {
+        "en": "Acupuncture originated in China.",
+        "zh": "针灸起源于中国。",
+        "ko": "침술은 중국에서 유래했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I tried acupuncture once.",
+    "src": "",
+    "zh": "我试过一次针灸。",
+    "ko": "침을 한 번 맞아 봤다.",
+    "g": {
+     "tried": "v. 尝试（过去式）| 맞아 봤다",
+     "acupuncture": "n. 针灸 | 침을",
+     "once": "adv. 一次 | 한 번"
+    },
+    "kg": {
+     "침을": "针 + 을",
+     "한": "一",
+     "번": "次",
+     "맞아": "挨 + 아",
+     "봤다": "试过"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have acupuncture",
+    "zh": "做针灸",
+    "ko": "침을 맞다"
+   }
+  ]
+ },
+ {
+  "w": "penicillin",
+  "ipa": "/ˌpenɪˈsɪlɪn/",
+  "pos": "n.",
+  "zh": "青霉素；盘尼西林",
+  "ko": "페니실린",
+  "kor": "penisillin",
+  "mn": {
+   "r": "拉丁语 penicillus“小刷子”（青霉菌形似毛刷）",
+   "d": "1928 年弗莱明（Fleming）发现；be allergic to penicillin 对青霉素过敏；penicillin injection 青霉素注射。",
+   "fam": [
+    "antibiotic 抗生素",
+    "vaccine 疫苗",
+    "virus 病毒"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The discovery of penicillin in 1928 saved millions of lives.",
+    "src": "雅思风格",
+    "zh": "1928年青霉素的发现拯救了数百万生命。",
+    "ko": "1928년 페니실린의 발견은 수백만 명의 생명을 구했다.",
+    "g": {
+     "discovery": "n. 发现 | 발견은",
+     "penicillin": "n. 青霉素 | 페니실린의",
+     "1928": "num. 1928 | 1928년",
+     "saved": "v. 拯救（过去式）| 구했다",
+     "millions": "n. 数百万 | 수백만",
+     "lives": "n. 生命（复数）| 생명을"
+    },
+    "kg": {
+     "1928년": "1928年",
+     "페니실린의": "青霉素 + 의",
+     "발견은": "发现 + 은",
+     "수백만": "数百万",
+     "명의": "名 + 의",
+     "생명을": "生命 + 을",
+     "구했다": "救了"
+    },
+    "gram": [
+     {
+      "t": "discover vs invent",
+      "d": "discover 发现（已存在的）；invent 发明（新造的）。",
+      "ex": [
+       {
+        "en": "Fleming discovered penicillin.",
+        "zh": "弗莱明发现了青霉素。",
+        "ko": "플레밍이 페니실린을 발견했다."
+       },
+       {
+        "en": "Bell invented the telephone.",
+        "zh": "贝尔发明了电话。",
+        "ko": "벨이 전화기를 발명했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I'm allergic to penicillin.",
+    "src": "",
+    "zh": "我对青霉素过敏。",
+    "ko": "저는 페니실린 알레르기가 있어요.",
+    "g": {
+     "allergic": "adj. 过敏的 | 알레르기가",
+     "penicillin": "n. 青霉素 | 페니실린"
+    },
+    "kg": {
+     "저는": "我 + 는",
+     "페니실린": "青霉素",
+     "알레르기가": "过敏 + 가",
+     "있어요": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "allergic to penicillin",
+    "zh": "对青霉素过敏",
+    "ko": "페니실린 알레르기"
+   }
+  ]
+ },
+ {
+  "w": "morphine",
+  "ipa": "/ˈmɔːfiːn/",
+  "pos": "n.",
+  "zh": "吗啡",
+  "ko": "모르핀",
+  "kor": "moreupin",
+  "mn": {
+   "r": "希腊梦神 Morpheus",
+   "d": "强效止痛剂；a dose of morphine 一剂吗啡；morphine addiction 吗啡成瘾。相关：opium 鸦片、heroin 海洛因、painkiller 止痛药。",
+   "fam": [
+    "painkiller 止痛药",
+    "opiate 鸦片制剂",
+    "stimulant 兴奋剂"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The injured soldier was given morphine to ease the pain.",
+    "src": "雅思风格",
+    "zh": "受伤的士兵被注射吗啡以减轻疼痛。",
+    "ko": "부상당한 병사에게 통증을 덜어 주기 위해 모르핀이 투여되었다.",
+    "g": {
+     "injured": "adj. 受伤的 | 부상당한",
+     "soldier": "n. 士兵 | 병사에게",
+     "given": "v. 给予（give 过去分词）| 투여되었다",
+     "morphine": "n. 吗啡 | 모르핀이",
+     "ease": "v. 减轻 | 덜어 주기",
+     "pain": "n. 疼痛 | 통증을"
+    },
+    "kg": {
+     "부상당한": "负伤的",
+     "병사에게": "兵士 + 에게",
+     "통증을": "痛症 + 을",
+     "덜어": "减轻 + 어",
+     "주기": "给 + 기",
+     "위해": "为了",
+     "모르핀이": "吗啡 + 이",
+     "투여되었다": "投与 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "ease the pain",
+      "d": "ease/relieve/alleviate the pain = 减轻疼痛。",
+      "ex": [
+       {
+        "en": "These tablets will ease the pain.",
+        "zh": "这些药片会减轻疼痛。",
+        "ko": "이 알약이 통증을 덜어 줄 것이다."
+       },
+       {
+        "en": "Morphine is highly addictive.",
+        "zh": "吗啡极易成瘾。",
+        "ko": "모르핀은 중독성이 매우 강하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Morphine is a strong painkiller.",
+    "src": "",
+    "zh": "吗啡是一种强效止痛药。",
+    "ko": "모르핀은 강력한 진통제다.",
+    "g": {
+     "morphine": "n. 吗啡 | 모르핀은",
+     "strong": "adj. 强效的 | 강력한",
+     "painkiller": "n. 止痛药 | 진통제다"
+    },
+    "kg": {
+     "모르핀은": "吗啡 + 은",
+     "강력한": "强力的",
+     "진통제다": "镇痛剂 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a dose of morphine",
+    "zh": "一剂吗啡",
+    "ko": "모르핀 한 회분"
+   }
+  ]
+ },
+ {
+  "w": "dose",
+  "ipa": "/dəʊs/",
+  "pos": "n./v.",
+  "zh": "剂量；一剂；一次；（不愉快经历的）一番；给……服药",
+  "ko": "복용량；1회분；（불쾌한 경험）한 차례；약을 먹이다",
+  "kor": "bogyongnyang",
+  "mn": {
+   "r": "希腊语 dosis“给予”",
+   "d": "a high/low dose 大/小剂量；daily dose 日剂量；overdose 过量用药；a dose of flu 一场流感；in small doses 少量地（才能忍受）。",
+   "fam": [
+    "amount 量",
+    "measure 量",
+    "overdose 过量"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I like my cousin, but only in small doses.",
+    "src": "雅思风格",
+    "zh": "我喜欢我表哥，但只能接受少量相处。",
+    "ko": "사촌을 좋아하긴 하지만 잠깐씩만 만나는 게 좋다.",
+    "g": {
+     "like": "v. 喜欢 | 좋아하긴",
+     "cousin": "n. 堂/表兄弟姐妹 | 사촌을",
+     "only": "adv. 只 | ~만",
+     "small": "adj. 少的 | 잠깐씩",
+     "doses": "n. 剂量（复数，in small doses 少量地）| 잠깐씩만",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "사촌을": "四寸 + 을",
+     "좋아하긴": "喜欢 + 긴",
+     "하지만": "但是",
+     "잠깐씩만": "片刻地 + 만",
+     "만나는": "见面的",
+     "게": "것이",
+     "좋다": "好"
+    },
+    "gram": [
+     {
+      "t": "overdose",
+      "d": "overdose (on sth) = 服药过量；take an overdose 服用过量。",
+      "ex": [
+       {
+        "en": "He died of a drug overdose.",
+        "zh": "他死于吸毒过量。",
+        "ko": "그는 약물 과다 복용으로 사망했다."
+       },
+       {
+        "en": "Do not exceed the stated dose.",
+        "zh": "不要超过规定剂量。",
+        "ko": "정해진 복용량을 초과하지 마시오."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "p_obj",
+     "p_man"
+    ]
+   },
+   {
+    "en": "Take one dose daily.",
+    "src": "",
+    "zh": "每天服一剂。",
+    "ko": "하루에 한 번 복용하세요.",
+    "g": {
+     "take": "v. 服用 | 복용하세요",
+     "one": "num. 一 | 한",
+     "dose": "n. 剂 | 번",
+     "daily": "adv. 每天 | 하루에"
+    },
+    "kg": {
+     "하루에": "一天 + 에",
+     "한": "一",
+     "번": "次",
+     "복용하세요": "服用 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in small doses",
+    "zh": "少量地",
+    "ko": "조금씩"
+   },
+   {
+    "en": "overdose",
+    "zh": "服药过量",
+    "ko": "과다 복용"
+   }
+  ]
+ },
+ {
+  "w": "recovery",
+  "ipa": "/rɪˈkʌvəri/",
+  "pos": "n.",
+  "zh": "恢复；康复；复苏；找回；收回",
+  "ko": "회복；쾌유；（경기）회복；되찾음；회수",
+  "kor": "hoebok",
+  "mn": {
+   "r": "recover 恢复 + -y",
+   "d": "make a full recovery 完全康复；economic recovery 经济复苏；speedy recovery 早日康复；recovery of stolen goods 追回赃物；recover from 从……中恢复。",
+   "fam": [
+    "revival 复苏",
+    "improvement 改善",
+    "decline 衰退"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Experts predict a slow economic recovery over the next two years.",
+    "src": "雅思风格",
+    "zh": "专家预测未来两年经济将缓慢复苏。",
+    "ko": "전문가들은 향후 2년간 느린 경기 회복을 예측한다.",
+    "g": {
+     "experts": "n. 专家（复数）| 전문가들은",
+     "predict": "v. 预测 | 예측한다",
+     "slow": "adj. 缓慢的 | 느린",
+     "economic": "adj. 经济的 | 경기",
+     "recovery": "n. 复苏 | 회복을",
+     "over": "prep. 在……期间 | 간",
+     "next": "adj. 接下来的 | 향후",
+     "two": "num. 两 | 2",
+     "years": "n. 年（复数）| 년간"
+    },
+    "kg": {
+     "전문가들은": "专门家们 + 은",
+     "향후": "向后",
+     "2년간": "两年间",
+     "느린": "慢的",
+     "경기": "景气",
+     "회복을": "恢复 + 을",
+     "예측한다": "预测 + 한다"
+    },
+    "gram": [
+     {
+      "t": "make a full recovery",
+      "d": "make a full/quick/remarkable recovery = 完全/迅速/惊人地康复。",
+      "ex": [
+       {
+        "en": "She made a full recovery after surgery.",
+        "zh": "她术后完全康复了。",
+        "ko": "그녀는 수술 후 완쾌했다."
+       },
+       {
+        "en": "Wishing you a speedy recovery!",
+        "zh": "祝你早日康复！",
+        "ko": "빠른 쾌유를 빕니다!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He is on the road to recovery.",
+    "src": "",
+    "zh": "他正在康复中。",
+    "ko": "그는 회복 중이다.",
+    "g": {
+     "road": "n. 道路（on the road to 在……途中）| 중이다",
+     "recovery": "n. 康复 | 회복"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "회복": "恢复",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "economic recovery",
+    "zh": "经济复苏",
+    "ko": "경기 회복"
+   },
+   {
+    "en": "full recovery",
+    "zh": "完全康复",
+    "ko": "완쾌"
+   }
+  ]
+ },
+ {
+  "w": "refresh",
+  "ipa": "/rɪˈfreʃ/",
+  "pos": "v.",
+  "zh": "使恢复精力；使清新；刷新（网页）；唤起（记忆）；（给饮料）续杯",
+  "ko": "기운을 되찾게 하다；상쾌하게 하다；（화면을）새로 고치다；（기억을）되살리다；（잔을）다시 채우다",
+  "kor": "sangkwae",
+  "mn": {
+   "r": "re 再 + fresh 新鲜的",
+   "d": "refresh one's memory 唤起记忆；refreshing 提神的、令人耳目一新的；refreshments 茶点；refresher course 进修课程；refresh the page 刷新页面。",
+   "fam": [
+    "revive 使复苏",
+    "renew 更新",
+    "tire 使疲劳"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Let me refresh your memory: we met at a conference in Seoul last year.",
+    "src": "雅思风格",
+    "zh": "让我帮你回忆一下：我们去年在首尔的一次会议上见过。",
+    "ko": "기억을 되살려 드릴게요 우리는 작년에 서울의 한 회의에서 만났어요.",
+    "g": {
+     "let": "v. 让 | 드릴게요",
+     "refresh": "v. 唤起 | 되살려",
+     "memory": "n. 记忆 | 기억을",
+     "met": "v. 见面（meet 过去式）| 만났어요",
+     "conference": "n. 会议 | 회의에서",
+     "seoul": "n. 首尔 | 서울의",
+     "last": "adj. 上一个 | 작",
+     "year": "n. 年 | 년에",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "기억을": "记忆 + 을",
+     "되살려": "恢复 + 어",
+     "드릴게요": "给您（敬语）",
+     "우리는": "我们 + 는",
+     "작년에": "去年 + 에",
+     "서울의": "首尔 + 의",
+     "한": "一个",
+     "회의에서": "会议 + 에서",
+     "만났어요": "见过"
+    },
+    "gram": [
+     {
+      "t": "refreshing",
+      "d": "refreshing = 提神的；令人耳目一新的（a refreshing change）。",
+      "ex": [
+       {
+        "en": "It's refreshing to meet such an honest person.",
+        "zh": "遇到这么诚实的人真让人耳目一新。",
+        "ko": "그렇게 정직한 사람을 만나니 신선하다."
+       },
+       {
+        "en": "Light refreshments will be served.",
+        "zh": "将提供简单茶点。",
+        "ko": "가벼운 다과가 제공됩니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "yo",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A cold shower refreshes me.",
+    "src": "",
+    "zh": "冲个冷水澡让我神清气爽。",
+    "ko": "찬물 샤워를 하면 상쾌해진다.",
+    "g": {
+     "cold": "adj. 冷的 | 찬물",
+     "shower": "n. 淋浴 | 샤워를",
+     "refreshes": "v. 使清爽 | 상쾌해진다"
+    },
+    "kg": {
+     "찬물": "冷水",
+     "샤워를": "淋浴 + 를",
+     "하면": "做的话",
+     "상쾌해진다": "爽快 + 해진다"
+    },
+    "gram": [],
+    "kgr": [
+     "myeon",
+     "handa",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "refresh one's memory",
+    "zh": "唤起记忆",
+    "ko": "기억을 되살리다"
+   },
+   {
+    "en": "refresh the page",
+    "zh": "刷新页面",
+    "ko": "페이지를 새로 고치다"
+   }
+  ]
+ },
+ {
+  "w": "relief",
+  "ipa": "/rɪˈliːf/",
+  "pos": "n.",
+  "zh": "（痛苦等的）缓解；宽慰；救济；援助；接替者；浮雕",
+  "ko": "（고통의）완화；안도；구호；구제；교대자；부조",
+  "kor": "ando",
+  "mn": {
+   "r": "古法语 relever“举起、减轻”",
+   "d": "pain relief 止痛；to one's relief 令某人宽慰的是；What a relief! 总算松了口气！；disaster relief 赈灾；relief aid 救援物资；sigh of relief 松了一口气。",
+   "fam": [
+    "comfort 安慰",
+    "aid 援助",
+    "distress 痛苦"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Much to everyone's relief, the missing child was found safe and well.",
+    "src": "雅思风格",
+    "zh": "令大家欣慰的是，失踪的孩子被找到了，安然无恙。",
+    "ko": "모두가 안도하게도 실종된 아이가 무사히 발견되었다.",
+    "g": {
+     "much": "adv. 非常 | ~",
+     "everyone's": "pron. 每个人的 | 모두가",
+     "relief": "n. 宽慰 | 안도하게도",
+     "missing": "adj. 失踪的 | 실종된",
+     "child": "n. 孩子 | 아이가",
+     "found": "v. 找到（过去分词）| 발견되었다",
+     "safe": "adj. 安全的 | 무사히",
+     "well": "adj. 健康的 | 무사히"
+    },
+    "kg": {
+     "모두가": "大家 + 가",
+     "안도하게도": "安堵 + 하게도",
+     "실종된": "失踪的",
+     "아이가": "孩子 + 가",
+     "무사히": "无事地",
+     "발견되었다": "发现 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "to one's relief",
+      "d": "(much) to one's relief = 令某人宽慰的是。",
+      "ex": [
+       {
+        "en": "To my relief, the exam was easy.",
+        "zh": "让我松口气的是，考试很简单。",
+        "ko": "다행히도 시험이 쉬웠다."
+       },
+       {
+        "en": "Relief workers delivered food to the flood victims.",
+        "zh": "救援人员给洪灾灾民送去食物。",
+        "ko": "구호 요원들이 수재민에게 식량을 전달했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "What a relief!",
+    "src": "",
+    "zh": "总算松了口气！",
+    "ko": "정말 다행이다!",
+    "g": {
+     "relief": "n. 宽慰 | 다행이다"
+    },
+    "kg": {
+     "정말": "真的",
+     "다행이다": "万幸"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pain relief",
+    "zh": "止痛",
+    "ko": "통증 완화"
+   },
+   {
+    "en": "disaster relief",
+    "zh": "赈灾",
+    "ko": "재난 구호"
+   }
+  ]
+ },
+ {
+  "w": "relieve",
+  "ipa": "/rɪˈliːv/",
+  "pos": "v.",
+  "zh": "缓解；减轻；解除；使宽慰；接替；救济",
+  "ko": "완화하다；덜다；해방시키다；안심시키다；교대하다；구제하다",
+  "kor": "wanhwa",
+  "mn": {
+   "r": "拉丁语 re 加强 + levare 举起（lever 杠杆同源）",
+   "d": "relieve pain/stress 缓解疼痛/压力；be relieved to hear 听到……松了口气；relieve sb of 解除某人的（职务/负担）；relieve boredom 解闷。",
+   "fam": [
+    "ease 缓解",
+    "alleviate 减轻",
+    "aggravate 加重"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Building a new bypass should help to relieve traffic congestion in the town centre.",
+    "src": "雅思风格",
+    "zh": "修建新的绕城公路应有助于缓解市中心的交通拥堵。",
+    "ko": "새 우회 도로 건설은 시내 중심부의 교통 체증 완화에 도움이 될 것이다.",
+    "g": {
+     "building": "v. 建造（动名词）| 건설은",
+     "new": "adj. 新的 | 새",
+     "bypass": "n. 绕城公路 | 우회 도로",
+     "should": "aux. 应该 | 것이다",
+     "help": "v. 有助于 | 도움이 될",
+     "relieve": "v. 缓解 | 완화에",
+     "traffic": "n. 交通 | 교통",
+     "congestion": "n. 拥堵 | 체증",
+     "town": "n. 城镇 | 시내",
+     "centre": "n. 中心 | 중심부의"
+    },
+    "kg": {
+     "새": "新",
+     "우회": "迂回",
+     "도로": "道路",
+     "건설은": "建设 + 은",
+     "시내": "市内",
+     "중심부의": "中心部 + 의",
+     "교통": "交通",
+     "체증": "滞症",
+     "완화에": "缓和 + 에",
+     "도움이": "帮助 + 이",
+     "될": "成为 + ㄹ",
+     "것이다": "会"
+    },
+    "gram": [
+     {
+      "t": "relieved",
+      "d": "be relieved to do / that ... = 因……而松了口气。",
+      "ex": [
+       {
+        "en": "I was relieved to hear she was safe.",
+        "zh": "听说她安全我松了口气。",
+        "ko": "그녀가 무사하다는 말에 안심했다."
+       },
+       {
+        "en": "He was relieved of his duties.",
+        "zh": "他被解除了职务。",
+        "ko": "그는 직무에서 해임되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "This will relieve the pain.",
+    "src": "",
+    "zh": "这能缓解疼痛。",
+    "ko": "이것이 통증을 덜어 줄 것이다.",
+    "g": {
+     "will": "aux. 将 | 것이다",
+     "relieve": "v. 缓解 | 덜어 줄",
+     "pain": "n. 疼痛 | 통증을"
+    },
+    "kg": {
+     "이것이": "这个 + 이",
+     "통증을": "痛症 + 을",
+     "덜어": "减轻 + 어",
+     "줄": "给 + ㄹ",
+     "것이다": "会"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "relieve stress",
+    "zh": "缓解压力",
+    "ko": "스트레스를 해소하다"
+   },
+   {
+    "en": "be relieved to",
+    "zh": "松了口气",
+    "ko": "안심하다"
+   }
+  ]
+ },
+ {
+  "w": "alleviate",
+  "ipa": "/əˈliːvieɪt/",
+  "pos": "v.",
+  "zh": "减轻；缓解；缓和",
+  "ko": "완화하다；경감하다；덜다",
+  "kor": "gyeonggam",
+  "mn": {
+   "r": "拉丁语 ad 向 + levis 轻（lever/relieve 同源）",
+   "d": "alleviate poverty 缓解贫困；alleviate symptoms 缓解症状；alleviate suffering 减轻痛苦；alleviation 缓解。比 relieve 更正式，雅思写作高分词。",
+   "fam": [
+    "relieve 缓解",
+    "ease 减轻",
+    "exacerbate 加剧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Governments must take urgent measures to alleviate poverty in rural areas.",
+    "src": "雅思风格",
+    "zh": "政府必须采取紧急措施缓解农村地区的贫困。",
+    "ko": "정부는 농촌 지역의 빈곤을 완화하기 위해 긴급 조치를 취해야 한다.",
+    "g": {
+     "governments": "n. 政府（复数）| 정부는",
+     "must": "aux. 必须 | 해야 한다",
+     "take": "v. 采取 | 취해야",
+     "urgent": "adj. 紧急的 | 긴급",
+     "measures": "n. 措施（复数）| 조치를",
+     "alleviate": "v. 缓解 | 완화하기",
+     "poverty": "n. 贫困 | 빈곤을",
+     "rural": "adj. 农村的 | 농촌",
+     "areas": "n. 地区（复数）| 지역의"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "농촌": "农村",
+     "지역의": "地域 + 의",
+     "빈곤을": "贫困 + 을",
+     "완화하기": "缓和 + 하기",
+     "위해": "为了",
+     "긴급": "紧急",
+     "조치를": "措施 + 를",
+     "취해야": "采取 + 해야",
+     "한다": "要"
+    },
+    "gram": [
+     {
+      "t": "alleviate vs exacerbate",
+      "d": "alleviate 缓解 ↔ exacerbate/aggravate 加剧。",
+      "ex": [
+       {
+        "en": "Stress can exacerbate the condition.",
+        "zh": "压力会使病情加重。",
+        "ko": "스트레스는 증상을 악화시킬 수 있다."
+       },
+       {
+        "en": "The drug alleviates symptoms but does not cure the disease.",
+        "zh": "这药缓解症状但不能根治。",
+        "ko": "그 약은 증상을 완화하지만 병을 치료하지는 못한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Music can alleviate stress.",
+    "src": "",
+    "zh": "音乐能缓解压力。",
+    "ko": "음악은 스트레스를 덜어 줄 수 있다.",
+    "g": {
+     "music": "n. 音乐 | 음악은",
+     "can": "aux. 能 | 수 있다",
+     "alleviate": "v. 缓解 | 덜어 줄",
+     "stress": "n. 压力 | 스트레스를"
+    },
+    "kg": {
+     "음악은": "音乐 + 은",
+     "스트레스를": "压力 + 를",
+     "덜어": "减轻 + 어",
+     "줄": "给 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "alleviate poverty",
+    "zh": "缓解贫困",
+    "ko": "빈곤을 완화하다"
+   },
+   {
+    "en": "alleviate symptoms",
+    "zh": "缓解症状",
+    "ko": "증상을 완화하다"
+   }
+  ]
+ },
+ {
+  "w": "resume",
+  "ipa": "/rɪˈzjuːm/",
+  "pos": "v./n.",
+  "zh": "重新开始；继续；恢复；重新占用；（美）简历",
+  "ko": "재개하다；다시 시작하다；되찾다；（미）이력서",
+  "kor": "jaegae",
+  "mn": {
+   "r": "拉丁语 re 再 + sumere 拿起",
+   "d": "resume work/talks 复工/恢复谈判；resume one's seat 回到座位；resumption 恢复；résumé /ˈrezjumeɪ/（美）简历 = CV（英）。",
+   "fam": [
+    "restart 重新开始",
+    "continue 继续",
+    "suspend 暂停"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Peace talks between the two sides are expected to resume next week.",
+    "src": "雅思风格",
+    "zh": "双方和谈预计下周恢复。",
+    "ko": "양측 간의 평화 회담은 다음 주에 재개될 예정이다.",
+    "g": {
+     "peace": "n. 和平 | 평화",
+     "talks": "n. 会谈（复数）| 회담은",
+     "between": "prep. 在……之间 | 간의",
+     "two": "num. 两 | 양",
+     "sides": "n. 方（复数）| 측",
+     "expected": "v. 预计（过去分词）| 예정이다",
+     "resume": "v. 恢复 | 재개될",
+     "next": "adj. 下一个 | 다음",
+     "week": "n. 周 | 주에"
+    },
+    "kg": {
+     "양측": "两侧",
+     "간의": "间 + 의",
+     "평화": "和平",
+     "회담은": "会谈 + 은",
+     "다음": "下",
+     "주에": "周 + 에",
+     "재개될": "再开 + 될",
+     "예정이다": "预定 + 이다"
+    },
+    "gram": [
+     {
+      "t": "resume doing",
+      "d": "resume + n./doing = 重新开始做（正式）。",
+      "ex": [
+       {
+        "en": "She resumed working after the baby was born.",
+        "zh": "孩子出生后她重新开始工作。",
+        "ko": "그녀는 아기를 낳은 후 다시 일을 시작했다."
+       },
+       {
+        "en": "Please send your résumé.",
+        "zh": "请发送你的简历。",
+        "ko": "이력서를 보내 주세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "The meeting will resume at 2.",
+    "src": "",
+    "zh": "会议将于两点继续。",
+    "ko": "회의는 2시에 재개된다.",
+    "g": {
+     "meeting": "n. 会议 | 회의는",
+     "will": "aux. 将 | ~",
+     "resume": "v. 继续 | 재개된다",
+     "2": "num. 2 | 2시에"
+    },
+    "kg": {
+     "회의는": "会议 + 는",
+     "2시에": "两点 + 에",
+     "재개된다": "再开 + 된다"
+    },
+    "gram": [],
+    "kgr": [
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "resume work",
+    "zh": "复工",
+    "ko": "업무를 재개하다"
+   },
+   {
+    "en": "resume talks",
+    "zh": "恢复谈判",
+    "ko": "회담을 재개하다"
+   }
+  ]
+ },
+ {
+  "w": "ease",
+  "ipa": "/iːz/",
+  "pos": "n./v.",
+  "zh": "容易；轻松；自在；减轻；缓解；小心移动",
+  "ko": "쉬움；편안함；자연스러움；완화하다；덜다；조심스럽게 움직이다",
+  "kor": "swiun",
+  "mn": {
+   "r": "古法语 aise“舒适”",
+   "d": "with ease 轻而易举；at ease 自在；ill at ease 局促不安；ease the pain 减轻痛苦；ease off 减弱；ease of use 易用性；easy 容易的。",
+   "fam": [
+    "comfort 舒适",
+    "facility 容易",
+    "difficulty 困难"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She passed the exam with ease and was offered a place at university.",
+    "src": "雅思风格",
+    "zh": "她轻松通过考试，获得了大学录取。",
+    "ko": "그녀는 시험에 쉽게 합격해 대학 입학 허가를 받았다.",
+    "g": {
+     "passed": "v. 通过（过去式）| 합격해",
+     "exam": "n. 考试 | 시험에",
+     "ease": "n. 容易（with ease）| 쉽게",
+     "offered": "v. 提供（过去分词）| 받았다",
+     "place": "n. 名额 | 입학 허가를",
+     "university": "n. 大学 | 대학"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "시험에": "考试 + 에",
+     "쉽게": "容易地",
+     "합격해": "合格 + 해",
+     "대학": "大学",
+     "입학": "入学",
+     "허가를": "许可 + 를",
+     "받았다": "得到了"
+    },
+    "gram": [
+     {
+      "t": "at ease / ill at ease",
+      "d": "at ease 自在；ill at ease 不自在。",
+      "ex": [
+       {
+        "en": "He felt ill at ease at the party.",
+        "zh": "他在聚会上感到局促不安。",
+        "ko": "그는 파티에서 어색해했다."
+       },
+       {
+        "en": "The rain began to ease off.",
+        "zh": "雨开始小了。",
+        "ko": "비가 잦아들기 시작했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Make yourself at ease.",
+    "src": "",
+    "zh": "别拘束。",
+    "ko": "편하게 계세요.",
+    "g": {
+     "make": "v. 使 | ~",
+     "yourself": "pron. 你自己 | ~",
+     "ease": "n. 自在 | 편하게"
+    },
+    "kg": {
+     "편하게": "舒服地",
+     "계세요": "待着"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "with ease",
+    "zh": "轻而易举",
+    "ko": "쉽게"
+   },
+   {
+    "en": "ill at ease",
+    "zh": "局促不安",
+    "ko": "불편한"
+   }
+  ]
+ },
+ {
+  "w": "relax",
+  "ipa": "/rɪˈlæks/",
+  "pos": "v.",
+  "zh": "放松；休息；（使）松弛；放宽（规定）",
+  "ko": "긴장을 풀다；쉬다；느슨하게 하다；（규정을）완화하다",
+  "kor": "hyusik",
+  "mn": {
+   "r": "拉丁语 re 加强 + laxare 放松（lax 松懈的）",
+   "d": "relax and unwind 放松身心；relax the rules 放宽规定；relaxed 放松的；relaxing 令人放松的；relaxation 放松。",
+   "fam": [
+    "unwind 放松",
+    "loosen 放宽",
+    "tense 紧张"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government has decided to relax restrictions on foreign investment.",
+    "src": "雅思风格",
+    "zh": "政府决定放宽对外国投资的限制。",
+    "ko": "정부는 외국인 투자에 대한 규제를 완화하기로 결정했다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "decided": "v. 决定（过去分词）| 결정했다",
+     "relax": "v. 放宽 | 완화하기로",
+     "restrictions": "n. 限制（复数）| 규제를",
+     "foreign": "adj. 外国的 | 외국인",
+     "investment": "n. 投资 | 투자에",
+     "has": "aux. 已经 | ~"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "외국인": "外国人",
+     "투자에": "投资 + 에",
+     "대한": "对于的",
+     "규제를": "规制 + 를",
+     "완화하기로": "缓和 + 하기로",
+     "결정했다": "决定 + 했다"
+    },
+    "gram": [
+     {
+      "t": "relaxed vs relaxing",
+      "d": "relaxed 人感到放松；relaxing 事物令人放松。",
+      "ex": [
+       {
+        "en": "I feel relaxed after yoga.",
+        "zh": "做完瑜伽我觉得很放松。",
+        "ko": "요가 후에 마음이 편하다."
+       },
+       {
+        "en": "It was a relaxing holiday.",
+        "zh": "那是个令人放松的假期。",
+        "ko": "편안한 휴가였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "giro_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Just relax.",
+    "src": "",
+    "zh": "放轻松。",
+    "ko": "긴장 풀어.",
+    "g": {
+     "just": "adv. 只管 | ~",
+     "relax": "v. 放松 | 긴장 풀어"
+    },
+    "kg": {
+     "긴장": "紧张",
+     "풀어": "放松"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "relax the rules",
+    "zh": "放宽规定",
+    "ko": "규정을 완화하다"
+   },
+   {
+    "en": "relax and unwind",
+    "zh": "放松身心",
+    "ko": "푹 쉬다"
+   }
+  ]
+ },
+ {
+  "w": "normal",
+  "ipa": "/ˈnɔːml/",
+  "pos": "adj./n.",
+  "zh": "正常的；平常的；标准的；常态；正常水平",
+  "ko": "정상적인；보통의；표준의；정상；보통 수준",
+  "kor": "jeongsang",
+  "mn": {
+   "r": "拉丁语 norma“木匠的直角尺”",
+   "d": "back to normal 恢复正常；above/below normal 高于/低于正常；the new normal 新常态；normally 通常；abnormal 反常的；normality 常态。",
+   "fam": [
+    "ordinary 普通的",
+    "standard 标准的",
+    "abnormal 反常的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After the strike ended, train services quickly returned to normal.",
+    "src": "雅思风格",
+    "zh": "罢工结束后，火车服务很快恢复了正常。",
+    "ko": "파업이 끝난 후 열차 운행은 빠르게 정상화되었다.",
+    "g": {
+     "after": "conj. 在……之后 | 후",
+     "strike": "n. 罢工 | 파업이",
+     "ended": "v. 结束（过去式）| 끝난",
+     "train": "n. 火车 | 열차",
+     "services": "n. 服务（复数）| 운행은",
+     "quickly": "adv. 很快 | 빠르게",
+     "returned": "v. 恢复（过去式）| 정상화되었다",
+     "normal": "n. 常态 | 정상"
+    },
+    "kg": {
+     "파업이": "罢业 + 이",
+     "끝난": "结束的",
+     "후": "后",
+     "열차": "列车",
+     "운행은": "运行 + 은",
+     "빠르게": "快速地",
+     "정상화되었다": "正常化 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "the new normal",
+      "d": "the new normal = 新常态。",
+      "ex": [
+       {
+        "en": "Working from home has become the new normal.",
+        "zh": "居家办公已成为新常态。",
+        "ko": "재택근무가 새로운 일상이 되었다."
+       },
+       {
+        "en": "Temperatures are above normal this month.",
+        "zh": "本月气温高于往常。",
+        "ko": "이번 달 기온은 평년보다 높다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It's perfectly normal.",
+    "src": "",
+    "zh": "这完全正常。",
+    "ko": "아주 정상이야.",
+    "g": {
+     "perfectly": "adv. 完全 | 아주",
+     "normal": "adj. 正常的 | 정상이야"
+    },
+    "kg": {
+     "아주": "很",
+     "정상이야": "正常 + 이야"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "back to normal",
+    "zh": "恢复正常",
+    "ko": "정상으로 돌아오다"
+   },
+   {
+    "en": "the new normal",
+    "zh": "新常态",
+    "ko": "새로운 일상"
+   }
+  ]
+ },
+ {
+  "w": "common",
+  "ipa": "/ˈkɒmən/",
+  "pos": "adj./n.",
+  "zh": "常见的；普通的；共同的；公共的；平民的；公地",
+  "ko": "흔한；보통의；공통의；공공의；서민의；공유지",
+  "kor": "heunhan",
+  "mn": {
+   "r": "拉丁语 communis“共同的”",
+   "d": "common sense 常识；have sth in common 有共同点；common ground 共同点；common knowledge 众所周知的事；commonly 通常；in common with 和……一样。",
+   "fam": [
+    "ordinary 普通的",
+    "shared 共有的",
+    "rare 罕见的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Despite their different backgrounds, the two leaders found some common ground.",
+    "src": "雅思风格",
+    "zh": "尽管背景不同，两位领导人还是找到了一些共同点。",
+    "ko": "배경이 다름에도 불구하고 두 지도자는 공통점을 찾았다.",
+    "g": {
+     "despite": "prep. 尽管 | 불구하고",
+     "different": "adj. 不同的 | 다름에도",
+     "backgrounds": "n. 背景（复数）| 배경이",
+     "two": "num. 两 | 두",
+     "leaders": "n. 领导人（复数）| 지도자는",
+     "found": "v. 找到（过去式）| 찾았다",
+     "some": "det. 一些 | ~",
+     "common": "adj. 共同的 | 공통",
+     "ground": "n. 基础（common ground 共同点）| 점을",
+     "their": "det. 他们的 | ~"
+    },
+    "kg": {
+     "배경이": "背景 + 이",
+     "다름에도": "不同 + 에도",
+     "불구하고": "不拘 + 하고",
+     "두": "两",
+     "지도자는": "指导者 + 는",
+     "공통점을": "共通点 + 을",
+     "찾았다": "找到了"
+    },
+    "gram": [
+     {
+      "t": "have in common",
+      "d": "have sth/a lot/nothing in common (with) = 与……有/没有共同点。",
+      "ex": [
+       {
+        "en": "We have a lot in common.",
+        "zh": "我们有很多共同点。",
+        "ko": "우리는 공통점이 많다."
+       },
+       {
+        "en": "It's common knowledge that he's leaving.",
+        "zh": "他要走是众所周知的事。",
+        "ko": "그가 떠난다는 건 다 아는 사실이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Use your common sense.",
+    "src": "",
+    "zh": "用你的常识判断。",
+    "ko": "상식을 발휘해라.",
+    "g": {
+     "use": "v. 运用 | 발휘해라",
+     "common": "adj. 普通的 | 상",
+     "sense": "n. 感觉（common sense 常识）| 식을",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "상식을": "常识 + 을",
+     "발휘해라": "发挥吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "common sense",
+    "zh": "常识",
+    "ko": "상식"
+   },
+   {
+    "en": "have in common",
+    "zh": "有共同点",
+    "ko": "공통점이 있다"
+   }
+  ]
+ }
+]
