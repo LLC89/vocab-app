@@ -1,0 +1,2691 @@
+[
+ {
+  "w": "fare",
+  "ipa": "/feə(r)/",
+  "pos": "n./v.",
+  "zh": "车费；票价；乘客；饭菜；进展",
+  "ko": "요금；운임；승객；음식；（일이）되어 가다",
+  "kor": "yogeum",
+  "mn": {
+   "r": "古英语 faran“旅行”（farewell 再见）",
+   "d": "bus/train/air fare 公交/火车票价；full fare 全价；fare well/badly 进展顺利/不顺；farewell 告别。与 fair 同音。",
+   "fam": [
+    "fee 费用",
+    "charge 收费",
+    "ticket 票"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Rail fares have risen by over 30% in the past five years.",
+    "src": "雅思风格",
+    "zh": "过去五年火车票价上涨了 30% 以上。",
+    "ko": "철도 요금은 지난 5년 동안 30퍼센트 넘게 올랐다.",
+    "g": {
+     "rail": "n. 铁路 | 철도",
+     "fares": "n. 票价（复数）| 요금",
+     "risen": "v. 上涨（rise 过去分词）| 올랐다",
+     "over": "prep. 超过 | 넘게",
+     "past": "adj. 过去的 | 지난",
+     "five": "num. 五 | 5",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "철도": "铁道",
+     "요금은": "料金 + 은",
+     "지난": "过去的",
+     "5년": "5年",
+     "동안": "期间",
+     "30퍼센트": "百分之三十",
+     "넘게": "超过地",
+     "올랐다": "오르다 过去式"
+    },
+    "gram": [
+     {
+      "t": "fare well/badly",
+      "d": "fare well/badly = 进展顺利/不顺（较书面）。",
+      "ex": [
+       {
+        "en": "How did you fare in the exam?",
+        "zh": "你考得怎么样？",
+        "ko": "시험 어떻게 봤어?"
+       },
+       {
+        "en": "Small shops fared badly in the crisis.",
+        "zh": "小店在危机中境况不佳。",
+        "ko": "작은 가게들은 위기 속에서 고전했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "How much is the bus fare?",
+    "src": "",
+    "zh": "公交车费多少钱？",
+    "ko": "버스 요금이 얼마예요?",
+    "g": {
+     "how": "adv. 多少 | 얼마",
+     "much": "adj. 多 | 얼마",
+     "bus": "n. 公交 | 버스",
+     "fare": "n. 车费 | 요금"
+    },
+    "kg": {
+     "버스": "公交",
+     "요금이": "料金 + 이",
+     "얼마예요": "多少"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bus fare",
+    "zh": "公交车费",
+    "ko": "버스 요금"
+   },
+   {
+    "en": "full fare",
+    "zh": "全价",
+    "ko": "정상 요금"
+   }
+  ]
+ },
+ {
+  "w": "atlas",
+  "ipa": "/ˈætləs/",
+  "pos": "n.",
+  "zh": "地图集；图册",
+  "ko": "지도책；도감",
+  "kor": "jidochaek",
+  "mn": {
+   "r": "希腊神话中用肩扛天的巨人 Atlas",
+   "d": "a world atlas 世界地图集；road atlas 公路地图集；anatomical atlas 解剖图谱。",
+   "fam": [
+    "map 地图",
+    "gazetteer 地名词典",
+    "chart 海图"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Before smartphones, drivers relied on a road atlas to plan long journeys.",
+    "src": "雅思风格",
+    "zh": "在智能手机出现之前，司机靠公路地图集规划长途旅行。",
+    "ko": "스마트폰이 나오기 전에는 운전자들이 장거리 여행을 계획할 때 도로 지도책에 의존했다.",
+    "g": {
+     "before": "prep. 在……之前 | 전에는",
+     "smartphones": "n. 智能手机（复数）| 스마트폰",
+     "drivers": "n. 司机（复数）| 운전자들",
+     "relied": "v. 依靠（过去式）| 의존했다",
+     "road": "n. 公路 | 도로",
+     "atlas": "n. 地图集 | 지도책",
+     "plan": "v. 规划 | 계획할",
+     "long": "adj. 长的 | 장거리",
+     "journeys": "n. 旅程（复数）| 여행"
+    },
+    "kg": {
+     "스마트폰이": "智能手机 + 이",
+     "나오기": "나오다 + 기",
+     "전에는": "前 + 에는",
+     "운전자들이": "运转者们 + 이",
+     "장거리": "长距离",
+     "여행을": "旅行 + 을",
+     "계획할": "计划 + 할",
+     "때": "时",
+     "도로": "道路",
+     "지도책에": "地图册 + 에",
+     "의존했다": "依存 + 했다"
+    },
+    "gram": [
+     {
+      "t": "rely on",
+      "d": "rely on/depend on sth = 依靠……",
+      "ex": [
+       {
+        "en": "Many farmers rely on rain.",
+        "zh": "许多农民靠天吃饭。",
+        "ko": "많은 농부들이 비에 의존한다."
+       },
+       {
+        "en": "Don't rely too much on others.",
+        "zh": "别太依赖别人。",
+        "ko": "남에게 너무 의지하지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Find Korea in the atlas.",
+    "src": "",
+    "zh": "在地图集里找到韩国。",
+    "ko": "지도책에서 한국을 찾아봐라.",
+    "g": {
+     "find": "v. 找到 | 찾아봐라",
+     "korea": "n. 韩国 | 한국",
+     "atlas": "n. 地图集 | 지도책"
+    },
+    "kg": {
+     "지도책에서": "地图册 + 에서",
+     "한국을": "韩国 + 을",
+     "찾아봐라": "찾아보다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "world atlas",
+    "zh": "世界地图集",
+    "ko": "세계 지도책"
+   }
+  ]
+ },
+ {
+  "w": "route",
+  "ipa": "/ruːt/",
+  "pos": "n./v.",
+  "zh": "路线；路途；途径；按某路线发送",
+  "ko": "경로；노선；길；방법；（특정 경로로）보내다",
+  "kor": "gyeongno",
+  "mn": {
+   "r": "古法语 rute“道路”（拉丁 rupta via 开辟的路）",
+   "d": "英 /ruːt/，美也读 /raʊt/。bus route 公交线路；escape route 逃生路线；the best route to success 成功之道；en route 在途中。",
+   "fam": [
+    "way 路",
+    "path 路径",
+    "course 路线"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Education is often seen as the most reliable route out of poverty.",
+    "src": "雅思风格",
+    "zh": "教育常被视为摆脱贫困最可靠的途径。",
+    "ko": "교육은 흔히 가난에서 벗어나는 가장 확실한 길로 여겨진다.",
+    "g": {
+     "education": "n. 教育 | 교육",
+     "often": "adv. 常常 | 흔히",
+     "seen": "v. 视为（see 过去分词）| 여겨진다",
+     "most": "adv. 最 | 가장",
+     "reliable": "adj. 可靠的 | 확실한",
+     "route": "n. 途径 | 길",
+     "out": "prep. 离开（out of）| 벗어나는",
+     "poverty": "n. 贫困 | 가난"
+    },
+    "kg": {
+     "교육은": "教育 + 은",
+     "흔히": "常常",
+     "가난에서": "贫穷 + 에서",
+     "벗어나는": "摆脱 + 는",
+     "가장": "最",
+     "확실한": "确实的",
+     "길로": "路 + 로",
+     "여겨진다": "被认为"
+    },
+    "gram": [
+     {
+      "t": "be seen as",
+      "d": "be seen/regarded/viewed as = 被视为……",
+      "ex": [
+       {
+        "en": "He is seen as a hero.",
+        "zh": "他被视为英雄。",
+        "ko": "그는 영웅으로 여겨진다."
+       },
+       {
+        "en": "Seoul is regarded as a tech hub.",
+        "zh": "首尔被视为科技中心。",
+        "ko": "서울은 기술 중심지로 평가된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Which bus route goes downtown?",
+    "src": "",
+    "zh": "哪条公交线路去市中心？",
+    "ko": "어느 버스 노선이 시내로 가요?",
+    "g": {
+     "which": "det. 哪条 | 어느",
+     "bus": "n. 公交 | 버스",
+     "route": "n. 线路 | 노선",
+     "goes": "v. 去 | 가요",
+     "downtown": "adv. 去市中心 | 시내로"
+    },
+    "kg": {
+     "어느": "哪个",
+     "버스": "公交",
+     "노선이": "路线 + 이",
+     "시내로": "市内 + 로",
+     "가요": "가다"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bus route",
+    "zh": "公交线路",
+    "ko": "버스 노선"
+   },
+   {
+    "en": "en route",
+    "zh": "在途中",
+    "ko": "도중에"
+   }
+  ]
+ },
+ {
+  "w": "itinerary",
+  "ipa": "/aɪˈtɪnərəri/",
+  "pos": "n.",
+  "zh": "行程；旅行计划；路线",
+  "ko": "여행 일정；여정",
+  "kor": "iljeong",
+  "mn": {
+   "r": "拉丁语 iter“旅程”",
+   "d": "a detailed itinerary 详细行程；plan an itinerary 规划行程；itinerant 巡回的、流动的。",
+   "fam": [
+    "schedule 日程",
+    "route 路线",
+    "programme 计划"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Our travel agent sent us a detailed itinerary including flights, hotels and tours.",
+    "src": "雅思风格",
+    "zh": "旅行社给我们发来了包括航班、酒店和观光的详细行程。",
+    "ko": "여행사가 항공편과 호텔과 투어를 포함한 상세한 일정을 보내 주었다.",
+    "g": {
+     "our": "pron. 我们的 | ~",
+     "travel": "n. 旅行 | 여행",
+     "agent": "n. 代理人 | 사",
+     "sent": "v. 发送（send 过去式）| 보내 주었다",
+     "detailed": "adj. 详细的 | 상세한",
+     "itinerary": "n. 行程 | 일정",
+     "including": "prep. 包括 | 포함한",
+     "flights": "n. 航班（复数）| 항공편",
+     "hotels": "n. 酒店（复数）| 호텔",
+     "tours": "n. 观光（复数）| 투어"
+    },
+    "kg": {
+     "여행사가": "旅行社 + 가",
+     "항공편과": "航空便 + 과",
+     "호텔과": "酒店 + 과",
+     "투어를": "旅游 + 를",
+     "포함한": "包含 + 한",
+     "상세한": "详细的",
+     "일정을": "日程 + 을",
+     "보내": "보내다 + 어",
+     "주었다": "주다 过去式"
+    },
+    "gram": [
+     {
+      "t": "including",
+      "d": "including + n. = 包括……（介词）；included 放名词后。",
+      "ex": [
+       {
+        "en": "Ten people came, including me.",
+        "zh": "包括我在内来了十人。",
+        "ko": "나를 포함해 열 명이 왔다."
+       },
+       {
+        "en": "Breakfast included.",
+        "zh": "含早餐。",
+        "ko": "조식 포함."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Let's plan our itinerary.",
+    "src": "",
+    "zh": "我们来规划一下行程吧。",
+    "ko": "여행 일정을 짜 보자.",
+    "g": {
+     "let's": "v. 让我们 | ~자",
+     "plan": "v. 规划 | 짜 보자",
+     "our": "pron. 我们的 | ~",
+     "itinerary": "n. 行程 | 여행 일정"
+    },
+    "kg": {
+     "여행": "旅行",
+     "일정을": "日程 + 을",
+     "짜": "짜다 + 아",
+     "보자": "보다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "detailed itinerary",
+    "zh": "详细行程",
+    "ko": "상세 일정"
+   }
+  ]
+ },
+ {
+  "w": "passage",
+  "ipa": "/ˈpæsɪdʒ/",
+  "pos": "n.",
+  "zh": "通道；走廊；（文章）段落；通过；（时间）流逝；航程",
+  "ko": "통로；복도；（글의）구절；통과；（시간의）경과；항해",
+  "kor": "gujeol",
+  "mn": {
+   "r": "pass 通过 + -age",
+   "d": "a narrow passage 窄通道；a reading passage 阅读文章；the passage of time 时间流逝；the passage of a law 法律通过；rite of passage 成年礼、人生仪式。",
+   "fam": [
+    "corridor 走廊",
+    "extract 摘录",
+    "transit 通过"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Read the passage carefully and answer the questions that follow.",
+    "src": "雅思风格",
+    "zh": "仔细阅读这篇文章并回答后面的问题。",
+    "ko": "지문을 주의 깊게 읽고 이어지는 질문에 답하시오.",
+    "g": {
+     "read": "v. 阅读 | 읽고",
+     "passage": "n. 段落；文章 | 지문",
+     "carefully": "adv. 仔细地 | 주의 깊게",
+     "answer": "v. 回答 | 답하시오",
+     "questions": "n. 问题（复数）| 질문",
+     "follow": "v. 跟随 | 이어지는"
+    },
+    "kg": {
+     "지문을": "指文 + 을",
+     "주의": "注意",
+     "깊게": "深地",
+     "읽고": "읽다 + 고",
+     "이어지는": "接续的",
+     "질문에": "质问 + 에",
+     "답하시오": "答 + 하시오"
+    },
+    "gram": [
+     {
+      "t": "the passage of time",
+      "d": "with the passage of time = 随着时间推移；over time 同义。",
+      "ex": [
+       {
+        "en": "Memories fade with the passage of time.",
+        "zh": "记忆随时间流逝而褪色。",
+        "ko": "기억은 시간이 지나면서 희미해진다."
+       },
+       {
+        "en": "Things get easier over time.",
+        "zh": "随时间推移事情会变容易。",
+        "ko": "시간이 지나면 나아진다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "A narrow passage led to the garden.",
+    "src": "",
+    "zh": "一条窄道通往花园。",
+    "ko": "좁은 통로가 정원으로 이어졌다.",
+    "g": {
+     "narrow": "adj. 窄的 | 좁은",
+     "passage": "n. 通道 | 통로",
+     "led": "v. 通往（lead 过去式）| 이어졌다",
+     "garden": "n. 花园 | 정원"
+    },
+    "kg": {
+     "좁은": "窄的",
+     "통로가": "通路 + 가",
+     "정원으로": "庭院 + 으로",
+     "이어졌다": "이어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reading passage",
+    "zh": "阅读文章",
+    "ko": "읽기 지문"
+   },
+   {
+    "en": "rite of passage",
+    "zh": "成年礼",
+    "ko": "통과 의례"
+   }
+  ]
+ },
+ {
+  "w": "intersection",
+  "ipa": "/ˌɪntəˈsekʃn/",
+  "pos": "n.",
+  "zh": "十字路口；交叉点；交集",
+  "ko": "교차로；교차점；교집합",
+  "kor": "gyocharo",
+  "mn": {
+   "r": "inter- 之间 + section 切",
+   "d": "at the intersection 在路口；busy intersection 繁忙路口；the intersection of art and science 艺术与科学的交汇；intersect 相交。",
+   "fam": [
+    "crossroads 十字路口",
+    "junction 交叉点",
+    "crossing 人行横道"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Turn left at the next intersection and the hospital is on your right.",
+    "src": "雅思风格",
+    "zh": "在下个路口左转，医院就在你右边。",
+    "ko": "다음 교차로에서 좌회전하면 병원이 오른쪽에 있다.",
+    "g": {
+     "turn": "v. 转弯 | 회전하면",
+     "left": "adv. 向左 | 좌",
+     "next": "adj. 下一个 | 다음",
+     "intersection": "n. 十字路口 | 교차로",
+     "hospital": "n. 医院 | 병원",
+     "your": "pron. 你的 | ~",
+     "right": "n. 右边 | 오른쪽"
+    },
+    "kg": {
+     "다음": "下一个",
+     "교차로에서": "交叉路 + 에서",
+     "좌회전하면": "左回转 + 하면",
+     "병원이": "病院 + 이",
+     "오른쪽에": "右边 + 에",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "问路指路",
+      "d": "turn left/right 左/右转；go straight on 直走；on your left/right 在你左/右边。",
+      "ex": [
+       {
+        "en": "Go straight on for two blocks.",
+        "zh": "直走两个街区。",
+        "ko": "두 블록 직진하세요."
+       },
+       {
+        "en": "It's on the corner.",
+        "zh": "在拐角处。",
+        "ko": "모퉁이에 있어요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "p_subj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "There was an accident at the intersection.",
+    "src": "",
+    "zh": "路口发生了一起事故。",
+    "ko": "교차로에서 사고가 났다.",
+    "g": {
+     "accident": "n. 事故 | 사고",
+     "intersection": "n. 路口 | 교차로"
+    },
+    "kg": {
+     "교차로에서": "交叉路 + 에서",
+     "사고가": "事故 + 가",
+     "났다": "나다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "busy intersection",
+    "zh": "繁忙路口",
+    "ko": "복잡한 교차로"
+   }
+  ]
+ },
+ {
+  "w": "cross",
+  "ipa": "/krɒs/",
+  "pos": "v./n./adj.",
+  "zh": "穿过；横过；交叉；十字形；十字架；杂交；生气的",
+  "ko": "건너다；교차하다；십자；십자가；교배；화난",
+  "kor": "geonneoda",
+  "mn": {
+   "r": "拉丁语 crux“十字架”",
+   "d": "cross the road 过马路；cross one's mind 想到；cross one's fingers 祈求好运；cross out 划掉；a cross between A and B A 与 B 的混合；I'm cross with you. 我生你气。",
+   "fam": [
+    "traverse 横越",
+    "angry 生气的",
+    "hybrid 混合物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It never crossed my mind that she might be lying.",
+    "src": "雅思风格",
+    "zh": "我从没想过她可能在撒谎。",
+    "ko": "그녀가 거짓말을 하고 있을지도 모른다는 생각은 한 번도 들지 않았다.",
+    "g": {
+     "never": "adv. 从不 | 한 번도 않았다",
+     "crossed": "v. 掠过（cross one's mind 想到）| 들지",
+     "my": "pron. 我的 | ~",
+     "mind": "n. 头脑 | 생각",
+     "might": "aux. 可能 | ~ㄹ지도 모른다",
+     "lying": "v. 说谎（现在分词）| 거짓말을 하고"
+    },
+    "kg": {
+     "그녀가": "她 + 가",
+     "거짓말을": "谎话 + 을",
+     "하고": "하다 + 고",
+     "있을지도": "있다 + 을지도",
+     "모른다는": "不知道 + 는",
+     "생각은": "想法 + 은",
+     "한": "一",
+     "번도": "次 + 도",
+     "들지": "들다 + 지",
+     "않았다": "没有"
+    },
+    "gram": [
+     {
+      "t": "cross one's mind",
+      "d": "sth crosses one's mind = 某人想到某事（主语是想法）。",
+      "ex": [
+       {
+        "en": "The idea never crossed my mind.",
+        "zh": "我从没想到过这个主意。",
+        "ko": "그런 생각은 해 본 적도 없다."
+       },
+       {
+        "en": "Keep your fingers crossed!",
+        "zh": "祝好运吧！",
+        "ko": "행운을 빌어 줘!"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "ji_anta",
+     "ji_whether",
+     "daneun"
+    ]
+   },
+   {
+    "en": "Look both ways before you cross.",
+    "src": "",
+    "zh": "过马路前要看两边。",
+    "ko": "건너기 전에 양쪽을 살펴라.",
+    "g": {
+     "look": "v. 看 | 살펴라",
+     "both": "det. 两个 | 양",
+     "ways": "n. 方向（复数）| 쪽",
+     "before": "conj. 在……之前 | 전에",
+     "cross": "v. 穿过 | 건너기"
+    },
+    "kg": {
+     "건너기": "건너다 + 기",
+     "전에": "前 + 에",
+     "양쪽을": "两边 + 을",
+     "살펴라": "살피다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "gi_jeone",
+     "nominal",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cross one's mind",
+    "zh": "想到",
+    "ko": "생각이 떠오르다"
+   },
+   {
+    "en": "cross out",
+    "zh": "划掉",
+    "ko": "줄을 그어 지우다"
+   }
+  ]
+ },
+ {
+  "w": "way",
+  "ipa": "/weɪ/",
+  "pos": "n./adv.",
+  "zh": "路；方向；方法；方式；方面；（口）远远地",
+  "ko": "길；방향；방법；방식；측면；훨씬",
+  "kor": "bangbeop",
+  "mn": {
+   "r": "古英语 weg",
+   "d": "on the way 在路上；by the way 顺便说；in a way 在某种程度上；give way 让路、屈服；no way 不可能；way too 太过；the way forward 前进方向。",
+   "fam": [
+    "method 方法",
+    "path 路",
+    "manner 方式"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There are many ways to reduce stress, such as exercise, music and meditation.",
+    "src": "雅思风格",
+    "zh": "减压的方法有很多，比如运动、音乐和冥想。",
+    "ko": "스트레스를 줄이는 방법은 운동과 음악과 명상 등 여러 가지가 있다.",
+    "g": {
+     "many": "det. 许多 | 여러",
+     "ways": "n. 方法（复数）| 방법",
+     "reduce": "v. 减少 | 줄이는",
+     "stress": "n. 压力 | 스트레스",
+     "such": "adj. 像（such as）| 등",
+     "exercise": "n. 运动 | 운동",
+     "music": "n. 音乐 | 음악",
+     "meditation": "n. 冥想 | 명상"
+    },
+    "kg": {
+     "스트레스를": "压力 + 를",
+     "줄이는": "줄이다 + 는",
+     "방법은": "方法 + 은",
+     "운동과": "运动 + 과",
+     "음악과": "音乐 + 과",
+     "명상": "冥想",
+     "등": "等",
+     "여러": "多种",
+     "가지가": "种 + 가",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "way 常用短语",
+      "d": "by the way 顺便；in a way 某种程度上；on the way 在路上；no way 没门。",
+      "ex": [
+       {
+        "en": "By the way, did you call her?",
+        "zh": "顺便问下，你给她打电话了吗？",
+        "ko": "그런데 그녀한테 전화했어?"
+       },
+       {
+        "en": "In a way, you're right.",
+        "zh": "某种程度上你说得对。",
+        "ko": "어떤 면에서는 네 말이 맞아."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I'm on my way.",
+    "src": "",
+    "zh": "我在路上了。",
+    "ko": "지금 가는 중이야.",
+    "g": {
+     "way": "n. 路 | 가는 중"
+    },
+    "kg": {
+     "지금": "现在",
+     "가는": "가다 + 는",
+     "중이야": "中 + 이야"
+    },
+    "gram": [],
+    "kgr": [
+     "jung",
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "by the way",
+    "zh": "顺便说",
+    "ko": "그런데"
+   },
+   {
+    "en": "give way",
+    "zh": "让路；屈服",
+    "ko": "양보하다"
+   }
+  ]
+ },
+ {
+  "w": "path",
+  "ipa": "/pɑːθ/",
+  "pos": "n.",
+  "zh": "小路；路径；轨道；道路；途径",
+  "ko": "오솔길；경로；궤도；길",
+  "kor": "gil",
+  "mn": {
+   "r": "古英语 pæth",
+   "d": "a garden path 花园小径；cycle path 自行车道；career path 职业道路；the path to success 成功之路；cross paths 偶遇；off the beaten path 人迹罕至的。",
+   "fam": [
+    "track 小道",
+    "route 路线",
+    "trail 小径"
+   ]
+  },
+  "ex": [
+   {
+    "en": "We hiked along a path that led off the beaten track to a hidden waterfall.",
+    "src": "雅思风格",
+    "zh": "我们沿着一条人迹罕至的小路徒步，来到一处隐秘的瀑布。",
+    "ko": "우리는 사람들이 잘 다니지 않는 오솔길을 따라 숨겨진 폭포까지 걸었다.",
+    "g": {
+     "hiked": "v. 徒步（过去式）| 걸었다",
+     "along": "prep. 沿着 | 따라",
+     "path": "n. 小路 | 오솔길",
+     "led": "v. 通往（lead 过去式）| ~까지",
+     "beaten": "adj. 走过的（off the beaten track 偏僻）| 잘 다니지 않는",
+     "track": "n. 小道 | 길",
+     "hidden": "adj. 隐秘的 | 숨겨진",
+     "waterfall": "n. 瀑布 | 폭포"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "사람들이": "人们 + 이",
+     "잘": "常",
+     "다니지": "다니다 + 지",
+     "않는": "不 + 는",
+     "오솔길을": "小路 + 을",
+     "따라": "沿着",
+     "숨겨진": "隐藏的",
+     "폭포까지": "瀑布 + 까지",
+     "걸었다": "걷다 过去式"
+    },
+    "gram": [
+     {
+      "t": "off the beaten track/path",
+      "d": "off the beaten track/path = 偏僻的、人迹罕至的。",
+      "ex": [
+       {
+        "en": "We stayed in a village off the beaten track.",
+        "zh": "我们住在一个偏僻的村子。",
+        "ko": "우리는 외딴 마을에 묵었다."
+       },
+       {
+        "en": "Our paths crossed again in Seoul.",
+        "zh": "我们在首尔再次相遇。",
+        "ko": "우리는 서울에서 다시 마주쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Follow the path to the lake.",
+    "src": "",
+    "zh": "沿着小路走到湖边。",
+    "ko": "길을 따라 호수까지 가라.",
+    "g": {
+     "follow": "v. 沿着 | 따라",
+     "path": "n. 小路 | 길",
+     "lake": "n. 湖 | 호수"
+    },
+    "kg": {
+     "길을": "路 + 을",
+     "따라": "沿着",
+     "호수까지": "湖水 + 까지",
+     "가라": "가다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_buteo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "career path",
+    "zh": "职业道路",
+    "ko": "진로"
+   },
+   {
+    "en": "cross paths",
+    "zh": "偶遇",
+    "ko": "마주치다"
+   }
+  ]
+ },
+ {
+  "w": "lane",
+  "ipa": "/leɪn/",
+  "pos": "n.",
+  "zh": "小路；巷；车道；泳道；航线",
+  "ko": "좁은 길；골목；차선；레인；항로",
+  "kor": "chaseon",
+  "mn": {
+   "r": "古英语 lanu",
+   "d": "a country lane 乡间小路；bus lane 公交专用道；fast lane 快车道；life in the fast lane 紧张刺激的生活；shipping lane 航道；memory lane 往事（a trip down memory lane 怀旧）。",
+   "fam": [
+    "road 路",
+    "alley 小巷",
+    "track 跑道"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Looking at old photos took us on a trip down memory lane.",
+    "src": "雅思风格",
+    "zh": "看老照片勾起了我们对往事的回忆。",
+    "ko": "옛날 사진을 보며 우리는 추억 속으로 여행을 떠났다.",
+    "g": {
+     "looking": "v. 看（动名词）| 보며",
+     "old": "adj. 旧的 | 옛날",
+     "photos": "n. 照片（复数）| 사진",
+     "took": "v. 带（take 过去式）| 떠났다",
+     "trip": "n. 旅行 | 여행",
+     "down": "prep. 沿着 | 속으로",
+     "memory": "n. 记忆 | 추억",
+     "lane": "n. 小路 | 속"
+    },
+    "kg": {
+     "옛날": "从前",
+     "사진을": "写真 + 을",
+     "보며": "보다 + 며",
+     "우리는": "我们 + 는",
+     "추억": "追忆",
+     "속으로": "里面 + 으로",
+     "여행을": "旅行 + 을",
+     "떠났다": "떠나다 过去式"
+    },
+    "gram": [
+     {
+      "t": "a trip down memory lane",
+      "d": "a trip/walk down memory lane = 回忆往事。",
+      "ex": [
+       {
+        "en": "The reunion was a trip down memory lane.",
+        "zh": "同学会勾起了回忆。",
+        "ko": "동창회는 추억 여행이었다."
+       },
+       {
+        "en": "He lives life in the fast lane.",
+        "zh": "他过着紧张刺激的生活。",
+        "ko": "그는 숨 가쁘게 산다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Stay in the left lane.",
+    "src": "",
+    "zh": "待在左车道上。",
+    "ko": "왼쪽 차선을 유지해라.",
+    "g": {
+     "stay": "v. 保持 | 유지해라",
+     "left": "adj. 左边的 | 왼쪽",
+     "lane": "n. 车道 | 차선"
+    },
+    "kg": {
+     "왼쪽": "左边",
+     "차선을": "车线 + 을",
+     "유지해라": "维持 + 해라"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "bus lane",
+    "zh": "公交专用道",
+    "ko": "버스 전용 차선"
+   },
+   {
+    "en": "memory lane",
+    "zh": "往事",
+    "ko": "추억"
+   }
+  ]
+ },
+ {
+  "w": "avenue",
+  "ipa": "/ˈævənjuː/",
+  "pos": "n.",
+  "zh": "大街；林荫道；途径；方法",
+  "ko": "대로；가로수길；방안；수단",
+  "kor": "bangan",
+  "mn": {
+   "r": "法语 avenir“来到”",
+   "d": "Fifth Avenue 第五大道；explore every avenue 想尽一切办法；an avenue of research 研究方向；avenue 常缩写为 Ave.。",
+   "fam": [
+    "street 街道",
+    "boulevard 林荫大道",
+    "approach 方法"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The police have explored every avenue but still have no suspects.",
+    "src": "雅思风格",
+    "zh": "警方已想尽一切办法，但仍没有嫌疑人。",
+    "ko": "경찰은 모든 방안을 검토했지만 아직 용의자가 없다.",
+    "g": {
+     "police": "n. 警察 | 경찰",
+     "explored": "v. 探索（过去分词）| 검토했지만",
+     "every": "det. 每个 | 모든",
+     "avenue": "n. 途径 | 방안",
+     "still": "adv. 仍然 | 아직",
+     "suspects": "n. 嫌疑人（复数）| 용의자"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "모든": "所有",
+     "방안을": "方案 + 을",
+     "검토했지만": "检讨 + 했지만",
+     "아직": "尚",
+     "용의자가": "容疑者 + 가",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "explore every avenue",
+      "d": "explore every avenue / leave no stone unturned = 想尽办法。",
+      "ex": [
+       {
+        "en": "We will leave no stone unturned.",
+        "zh": "我们会千方百计。",
+        "ko": "우리는 모든 방법을 다 동원할 것이다."
+       },
+       {
+        "en": "Let's explore other avenues.",
+        "zh": "我们试试其他途径吧。",
+        "ko": "다른 방법을 찾아보자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The hotel is on Park Avenue.",
+    "src": "",
+    "zh": "酒店在公园大道上。",
+    "ko": "그 호텔은 파크 애비뉴에 있다.",
+    "g": {
+     "hotel": "n. 酒店 | 호텔",
+     "park": "n. 公园 | 파크",
+     "avenue": "n. 大道 | 애비뉴"
+    },
+    "kg": {
+     "그": "那个",
+     "호텔은": "酒店 + 은",
+     "파크": "公园",
+     "애비뉴에": "大道 + 에",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "explore every avenue",
+    "zh": "想尽办法",
+    "ko": "모든 방안을 검토하다"
+   }
+  ]
+ },
+ {
+  "w": "highway",
+  "ipa": "/ˈhaɪweɪ/",
+  "pos": "n.",
+  "zh": "公路；（美）高速公路；干道",
+  "ko": "고속도로；간선 도로",
+  "kor": "gosokdoro",
+  "mn": {
+   "r": "high 主要的 + way 路",
+   "d": "美 highway/freeway = 英 motorway。highway code 交通法规（英）；information superhighway 信息高速公路；highway robbery 敲竹杠。",
+   "fam": [
+    "motorway 高速公路",
+    "freeway 高速公路",
+    "road 道路"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Charging $10 for a bottle of water is highway robbery!",
+    "src": "雅思风格",
+    "zh": "一瓶水收 10 美元简直是敲竹杠！",
+    "ko": "물 한 병에 10달러라니 완전 바가지다!",
+    "g": {
+     "charging": "v. 收费（动名词）| ~라니",
+     "bottle": "n. 瓶 | 병",
+     "water": "n. 水 | 물",
+     "highway": "n. 公路（highway robbery 敲竹杠）| 바가지",
+     "robbery": "n. 抢劫 | 바가지"
+    },
+    "kg": {
+     "물": "水",
+     "한": "一",
+     "병에": "瓶 + 에",
+     "10달러라니": "10美元 + 라니",
+     "완전": "完全",
+     "바가지다": "宰人 + 다"
+    },
+    "gram": [
+     {
+      "t": "highway robbery",
+      "d": "highway robbery / a rip-off = 敲竹杠、价格离谱。",
+      "ex": [
+       {
+        "en": "The taxi fare was a rip-off.",
+        "zh": "出租车费太宰人了。",
+        "ko": "택시비가 바가지였다."
+       },
+       {
+        "en": "Airport food prices are daylight robbery.",
+        "zh": "机场餐饮价格简直是抢钱。",
+        "ko": "공항 음식값은 날강도 수준이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_e"
+    ]
+   },
+   {
+    "en": "The highway was closed due to snow.",
+    "src": "",
+    "zh": "高速公路因下雪封闭了。",
+    "ko": "눈 때문에 고속도로가 폐쇄되었다.",
+    "g": {
+     "highway": "n. 高速公路 | 고속도로",
+     "closed": "v. 关闭（过去分词）| 폐쇄되었다",
+     "due": "adj. 由于（due to）| 때문에",
+     "snow": "n. 雪 | 눈"
+    },
+    "kg": {
+     "눈": "雪",
+     "때문에": "因为",
+     "고속도로가": "高速道路 + 가",
+     "폐쇄되었다": "闭锁 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "ttaemune",
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "highway robbery",
+    "zh": "敲竹杠",
+    "ko": "바가지"
+   }
+  ]
+ },
+ {
+  "w": "curb",
+  "ipa": "/kɜːb/",
+  "pos": "n./v.",
+  "zh": "（美）路缘；抑制；控制；约束",
+  "ko": "연석；억제；억제하다；제한하다",
+  "kor": "eokjehada",
+  "mn": {
+   "r": "古法语 courbe“弯曲的”（马勒）",
+   "d": "英式路缘拼作 kerb。curb inflation/spending 抑制通胀/开支；put a curb on 限制；curb one's anger 克制怒气。",
+   "fam": [
+    "restrain 克制",
+    "limit 限制",
+    "control 控制"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government introduced new measures to curb rising house prices.",
+    "src": "雅思风格",
+    "zh": "政府出台新措施以抑制不断上涨的房价。",
+    "ko": "정부는 오르는 집값을 억제하기 위해 새로운 조치를 도입했다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "introduced": "v. 引入（过去式）| 도입했다",
+     "new": "adj. 新的 | 새로운",
+     "measures": "n. 措施（复数）| 조치",
+     "curb": "v. 抑制 | 억제하기",
+     "rising": "adj. 上涨的 | 오르는",
+     "house": "n. 房屋 | 집",
+     "prices": "n. 价格（复数）| 값"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "오르는": "上涨的",
+     "집값을": "房价 + 을",
+     "억제하기": "抑制 + 하기",
+     "위해": "为了",
+     "새로운": "新的",
+     "조치를": "措施 + 를",
+     "도입했다": "导入 + 했다"
+    },
+    "gram": [
+     {
+      "t": "curb / restrain / control",
+      "d": "curb（抑制增长）/ restrain（克制）/ control（控制）。",
+      "ex": [
+       {
+        "en": "She couldn't restrain her tears.",
+        "zh": "她忍不住哭了。",
+        "ko": "그녀는 눈물을 참을 수 없었다."
+       },
+       {
+        "en": "Try to control your temper.",
+        "zh": "尽量控制脾气。",
+        "ko": "화를 다스리도록 해라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He parked close to the curb.",
+    "src": "",
+    "zh": "他把车停在紧靠路缘的地方。",
+    "ko": "그는 연석에 바짝 붙여 주차했다.",
+    "g": {
+     "parked": "v. 停车（过去式）| 주차했다",
+     "close": "adv. 靠近 | 바짝",
+     "curb": "n. 路缘 | 연석"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "연석에": "缘石 + 에",
+     "바짝": "紧紧地",
+     "붙여": "붙이다 + 어",
+     "주차했다": "驻车 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "curb inflation",
+    "zh": "抑制通胀",
+    "ko": "인플레이션을 억제하다"
+   }
+  ]
+ },
+ {
+  "w": "signpost",
+  "ipa": "/ˈsaɪnpəʊst/",
+  "pos": "n./v.",
+  "zh": "路标；指示牌；标志；设置路标；指明",
+  "ko": "이정표；표지판；표시；이정표를 세우다；방향을 제시하다",
+  "kor": "ijeongpyo",
+  "mn": {
+   "r": "sign 标志 + post 柱",
+   "d": "follow the signposts 跟着路标走；signposting（写作）路标词（firstly, however 等）；well signposted 标识清楚的。",
+   "fam": [
+    "sign 标志",
+    "marker 标记",
+    "indicator 指示"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Good essays use signposts such as \"however\" and \"in addition\" to guide the reader.",
+    "src": "雅思风格",
+    "zh": "好文章会用 however、in addition 等路标词来引导读者。",
+    "ko": "좋은 에세이는 독자를 안내하기 위해 however나 in addition 같은 연결어를 사용한다.",
+    "g": {
+     "good": "adj. 好的 | 좋은",
+     "essays": "n. 文章（复数）| 에세이",
+     "use": "v. 使用 | 사용한다",
+     "signposts": "n. 路标（复数）| 연결어",
+     "such": "adj. 像（such as）| 같은",
+     "however": "adv. 然而 | however나",
+     "addition": "n. 增加（in addition 此外）| addition",
+     "guide": "v. 引导 | 안내하기",
+     "reader": "n. 读者 | 독자"
+    },
+    "kg": {
+     "좋은": "好的",
+     "에세이는": "文章 + 는",
+     "독자를": "读者 + 를",
+     "안내하기": "案内 + 하기",
+     "위해": "为了",
+     "however나": "however + 나",
+     "in": "in",
+     "addition": "addition",
+     "같은": "像……的",
+     "연결어를": "连接语 + 를",
+     "사용한다": "使用 + 한다"
+    },
+    "gram": [
+     {
+      "t": "写作路标词",
+      "d": "递进 moreover/in addition；转折 however/nevertheless；结论 in conclusion。",
+      "ex": [
+       {
+        "en": "Moreover, it saves time.",
+        "zh": "此外，它节省时间。",
+        "ko": "게다가 그것은 시간을 절약한다."
+       },
+       {
+        "en": "In conclusion, both views have merit.",
+        "zh": "总之，两种观点都有道理。",
+        "ko": "결론적으로 두 견해 모두 장점이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Follow the signposts to the beach.",
+    "src": "",
+    "zh": "跟着路标去海滩。",
+    "ko": "이정표를 따라 해변으로 가라.",
+    "g": {
+     "follow": "v. 跟随 | 따라",
+     "signposts": "n. 路标（复数）| 이정표",
+     "beach": "n. 海滩 | 해변"
+    },
+    "kg": {
+     "이정표를": "里程标 + 를",
+     "따라": "沿着",
+     "해변으로": "海边 + 으로",
+     "가라": "가다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "well signposted",
+    "zh": "标识清楚的",
+    "ko": "표지가 잘 된"
+   }
+  ]
+ },
+ {
+  "w": "pave",
+  "ipa": "/peɪv/",
+  "pos": "v.",
+  "zh": "铺（路）；铺砌；为……铺平道路",
+  "ko": "（길을）포장하다；깔다；길을 열다",
+  "kor": "pojanghada",
+  "mn": {
+   "r": "拉丁语 pavire“夯实”",
+   "d": "paved roads 铺好的路；pave the way for 为……铺平道路；pavement 人行道（英）、路面（美）。",
+   "fam": [
+    "surface 铺面",
+    "cover 覆盖",
+    "prepare 准备"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The invention of the printing press paved the way for the spread of knowledge.",
+    "src": "雅思风格",
+    "zh": "印刷机的发明为知识传播铺平了道路。",
+    "ko": "인쇄기의 발명은 지식 확산의 길을 열었다.",
+    "g": {
+     "invention": "n. 发明 | 발명",
+     "printing": "n. 印刷 | 인쇄",
+     "press": "n. 机器 | 기",
+     "paved": "v. 铺平（过去式）| 열었다",
+     "way": "n. 道路 | 길",
+     "spread": "n. 传播 | 확산",
+     "knowledge": "n. 知识 | 지식"
+    },
+    "kg": {
+     "인쇄기의": "印刷机 + 의",
+     "발명은": "发明 + 은",
+     "지식": "知识",
+     "확산의": "扩散 + 의",
+     "길을": "路 + 을",
+     "열었다": "열다 过去式"
+    },
+    "gram": [
+     {
+      "t": "pave the way for",
+      "d": "pave the way for sth = 为……铺平道路、创造条件。",
+      "ex": [
+       {
+        "en": "The agreement paved the way for peace.",
+        "zh": "协议为和平铺平了道路。",
+        "ko": "그 합의는 평화의 길을 열었다."
+       },
+       {
+        "en": "Her work paved the way for women in science.",
+        "zh": "她的成就为科学界女性开辟了道路。",
+        "ko": "그녀의 업적은 과학계 여성들에게 길을 열어 주었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The road was paved last year.",
+    "src": "",
+    "zh": "这条路去年铺好了。",
+    "ko": "그 도로는 작년에 포장되었다.",
+    "g": {
+     "road": "n. 路 | 도로",
+     "paved": "v. 铺（过去分词）| 포장되었다",
+     "last": "adj. 上一个 | 작년",
+     "year": "n. 年 | 년"
+    },
+    "kg": {
+     "그": "那个",
+     "도로는": "道路 + 는",
+     "작년에": "去年 + 에",
+     "포장되었다": "铺装 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pave the way for",
+    "zh": "为……铺平道路",
+    "ko": "~의 길을 열다"
+   }
+  ]
+ },
+ {
+  "w": "vehicle",
+  "ipa": "/ˈviːəkl/",
+  "pos": "n.",
+  "zh": "车辆；交通工具；工具；手段；载体",
+  "ko": "차량；탈것；수단；매개체",
+  "kor": "charyang",
+  "mn": {
+   "r": "拉丁语 vehere“运载”",
+   "d": "h 不发音。motor vehicle 机动车；electric vehicle (EV) 电动车；a vehicle for change 变革的手段；Language is a vehicle for culture. 语言是文化的载体。",
+   "fam": [
+    "car 汽车",
+    "means 手段",
+    "medium 媒介"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many cities are encouraging people to switch to electric vehicles to reduce air pollution.",
+    "src": "雅思风格",
+    "zh": "许多城市鼓励人们改用电动车以减少空气污染。",
+    "ko": "많은 도시가 대기 오염을 줄이기 위해 사람들에게 전기차로 바꾸도록 권장하고 있다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "cities": "n. 城市（复数）| 도시",
+     "encouraging": "v. 鼓励（现在分词）| 권장하고 있다",
+     "people": "n. 人们 | 사람들",
+     "switch": "v. 转换 | 바꾸도록",
+     "electric": "adj. 电动的 | 전기",
+     "vehicles": "n. 车辆（复数）| 차",
+     "reduce": "v. 减少 | 줄이기",
+     "air": "n. 空气 | 대기",
+     "pollution": "n. 污染 | 오염"
+    },
+    "kg": {
+     "많은": "多的",
+     "도시가": "都市 + 가",
+     "대기": "大气",
+     "오염을": "污染 + 을",
+     "줄이기": "줄이다 + 기",
+     "위해": "为了",
+     "사람들에게": "人们 + 에게",
+     "전기차로": "电气车 + 로",
+     "바꾸도록": "바꾸다 + 도록",
+     "권장하고": "劝奖 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "switch to",
+      "d": "switch to sth = 改用、转向……；switch from A to B 从 A 换到 B。",
+      "ex": [
+       {
+        "en": "She switched to a vegetarian diet.",
+        "zh": "她改吃素了。",
+        "ko": "그녀는 채식으로 바꿨다."
+       },
+       {
+        "en": "We switched from gas to electric.",
+        "zh": "我们从燃气改用电。",
+        "ko": "우리는 가스에서 전기로 바꿨다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "go_itda",
+     "doro",
+     "nominal"
+    ]
+   },
+   {
+    "en": "No vehicles allowed in the park.",
+    "src": "",
+    "zh": "公园内禁止车辆通行。",
+    "ko": "공원 내 차량 출입 금지.",
+    "g": {
+     "vehicles": "n. 车辆（复数）| 차량",
+     "allowed": "v. 允许（过去分词）| 금지",
+     "park": "n. 公园 | 공원"
+    },
+    "kg": {
+     "공원": "公园",
+     "내": "内",
+     "차량": "车辆",
+     "출입": "出入",
+     "금지.": "禁止"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "electric vehicle",
+    "zh": "电动车",
+    "ko": "전기차"
+   },
+   {
+    "en": "motor vehicle",
+    "zh": "机动车",
+    "ko": "자동차"
+   }
+  ]
+ },
+ {
+  "w": "auto",
+  "ipa": "/ˈɔːtəʊ/",
+  "pos": "n./adj.",
+  "zh": "（美口）汽车；自动的",
+  "ko": "자동차；자동의",
+  "kor": "jadongcha",
+  "mn": {
+   "r": "automobile 的缩略",
+   "d": "the auto industry 汽车工业；auto parts 汽车配件；auto-（前缀）自己的、自动的：autobiography 自传、autograph 亲笔签名、autonomous 自主的。",
+   "fam": [
+    "car 汽车",
+    "automobile 汽车",
+    "automatic 自动的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The auto industry is shifting rapidly from petrol engines to electric power.",
+    "src": "雅思风格",
+    "zh": "汽车工业正迅速从汽油发动机转向电力驱动。",
+    "ko": "자동차 산업은 휘발유 엔진에서 전기 동력으로 빠르게 전환하고 있다.",
+    "g": {
+     "auto": "n. 汽车 | 자동차",
+     "industry": "n. 工业 | 산업",
+     "shifting": "v. 转变（现在分词）| 전환하고 있다",
+     "rapidly": "adv. 迅速地 | 빠르게",
+     "petrol": "n. 汽油 | 휘발유",
+     "engines": "n. 发动机（复数）| 엔진",
+     "electric": "adj. 电的 | 전기",
+     "power": "n. 动力 | 동력"
+    },
+    "kg": {
+     "자동차": "自动车",
+     "산업은": "产业 + 은",
+     "휘발유": "挥发油",
+     "엔진에서": "发动机 + 에서",
+     "전기": "电气",
+     "동력으로": "动力 + 으로",
+     "빠르게": "快地",
+     "전환하고": "转换 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "auto- 前缀",
+      "d": "auto- = 自己/自动：autobiography 自传、autopilot 自动驾驶、autonomous 自治的。",
+      "ex": [
+       {
+        "en": "She wrote an autobiography.",
+        "zh": "她写了一本自传。",
+        "ko": "그녀는 자서전을 썼다."
+       },
+       {
+        "en": "Can I have your autograph?",
+        "zh": "能给我签个名吗？",
+        "ko": "사인 좀 해 주시겠어요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "He works in an auto factory.",
+    "src": "",
+    "zh": "他在汽车厂工作。",
+    "ko": "그는 자동차 공장에서 일한다.",
+    "g": {
+     "works": "v. 工作 | 일한다",
+     "auto": "n. 汽车 | 자동차",
+     "factory": "n. 工厂 | 공장"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "자동차": "自动车",
+     "공장에서": "工场 + 에서",
+     "일한다": "일하다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "auto industry",
+    "zh": "汽车工业",
+    "ko": "자동차 산업"
+   }
+  ]
+ },
+ {
+  "w": "express",
+  "ipa": "/ɪkˈspres/",
+  "pos": "v./adj./n.",
+  "zh": "表达；快速的；特快的；明确的；快车；快递",
+  "ko": "표현하다；급행의；명확한；급행열차；속달",
+  "kor": "pyohyeonhada",
+  "mn": {
+   "r": "拉丁语 ex- 出 + premere 压（挤出来）",
+   "d": "express one's feelings 表达感情；express train 特快列车；express delivery 快递；express permission 明确许可；expression 表达、表情。",
+   "fam": [
+    "convey 传达",
+    "fast 快的",
+    "explicit 明确的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many teenagers find it difficult to express their feelings to their parents.",
+    "src": "雅思风格",
+    "zh": "许多青少年觉得很难向父母表达自己的感受。",
+    "ko": "많은 십대들은 부모에게 자신의 감정을 표현하는 것을 어려워한다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "teenagers": "n. 青少年（复数）| 십대들",
+     "find": "v. 觉得 | 어려워한다",
+     "difficult": "adj. 困难的 | 어려워한다",
+     "express": "v. 表达 | 표현하는",
+     "their": "pron. 他们的 | 자신의",
+     "feelings": "n. 感受（复数）| 감정",
+     "parents": "n. 父母 | 부모"
+    },
+    "kg": {
+     "많은": "多的",
+     "십대들은": "十几岁们 + 은",
+     "부모에게": "父母 + 에게",
+     "자신의": "自身 + 의",
+     "감정을": "感情 + 을",
+     "표현하는": "表现 + 하는",
+     "것을": "事 + 을",
+     "어려워한다": "觉得难"
+    },
+    "gram": [
+     {
+      "t": "find it + adj. + to do",
+      "d": "find it + adj. + to do = 觉得做……很……（it 形式宾语）。",
+      "ex": [
+       {
+        "en": "I find it hard to wake up early.",
+        "zh": "我觉得早起很难。",
+        "ko": "일찍 일어나기가 힘들다."
+       },
+       {
+        "en": "She found it easy to make friends.",
+        "zh": "她觉得交朋友很容易。",
+        "ko": "그녀는 친구 사귀기가 쉬웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Send it by express delivery.",
+    "src": "",
+    "zh": "用快递寄出。",
+    "ko": "빠른우편으로 보내라.",
+    "g": {
+     "send": "v. 寄 | 보내라",
+     "express": "adj. 快速的 | 빠른",
+     "delivery": "n. 递送 | 우편"
+    },
+    "kg": {
+     "빠른우편으로": "快速邮件 + 으로",
+     "보내라": "보내다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "express train",
+    "zh": "特快列车",
+    "ko": "급행열차"
+   },
+   {
+    "en": "express one's feelings",
+    "zh": "表达感情",
+    "ko": "감정을 표현하다"
+   }
+  ]
+ },
+ {
+  "w": "tram",
+  "ipa": "/træm/",
+  "pos": "n.",
+  "zh": "（英）有轨电车",
+  "ko": "노면 전차；트램",
+  "kor": "teuraem",
+  "mn": {
+   "r": "低地德语 traam“横梁”",
+   "d": "美式 streetcar/trolley。by tram 乘电车；tramline 电车轨道。",
+   "fam": [
+    "streetcar 有轨电车",
+    "trolley 电车",
+    "light rail 轻轨"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Trams are a clean and efficient way to move large numbers of people around a city.",
+    "src": "雅思风格",
+    "zh": "有轨电车是在城市里运送大量人员的清洁高效的方式。",
+    "ko": "트램은 도시 곳곳으로 많은 사람을 실어 나르는 깨끗하고 효율적인 수단이다.",
+    "g": {
+     "trams": "n. 有轨电车（复数）| 트램",
+     "clean": "adj. 清洁的 | 깨끗하고",
+     "efficient": "adj. 高效的 | 효율적인",
+     "way": "n. 方式 | 수단",
+     "move": "v. 运送 | 실어 나르는",
+     "large": "adj. 大的 | 많은",
+     "numbers": "n. 数量（复数）| 많은",
+     "people": "n. 人们 | 사람",
+     "around": "prep. 在……各处 | 곳곳으로",
+     "city": "n. 城市 | 도시"
+    },
+    "kg": {
+     "트램은": "有轨电车 + 은",
+     "도시": "都市",
+     "곳곳으로": "处处 + 으로",
+     "많은": "多的",
+     "사람을": "人 + 을",
+     "실어": "싣다 + 어",
+     "나르는": "运 + 는",
+     "깨끗하고": "干净 + 하고",
+     "효율적인": "效率的",
+     "수단이다": "手段 + 이다"
+    },
+    "gram": [
+     {
+      "t": "large numbers of",
+      "d": "large numbers of + 可数复数 = 大量的；a large amount of + 不可数。",
+      "ex": [
+       {
+        "en": "Large numbers of birds migrate here.",
+        "zh": "大量鸟类迁徙到这里。",
+        "ko": "많은 새들이 이곳으로 이동한다."
+       },
+       {
+        "en": "A large amount of money was spent.",
+        "zh": "花了大量的钱。",
+        "ko": "많은 돈이 쓰였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "We took the tram to the museum.",
+    "src": "",
+    "zh": "我们坐电车去了博物馆。",
+    "ko": "우리는 트램을 타고 박물관에 갔다.",
+    "g": {
+     "took": "v. 乘坐（take 过去式）| 타고",
+     "tram": "n. 电车 | 트램",
+     "museum": "n. 博物馆 | 박물관"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "트램을": "电车 + 을",
+     "타고": "타다 + 고",
+     "박물관에": "博物馆 + 에",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "by tram",
+    "zh": "乘电车",
+    "ko": "트램으로"
+   }
+  ]
+ },
+ {
+  "w": "coach",
+  "ipa": "/kəʊtʃ/",
+  "pos": "n./v.",
+  "zh": "长途汽车；大巴；（火车）车厢；教练；辅导",
+  "ko": "장거리 버스；객차；코치；지도하다",
+  "kor": "kochi",
+  "mn": {
+   "r": "匈牙利村名 Kocs（四轮马车发源地）",
+   "d": "by coach 乘大巴；coach station 长途汽车站；economy class = coach class（美）经济舱；football coach 足球教练；coach sb for an exam 辅导考试。",
+   "fam": [
+    "bus 公共汽车",
+    "trainer 教练",
+    "tutor 辅导"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She was coached by a former Olympic champion before the competition.",
+    "src": "雅思风格",
+    "zh": "比赛前她接受了一位前奥运冠军的指导。",
+    "ko": "그녀는 대회 전에 전직 올림픽 챔피언에게 지도를 받았다.",
+    "g": {
+     "coached": "v. 指导（过去分词）| 지도를 받았다",
+     "former": "adj. 前任的 | 전직",
+     "olympic": "adj. 奥运的 | 올림픽",
+     "champion": "n. 冠军 | 챔피언",
+     "before": "prep. 在……之前 | 전에",
+     "competition": "n. 比赛 | 대회"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "대회": "大会",
+     "전에": "前 + 에",
+     "전직": "前职",
+     "올림픽": "奥运",
+     "챔피언에게": "冠军 + 에게",
+     "지도를": "指导 + 를",
+     "받았다": "받다 过去式"
+    },
+    "gram": [
+     {
+      "t": "former / latter",
+      "d": "former 前任的/前者；latter 后者：the former president 前总统。",
+      "ex": [
+       {
+        "en": "Of tea and coffee, I prefer the latter.",
+        "zh": "茶和咖啡中我更喜欢后者。",
+        "ko": "차와 커피 중에 나는 후자가 좋다."
+       },
+       {
+        "en": "He met the former president.",
+        "zh": "他见了前总统。",
+        "ko": "그는 전 대통령을 만났다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We travelled by coach.",
+    "src": "",
+    "zh": "我们乘大巴出行。",
+    "ko": "우리는 고속버스로 여행했다.",
+    "g": {
+     "travelled": "v. 旅行（过去式）| 여행했다",
+     "coach": "n. 大巴 | 고속버스"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "고속버스로": "高速巴士 + 로",
+     "여행했다": "旅行 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "by coach",
+    "zh": "乘大巴",
+    "ko": "고속버스로"
+   },
+   {
+    "en": "football coach",
+    "zh": "足球教练",
+    "ko": "축구 코치"
+   }
+  ]
+ },
+ {
+  "w": "ambulance",
+  "ipa": "/ˈæmbjələns/",
+  "pos": "n.",
+  "zh": "救护车",
+  "ko": "구급차",
+  "kor": "gugeupcha",
+  "mn": {
+   "r": "法语 hôpital ambulant“流动医院”（ambulare 行走）",
+   "d": "call an ambulance 叫救护车；ambulance crew 急救人员；ambulance chaser 专揽事故官司的律师（贬）。",
+   "fam": [
+    "paramedic 急救员",
+    "emergency 紧急情况",
+    "hospital 医院"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The injured cyclist was rushed to hospital by ambulance within minutes.",
+    "src": "雅思风格",
+    "zh": "受伤的骑车人几分钟内就被救护车紧急送往医院。",
+    "ko": "부상당한 자전거 운전자는 몇 분 만에 구급차로 병원에 급히 이송되었다.",
+    "g": {
+     "injured": "adj. 受伤的 | 부상당한",
+     "cyclist": "n. 骑车人 | 자전거 운전자",
+     "rushed": "v. 急送（过去分词）| 급히 이송되었다",
+     "hospital": "n. 医院 | 병원",
+     "ambulance": "n. 救护车 | 구급차",
+     "within": "prep. 在……之内 | 만에",
+     "minutes": "n. 分钟（复数）| 분"
+    },
+    "kg": {
+     "부상당한": "负伤的",
+     "자전거": "自行车",
+     "운전자는": "驾驶者 + 는",
+     "몇": "几",
+     "분": "分",
+     "만에": "之内",
+     "구급차로": "救急车 + 로",
+     "병원에": "病院 + 에",
+     "급히": "急忙",
+     "이송되었다": "移送 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "rush sb to hospital",
+      "d": "rush/take sb to hospital（英，无冠词）= 送某人去医院。",
+      "ex": [
+       {
+        "en": "He was taken to hospital.",
+        "zh": "他被送往医院。",
+        "ko": "그는 병원으로 옮겨졌다."
+       },
+       {
+        "en": "She is still in hospital.",
+        "zh": "她还在住院。",
+        "ko": "그녀는 아직 입원 중이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Call an ambulance!",
+    "src": "",
+    "zh": "叫救护车！",
+    "ko": "구급차 불러!",
+    "g": {
+     "call": "v. 叫 | 불러",
+     "ambulance": "n. 救护车 | 구급차"
+    },
+    "kg": {
+     "구급차": "救急车",
+     "불러": "부르다"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "call an ambulance",
+    "zh": "叫救护车",
+    "ko": "구급차를 부르다"
+   }
+  ]
+ },
+ {
+  "w": "truck",
+  "ipa": "/trʌk/",
+  "pos": "n./v.",
+  "zh": "（美）卡车；货车；用卡车运",
+  "ko": "트럭；화물차；트럭으로 운반하다",
+  "kor": "teureok",
+  "mn": {
+   "r": "可能源自希腊语 trokhos“轮子”",
+   "d": "美 truck = 英 lorry。fire truck 消防车；food truck 餐车；pickup truck 皮卡；have no truck with 不与……打交道。",
+   "fam": [
+    "lorry 卡车",
+    "van 厢式货车",
+    "vehicle 车辆"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Food trucks have become a popular and affordable option for lunch in many cities.",
+    "src": "雅思风格",
+    "zh": "在许多城市，餐车已成为受欢迎又实惠的午餐选择。",
+    "ko": "푸드 트럭은 많은 도시에서 인기 있고 저렴한 점심 선택지가 되었다.",
+    "g": {
+     "food": "n. 食物 | 푸드",
+     "trucks": "n. 卡车（复数）| 트럭",
+     "become": "v. 成为（过去分词）| 되었다",
+     "popular": "adj. 受欢迎的 | 인기 있고",
+     "affordable": "adj. 实惠的 | 저렴한",
+     "option": "n. 选择 | 선택지",
+     "lunch": "n. 午餐 | 점심",
+     "many": "det. 许多 | 많은",
+     "cities": "n. 城市（复数）| 도시"
+    },
+    "kg": {
+     "푸드": "食物",
+     "트럭은": "卡车 + 은",
+     "많은": "多的",
+     "도시에서": "都市 + 에서",
+     "인기": "人气",
+     "있고": "있다 + 고",
+     "저렴한": "低廉的",
+     "점심": "午饭",
+     "선택지가": "选择肢 + 가",
+     "되었다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "have no truck with",
+      "d": "have no truck with sb/sth = 不与……打交道、不赞同。",
+      "ex": [
+       {
+        "en": "I'll have no truck with liars.",
+        "zh": "我不跟骗子打交道。",
+        "ko": "거짓말쟁이와는 상종하지 않겠다."
+       },
+       {
+        "en": "She has no truck with such ideas.",
+        "zh": "她不认同这种想法。",
+        "ko": "그녀는 그런 생각에 동조하지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A fire truck raced past.",
+    "src": "",
+    "zh": "一辆消防车飞驰而过。",
+    "ko": "소방차가 쏜살같이 지나갔다.",
+    "g": {
+     "fire": "n. 火 | 소방",
+     "truck": "n. 卡车 | 차",
+     "raced": "v. 疾驰（过去式）| 쏜살같이",
+     "past": "adv. 经过 | 지나갔다"
+    },
+    "kg": {
+     "소방차가": "消防车 + 가",
+     "쏜살같이": "箭一样",
+     "지나갔다": "지나가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "food truck",
+    "zh": "餐车",
+    "ko": "푸드 트럭"
+   },
+   {
+    "en": "fire truck",
+    "zh": "消防车",
+    "ko": "소방차"
+   }
+  ]
+ },
+ {
+  "w": "lorry",
+  "ipa": "/ˈlɒri/",
+  "pos": "n.",
+  "zh": "（英）卡车；货车",
+  "ko": "트럭；화물차",
+  "kor": "hwamulcha",
+  "mn": {
+   "r": "可能源自方言 lurry“拖拽”",
+   "d": "英式用语，美式 truck。lorry driver 卡车司机；fell off the back of a lorry 来路不明的（赃物）。",
+   "fam": [
+    "truck 卡车",
+    "HGV 重型货车",
+    "van 厢式货车"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a shortage of lorry drivers, which is causing delays in deliveries.",
+    "src": "雅思风格",
+    "zh": "卡车司机短缺，导致送货延误。",
+    "ko": "화물차 운전기사가 부족해서 배송이 지연되고 있다.",
+    "g": {
+     "shortage": "n. 短缺 | 부족해서",
+     "lorry": "n. 卡车 | 화물차",
+     "drivers": "n. 司机（复数）| 운전기사",
+     "which": "pron. 这 | ~서",
+     "causing": "v. 导致（现在分词）| 지연되고 있다",
+     "delays": "n. 延误（复数）| 지연",
+     "deliveries": "n. 送货（复数）| 배송"
+    },
+    "kg": {
+     "화물차": "货物车",
+     "운전기사가": "运转技师 + 가",
+     "부족해서": "不足 + 해서",
+     "배송이": "配送 + 이",
+     "지연되고": "迟延 + 되고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "a shortage of",
+      "d": "a shortage/lack of sth = ……短缺。",
+      "ex": [
+       {
+        "en": "There's a shortage of nurses.",
+        "zh": "护士短缺。",
+        "ko": "간호사가 부족하다."
+       },
+       {
+        "en": "Water shortages are common here.",
+        "zh": "这里常缺水。",
+        "ko": "이곳은 물 부족이 흔하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "eoseo",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The lorry was carrying vegetables.",
+    "src": "",
+    "zh": "这辆卡车装着蔬菜。",
+    "ko": "그 트럭은 채소를 싣고 있었다.",
+    "g": {
+     "lorry": "n. 卡车 | 트럭",
+     "carrying": "v. 运载（现在分词）| 싣고 있었다",
+     "vegetables": "n. 蔬菜（复数）| 채소"
+    },
+    "kg": {
+     "그": "那个",
+     "트럭은": "卡车 + 은",
+     "채소를": "菜蔬 + 를",
+     "싣고": "싣다 + 고",
+     "있었다": "있다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lorry driver",
+    "zh": "卡车司机",
+    "ko": "트럭 운전사"
+   }
+  ]
+ },
+ {
+  "w": "van",
+  "ipa": "/væn/",
+  "pos": "n.",
+  "zh": "厢式货车；面包车；（英）铁路货车；先锋",
+  "ko": "밴；승합차；화물칸；선두",
+  "kor": "baen",
+  "mn": {
+   "r": "caravan 的缩略；“先锋”义源自 vanguard",
+   "d": "delivery van 送货车；camper van 露营车；in the van of 走在……的前列。",
+   "fam": [
+    "truck 卡车",
+    "minibus 小巴",
+    "vanguard 先锋"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The company was in the van of the movement towards renewable energy.",
+    "src": "雅思风格",
+    "zh": "这家公司走在可再生能源运动的前列。",
+    "ko": "그 회사는 재생 에너지 운동의 선두에 서 있었다.",
+    "g": {
+     "company": "n. 公司 | 회사",
+     "van": "n. 先锋 | 선두",
+     "movement": "n. 运动 | 운동",
+     "towards": "prep. 朝向 | ~의",
+     "renewable": "adj. 可再生的 | 재생",
+     "energy": "n. 能源 | 에너지"
+    },
+    "kg": {
+     "그": "那个",
+     "회사는": "公司 + 는",
+     "재생": "再生",
+     "에너지": "能源",
+     "운동의": "运动 + 의",
+     "선두에": "先头 + 에",
+     "서": "서다 + 어",
+     "있었다": "있다 过去式"
+    },
+    "gram": [
+     {
+      "t": "in the van/vanguard of",
+      "d": "in the van/vanguard/forefront of = 处于……的前沿。",
+      "ex": [
+       {
+        "en": "Korea is at the forefront of 5G.",
+        "zh": "韩国处于 5G 前沿。",
+        "ko": "한국은 5G의 선두에 있다."
+       },
+       {
+        "en": "They led the vanguard of reform.",
+        "zh": "他们是改革的先锋。",
+        "ko": "그들은 개혁의 선봉에 섰다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A delivery van stopped outside.",
+    "src": "",
+    "zh": "一辆送货车停在外面。",
+    "ko": "배달 차량이 밖에 멈췄다.",
+    "g": {
+     "delivery": "n. 送货 | 배달",
+     "van": "n. 厢式货车 | 차량",
+     "stopped": "v. 停下（过去式）| 멈췄다",
+     "outside": "adv. 在外面 | 밖에"
+    },
+    "kg": {
+     "배달": "配达",
+     "차량이": "车辆 + 이",
+     "밖에": "外面 + 에",
+     "멈췄다": "멈추다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "delivery van",
+    "zh": "送货车",
+    "ko": "배달 차량"
+   },
+   {
+    "en": "camper van",
+    "zh": "露营车",
+    "ko": "캠핑카"
+   }
+  ]
+ },
+ {
+  "w": "wagon",
+  "ipa": "/ˈwæɡən/",
+  "pos": "n.",
+  "zh": "四轮马车；（铁路）货车车厢；旅行车",
+  "ko": "짐마차；화차；왜건",
+  "kor": "jimmacha",
+  "mn": {
+   "r": "荷兰语 wagen（与 vehicle、way 同源）",
+   "d": "英也拼 waggon。covered wagon 有篷马车；station wagon 旅行车（美）；on the wagon 戒酒；jump/climb on the bandwagon 赶时髦、随大流。",
+   "fam": [
+    "cart 手推车",
+    "carriage 车厢",
+    "truck 货车"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many companies jumped on the bandwagon and started selling plant-based burgers.",
+    "src": "雅思风格",
+    "zh": "许多公司跟风开始卖植物肉汉堡。",
+    "ko": "많은 회사가 유행에 편승해 식물성 버거를 팔기 시작했다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "companies": "n. 公司（复数）| 회사",
+     "jumped": "v. 跳（过去式）| 편승해",
+     "bandwagon": "n. 乐队花车（jump on the bandwagon 跟风）| 유행에",
+     "started": "v. 开始（过去式）| 시작했다",
+     "selling": "v. 卖（动名词）| 팔기",
+     "plant-based": "adj. 植物性的 | 식물성",
+     "burgers": "n. 汉堡（复数）| 버거"
+    },
+    "kg": {
+     "많은": "多的",
+     "회사가": "公司 + 가",
+     "유행에": "流行 + 에",
+     "편승해": "便乘 + 해",
+     "식물성": "植物性",
+     "버거를": "汉堡 + 를",
+     "팔기": "팔다 + 기",
+     "시작했다": "开始 + 했다"
+    },
+    "gram": [
+     {
+      "t": "jump on the bandwagon",
+      "d": "jump/climb on the bandwagon = 赶潮流、随大流。",
+      "ex": [
+       {
+        "en": "Everyone is jumping on the AI bandwagon.",
+        "zh": "人人都在赶 AI 的潮流。",
+        "ko": "모두가 AI 유행에 편승하고 있다."
+       },
+       {
+        "en": "He's been on the wagon for a year.",
+        "zh": "他已戒酒一年。",
+        "ko": "그는 1년째 술을 끊었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_sijak",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Horses pulled the wagon.",
+    "src": "",
+    "zh": "马拉着车。",
+    "ko": "말들이 짐마차를 끌었다.",
+    "g": {
+     "horses": "n. 马（复数）| 말들",
+     "pulled": "v. 拉（过去式）| 끌었다",
+     "wagon": "n. 马车 | 짐마차"
+    },
+    "kg": {
+     "말들이": "马们 + 이",
+     "짐마차를": "货马车 + 를",
+     "끌었다": "끌다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "jump on the bandwagon",
+    "zh": "跟风",
+    "ko": "유행에 편승하다"
+   },
+   {
+    "en": "station wagon",
+    "zh": "旅行车",
+    "ko": "스테이션 왜건"
+   }
+  ]
+ },
+ {
+  "w": "carriage",
+  "ipa": "/ˈkærɪdʒ/",
+  "pos": "n.",
+  "zh": "马车；（英）火车车厢；运输；运费；仪态",
+  "ko": "마차；객차；운송；운송료；자세",
+  "kor": "gaekcha",
+  "mn": {
+   "r": "carry 运送 + -age",
+   "d": "horse-drawn carriage 马车；railway carriage 火车车厢；carriage paid 运费已付；baby carriage 婴儿车（美）；graceful carriage 优雅的仪态。",
+   "fam": [
+    "coach 车厢",
+    "transport 运输",
+    "posture 姿势"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The price includes carriage, so there are no extra delivery charges.",
+    "src": "雅思风格",
+    "zh": "价格包含运费，所以没有额外的送货费。",
+    "ko": "가격에 운송료가 포함되어 있어서 추가 배송비가 없다.",
+    "g": {
+     "price": "n. 价格 | 가격",
+     "includes": "v. 包含 | 포함되어 있어서",
+     "carriage": "n. 运费 | 운송료",
+     "extra": "adj. 额外的 | 추가",
+     "delivery": "n. 送货 | 배송",
+     "charges": "n. 费用（复数）| 비"
+    },
+    "kg": {
+     "가격에": "价格 + 에",
+     "운송료가": "运送料 + 가",
+     "포함되어": "包含 + 되어",
+     "있어서": "있다 + 어서",
+     "추가": "追加",
+     "배송비가": "配送费 + 가",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "charge 名词",
+      "d": "charge = 费用（服务费）：delivery charge 送货费；free of charge 免费。",
+      "ex": [
+       {
+        "en": "Entry is free of charge.",
+        "zh": "免费入场。",
+        "ko": "입장은 무료다."
+       },
+       {
+        "en": "There is a small charge for parking.",
+        "zh": "停车要收少量费用。",
+        "ko": "주차에는 소액의 요금이 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "eoseo",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The quiet carriage is at the front.",
+    "src": "",
+    "zh": "安静车厢在前面。",
+    "ko": "정숙 객차는 앞쪽에 있다.",
+    "g": {
+     "quiet": "adj. 安静的 | 정숙",
+     "carriage": "n. 车厢 | 객차",
+     "front": "n. 前面 | 앞쪽"
+    },
+    "kg": {
+     "정숙": "静肃",
+     "객차는": "客车 + 는",
+     "앞쪽에": "前边 + 에",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "horse-drawn carriage",
+    "zh": "马车",
+    "ko": "마차"
+   },
+   {
+    "en": "railway carriage",
+    "zh": "火车车厢",
+    "ko": "객차"
+   }
+  ]
+ },
+ {
+  "w": "tractor",
+  "ipa": "/ˈtræktə(r)/",
+  "pos": "n.",
+  "zh": "拖拉机；牵引车",
+  "ko": "트랙터；견인차",
+  "kor": "teuraekteo",
+  "mn": {
+   "r": "拉丁语 trahere“拉”（attract、distract 同源）",
+   "d": "drive a tractor 开拖拉机；tractor-trailer 半挂车（美）。tract 拉、引：attract 吸引、extract 提取、contract 合同。",
+   "fam": [
+    "plough 犁",
+    "bulldozer 推土机",
+    "machinery 机械"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The introduction of tractors greatly reduced the number of workers needed on farms.",
+    "src": "雅思风格",
+    "zh": "拖拉机的引入大大减少了农场所需的劳动力。",
+    "ko": "트랙터의 도입으로 농장에 필요한 일손이 크게 줄었다.",
+    "g": {
+     "introduction": "n. 引入 | 도입",
+     "tractors": "n. 拖拉机（复数）| 트랙터",
+     "greatly": "adv. 大大地 | 크게",
+     "reduced": "v. 减少（过去式）| 줄었다",
+     "number": "n. 数量 | ~",
+     "workers": "n. 工人（复数）| 일손",
+     "needed": "v. 需要（过去分词）| 필요한",
+     "farms": "n. 农场（复数）| 농장"
+    },
+    "kg": {
+     "트랙터의": "拖拉机 + 의",
+     "도입으로": "导入 + 으로",
+     "농장에": "农场 + 에",
+     "필요한": "必要的",
+     "일손이": "人手 + 이",
+     "크게": "大大地",
+     "줄었다": "줄다 过去式"
+    },
+    "gram": [
+     {
+      "t": "tract 词根",
+      "d": "tract = 拉：attract 吸引、distract 分心、extract 提取、subtract 减去。",
+      "ex": [
+       {
+        "en": "Don't distract me.",
+        "zh": "别让我分心。",
+        "ko": "방해하지 마."
+       },
+       {
+        "en": "Subtract 5 from 10.",
+        "zh": "10 减去 5。",
+        "ko": "10에서 5를 빼라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The farmer drove his tractor to the field.",
+    "src": "",
+    "zh": "农民开着拖拉机去了田里。",
+    "ko": "농부는 트랙터를 몰고 밭으로 갔다.",
+    "g": {
+     "farmer": "n. 农民 | 농부",
+     "drove": "v. 驾驶（drive 过去式）| 몰고",
+     "his": "pron. 他的 | ~",
+     "tractor": "n. 拖拉机 | 트랙터",
+     "field": "n. 田地 | 밭"
+    },
+    "kg": {
+     "농부는": "农夫 + 는",
+     "트랙터를": "拖拉机 + 를",
+     "몰고": "몰다 + 고",
+     "밭으로": "田 + 으로",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "drive a tractor",
+    "zh": "开拖拉机",
+    "ko": "트랙터를 몰다"
+   }
+  ]
+ }
+]
