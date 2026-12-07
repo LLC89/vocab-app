@@ -1,0 +1,2899 @@
+[
+ {
+  "w": "shake",
+  "ipa": "/ʃeɪk/",
+  "pos": "v./n.",
+  "zh": "摇动；抖动；颤抖；动摇；使震惊；摇动；奶昔",
+  "ko": "흔들다；떨다；흔들리다；충격을 주다；흔들기；셰이크",
+  "kor": "heundeulda",
+  "mn": {
+   "r": "古英语 sceacan",
+   "d": "过去式 shook，过去分词 shaken。shake hands 握手；shake one's head 摇头；shake off 摆脱；be shaken by 被……震惊；milkshake 奶昔；shaky 颤抖的、不稳的。",
+   "fam": [
+    "tremble 颤抖",
+    "shock 震惊",
+    "steady 稳住"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The scandal has shaken public confidence in the government.",
+    "src": "雅思风格",
+    "zh": "这起丑闻动摇了公众对政府的信心。",
+    "ko": "그 스캔들은 정부에 대한 대중의 신뢰를 흔들어 놓았다.",
+    "g": {
+     "scandal": "n. 丑闻 | 스캔들은",
+     "shaken": "v. 动摇（shake 过去分词）| 흔들어 놓았다",
+     "public": "adj. 公众的 | 대중의",
+     "confidence": "n. 信心 | 신뢰를",
+     "government": "n. 政府 | 정부에"
+    },
+    "kg": {
+     "그": "那个",
+     "스캔들은": "丑闻 + 은",
+     "정부에": "政府 + 에",
+     "대한": "对于的",
+     "대중의": "大众 + 의",
+     "신뢰를": "信赖 + 를",
+     "흔들어": "摇 + 어",
+     "놓았다": "放下了"
+    },
+    "gram": [
+     {
+      "t": "shake off",
+      "d": "shake off sth/sb = 摆脱（疾病、坏名声、跟踪者）。",
+      "ex": [
+       {
+        "en": "I can't shake off this cold.",
+        "zh": "我这感冒老好不了。",
+        "ko": "감기가 떨어지지 않는다."
+       },
+       {
+        "en": "They shook hands and smiled.",
+        "zh": "他们握手微笑。",
+        "ko": "그들은 악수하며 웃었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "eo_nota",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Shake well before use.",
+    "src": "",
+    "zh": "使用前摇匀。",
+    "ko": "사용 전에 잘 흔드세요.",
+    "g": {
+     "shake": "v. 摇 | 흔드세요",
+     "well": "adv. 充分地 | 잘",
+     "use": "n. 使用 | 사용"
+    },
+    "kg": {
+     "사용": "使用",
+     "전에": "前 + 에",
+     "잘": "好好",
+     "흔드세요": "请摇"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "shake hands",
+    "zh": "握手",
+    "ko": "악수하다"
+   },
+   {
+    "en": "shake off",
+    "zh": "摆脱",
+    "ko": "떨쳐 내다"
+   }
+  ]
+ },
+ {
+  "w": "act",
+  "ipa": "/ækt/",
+  "pos": "v./n.",
+  "zh": "行动；表现；扮演；起作用；行为；法案；（戏剧）一幕；装样子",
+  "ko": "행동하다；연기하다；작용하다；행위；법령；（연극）막；가식",
+  "kor": "haengdong",
+  "mn": {
+   "r": "拉丁语 agere“做”（actum 所做之事）",
+   "d": "act quickly 迅速行动；act as 充当；act on 根据……行事；作用于；act of kindness 善举；pass an act 通过法案；put on an act 装模作样；catch sb in the act 当场抓住。",
+   "fam": [
+    "behave 表现",
+    "perform 表演",
+    "deed 行为"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Governments must act now to prevent the worst effects of climate change.",
+    "src": "雅思风格",
+    "zh": "各国政府必须立即行动，防止气候变化最严重的后果。",
+    "ko": "각국 정부는 기후 변화의 최악의 영향을 막기 위해 지금 행동해야 한다.",
+    "g": {
+     "governments": "n. 政府（复数）| 각국 정부는",
+     "must": "aux. 必须 | ~야 한다",
+     "act": "v. 行动 | 행동해야",
+     "now": "adv. 现在 | 지금",
+     "prevent": "v. 防止 | 막기",
+     "worst": "adj. 最坏的 | 최악의",
+     "effects": "n. 影响（复数）| 영향을",
+     "climate": "n. 气候 | 기후",
+     "change": "n. 变化 | 변화의"
+    },
+    "kg": {
+     "각국": "各国",
+     "정부는": "政府 + 는",
+     "기후": "气候",
+     "변화의": "变化 + 의",
+     "최악의": "最恶 + 의",
+     "영향을": "影响 + 을",
+     "막기": "阻止 + 기",
+     "위해": "为了",
+     "지금": "现在",
+     "행동해야": "行动 + 해야",
+     "한다": "必须"
+    },
+    "gram": [
+     {
+      "t": "act as",
+      "d": "act as sth = 充当、担任……",
+      "ex": [
+       {
+        "en": "She acted as interpreter during the meeting.",
+        "zh": "会议期间她担任翻译。",
+        "ko": "그녀는 회의 동안 통역을 맡았다."
+       },
+       {
+        "en": "He's not really upset — it's just an act.",
+        "zh": "他没真生气，只是装的。",
+        "ko": "그는 정말 화난 게 아니라 연기하는 거야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Stop acting like a child.",
+    "src": "",
+    "zh": "别像个孩子似的。",
+    "ko": "애처럼 굴지 마.",
+    "g": {
+     "stop": "v. 停止 | ~지 마",
+     "acting": "v. 表现（动名词）| 굴지",
+     "child": "n. 孩子 | 애처럼"
+    },
+    "kg": {
+     "애처럼": "孩子 + 처럼",
+     "굴지": "表现 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "ji_whether",
+     "cheoreom"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "act as",
+    "zh": "充当",
+    "ko": "~역할을 하다"
+   },
+   {
+    "en": "act of kindness",
+    "zh": "善举",
+    "ko": "선행"
+   }
+  ]
+ },
+ {
+  "w": "behave",
+  "ipa": "/bɪˈheɪv/",
+  "pos": "v.",
+  "zh": "表现；举止；守规矩；（机器等）运转；（物质）起作用",
+  "ko": "행동하다；처신하다；예의 바르게 굴다；작동하다",
+  "kor": "cheosin",
+  "mn": {
+   "r": "be- + have（holding oneself）",
+   "d": "behave well/badly 表现好/差；behave yourself! 规矩点！；well-behaved 行为端正的；behaviour 行为；behavioural 行为的。",
+   "fam": [
+    "act 行动",
+    "conduct oneself 表现",
+    "misbehave 行为不端"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children tend to behave better when they know what is expected of them.",
+    "src": "雅思风格",
+    "zh": "孩子们知道对自己的期望时往往表现更好。",
+    "ko": "아이들은 자신에게 무엇이 기대되는지 알 때 더 바르게 행동하는 경향이 있다.",
+    "g": {
+     "children": "n. 孩子（复数）| 아이들은",
+     "tend": "v. 往往 | 경향이 있다",
+     "behave": "v. 表现 | 행동하는",
+     "better": "adv. 更好地 | 더 바르게",
+     "know": "v. 知道 | 알 때",
+     "expected": "v. 期望（过去分词）| 기대되는지"
+    },
+    "kg": {
+     "아이들은": "孩子们 + 은",
+     "자신에게": "自身 + 에게",
+     "무엇이": "什么 + 이",
+     "기대되는지": "期待 + 되는지",
+     "알": "知道 + ㄹ",
+     "때": "时",
+     "더": "更",
+     "바르게": "端正地",
+     "행동하는": "行动 + 하는",
+     "경향이": "倾向 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "behave oneself",
+      "d": "behave (yourself)! = 规矩点！（对孩子说）",
+      "ex": [
+       {
+        "en": "Behave yourself at Grandma's house.",
+        "zh": "在奶奶家要守规矩。",
+        "ko": "할머니 댁에서 얌전히 굴어라."
+       },
+       {
+        "en": "Metals behave differently when heated.",
+        "zh": "金属受热时性质不同。",
+        "ko": "금속은 가열되면 다르게 반응한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "ji_whether",
+     "gyeonghyang",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Please behave.",
+    "src": "",
+    "zh": "请守规矩。",
+    "ko": "얌전히 있어.",
+    "g": {
+     "behave": "v. 守规矩 | 얌전히 있어"
+    },
+    "kg": {
+     "얌전히": "乖乖地",
+     "있어": "待着"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "behave yourself",
+    "zh": "规矩点",
+    "ko": "얌전히 굴어"
+   },
+   {
+    "en": "well-behaved",
+    "zh": "行为端正的",
+    "ko": "예의 바른"
+   }
+  ]
+ },
+ {
+  "w": "deed",
+  "ipa": "/diːd/",
+  "pos": "n.",
+  "zh": "行为；事迹；功绩；契据",
+  "ko": "행위；행동；업적；증서",
+  "kor": "haengwi",
+  "mn": {
+   "r": "古英语 dǣd（do 同源）",
+   "d": "good deed 善行；do a good deed 做好事；brave deeds 英勇事迹；title deeds 地契/房契；in word and deed 言行上。",
+   "fam": [
+    "act 行为",
+    "feat 功绩",
+    "word 言语"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Small good deeds, like helping a neighbour, can make a big difference.",
+    "src": "雅思风格",
+    "zh": "帮邻居这样的小善举能产生很大影响。",
+    "ko": "이웃을 돕는 것 같은 작은 선행이 큰 변화를 만들 수 있다.",
+    "g": {
+     "small": "adj. 小的 | 작은",
+     "good": "adj. 好的 | 선",
+     "deeds": "n. 行为（复数）| 행이",
+     "like": "prep. 像 | 같은",
+     "helping": "v. 帮助（动名词）| 돕는",
+     "neighbour": "n. 邻居 | 이웃을",
+     "make": "v. 造成 | 만들",
+     "big": "adj. 大的 | 큰",
+     "difference": "n. 差别 | 변화를"
+    },
+    "kg": {
+     "이웃을": "邻居 + 을",
+     "돕는": "帮助的",
+     "것": "事",
+     "같은": "一样的",
+     "작은": "小的",
+     "선행이": "善行 + 이",
+     "큰": "大的",
+     "변화를": "变化 + 를",
+     "만들": "造成 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "make a difference",
+      "d": "make a (big) difference = 产生（很大）影响、起作用。",
+      "ex": [
+       {
+        "en": "Your support made a real difference.",
+        "zh": "你的支持真的很有帮助。",
+        "ko": "당신의 지원이 정말 큰 힘이 되었다."
+       },
+       {
+        "en": "Keep the title deeds somewhere safe.",
+        "zh": "把房契放在安全的地方。",
+        "ko": "부동산 권리증은 안전한 곳에 보관하세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "geot_gatda",
+     "p_subj",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "That was a kind deed.",
+    "src": "",
+    "zh": "那是件善举。",
+    "ko": "그건 친절한 행동이었다.",
+    "g": {
+     "kind": "adj. 善良的 | 친절한",
+     "deed": "n. 行为 | 행동이었다"
+    },
+    "kg": {
+     "그건": "那个 + 은",
+     "친절한": "亲切的",
+     "행동이었다": "行动 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "good deed",
+    "zh": "善行",
+    "ko": "선행"
+   },
+   {
+    "en": "title deeds",
+    "zh": "房契地契",
+    "ko": "권리 증서"
+   }
+  ]
+ },
+ {
+  "w": "accustom",
+  "ipa": "/əˈkʌstəm/",
+  "pos": "v.",
+  "zh": "使习惯于",
+  "ko": "익숙하게 하다；길들이다",
+  "kor": "iksukhada",
+  "mn": {
+   "r": "ac- + custom 习惯",
+   "d": "be/get accustomed to (doing) sth 习惯于（做）某事（to 为介词）；accustom oneself to 使自己习惯；= be/get used to。",
+   "fam": [
+    "adapt 适应",
+    "familiarise 使熟悉",
+    "estrange 使疏远"
+   ]
+  },
+  "ex": [
+   {
+    "en": "It took me a few weeks to get accustomed to the cold, wet weather.",
+    "src": "雅思风格",
+    "zh": "我花了几周才习惯这种又冷又湿的天气。",
+    "ko": "춥고 습한 날씨에 익숙해지는 데 몇 주가 걸렸다.",
+    "g": {
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "few": "det. 几个 | 몇",
+     "weeks": "n. 周（复数）| 주가",
+     "get": "v. 变得 | 익숙해지는",
+     "accustomed": "adj. 习惯的 | 익숙해지는",
+     "cold": "adj. 冷的 | 춥고",
+     "wet": "adj. 湿的 | 습한",
+     "weather": "n. 天气 | 날씨에"
+    },
+    "kg": {
+     "춥고": "冷 + 고",
+     "습한": "湿的",
+     "날씨에": "天气 + 에",
+     "익숙해지는": "熟悉起来的",
+     "데": "方面",
+     "몇": "几",
+     "주가": "周 + 가",
+     "걸렸다": "花了"
+    },
+    "gram": [
+     {
+      "t": "be accustomed to doing",
+      "d": "be/get accustomed to + doing（to 是介词，不接动词原形）。",
+      "ex": [
+       {
+        "en": "She is accustomed to working late.",
+        "zh": "她习惯工作到很晚。",
+        "ko": "그녀는 늦게까지 일하는 데 익숙하다."
+       },
+       {
+        "en": "Her eyes slowly grew accustomed to the dark.",
+        "zh": "她的眼睛慢慢适应了黑暗。",
+        "ko": "그녀의 눈이 서서히 어둠에 익숙해졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "go",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I'm not accustomed to this.",
+    "src": "",
+    "zh": "我不习惯这个。",
+    "ko": "나는 이런 데 익숙하지 않다.",
+    "g": {
+     "accustomed": "adj. 习惯的 | 익숙하지"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "이런": "这样的",
+     "데": "方面",
+     "익숙하지": "熟悉 + 하지",
+     "않다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "neun_de_space",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "get accustomed to",
+    "zh": "习惯于",
+    "ko": "~에 익숙해지다"
+   }
+  ]
+ },
+ {
+  "w": "react",
+  "ipa": "/riˈækt/",
+  "pos": "v.",
+  "zh": "反应；作出反应；起化学反应；（react against）反抗",
+  "ko": "반응하다；（화학）반응하다；반발하다",
+  "kor": "baneung",
+  "mn": {
+   "r": "re- 回 + act 作用",
+   "d": "react to 对……作出反应；react with 与……发生化学反应；react against 反对、反抗；reaction 反应；reactive 反应的。",
+   "fam": [
+    "respond 回应",
+    "reply 回复",
+    "ignore 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "How did your parents react when you told them you were moving abroad?",
+    "src": "雅思风格",
+    "zh": "你告诉父母要出国时，他们是什么反应？",
+    "ko": "해외로 이사한다고 말했을 때 부모님은 어떻게 반응하셨어?",
+    "g": {
+     "react": "v. 反应 | 반응하셨어",
+     "parents": "n. 父母 | 부모님은",
+     "told": "v. 告诉（tell 过去式）| 말했을 때",
+     "moving": "v. 搬迁（现在分词）| 이사한다고",
+     "abroad": "adv. 到国外 | 해외로"
+    },
+    "kg": {
+     "해외로": "海外 + 로",
+     "이사한다고": "移徙 + 한다고",
+     "말했을": "说 + 했을",
+     "때": "时",
+     "부모님은": "父母 + 님은",
+     "어떻게": "怎样",
+     "반응하셨어": "反应（敬语）+ 었어"
+    },
+    "gram": [
+     {
+      "t": "react to / react with",
+      "d": "react to sth = 对……作出反应；react with sth = 与……发生化学反应。",
+      "ex": [
+       {
+        "en": "Iron reacts with oxygen to form rust.",
+        "zh": "铁与氧反应生成锈。",
+        "ko": "철은 산소와 반응해 녹이 생긴다."
+       },
+       {
+        "en": "She reacted calmly to the news.",
+        "zh": "她对这个消息反应平静。",
+        "ko": "그녀는 그 소식에 침착하게 반응했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "dago",
+     "si",
+     "past"
+    ]
+   },
+   {
+    "en": "Don't overreact.",
+    "src": "",
+    "zh": "别反应过度。",
+    "ko": "과민 반응하지 마.",
+    "g": {
+     "overreact": "v. 反应过度 | 과민 반응하지"
+    },
+    "kg": {
+     "과민": "过敏",
+     "반응하지": "反应 + 하지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "react to",
+    "zh": "对……作出反应",
+    "ko": "~에 반응하다"
+   },
+   {
+    "en": "react with",
+    "zh": "与……反应",
+    "ko": "~와 반응하다"
+   }
+  ]
+ },
+ {
+  "w": "respond",
+  "ipa": "/rɪˈspɒnd/",
+  "pos": "v.",
+  "zh": "回答；回应；作出反应；（对治疗）有反应",
+  "ko": "대답하다；응답하다；반응하다；（치료에）반응을 보이다",
+  "kor": "eungdap",
+  "mn": {
+   "r": "拉丁语 re- 回 + spondere 承诺",
+   "d": "respond to 回应；respond to treatment 对治疗有反应；respond quickly 迅速回应；response 回应；responsive 反应灵敏的；respondent 调查对象。",
+   "fam": [
+    "reply 回复",
+    "react 反应",
+    "ignore 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The patient is responding well to the new treatment.",
+    "src": "雅思风格",
+    "zh": "病人对新疗法反应良好。",
+    "ko": "환자는 새로운 치료에 잘 반응하고 있다.",
+    "g": {
+     "patient": "n. 病人 | 환자는",
+     "responding": "v. 反应（现在分词）| 반응하고",
+     "well": "adv. 良好地 | 잘",
+     "new": "adj. 新的 | 새로운",
+     "treatment": "n. 治疗 | 치료에"
+    },
+    "kg": {
+     "환자는": "患者 + 는",
+     "새로운": "新的",
+     "치료에": "治疗 + 에",
+     "잘": "好",
+     "반응하고": "反应 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "respondent",
+      "d": "respondent = （调查的）答卷人、受访者；IELTS 图表题常见。",
+      "ex": [
+       {
+        "en": "60% of respondents said they exercise weekly.",
+        "zh": "60% 的受访者说他们每周锻炼。",
+        "ko": "응답자의 60%가 매주 운동한다고 답했다."
+       },
+       {
+        "en": "Please respond by Friday.",
+        "zh": "请在周五前回复。",
+        "ko": "금요일까지 회신해 주세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "She didn't respond.",
+    "src": "",
+    "zh": "她没回应。",
+    "ko": "그녀는 대답하지 않았다.",
+    "g": {
+     "respond": "v. 回应 | 대답하지"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "대답하지": "对答 + 하지",
+     "않았다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "respond to",
+    "zh": "回应",
+    "ko": "~에 응답하다"
+   },
+   {
+    "en": "respond to treatment",
+    "zh": "对治疗有反应",
+    "ko": "치료에 반응하다"
+   }
+  ]
+ },
+ {
+  "w": "reflect",
+  "ipa": "/rɪˈflekt/",
+  "pos": "v.",
+  "zh": "反射；映出；反映；体现；思考；反省",
+  "ko": "반사하다；비추다；반영하다；숙고하다；되돌아보다",
+  "kor": "banyeong",
+  "mn": {
+   "r": "拉丁语 re- 回 + flectere 弯曲",
+   "d": "reflect on 反思；be reflected in 反映在……中；reflect badly on 对……有坏影响；reflection 倒影、反映、反思；reflective 反光的、沉思的。",
+   "fam": [
+    "mirror 反映",
+    "consider 思考",
+    "absorb 吸收"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Take a moment to reflect on what you have learned this term.",
+    "src": "雅思风格",
+    "zh": "花点时间反思一下这学期学到了什么。",
+    "ko": "이번 학기에 배운 것을 잠시 되돌아보는 시간을 가져라.",
+    "g": {
+     "take": "v. 花 | 가져라",
+     "moment": "n. 片刻 | 잠시",
+     "reflect": "v. 反思 | 되돌아보는",
+     "learned": "v. 学（过去分词）| 배운",
+     "term": "n. 学期 | 학기에"
+    },
+    "kg": {
+     "이번": "这次",
+     "학기에": "学期 + 에",
+     "배운": "学过的",
+     "것을": "东西 + 을",
+     "잠시": "暂时",
+     "되돌아보는": "回顾的",
+     "시간을": "时间 + 을",
+     "가져라": "拥有吧"
+    },
+    "gram": [
+     {
+      "t": "be reflected in",
+      "d": "be reflected in sth = 反映在……中。",
+      "ex": [
+       {
+        "en": "Her hard work is reflected in her grades.",
+        "zh": "她的努力体现在成绩上。",
+        "ko": "그녀의 노력은 성적에 반영되어 있다."
+       },
+       {
+        "en": "The lake reflected the mountains.",
+        "zh": "湖面倒映着群山。",
+        "ko": "호수에 산이 비쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_obj",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Let me reflect on it.",
+    "src": "",
+    "zh": "让我想一想。",
+    "ko": "좀 생각해 볼게.",
+    "g": {
+     "let": "v. 让 | ~ㄹ게",
+     "reflect": "v. 思考 | 생각해 볼게"
+    },
+    "kg": {
+     "좀": "稍微",
+     "생각해": "思考 + 해",
+     "볼게": "看看"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reflect on",
+    "zh": "反思",
+    "ko": "~을 되돌아보다"
+   },
+   {
+    "en": "be reflected in",
+    "zh": "反映在",
+    "ko": "~에 반영되다"
+   }
+  ]
+ },
+ {
+  "w": "adopt",
+  "ipa": "/əˈdɒpt/",
+  "pos": "v.",
+  "zh": "采用；采纳；收养；领养；正式通过",
+  "ko": "채택하다；받아들이다；입양하다；정식 승인하다",
+  "kor": "chaetaek",
+  "mn": {
+   "r": "拉丁语 ad- + optare 选择",
+   "d": "adopt a policy 采取政策；adopt a child 收养孩子；adopt an approach 采用方法；adopted son 养子；adoption 采纳、收养；adoptive parents 养父母。注意 adapt 适应。",
+   "fam": [
+    "take up 采用",
+    "embrace 接受",
+    "reject 拒绝"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many schools have adopted a more practical approach to teaching science.",
+    "src": "雅思风格",
+    "zh": "许多学校在科学教学上采用了更注重实践的方法。",
+    "ko": "많은 학교가 과학 교육에 더 실용적인 방식을 채택했다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "schools": "n. 学校（复数）| 학교가",
+     "adopted": "v. 采用（过去分词）| 채택했다",
+     "practical": "adj. 实践的 | 실용적인",
+     "approach": "n. 方法 | 방식을",
+     "teaching": "n. 教学 | 교육에",
+     "science": "n. 科学 | 과학"
+    },
+    "kg": {
+     "많은": "多的",
+     "학교가": "学校 + 가",
+     "과학": "科学",
+     "교육에": "教育 + 에",
+     "더": "更",
+     "실용적인": "实用的",
+     "방식을": "方式 + 을",
+     "채택했다": "采择 + 했다"
+    },
+    "gram": [
+     {
+      "t": "adopt vs adapt",
+      "d": "adopt 采用、收养；adapt 适应、改编——仅一字母之差。",
+      "ex": [
+       {
+        "en": "Animals adapt to their environment.",
+        "zh": "动物适应环境。",
+        "ko": "동물은 환경에 적응한다."
+       },
+       {
+        "en": "They adopted a baby girl.",
+        "zh": "他们收养了一个女婴。",
+        "ko": "그들은 여자아이를 입양했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We adopted a dog.",
+    "src": "",
+    "zh": "我们领养了一只狗。",
+    "ko": "우리는 개를 입양했다.",
+    "g": {
+     "adopted": "v. 领养（过去式）| 입양했다",
+     "dog": "n. 狗 | 개를"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "개를": "狗 + 를",
+     "입양했다": "入养 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "adopt a policy",
+    "zh": "采取政策",
+    "ko": "정책을 채택하다"
+   },
+   {
+    "en": "adopt a child",
+    "zh": "收养孩子",
+    "ko": "아이를 입양하다"
+   }
+  ]
+ },
+ {
+  "w": "nourish",
+  "ipa": "/ˈnʌrɪʃ/",
+  "pos": "v.",
+  "zh": "滋养；养育；给……营养；培育；怀有（情感）",
+  "ko": "영양분을 주다；기르다；육성하다；（감정을）품다",
+  "kor": "yeongyang",
+  "mn": {
+   "r": "拉丁语 nutrire“哺育”（nurse, nutrition 同源）",
+   "d": "well-nourished 营养良好的；malnourished 营养不良的；nourishing food 有营养的食物；nourishment 营养；nourish hope 怀有希望。",
+   "fam": [
+    "feed 喂养",
+    "sustain 维持",
+    "starve 使挨饿"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A balanced diet nourishes both the body and the brain.",
+    "src": "雅思风格",
+    "zh": "均衡的饮食滋养身体和大脑。",
+    "ko": "균형 잡힌 식단은 몸과 뇌 모두에 영양을 공급한다.",
+    "g": {
+     "balanced": "adj. 均衡的 | 균형 잡힌",
+     "diet": "n. 饮食 | 식단은",
+     "nourishes": "v. 滋养 | 영양을 공급한다",
+     "both": "det. 两者都 | 모두에",
+     "body": "n. 身体 | 몸과",
+     "brain": "n. 大脑 | 뇌"
+    },
+    "kg": {
+     "균형": "均衡",
+     "잡힌": "保持的",
+     "식단은": "食单 + 은",
+     "몸과": "身体 + 과",
+     "뇌": "脑",
+     "모두에": "都 + 에",
+     "영양을": "营养 + 을",
+     "공급한다": "供给 + 한다"
+    },
+    "gram": [
+     {
+      "t": "malnourished",
+      "d": "malnourished = 营养不良的（mal- 表“坏”）。",
+      "ex": [
+       {
+        "en": "Millions of children are malnourished.",
+        "zh": "数百万儿童营养不良。",
+        "ko": "수백만 명의 아이들이 영양실조 상태다."
+       },
+       {
+        "en": "Good books nourish the mind.",
+        "zh": "好书滋养心灵。",
+        "ko": "좋은 책은 마음의 양식이 된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "This soup is very nourishing.",
+    "src": "",
+    "zh": "这汤很有营养。",
+    "ko": "이 수프는 영양가가 높다.",
+    "g": {
+     "soup": "n. 汤 | 수프는",
+     "nourishing": "adj. 有营养的 | 영양가가 높다"
+    },
+    "kg": {
+     "이": "这",
+     "수프는": "汤 + 는",
+     "영양가가": "营养价 + 가",
+     "높다": "高"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "nourishing food",
+    "zh": "有营养的食物",
+    "ko": "영양가 있는 음식"
+   },
+   {
+    "en": "well-nourished",
+    "zh": "营养良好的",
+    "ko": "영양 상태가 좋은"
+   }
+  ]
+ },
+ {
+  "w": "mow",
+  "ipa": "/məʊ/",
+  "pos": "v.",
+  "zh": "割（草）；修剪（草坪）；（mow down）大量杀死",
+  "ko": "（풀을）베다；（잔디를）깎다；대량 살상하다",
+  "kor": "kkakda",
+  "mn": {
+   "r": "古英语 māwan",
+   "d": "过去分词 mowed/mown。mow the lawn 修剪草坪；lawnmower 割草机；mow down 扫射、撞倒一片。",
+   "fam": [
+    "cut 割",
+    "trim 修剪",
+    "plant 种植"
+   ]
+  },
+  "ex": [
+   {
+    "en": "My weekend job as a teenager was mowing the neighbours' lawns.",
+    "src": "雅思风格",
+    "zh": "我十几岁时的周末工作是给邻居修剪草坪。",
+    "ko": "십 대 시절 내 주말 아르바이트는 이웃집 잔디를 깎는 일이었다.",
+    "g": {
+     "weekend": "n. 周末 | 주말",
+     "job": "n. 工作 | 아르바이트는",
+     "teenager": "n. 青少年 | 십 대 시절",
+     "mowing": "v. 修剪（动名词）| 깎는",
+     "neighbours'": "n. 邻居们的 | 이웃집",
+     "lawns": "n. 草坪（复数）| 잔디를"
+    },
+    "kg": {
+     "십": "十",
+     "대": "代",
+     "시절": "时节",
+     "내": "我的",
+     "주말": "周末",
+     "아르바이트는": "打工 + 는",
+     "이웃집": "邻居家",
+     "잔디를": "草坪 + 를",
+     "깎는": "剪的",
+     "일이었다": "事 + 이었다"
+    },
+    "gram": [
+     {
+      "t": "mow down",
+      "d": "mow sb down = （用枪、车）成片杀死/撞倒。",
+      "ex": [
+       {
+        "en": "Soldiers were mown down by machine guns.",
+        "zh": "士兵被机枪成片扫倒。",
+        "ko": "병사들이 기관총에 쓰러졌다."
+       },
+       {
+        "en": "The grass needs mowing.",
+        "zh": "草该割了。",
+        "ko": "잔디를 깎아야 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Can you mow the lawn?",
+    "src": "",
+    "zh": "你能修剪一下草坪吗？",
+    "ko": "잔디 좀 깎아 줄래?",
+    "g": {
+     "mow": "v. 修剪 | 깎아",
+     "lawn": "n. 草坪 | 잔디"
+    },
+    "kg": {
+     "잔디": "草坪",
+     "좀": "稍微",
+     "깎아": "剪 + 아",
+     "줄래": "愿意吗"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "lae"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "mow the lawn",
+    "zh": "修剪草坪",
+    "ko": "잔디를 깎다"
+   }
+  ]
+ },
+ {
+  "w": "support",
+  "ipa": "/səˈpɔːt/",
+  "pos": "v./n.",
+  "zh": "支持；支撑；扶持；供养；证实；支持；支撑物；帮助",
+  "ko": "지지하다；떠받치다；부양하다；뒷받침하다；지지；지원；버팀대",
+  "kor": "jiji",
+  "mn": {
+   "r": "拉丁语 sub- 下 + portare 搬运",
+   "d": "support a family 养家；support a team 支持某队；support a claim 证实说法；financial support 经济支持；in support of 支持；supportive 支持的；supporter 支持者。",
+   "fam": [
+    "back 支持",
+    "maintain 供养",
+    "oppose 反对"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is little evidence to support the claim that the product helps weight loss.",
+    "src": "雅思风格",
+    "zh": "几乎没有证据支持该产品有助于减肥的说法。",
+    "ko": "그 제품이 체중 감량에 도움이 된다는 주장을 뒷받침할 증거는 거의 없다.",
+    "g": {
+     "little": "det. 几乎没有 | 거의 없다",
+     "evidence": "n. 证据 | 증거는",
+     "support": "v. 证实 | 뒷받침할",
+     "claim": "n. 说法 | 주장을",
+     "product": "n. 产品 | 제품이",
+     "helps": "v. 有助于 | 도움이 된다는",
+     "weight": "n. 体重 | 체중",
+     "loss": "n. 减少 | 감량에"
+    },
+    "kg": {
+     "그": "那个",
+     "제품이": "制品 + 이",
+     "체중": "体重",
+     "감량에": "减量 + 에",
+     "도움이": "帮助 + 이",
+     "된다는": "成为的",
+     "주장을": "主张 + 을",
+     "뒷받침할": "支撑 + 할",
+     "증거는": "证据 + 는",
+     "거의": "几乎",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "in support of",
+      "d": "in support of sth/sb = 支持……",
+      "ex": [
+       {
+        "en": "Thousands marched in support of the workers.",
+        "zh": "数千人游行声援工人。",
+        "ko": "수천 명이 노동자들을 지지하며 행진했다."
+       },
+       {
+        "en": "He works two jobs to support his family.",
+        "zh": "他打两份工养家。",
+        "ko": "그는 가족을 부양하려고 두 가지 일을 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Thanks for your support.",
+    "src": "",
+    "zh": "谢谢你的支持。",
+    "ko": "응원해 줘서 고마워.",
+    "g": {
+     "thanks": "n. 感谢 | 고마워",
+     "support": "n. 支持 | 응원해"
+    },
+    "kg": {
+     "응원해": "应援 + 해",
+     "줘서": "给 + 서",
+     "고마워": "谢谢"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "financial support",
+    "zh": "经济支持",
+    "ko": "재정 지원"
+   },
+   {
+    "en": "in support of",
+    "zh": "支持",
+    "ko": "~을 지지하여"
+   }
+  ]
+ },
+ {
+  "w": "exhale",
+  "ipa": "/eksˈheɪl/",
+  "pos": "v.",
+  "zh": "呼气；呼出；散发",
+  "ko": "숨을 내쉬다；내뿜다；발산하다",
+  "kor": "naeswida",
+  "mn": {
+   "r": "拉丁语 ex- 出 + halare 呼吸",
+   "d": "inhale and exhale 吸气和呼气；exhale slowly 慢慢呼气；exhalation 呼气。反义 inhale 吸入。",
+   "fam": [
+    "breathe out 呼气",
+    "emit 散发",
+    "inhale 吸气"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Breathe in deeply through your nose, then exhale slowly through your mouth.",
+    "src": "雅思风格",
+    "zh": "用鼻子深吸一口气，然后用嘴慢慢呼出。",
+    "ko": "코로 깊게 숨을 들이마신 다음 입으로 천천히 내쉬세요.",
+    "g": {
+     "breathe": "v. 呼吸 | 들이마신",
+     "in": "adv. 向内（breathe in 吸气）| 들이",
+     "through": "prep. 通过 | ~로",
+     "your": "det. 你的 | ~",
+     "then": "adv. 然后 | 다음",
+     "deeply": "adv. 深深地 | 깊게",
+     "nose": "n. 鼻子 | 코로",
+     "exhale": "v. 呼气 | 내쉬세요",
+     "slowly": "adv. 慢慢地 | 천천히",
+     "mouth": "n. 嘴 | 입으로"
+    },
+    "kg": {
+     "코로": "鼻子 + 로",
+     "깊게": "深深地",
+     "숨을": "气息 + 을",
+     "들이마신": "吸入的",
+     "다음": "之后",
+     "입으로": "嘴 + 으로",
+     "천천히": "慢慢",
+     "내쉬세요": "请呼出"
+    },
+    "gram": [
+     {
+      "t": "inhale vs exhale",
+      "d": "in- 入 → inhale 吸入；ex- 出 → exhale 呼出。",
+      "ex": [
+       {
+        "en": "Don't inhale the fumes.",
+        "zh": "别吸入烟雾。",
+        "ko": "연기를 들이마시지 마세요."
+       },
+       {
+        "en": "Plants exhale oxygen.",
+        "zh": "植物释放氧气。",
+        "ko": "식물은 산소를 내뿜는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "seyo",
+     "p_obj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Exhale slowly.",
+    "src": "",
+    "zh": "慢慢呼气。",
+    "ko": "천천히 내쉬세요.",
+    "g": {
+     "exhale": "v. 呼气 | 내쉬세요",
+     "slowly": "adv. 慢慢地 | 천천히"
+    },
+    "kg": {
+     "천천히": "慢慢",
+     "내쉬세요": "请呼出"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "inhale and exhale",
+    "zh": "吸气和呼气",
+    "ko": "들이쉬고 내쉬다"
+   }
+  ]
+ },
+ {
+  "w": "intake",
+  "ipa": "/ˈɪnteɪk/",
+  "pos": "n.",
+  "zh": "摄入量；吸入；纳入人数；进气口",
+  "ko": "섭취량；흡입；입학·채용 인원；흡입구",
+  "kor": "seopchwi",
+  "mn": {
+   "r": "in 入 + take 取",
+   "d": "daily intake 每日摄入量；sugar/salt intake 糖/盐摄入量；calorie intake 卡路里摄入；student intake 招生人数；take in 吸收。",
+   "fam": [
+    "consumption 消耗",
+    "input 输入",
+    "output 输出"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Doctors advise reducing salt intake to lower the risk of high blood pressure.",
+    "src": "雅思风格",
+    "zh": "医生建议减少盐的摄入以降低高血压风险。",
+    "ko": "의사들은 고혈압 위험을 낮추기 위해 소금 섭취량을 줄이라고 권한다.",
+    "g": {
+     "doctors": "n. 医生（复数）| 의사들은",
+     "advise": "v. 建议 | 권한다",
+     "reducing": "v. 减少（动名词）| 줄이라고",
+     "salt": "n. 盐 | 소금",
+     "intake": "n. 摄入量 | 섭취량을",
+     "lower": "v. 降低 | 낮추기",
+     "risk": "n. 风险 | 위험을",
+     "high": "adj. 高的 | 고",
+     "blood": "n. 血 | 혈압",
+     "pressure": "n. 压力 | 혈압"
+    },
+    "kg": {
+     "의사들은": "医师们 + 은",
+     "고혈압": "高血压",
+     "위험을": "危险 + 을",
+     "낮추기": "降低 + 기",
+     "위해": "为了",
+     "소금": "盐",
+     "섭취량을": "摄取量 + 을",
+     "줄이라고": "减少 + 라고",
+     "권한다": "劝"
+    },
+    "gram": [
+     {
+      "t": "advise doing",
+      "d": "advise + doing / advise sb to do = 建议（做）……",
+      "ex": [
+       {
+        "en": "The doctor advised me to rest.",
+        "zh": "医生建议我休息。",
+        "ko": "의사는 나에게 쉬라고 권했다."
+       },
+       {
+        "en": "This year's student intake is the largest ever.",
+        "zh": "今年招生人数创历史新高。",
+        "ko": "올해 신입생 수는 역대 최대다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "dago",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Watch your sugar intake.",
+    "src": "",
+    "zh": "注意糖的摄入量。",
+    "ko": "당 섭취량에 주의하세요.",
+    "g": {
+     "watch": "v. 注意 | 주의하세요",
+     "sugar": "n. 糖 | 당",
+     "intake": "n. 摄入量 | 섭취량에"
+    },
+    "kg": {
+     "당": "糖",
+     "섭취량에": "摄取量 + 에",
+     "주의하세요": "注意 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "daily intake",
+    "zh": "每日摄入量",
+    "ko": "일일 섭취량"
+   },
+   {
+    "en": "calorie intake",
+    "zh": "卡路里摄入",
+    "ko": "칼로리 섭취"
+   }
+  ]
+ },
+ {
+  "w": "revive",
+  "ipa": "/rɪˈvaɪv/",
+  "pos": "v.",
+  "zh": "使苏醒；恢复；使复兴；重新流行；重新上演",
+  "ko": "소생시키다；회복시키다；부활시키다；다시 유행시키다；재공연하다",
+  "kor": "buhwal",
+  "mn": {
+   "r": "拉丁语 re- 再 + vivere 活",
+   "d": "revive the economy 振兴经济；revive interest in 重新激起对……的兴趣；revive a tradition 复兴传统；revival 复兴、复苏。",
+   "fam": [
+    "restore 恢复",
+    "renew 更新",
+    "kill 扼杀"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The festival aims to revive traditional crafts that are in danger of disappearing.",
+    "src": "雅思风格",
+    "zh": "这个节日旨在复兴濒临消失的传统手工艺。",
+    "ko": "그 축제는 사라질 위기에 처한 전통 공예를 되살리는 것을 목표로 한다.",
+    "g": {
+     "festival": "n. 节日 | 축제는",
+     "aims": "v. 旨在 | 목표로 한다",
+     "revive": "v. 复兴 | 되살리는",
+     "traditional": "adj. 传统的 | 전통",
+     "crafts": "n. 手工艺（复数）| 공예를",
+     "danger": "n. 危险 | 위기에",
+     "disappearing": "v. 消失（动名词）| 사라질"
+    },
+    "kg": {
+     "그": "那个",
+     "축제는": "祝祭 + 는",
+     "사라질": "消失 + ㄹ",
+     "위기에": "危机 + 에",
+     "처한": "处于的",
+     "전통": "传统",
+     "공예를": "工艺 + 를",
+     "되살리는": "复活的",
+     "것을": "事 + 을",
+     "목표로": "目标 + 로",
+     "한다": "做"
+    },
+    "gram": [
+     {
+      "t": "revival",
+      "d": "revival = 复兴、复苏；an economic revival 经济复苏。",
+      "ex": [
+       {
+        "en": "Vinyl records are enjoying a revival.",
+        "zh": "黑胶唱片正在复兴。",
+        "ko": "레코드판이 다시 인기를 끌고 있다."
+       },
+       {
+        "en": "Paramedics revived him at the scene.",
+        "zh": "急救人员在现场把他救醒。",
+        "ko": "구급대원들이 현장에서 그를 소생시켰다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A cup of tea will revive you.",
+    "src": "",
+    "zh": "一杯茶能让你提起精神。",
+    "ko": "차 한 잔이면 기운이 날 거야.",
+    "g": {
+     "cup": "n. 杯 | 한 잔이면",
+     "tea": "n. 茶 | 차",
+     "revive": "v. 使恢复精神 | 기운이 날"
+    },
+    "kg": {
+     "차": "茶",
+     "한": "一",
+     "잔이면": "杯 + 이면",
+     "기운이": "气运 + 이",
+     "날": "出来 + ㄹ",
+     "거야": "会的"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "revive the economy",
+    "zh": "振兴经济",
+    "ko": "경제를 살리다"
+   },
+   {
+    "en": "revive interest",
+    "zh": "重新激起兴趣",
+    "ko": "관심을 되살리다"
+   }
+  ]
+ },
+ {
+  "w": "survive",
+  "ipa": "/səˈvaɪv/",
+  "pos": "v.",
+  "zh": "幸存；生存；挺过；比……活得长；存留",
+  "ko": "살아남다；생존하다；견뎌 내다；~보다 오래 살다；남아 있다",
+  "kor": "saranamda",
+  "mn": {
+   "r": "拉丁语 super- 超过 + vivere 活",
+   "d": "survive an accident 在事故中幸存；survive on 靠……生存；survive by doing 靠做……谋生；survival 生存；survivor 幸存者；survival of the fittest 适者生存。",
+   "fam": [
+    "outlive 比……长寿",
+    "endure 忍受",
+    "perish 死亡"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Only a few buildings survived the earthquake undamaged.",
+    "src": "雅思风格",
+    "zh": "只有几栋建筑在地震中完好无损。",
+    "ko": "지진에서 손상 없이 살아남은 건물은 몇 채뿐이었다.",
+    "g": {
+     "only": "adv. 只 | ~뿐이었다",
+     "few": "det. 几个 | 몇 채",
+     "buildings": "n. 建筑（复数）| 건물은",
+     "survived": "v. 幸存（过去式）| 살아남은",
+     "earthquake": "n. 地震 | 지진에서",
+     "undamaged": "adj. 未受损的 | 손상 없이"
+    },
+    "kg": {
+     "지진에서": "地震 + 에서",
+     "손상": "损伤",
+     "없이": "没有地",
+     "살아남은": "幸存的",
+     "건물은": "建物 + 은",
+     "몇": "几",
+     "채뿐이었다": "栋 + 뿐이었다"
+    },
+    "gram": [
+     {
+      "t": "survive on",
+      "d": "survive on sth = 靠……生存/维持生活。",
+      "ex": [
+       {
+        "en": "He survives on a small pension.",
+        "zh": "他靠一小笔养老金度日。",
+        "ko": "그는 적은 연금으로 살아간다."
+       },
+       {
+        "en": "She survived her husband by ten years.",
+        "zh": "她比丈夫多活了十年。",
+        "ko": "그녀는 남편보다 10년 더 살았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ppun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We'll survive.",
+    "src": "",
+    "zh": "我们会挺过去的。",
+    "ko": "우리는 버텨 낼 거야.",
+    "g": {
+     "survive": "v. 挺过 | 버텨 낼"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "버텨": "坚持 + 어",
+     "낼": "完成 + ㄹ",
+     "거야": "会的"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_ida",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "survive on",
+    "zh": "靠……生存",
+    "ko": "~로 살아가다"
+   },
+   {
+    "en": "survival of the fittest",
+    "zh": "适者生存",
+    "ko": "적자생존"
+   }
+  ]
+ },
+ {
+  "w": "glare",
+  "ipa": "/ɡleə(r)/",
+  "pos": "v./n.",
+  "zh": "怒视；发出刺眼的光；怒视；刺眼的光；（the glare of）众目睽睽",
+  "ko": "노려보다；눈부시게 빛나다；노려봄；눈부신 빛；（대중의）시선",
+  "kor": "noryeoboda",
+  "mn": {
+   "r": "中古低地德语 glaren“发光”",
+   "d": "glare at sb 怒视某人；the glare of the sun 刺眼的阳光；in the glare of publicity 在公众的注视下；glaring 刺眼的、明显的（glaring error 明显错误）。",
+   "fam": [
+    "stare 盯着",
+    "scowl 怒目",
+    "smile 微笑"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The couple's divorce took place in the full glare of publicity.",
+    "src": "雅思风格",
+    "zh": "这对夫妇的离婚是在公众的众目睽睽之下进行的。",
+    "ko": "그 부부의 이혼은 대중의 집중적인 시선 속에서 이루어졌다.",
+    "g": {
+     "couple's": "n. 夫妇的 | 부부의",
+     "divorce": "n. 离婚 | 이혼은",
+     "took": "v. 发生（take place）| 이루어졌다",
+     "place": "n. 地方 | 이루어졌다",
+     "full": "adj. 完全的 | 집중적인",
+     "glare": "n. 注视 | 시선",
+     "publicity": "n. 公众关注 | 대중의"
+    },
+    "kg": {
+     "그": "那个",
+     "부부의": "夫妇 + 의",
+     "이혼은": "离婚 + 은",
+     "대중의": "大众 + 의",
+     "집중적인": "集中的",
+     "시선": "视线",
+     "속에서": "之中 + 에서",
+     "이루어졌다": "进行了"
+    },
+    "gram": [
+     {
+      "t": "glaring",
+      "d": "glaring = 明显的（贬义）；a glaring mistake = 明显的错误。",
+      "ex": [
+       {
+        "en": "There is a glaring error on page two.",
+        "zh": "第二页有个明显错误。",
+        "ko": "2쪽에 명백한 오류가 있다."
+       },
+       {
+        "en": "She glared at him angrily.",
+        "zh": "她愤怒地瞪着他。",
+        "ko": "그녀는 화가 나서 그를 노려보았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Sunglasses reduce glare.",
+    "src": "",
+    "zh": "太阳镜能减少强光。",
+    "ko": "선글라스는 눈부심을 줄여 준다.",
+    "g": {
+     "sunglasses": "n. 太阳镜 | 선글라스는",
+     "reduce": "v. 减少 | 줄여 준다",
+     "glare": "n. 强光 | 눈부심을"
+    },
+    "kg": {
+     "선글라스는": "太阳镜 + 는",
+     "눈부심을": "刺眼 + 을",
+     "줄여": "减少 + 여",
+     "준다": "给"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "glare at",
+    "zh": "怒视",
+    "ko": "~을 노려보다"
+   },
+   {
+    "en": "glaring error",
+    "zh": "明显错误",
+    "ko": "명백한 오류"
+   }
+  ]
+ },
+ {
+  "w": "glimpse",
+  "ipa": "/ɡlɪmps/",
+  "pos": "n./v.",
+  "zh": "一瞥；一看；短暂的感受；瞥见",
+  "ko": "흘끗 봄；잠깐 봄；엿봄；흘끗 보다",
+  "kor": "heulkkeut",
+  "mn": {
+   "r": "中古英语 glymsen“闪光”",
+   "d": "catch a glimpse of 瞥见；a glimpse into 对……的短暂了解；glimpse sb in the crowd 在人群中瞥见某人。",
+   "fam": [
+    "glance 扫视",
+    "peek 偷看",
+    "stare 凝视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The exhibition offers a fascinating glimpse into daily life in ancient Rome.",
+    "src": "雅思风格",
+    "zh": "这个展览让人得以一窥古罗马的日常生活，引人入胜。",
+    "ko": "그 전시회는 고대 로마의 일상생활을 엿볼 수 있는 흥미로운 기회를 제공한다.",
+    "g": {
+     "exhibition": "n. 展览 | 전시회는",
+     "offers": "v. 提供 | 제공한다",
+     "fascinating": "adj. 引人入胜的 | 흥미로운",
+     "glimpse": "n. 一瞥 | 엿볼 수 있는",
+     "daily": "adj. 日常的 | 일상",
+     "life": "n. 生活 | 생활을",
+     "ancient": "adj. 古代的 | 고대",
+     "rome": "n. 罗马 | 로마의"
+    },
+    "kg": {
+     "그": "那个",
+     "전시회는": "展示会 + 는",
+     "고대": "古代",
+     "로마의": "罗马 + 의",
+     "일상생활을": "日常生活 + 을",
+     "엿볼": "窥视 + ㄹ",
+     "수": "可能",
+     "있는": "有的",
+     "흥미로운": "兴味的",
+     "기회를": "机会 + 를",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [
+     {
+      "t": "catch a glimpse of",
+      "d": "catch/get a glimpse of sb/sth = 瞥见……",
+      "ex": [
+       {
+        "en": "Fans waited to catch a glimpse of the star.",
+        "zh": "粉丝们等着一睹明星风采。",
+        "ko": "팬들은 스타를 잠깐이라도 보려고 기다렸다."
+       },
+       {
+        "en": "I glimpsed her face in the crowd.",
+        "zh": "我在人群中瞥见了她的脸。",
+        "ko": "군중 속에서 그녀의 얼굴을 흘끗 보았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I only caught a glimpse.",
+    "src": "",
+    "zh": "我只瞥见了一眼。",
+    "ko": "나는 잠깐 봤을 뿐이다.",
+    "g": {
+     "only": "adv. 只 | 뿐이다",
+     "caught": "v. 捕捉（catch 过去式）| 봤을",
+     "glimpse": "n. 一瞥 | 잠깐"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "잠깐": "一下",
+     "봤을": "看过 + 을",
+     "뿐이다": "只是"
+    },
+    "gram": [],
+    "kgr": [
+     "ppun",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "catch a glimpse of",
+    "zh": "瞥见",
+    "ko": "~을 흘끗 보다"
+   },
+   {
+    "en": "a glimpse into",
+    "zh": "一窥",
+    "ko": "~을 엿봄"
+   }
+  ]
+ },
+ {
+  "w": "glance",
+  "ipa": "/ɡlɑːns/",
+  "pos": "v./n.",
+  "zh": "瞥；扫视；浏览；一瞥；扫视",
+  "ko": "흘끗 보다；훑어보다；흘끗 봄；일별",
+  "kor": "hutteoboda",
+  "mn": {
+   "r": "中古英语 glacen“擦过”",
+   "d": "glance at 瞥一眼；glance through 浏览；at a glance 一眼就；at first glance 乍一看；exchange glances 交换眼神。",
+   "fam": [
+    "glimpse 一瞥",
+    "skim 浏览",
+    "study 仔细研究"
+   ]
+  },
+  "ex": [
+   {
+    "en": "At first glance, the question looks easy, but it is actually quite tricky.",
+    "src": "雅思风格",
+    "zh": "这道题乍一看很简单，其实相当棘手。",
+    "ko": "얼핏 보면 그 문제는 쉬워 보이지만 사실 꽤 까다롭다.",
+    "g": {
+     "first": "adj. 第一的（at first glance 乍一看）| 얼핏",
+     "glance": "n. 一瞥 | 보면",
+     "question": "n. 问题 | 문제는",
+     "looks": "v. 看起来 | 보이지만",
+     "easy": "adj. 简单的 | 쉬워",
+     "actually": "adv. 实际上 | 사실",
+     "quite": "adv. 相当 | 꽤",
+     "tricky": "adj. 棘手的 | 까다롭다"
+    },
+    "kg": {
+     "얼핏": "乍一",
+     "보면": "看 + 면",
+     "그": "那个",
+     "문제는": "问题 + 는",
+     "쉬워": "容易 + 어",
+     "보이지만": "看起来 + 지만",
+     "사실": "事实",
+     "꽤": "相当",
+     "까다롭다": "棘手"
+    },
+    "gram": [
+     {
+      "t": "at a glance",
+      "d": "at a glance = 一眼就（看出）；at first glance = 乍一看。",
+      "ex": [
+       {
+        "en": "I could tell at a glance that something was wrong.",
+        "zh": "我一眼就看出不对劲。",
+        "ko": "한눈에 뭔가 잘못됐다는 걸 알 수 있었다."
+       },
+       {
+        "en": "She glanced at her watch.",
+        "zh": "她瞥了一眼手表。",
+        "ko": "그녀는 시계를 흘끗 보았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_boda",
+     "myeon",
+     "jiman",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He glanced at me.",
+    "src": "",
+    "zh": "他瞥了我一眼。",
+    "ko": "그가 나를 흘끗 보았다.",
+    "g": {
+     "glanced": "v. 瞥（过去式）| 흘끗 보았다"
+    },
+    "kg": {
+     "그가": "他 + 가",
+     "나를": "我 + 를",
+     "흘끗": "瞥",
+     "보았다": "看了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "at first glance",
+    "zh": "乍一看",
+    "ko": "얼핏 보면"
+   },
+   {
+    "en": "glance at",
+    "zh": "瞥一眼",
+    "ko": "~을 흘끗 보다"
+   }
+  ]
+ },
+ {
+  "w": "peep",
+  "ipa": "/piːp/",
+  "pos": "v./n.",
+  "zh": "偷看；窥视；探出；慢慢露出；偷看；一瞥；吱吱声",
+  "ko": "엿보다；살짝 내다보다；조금 드러나다；엿봄；삐악 소리",
+  "kor": "yeotboda",
+  "mn": {
+   "r": "中古英语 pepen（拟声/象形）",
+   "d": "peep through/into 从……偷看；peep out 慢慢露出；take a peep at 偷看一眼；Peeping Tom 偷窥者；not a peep 一声不吭。",
+   "fam": [
+    "peek 偷看",
+    "glimpse 一瞥",
+    "gaze 凝视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The sun peeped out from behind the clouds after the storm.",
+    "src": "雅思风格",
+    "zh": "暴风雨过后，太阳从云层后探出头来。",
+    "ko": "폭풍이 지나간 뒤 해가 구름 뒤에서 살짝 얼굴을 내밀었다.",
+    "g": {
+     "sun": "n. 太阳 | 해가",
+     "peeped": "v. 探出（过去式）| 살짝 얼굴을 내밀었다",
+     "out": "adv. 出来 | 내밀었다",
+     "behind": "prep. 在……后面 | 뒤에서",
+     "clouds": "n. 云（复数）| 구름",
+     "storm": "n. 暴风雨 | 폭풍이"
+    },
+    "kg": {
+     "폭풍이": "暴风 + 이",
+     "지나간": "过去的",
+     "뒤": "后",
+     "해가": "太阳 + 가",
+     "구름": "云",
+     "뒤에서": "后面 + 에서",
+     "살짝": "悄悄",
+     "얼굴을": "脸 + 을",
+     "내밀었다": "探出了"
+    },
+    "gram": [
+     {
+      "t": "not a peep",
+      "d": "not hear a peep out of sb = 某人一声不吭。",
+      "ex": [
+       {
+        "en": "I haven't heard a peep from the kids all morning.",
+        "zh": "孩子们一上午都没出声。",
+        "ko": "아이들이 아침 내내 찍소리도 안 했다."
+       },
+       {
+        "en": "She peeped through the keyhole.",
+        "zh": "她从钥匙孔偷看。",
+        "ko": "그녀는 열쇠 구멍으로 엿보았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "No peeping!",
+    "src": "",
+    "zh": "不许偷看！",
+    "ko": "엿보지 마!",
+    "g": {
+     "peeping": "v. 偷看（动名词）| 엿보지"
+    },
+    "kg": {
+     "엿보지": "偷看 + 지",
+     "마": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "peep through",
+    "zh": "从……偷看",
+    "ko": "~로 엿보다"
+   },
+   {
+    "en": "take a peep",
+    "zh": "偷看一眼",
+    "ko": "살짝 보다"
+   }
+  ]
+ },
+ {
+  "w": "gaze",
+  "ipa": "/ɡeɪz/",
+  "pos": "v./n.",
+  "zh": "凝视；注视；盯着看；凝视；注视",
+  "ko": "응시하다；바라보다；응시；시선",
+  "kor": "eungsi",
+  "mn": {
+   "r": "中古英语 gasen",
+   "d": "gaze at/into 凝视；gaze out of the window 望着窗外；meet sb's gaze 与某人对视；under the public gaze 在公众注视下。gaze 多含爱慕、惊奇或出神之意。",
+   "fam": [
+    "stare 盯着",
+    "look 看",
+    "glance 瞥"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She sat by the window, gazing at the snow falling softly outside.",
+    "src": "雅思风格",
+    "zh": "她坐在窗边，凝望着窗外轻轻飘落的雪。",
+    "ko": "그녀는 창가에 앉아 밖에 조용히 내리는 눈을 바라보았다.",
+    "g": {
+     "sat": "v. 坐（sit 过去式）| 앉아",
+     "window": "n. 窗户 | 창가에",
+     "gazing": "v. 凝视（现在分词）| 바라보았다",
+     "snow": "n. 雪 | 눈을",
+     "falling": "v. 落下（现在分词）| 내리는",
+     "softly": "adv. 轻轻地 | 조용히",
+     "outside": "adv. 在外面 | 밖에"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "창가에": "窗边 + 에",
+     "앉아": "坐 + 아",
+     "밖에": "外面 + 에",
+     "조용히": "静静地",
+     "내리는": "落下的",
+     "눈을": "雪 + 을",
+     "바라보았다": "望着"
+    },
+    "gram": [
+     {
+      "t": "gaze vs stare",
+      "d": "gaze 出神地、爱慕地凝视；stare 直勾勾盯着（可能不礼貌）。",
+      "ex": [
+       {
+        "en": "It's rude to stare at people.",
+        "zh": "盯着人看不礼貌。",
+        "ko": "사람을 빤히 쳐다보는 건 무례하다."
+       },
+       {
+        "en": "He couldn't meet her gaze.",
+        "zh": "他不敢直视她的目光。",
+        "ko": "그는 그녀의 시선을 마주하지 못했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They gazed at the stars.",
+    "src": "",
+    "zh": "他们凝望着星空。",
+    "ko": "그들은 별을 바라보았다.",
+    "g": {
+     "gazed": "v. 凝视（过去式）| 바라보았다",
+     "stars": "n. 星星（复数）| 별을"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "별을": "星星 + 을",
+     "바라보았다": "望着"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "gaze at",
+    "zh": "凝视",
+    "ko": "~을 응시하다"
+   },
+   {
+    "en": "meet sb's gaze",
+    "zh": "与某人对视",
+    "ko": "시선을 마주하다"
+   }
+  ]
+ },
+ {
+  "w": "peer",
+  "ipa": "/pɪə(r)/",
+  "pos": "n./v.",
+  "zh": "同龄人；同辈；同等地位的人；（英）贵族；仔细看；费力地看",
+  "ko": "또래；동료；동등한 사람；（영）귀족；자세히 들여다보다",
+  "kor": "ttorae",
+  "mn": {
+   "r": "拉丁语 par“平等的”（pair, par 同源）",
+   "d": "peer pressure 同伴压力；peer group 同龄群体；peer review 同行评审；without peer 无与伦比；peer at/into 仔细看。",
+   "fam": [
+    "contemporary 同龄人",
+    "equal 同等的人",
+    "superior 上级"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Teenagers often feel peer pressure to look and dress like their friends.",
+    "src": "雅思风格",
+    "zh": "青少年常感到同伴压力，想在外貌和穿着上和朋友一样。",
+    "ko": "십 대들은 종종 친구들처럼 보이고 입어야 한다는 또래 압력을 느낀다.",
+    "g": {
+     "teenagers": "n. 青少年（复数）| 십 대들은",
+     "often": "adv. 常常 | 종종",
+     "feel": "v. 感到 | 느낀다",
+     "peer": "n. 同龄人 | 또래",
+     "pressure": "n. 压力 | 압력을",
+     "look": "v. 看起来 | 보이고",
+     "dress": "v. 穿着 | 입어야",
+     "friends": "n. 朋友（复数）| 친구들처럼"
+    },
+    "kg": {
+     "십": "十",
+     "대들은": "代们 + 은",
+     "종종": "常常",
+     "친구들처럼": "朋友们 + 처럼",
+     "보이고": "看起来 + 고",
+     "입어야": "穿 + 어야",
+     "한다는": "必须的",
+     "또래": "同龄",
+     "압력을": "压力 + 을",
+     "느낀다": "感到"
+    },
+    "gram": [
+     {
+      "t": "peer at",
+      "d": "peer at/into sth = （因看不清而）仔细看、费力地看。",
+      "ex": [
+       {
+        "en": "She peered at the small print.",
+        "zh": "她眯眼细看那些小字。",
+        "ko": "그녀는 작은 글씨를 자세히 들여다보았다."
+       },
+       {
+        "en": "All papers go through peer review.",
+        "zh": "所有论文都经过同行评审。",
+        "ko": "모든 논문은 동료 심사를 거친다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "cheoreom",
+     "go",
+     "daneun"
+    ]
+   },
+   {
+    "en": "He is respected by his peers.",
+    "src": "",
+    "zh": "他受到同行的尊重。",
+    "ko": "그는 동료들에게 존경받는다.",
+    "g": {
+     "respected": "v. 尊重（过去分词）| 존경받는다",
+     "peers": "n. 同行（复数）| 동료들에게"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "동료들에게": "同僚们 + 에게",
+     "존경받는다": "受尊敬"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "peer pressure",
+    "zh": "同伴压力",
+    "ko": "또래 압력"
+   },
+   {
+    "en": "peer review",
+    "zh": "同行评审",
+    "ko": "동료 심사"
+   }
+  ]
+ },
+ {
+  "w": "stare",
+  "ipa": "/steə(r)/",
+  "pos": "v./n.",
+  "zh": "盯着看；凝视；瞪眼；凝视；瞪视",
+  "ko": "빤히 쳐다보다；응시하다；빤히 봄；응시",
+  "kor": "ppanhi",
+  "mn": {
+   "r": "古英语 starian",
+   "d": "stare at 盯着看；stare into space 发呆；stare sb in the face 明摆在某人眼前；give sb a hard stare 狠狠瞪某人一眼。",
+   "fam": [
+    "gaze 凝视",
+    "gape 张口呆看",
+    "glance 瞥"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The answer was staring me in the face, but I didn't notice it.",
+    "src": "雅思风格",
+    "zh": "答案就明摆在我眼前，我却没注意到。",
+    "ko": "답이 바로 눈앞에 있었는데 나는 알아채지 못했다.",
+    "g": {
+     "answer": "n. 答案 | 답이",
+     "staring": "v. 盯着（stare sb in the face 明摆着）| 바로 눈앞에 있었는데",
+     "face": "n. 脸 | 눈앞에",
+     "notice": "v. 注意到 | 알아채지"
+    },
+    "kg": {
+     "답이": "答 + 이",
+     "바로": "正",
+     "눈앞에": "眼前 + 에",
+     "있었는데": "在 + 었는데",
+     "나는": "我 + 는",
+     "알아채지": "察觉 + 지",
+     "못했다": "没能"
+    },
+    "gram": [
+     {
+      "t": "stare into space",
+      "d": "stare into space = 发呆、出神。",
+      "ex": [
+       {
+        "en": "He sat staring into space.",
+        "zh": "他坐在那儿发呆。",
+        "ko": "그는 멍하니 허공을 바라보며 앉아 있었다."
+       },
+       {
+        "en": "Don't stare — it's rude.",
+        "zh": "别盯着看，不礼貌。",
+        "ko": "빤히 보지 마 실례야."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "neunde",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Why are you staring at me?",
+    "src": "",
+    "zh": "你干嘛盯着我？",
+    "ko": "왜 나를 빤히 쳐다봐?",
+    "g": {
+     "staring": "v. 盯着（现在分词）| 빤히 쳐다봐"
+    },
+    "kg": {
+     "왜": "为什么",
+     "나를": "我 + 를",
+     "빤히": "直勾勾地",
+     "쳐다봐": "盯着看"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stare at",
+    "zh": "盯着看",
+    "ko": "~을 빤히 보다"
+   },
+   {
+    "en": "stare into space",
+    "zh": "发呆",
+    "ko": "멍하니 허공을 보다"
+   }
+  ]
+ },
+ {
+  "w": "contemplate",
+  "ipa": "/ˈkɒntəmpleɪt/",
+  "pos": "v.",
+  "zh": "考虑；打算；沉思；凝视；思量",
+  "ko": "고려하다；생각하다；심사숙고하다；응시하다",
+  "kor": "sukgo",
+  "mn": {
+   "r": "拉丁语 contemplari“观察（神庙 templum）”",
+   "d": "contemplate doing 考虑做（接动名词）；contemplate the future 思考未来；too awful to contemplate 不堪设想；contemplation 沉思；contemplative 沉思的。",
+   "fam": [
+    "consider 考虑",
+    "ponder 思考",
+    "ignore 忽视"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After failing the exam, she briefly contemplated giving up her studies.",
+    "src": "雅思风格",
+    "zh": "考试失利后，她曾短暂地考虑过放弃学业。",
+    "ko": "시험에 떨어진 후 그녀는 잠시 학업을 포기할까 생각했다.",
+    "g": {
+     "failing": "v. 失败（动名词）| 떨어진",
+     "exam": "n. 考试 | 시험에",
+     "briefly": "adv. 短暂地 | 잠시",
+     "contemplated": "v. 考虑（过去式）| 생각했다",
+     "giving": "v. 放弃（give up）| 포기할까",
+     "studies": "n. 学业（复数）| 학업을"
+    },
+    "kg": {
+     "시험에": "试验 + 에",
+     "떨어진": "落榜的",
+     "후": "后",
+     "그녀는": "她 + 는",
+     "잠시": "暂时",
+     "학업을": "学业 + 을",
+     "포기할까": "抛弃 + 할까",
+     "생각했다": "想了"
+    },
+    "gram": [
+     {
+      "t": "contemplate doing",
+      "d": "contemplate/consider + doing（不接 to do）= 考虑做……",
+      "ex": [
+       {
+        "en": "Have you ever contemplated moving abroad?",
+        "zh": "你考虑过出国吗？",
+        "ko": "해외로 이주하는 걸 생각해 본 적 있어?"
+       },
+       {
+        "en": "The consequences are too terrible to contemplate.",
+        "zh": "后果不堪设想。",
+        "ko": "그 결과는 상상하기도 끔찍하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "kka",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He sat contemplating the sea.",
+    "src": "",
+    "zh": "他坐着凝望大海。",
+    "ko": "그는 앉아서 바다를 응시했다.",
+    "g": {
+     "sat": "v. 坐（sit 过去式）| 앉아서",
+     "contemplating": "v. 凝视（现在分词）| 응시했다",
+     "sea": "n. 大海 | 바다를"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "앉아서": "坐 + 아서",
+     "바다를": "大海 + 를",
+     "응시했다": "凝视 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoseo",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "contemplate doing",
+    "zh": "考虑做",
+    "ko": "~할 것을 고려하다"
+   },
+   {
+    "en": "too awful to contemplate",
+    "zh": "不堪设想",
+    "ko": "생각만 해도 끔찍한"
+   }
+  ]
+ },
+ {
+  "w": "vow",
+  "ipa": "/vaʊ/",
+  "pos": "n./v.",
+  "zh": "誓言；誓约；发誓；立誓",
+  "ko": "맹세；서약；맹세하다；서약하다",
+  "kor": "maengse",
+  "mn": {
+   "r": "拉丁语 votum“誓言”（vote 同源）",
+   "d": "make/take a vow 发誓；marriage vows 婚誓；break a vow 违背誓言；vow to do 发誓要做；vow that 发誓说。",
+   "fam": [
+    "oath 誓言",
+    "pledge 保证",
+    "promise 承诺"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After the defeat, the captain vowed that the team would come back stronger.",
+    "src": "雅思风格",
+    "zh": "失利后，队长发誓球队会以更强的姿态回归。",
+    "ko": "패배 후 주장은 팀이 더 강해져서 돌아오겠다고 맹세했다.",
+    "g": {
+     "defeat": "n. 失败 | 패배",
+     "captain": "n. 队长 | 주장은",
+     "vowed": "v. 发誓（过去式）| 맹세했다",
+     "team": "n. 球队 | 팀이",
+     "come": "v. 回来（come back）| 돌아오겠다고",
+     "back": "adv. 回 | 돌아오겠다고",
+     "stronger": "adj. 更强的 | 더 강해져서"
+    },
+    "kg": {
+     "패배": "败北",
+     "후": "后",
+     "주장은": "主将 + 은",
+     "팀이": "队 + 이",
+     "더": "更",
+     "강해져서": "变强 + 서",
+     "돌아오겠다고": "回来 + 겠다고",
+     "맹세했다": "盟誓 + 했다"
+    },
+    "gram": [
+     {
+      "t": "vow to do",
+      "d": "vow to do / vow that ... = 发誓要做……",
+      "ex": [
+       {
+        "en": "He vowed never to return.",
+        "zh": "他发誓永不回来。",
+        "ko": "그는 다시는 돌아오지 않겠다고 맹세했다."
+       },
+       {
+        "en": "They exchanged vows in a small church.",
+        "zh": "他们在一座小教堂交换了誓言。",
+        "ko": "그들은 작은 교회에서 서약을 주고받았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "dago",
+     "gess",
+     "past"
+    ]
+   },
+   {
+    "en": "I made a vow.",
+    "src": "",
+    "zh": "我发过誓。",
+    "ko": "나는 맹세했다.",
+    "g": {
+     "made": "v. 做（make 过去式）| 했다",
+     "vow": "n. 誓言 | 맹세"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "맹세했다": "盟誓 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "marriage vows",
+    "zh": "婚誓",
+    "ko": "혼인 서약"
+   },
+   {
+    "en": "make a vow",
+    "zh": "发誓",
+    "ko": "맹세하다"
+   }
+  ]
+ },
+ {
+  "w": "oath",
+  "ipa": "/əʊθ/",
+  "pos": "n.",
+  "zh": "誓言；誓约；宣誓；咒骂",
+  "ko": "맹세；선서；서약；욕설",
+  "kor": "seonseo",
+  "mn": {
+   "r": "古英语 āth",
+   "d": "take/swear an oath 宣誓；under oath 宣誓后（须说实话）；oath of office 就职宣誓；the Hippocratic oath 希波克拉底誓言（医生誓言）。",
+   "fam": [
+    "vow 誓言",
+    "pledge 保证",
+    "curse 咒骂"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Witnesses must take an oath to tell the truth before giving evidence in court.",
+    "src": "雅思风格",
+    "zh": "证人在法庭作证前必须宣誓说实话。",
+    "ko": "증인은 법정에서 증언하기 전에 진실만을 말하겠다고 선서해야 한다.",
+    "g": {
+     "witnesses": "n. 证人（复数）| 증인은",
+     "must": "aux. 必须 | ~야 한다",
+     "take": "v. 进行 | 선서해야",
+     "oath": "n. 誓言 | 선서",
+     "tell": "v. 说 | 말하겠다고",
+     "truth": "n. 真相 | 진실만을",
+     "giving": "v. 提供（动名词）| 증언하기",
+     "evidence": "n. 证据 | 증언",
+     "court": "n. 法庭 | 법정에서"
+    },
+    "kg": {
+     "증인은": "证人 + 은",
+     "법정에서": "法庭 + 에서",
+     "증언하기": "证言 + 하기",
+     "전에": "前 + 에",
+     "진실만을": "真实 + 만을",
+     "말하겠다고": "说 + 겠다고",
+     "선서해야": "宣誓 + 해야",
+     "한다": "必须"
+    },
+    "gram": [
+     {
+      "t": "under oath",
+      "d": "under oath = 已宣誓（说谎即犯伪证罪）。",
+      "ex": [
+       {
+        "en": "Remember, you are under oath.",
+        "zh": "记住，你已宣过誓。",
+        "ko": "당신은 선서를 했다는 걸 기억하세요."
+       },
+       {
+        "en": "The president took the oath of office.",
+        "zh": "总统进行了就职宣誓。",
+        "ko": "대통령이 취임 선서를 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "gi_jeone",
+     "dago",
+     "gess"
+    ]
+   },
+   {
+    "en": "He swore an oath of loyalty.",
+    "src": "",
+    "zh": "他宣誓效忠。",
+    "ko": "그는 충성을 맹세했다.",
+    "g": {
+     "swore": "v. 发誓（swear 过去式）| 맹세했다",
+     "oath": "n. 誓言 | 맹세",
+     "loyalty": "n. 忠诚 | 충성을"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "충성을": "忠诚 + 을",
+     "맹세했다": "盟誓 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "take an oath",
+    "zh": "宣誓",
+    "ko": "선서하다"
+   },
+   {
+    "en": "under oath",
+    "zh": "宣誓后",
+    "ko": "선서한 상태에서"
+   }
+  ]
+ },
+ {
+  "w": "pledge",
+  "ipa": "/pledʒ/",
+  "pos": "n./v.",
+  "zh": "保证；誓言；承诺；抵押品；保证；发誓；承诺给予；抵押",
+  "ko": "서약；공약；약속；저당물；서약하다；약속하다；저당 잡히다",
+  "kor": "gongyak",
+  "mn": {
+   "r": "古法语 plege“担保”",
+   "d": "make a pledge 作出承诺；pledge to do 承诺做；pledge money 认捐；campaign pledge 竞选承诺；pledge allegiance 宣誓效忠。",
+   "fam": [
+    "promise 承诺",
+    "vow 发誓",
+    "break 违背"
+   ]
+  },
+  "ex": [
+   {
+    "en": "World leaders pledged to cut carbon emissions by half before 2030.",
+    "src": "雅思风格",
+    "zh": "世界各国领导人承诺在 2030 年前将碳排放减半。",
+    "ko": "세계 정상들은 2030년 이전에 탄소 배출량을 절반으로 줄이겠다고 약속했다.",
+    "g": {
+     "world": "n. 世界 | 세계",
+     "leaders": "n. 领导人（复数）| 정상들은",
+     "pledged": "v. 承诺（过去式）| 약속했다",
+     "cut": "v. 削减 | 줄이겠다고",
+     "carbon": "n. 碳 | 탄소",
+     "emissions": "n. 排放（复数）| 배출량을",
+     "half": "n. 一半 | 절반으로",
+     "2030": "num. 2030 年 | 2030년"
+    },
+    "kg": {
+     "세계": "世界",
+     "정상들은": "顶上（首脑）们 + 은",
+     "2030년": "2030年",
+     "이전에": "以前 + 에",
+     "탄소": "炭素",
+     "배출량을": "排出量 + 을",
+     "절반으로": "折半 + 으로",
+     "줄이겠다고": "减少 + 겠다고",
+     "약속했다": "约束 + 했다"
+    },
+    "gram": [
+     {
+      "t": "pledge to do",
+      "d": "pledge/promise/vow to do = 承诺/发誓做……",
+      "ex": [
+       {
+        "en": "The company pledged to plant a tree for every sale.",
+        "zh": "公司承诺每卖出一件就种一棵树。",
+        "ko": "그 회사는 판매 한 건당 나무 한 그루를 심겠다고 약속했다."
+       },
+       {
+        "en": "He broke his campaign pledge.",
+        "zh": "他违背了竞选承诺。",
+        "ko": "그는 선거 공약을 어겼다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dago",
+     "gess",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Make a pledge today.",
+    "src": "",
+    "zh": "今天就作出承诺吧。",
+    "ko": "오늘 서약하세요.",
+    "g": {
+     "make": "v. 作出 | 하세요",
+     "pledge": "n. 承诺 | 서약",
+     "today": "adv. 今天 | 오늘"
+    },
+    "kg": {
+     "오늘": "今天",
+     "서약하세요": "誓约 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "campaign pledge",
+    "zh": "竞选承诺",
+    "ko": "선거 공약"
+   },
+   {
+    "en": "pledge to do",
+    "zh": "承诺做",
+    "ko": "~하겠다고 약속하다"
+   }
+  ]
+ },
+ {
+  "w": "whistle",
+  "ipa": "/ˈwɪsl/",
+  "pos": "v./n.",
+  "zh": "吹口哨；鸣笛；呼啸；口哨；哨子；汽笛声",
+  "ko": "휘파람을 불다；호루라기를 불다；쌩쌩 소리 나다；휘파람；호루라기；기적",
+  "kor": "hwiparam",
+  "mn": {
+   "r": "古英语 hwistlian（拟声）",
+   "d": "t 不发音。blow the whistle 吹哨；blow the whistle on 揭发；whistleblower 告密者、揭发者；final whistle 终场哨；clean as a whistle 非常干净。",
+   "fam": [
+    "blow 吹",
+    "hiss 嘶嘶声",
+    "silence 安静"
+   ]
+  },
+  "ex": [
+   {
+    "en": "An employee blew the whistle on the company's illegal dumping of waste.",
+    "src": "雅思风格",
+    "zh": "一名员工揭发了公司非法倾倒废物的行为。",
+    "ko": "한 직원이 회사의 불법 폐기물 투기를 고발했다.",
+    "g": {
+     "employee": "n. 员工 | 직원이",
+     "blew": "v. 吹（blow 过去式）| 고발했다",
+     "whistle": "n. 哨子（blow the whistle on 揭发）| 고발했다",
+     "company's": "n. 公司的 | 회사의",
+     "illegal": "adj. 非法的 | 불법",
+     "dumping": "n. 倾倒 | 투기를",
+     "waste": "n. 废物 | 폐기물"
+    },
+    "kg": {
+     "한": "一个",
+     "직원이": "职员 + 이",
+     "회사의": "会社 + 의",
+     "불법": "不法",
+     "폐기물": "废弃物",
+     "투기를": "投弃 + 를",
+     "고발했다": "告发 + 했다"
+    },
+    "gram": [
+     {
+      "t": "whistleblower",
+      "d": "whistleblower = 揭发者、吹哨人（揭露内部不法行为的人）。",
+      "ex": [
+       {
+        "en": "The law protects whistleblowers.",
+        "zh": "法律保护吹哨人。",
+        "ko": "법은 내부 고발자를 보호한다."
+       },
+       {
+        "en": "The referee blew the final whistle.",
+        "zh": "裁判吹响了终场哨。",
+        "ko": "심판이 경기 종료 휘슬을 불었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "He whistled a tune.",
+    "src": "",
+    "zh": "他吹着口哨哼曲子。",
+    "ko": "그는 휘파람으로 곡을 불었다.",
+    "g": {
+     "whistled": "v. 吹口哨（过去式）| 휘파람으로 불었다",
+     "tune": "n. 曲调 | 곡을"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "휘파람으로": "口哨 + 으로",
+     "곡을": "曲 + 을",
+     "불었다": "吹了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "blow the whistle on",
+    "zh": "揭发",
+    "ko": "~을 고발하다"
+   },
+   {
+    "en": "final whistle",
+    "zh": "终场哨",
+    "ko": "종료 휘슬"
+   }
+  ]
+ },
+ {
+  "w": "reply",
+  "ipa": "/rɪˈplaɪ/",
+  "pos": "v./n.",
+  "zh": "回答；答复；回应；回复；答复；回应",
+  "ko": "대답하다；답장하다；응수하다；대답；답장",
+  "kor": "dapjang",
+  "mn": {
+   "r": "拉丁语 re- 回 + plicare 折叠",
+   "d": "reply to 回复（不能省略 to）；in reply to 作为对……的答复；reply-all 全部回复；no reply 无应答。",
+   "fam": [
+    "answer 回答",
+    "respond 回应",
+    "ask 问"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I emailed the company three times, but they never replied to my complaint.",
+    "src": "雅思风格",
+    "zh": "我给公司发了三次邮件，但他们从未回复我的投诉。",
+    "ko": "회사에 이메일을 세 번이나 보냈지만 그들은 내 불만에 한 번도 답하지 않았다.",
+    "g": {
+     "emailed": "v. 发邮件（过去式）| 이메일을 보냈지만",
+     "company": "n. 公司 | 회사에",
+     "three": "num. 三 | 세",
+     "times": "n. 次（复数）| 번이나",
+     "never": "adv. 从不 | 한 번도",
+     "replied": "v. 回复（过去式）| 답하지",
+     "complaint": "n. 投诉 | 불만에"
+    },
+    "kg": {
+     "회사에": "会社 + 에",
+     "이메일을": "邮件 + 을",
+     "세": "三",
+     "번이나": "次 + 이나",
+     "보냈지만": "发了但",
+     "그들은": "他们 + 은",
+     "내": "我的",
+     "불만에": "不满 + 에",
+     "한": "一",
+     "번도": "次 + 도",
+     "답하지": "答 + 하지",
+     "않았다": "没有"
+    },
+    "gram": [
+     {
+      "t": "reply to sth",
+      "d": "reply to sth（不及物，必须加 to）；answer sth（及物，不加 to）。",
+      "ex": [
+       {
+        "en": "Please answer the question.",
+        "zh": "请回答这个问题。",
+        "ko": "질문에 답해 주세요."
+       },
+       {
+        "en": "In reply to your letter, I am pleased to confirm ...",
+        "zh": "兹复来函，很高兴确认……",
+        "ko": "귀하의 서신에 대한 답변으로 확인해 드립니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "jiman",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She didn't reply.",
+    "src": "",
+    "zh": "她没回复。",
+    "ko": "그녀는 답장하지 않았다.",
+    "g": {
+     "reply": "v. 回复 | 답장하지"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "답장하지": "答状 + 하지",
+     "않았다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reply to",
+    "zh": "回复",
+    "ko": "~에 답하다"
+   },
+   {
+    "en": "in reply to",
+    "zh": "作为对……的答复",
+    "ko": "~에 대한 답변으로"
+   }
+  ]
+ }
+]
