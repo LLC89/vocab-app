@@ -1,0 +1,2776 @@
+[
+ {
+  "w": "travel",
+  "ipa": "/ˈtrævl/",
+  "pos": "v./n.",
+  "zh": "旅行；行进；传播；旅行；出行",
+  "ko": "여행하다；이동하다；전해지다；여행",
+  "kor": "yeohaenghada",
+  "mn": {
+   "r": "与 travail“辛劳”同源（古代旅行很辛苦）",
+   "d": "travel abroad 出国旅行；travel light 轻装旅行；News travels fast. 消息传得快；travel 不可数（*a travel ×，用 a trip/journey）；traveller 旅行者。",
+   "fam": [
+    "journey 旅程",
+    "trip 旅行",
+    "tour 游览"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Light travels much faster than sound, which is why we see lightning before we hear thunder.",
+    "src": "雅思风格",
+    "zh": "光比声音传播快得多，所以我们先看到闪电再听到雷声。",
+    "ko": "빛은 소리보다 훨씬 빠르게 이동하기 때문에 천둥소리보다 번개가 먼저 보인다.",
+    "g": {
+     "light": "n. 光 | 빛",
+     "travels": "v. 传播 | 이동하기",
+     "much": "adv. 得多 | 훨씬",
+     "faster": "adv. 更快 | 빠르게",
+     "sound": "n. 声音 | 소리",
+     "why": "adv. 原因 | 때문에",
+     "see": "v. 看见 | 보인다",
+     "lightning": "n. 闪电 | 번개",
+     "hear": "v. 听见 | ~",
+     "thunder": "n. 雷 | 천둥소리"
+    },
+    "kg": {
+     "빛은": "光 + 은",
+     "소리보다": "声音 + 보다",
+     "훨씬": "远远",
+     "빠르게": "快地",
+     "이동하기": "移动 + 하기",
+     "때문에": "因为",
+     "천둥소리보다": "雷声 + 보다",
+     "번개가": "闪电 + 가",
+     "먼저": "先",
+     "보인다": "보이다"
+    },
+    "gram": [
+     {
+      "t": "travel 不可数",
+      "d": "travel 作名词泛指“旅行”不可数；具体一次用 a trip/journey。",
+      "ex": [
+       {
+        "en": "Travel broadens the mind.",
+        "zh": "旅行开阔眼界。",
+        "ko": "여행은 견문을 넓혀 준다."
+       },
+       {
+        "en": "We had a great trip to Jeju.",
+        "zh": "我们济州之旅很愉快。",
+        "ko": "우리는 제주 여행을 즐겁게 다녀왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I love to travel alone.",
+    "src": "",
+    "zh": "我喜欢独自旅行。",
+    "ko": "나는 혼자 여행하는 것을 좋아한다.",
+    "g": {
+     "love": "v. 喜爱 | 좋아한다",
+     "travel": "v. 旅行 | 여행하는",
+     "alone": "adv. 独自 | 혼자"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "혼자": "独自",
+     "여행하는": "旅行 + 하는",
+     "것을": "事 + 을",
+     "좋아한다": "좋아하다"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_geot",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "travel light",
+    "zh": "轻装旅行",
+    "ko": "짐을 가볍게 하다"
+   },
+   {
+    "en": "travel agency",
+    "zh": "旅行社",
+    "ko": "여행사"
+   }
+  ]
+ },
+ {
+  "w": "navigate",
+  "ipa": "/ˈnævɪɡeɪt/",
+  "pos": "v.",
+  "zh": "导航；航行；驾驶；（网站）浏览；应对（复杂情况）",
+  "ko": "길을 찾다；항해하다；조종하다；탐색하다；헤쳐 나가다",
+  "kor": "gireul chatda",
+  "mn": {
+   "r": "拉丁语 navis 船 + agere 驾驶",
+   "d": "navigate by the stars 靠星星导航；navigate a website 浏览网站；navigate the legal system 应对法律体系；navigation 导航；navigator 领航员；satnav 卫星导航。",
+   "fam": [
+    "steer 驾驶",
+    "sail 航行",
+    "find one's way 找路"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The website is badly designed and difficult to navigate.",
+    "src": "雅思风格",
+    "zh": "这个网站设计糟糕，很难浏览。",
+    "ko": "그 웹사이트는 설계가 엉망이어서 원하는 곳을 찾아가기 어렵다.",
+    "g": {
+     "website": "n. 网站 | 웹사이트",
+     "badly": "adv. 糟糕地 | 엉망",
+     "designed": "v. 设计（过去分词）| 설계",
+     "difficult": "adj. 困难的 | 어렵다",
+     "navigate": "v. 浏览 | 찾아가기"
+    },
+    "kg": {
+     "그": "那个",
+     "웹사이트는": "网站 + 는",
+     "설계가": "设计 + 가",
+     "엉망이어서": "一团糟 + 이어서",
+     "원하는": "想要的",
+     "곳을": "地方 + 을",
+     "찾아가기": "찾아가다 + 기",
+     "어렵다": "难"
+    },
+    "gram": [
+     {
+      "t": "adj. + to do",
+      "d": "difficult/easy/hard + to do 中主语是 to do 的逻辑宾语。",
+      "ex": [
+       {
+        "en": "This book is easy to read.",
+        "zh": "这本书很好读。",
+        "ko": "이 책은 읽기 쉽다."
+       },
+       {
+        "en": "He is hard to please.",
+        "zh": "他很难取悦。",
+        "ko": "그는 비위 맞추기 어렵다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_swipda",
+     "eoseo",
+     "nominal",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Sailors navigated by the stars.",
+    "src": "",
+    "zh": "水手们靠星星导航。",
+    "ko": "선원들은 별을 보고 항해했다.",
+    "g": {
+     "sailors": "n. 水手（复数）| 선원들",
+     "navigated": "v. 导航（过去式）| 항해했다",
+     "stars": "n. 星星（复数）| 별"
+    },
+    "kg": {
+     "선원들은": "船员们 + 은",
+     "별을": "星 + 을",
+     "보고": "보다 + 고",
+     "항해했다": "航海 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "satnav",
+    "zh": "卫星导航",
+    "ko": "내비게이션"
+   }
+  ]
+ },
+ {
+  "w": "voyage",
+  "ipa": "/ˈvɔɪɪdʒ/",
+  "pos": "n./v.",
+  "zh": "航行；航海；太空旅行；远航",
+  "ko": "항해；우주여행；항해하다",
+  "kor": "hanghae",
+  "mn": {
+   "r": "拉丁语 viaticum“旅费”（via 路）",
+   "d": "a sea voyage 海上航行；maiden voyage 处女航；a voyage of discovery 探索之旅；Bon voyage! 一路顺风！",
+   "fam": [
+    "journey 旅程",
+    "cruise 巡航",
+    "expedition 远征"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Titanic sank on its maiden voyage in 1912 after hitting an iceberg.",
+    "src": "雅思风格",
+    "zh": "泰坦尼克号 1912 年处女航时撞上冰山沉没。",
+    "ko": "타이태닉호는 1912년 첫 항해에서 빙산과 충돌한 뒤 침몰했다.",
+    "g": {
+     "titanic": "n. 泰坦尼克号 | 타이태닉호",
+     "sank": "v. 沉没（sink 过去式）| 침몰했다",
+     "its": "pron. 它的 | ~",
+     "maiden": "adj. 首次的 | 첫",
+     "voyage": "n. 航行 | 항해",
+     "after": "prep. 在……之后 | 뒤",
+     "hitting": "v. 撞上（动名词）| 충돌한",
+     "iceberg": "n. 冰山 | 빙산"
+    },
+    "kg": {
+     "타이태닉호는": "泰坦尼克号 + 는",
+     "1912년": "1912年",
+     "첫": "第一",
+     "항해에서": "航海 + 에서",
+     "빙산과": "冰山 + 과",
+     "충돌한": "冲突 + 한",
+     "뒤": "之后",
+     "침몰했다": "沉没 + 했다"
+    },
+    "gram": [
+     {
+      "t": "maiden",
+      "d": "maiden + n. = 首次的：maiden voyage/flight/speech 处女航/首飞/首次演讲。",
+      "ex": [
+       {
+        "en": "She gave her maiden speech in parliament.",
+        "zh": "她在议会发表了首次演讲。",
+        "ko": "그녀는 의회에서 첫 연설을 했다."
+       },
+       {
+        "en": "The plane made its maiden flight.",
+        "zh": "飞机进行了首飞。",
+        "ko": "그 비행기는 첫 비행을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_hue",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Bon voyage!",
+    "src": "",
+    "zh": "一路顺风！",
+    "ko": "즐거운 여행 되세요!",
+    "g": {
+     "bon": "adj. 好的（法语）| 즐거운",
+     "voyage": "n. 旅行 | 여행"
+    },
+    "kg": {
+     "즐거운": "愉快的",
+     "여행": "旅行",
+     "되세요": "되다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "maiden voyage",
+    "zh": "处女航",
+    "ko": "첫 항해"
+   },
+   {
+    "en": "voyage of discovery",
+    "zh": "探索之旅",
+    "ko": "발견의 여정"
+   }
+  ]
+ },
+ {
+  "w": "aviation",
+  "ipa": "/ˌeɪviˈeɪʃn/",
+  "pos": "n.",
+  "zh": "航空；航空业；飞行",
+  "ko": "항공；항공 산업；비행",
+  "kor": "hanggong",
+  "mn": {
+   "r": "拉丁语 avis“鸟”",
+   "d": "civil aviation 民用航空；the aviation industry 航空业；aviation fuel 航空燃油；aviator 飞行员（旧）。",
+   "fam": [
+    "flight 飞行",
+    "aeronautics 航空学",
+    "airline 航空公司"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The aviation industry accounts for around two per cent of global carbon emissions.",
+    "src": "雅思风格",
+    "zh": "航空业约占全球碳排放的百分之二。",
+    "ko": "항공 산업은 전 세계 탄소 배출의 약 2퍼센트를 차지한다.",
+    "g": {
+     "aviation": "n. 航空 | 항공",
+     "industry": "n. 产业 | 산업",
+     "accounts": "v. 占（account for）| 차지한다",
+     "around": "adv. 大约 | 약",
+     "two": "num. 二 | 2",
+     "per": "prep. 每 | 퍼센트",
+     "cent": "n. 百分之一 | 퍼센트",
+     "global": "adj. 全球的 | 전 세계",
+     "carbon": "n. 碳 | 탄소",
+     "emissions": "n. 排放（复数）| 배출"
+    },
+    "kg": {
+     "항공": "航空",
+     "산업은": "产业 + 은",
+     "전": "全",
+     "세계": "世界",
+     "탄소": "碳素",
+     "배출의": "排出 + 의",
+     "약": "约",
+     "2퍼센트를": "百分之二 + 를",
+     "차지한다": "占"
+    },
+    "gram": [
+     {
+      "t": "account for",
+      "d": "account for = ①占（比例）②解释、说明。",
+      "ex": [
+       {
+        "en": "Women account for 60% of students.",
+        "zh": "女生占学生的 60%。",
+        "ko": "여학생이 전체의 60퍼센트를 차지한다."
+       },
+       {
+        "en": "How do you account for the delay?",
+        "zh": "你怎么解释延误？",
+        "ko": "지연된 이유를 어떻게 설명할 거야?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He works in civil aviation.",
+    "src": "",
+    "zh": "他在民航系统工作。",
+    "ko": "그는 민간 항공 분야에서 일한다.",
+    "g": {
+     "works": "v. 工作 | 일한다",
+     "civil": "adj. 民用的 | 민간",
+     "aviation": "n. 航空 | 항공"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "민간": "民间",
+     "항공": "航空",
+     "분야에서": "分野 + 에서",
+     "일한다": "일하다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "civil aviation",
+    "zh": "民用航空",
+    "ko": "민간 항공"
+   }
+  ]
+ },
+ {
+  "w": "journey",
+  "ipa": "/ˈdʒɜːni/",
+  "pos": "n./v.",
+  "zh": "旅程；行程；历程；旅行",
+  "ko": "여정；여행；과정；여행하다",
+  "kor": "yeojeong",
+  "mn": {
+   "r": "古法语 jornee“一天的路程”（jour 日）",
+   "d": "make a journey 旅行；a long journey 长途旅行；the journey to work 上班路程；a spiritual journey 心灵之旅；Life is a journey. 人生是一段旅程。",
+   "fam": [
+    "trip 旅行",
+    "voyage 航行",
+    "process 过程"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Learning a language is a long journey, not a quick race.",
+    "src": "雅思风格",
+    "zh": "学一门语言是一段漫长的旅程，而不是短跑。",
+    "ko": "언어를 배우는 것은 빠른 경주가 아니라 긴 여정이다.",
+    "g": {
+     "learning": "v. 学习（动名词）| 배우는 것",
+     "language": "n. 语言 | 언어",
+     "long": "adj. 长的 | 긴",
+     "journey": "n. 旅程 | 여정",
+     "quick": "adj. 快的 | 빠른",
+     "race": "n. 赛跑 | 경주"
+    },
+    "kg": {
+     "언어를": "言语 + 를",
+     "배우는": "배우다 + 는",
+     "것은": "事 + 은",
+     "빠른": "快的",
+     "경주가": "竞走 + 가",
+     "아니라": "不是而是",
+     "긴": "长的",
+     "여정이다": "旅程 + 이다"
+    },
+    "gram": [
+     {
+      "t": "journey / trip / travel",
+      "d": "journey 强调路程；trip 短途往返的旅行；travel 泛指旅行（不可数）。",
+      "ex": [
+       {
+        "en": "The journey took six hours.",
+        "zh": "路上花了六小时。",
+        "ko": "이동에 여섯 시간이 걸렸다."
+       },
+       {
+        "en": "We went on a business trip.",
+        "zh": "我们出差了。",
+        "ko": "우리는 출장을 갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Have a safe journey!",
+    "src": "",
+    "zh": "一路平安！",
+    "ko": "조심히 다녀오세요!",
+    "g": {
+     "have": "v. 有 | ~",
+     "safe": "adj. 安全的 | 조심히",
+     "journey": "n. 旅程 | 다녀오세요"
+    },
+    "kg": {
+     "조심히": "小心地",
+     "다녀오세요": "去了回来 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a long journey",
+    "zh": "长途旅行",
+    "ko": "긴 여정"
+   },
+   {
+    "en": "journey to work",
+    "zh": "上班路程",
+    "ko": "출근길"
+   }
+  ]
+ },
+ {
+  "w": "safari",
+  "ipa": "/səˈfɑːri/",
+  "pos": "n.",
+  "zh": "（非洲）游猎；观赏野生动物的旅行",
+  "ko": "사파리；야생 동물 관광",
+  "kor": "sapari",
+  "mn": {
+   "r": "斯瓦希里语 safari“旅行”，源自阿拉伯语",
+   "d": "go on safari 去游猎；safari park 野生动物园；photo safari 摄影游猎。",
+   "fam": [
+    "expedition 远征",
+    "tour 游览",
+    "wildlife 野生动物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Tourists on safari in Kenya can see lions, elephants and giraffes in the wild.",
+    "src": "雅思风格",
+    "zh": "在肯尼亚游猎的游客能在野外看到狮子、大象和长颈鹿。",
+    "ko": "케냐에서 사파리를 하는 관광객들은 야생에서 사자와 코끼리와 기린을 볼 수 있다.",
+    "g": {
+     "tourists": "n. 游客（复数）| 관광객들",
+     "safari": "n. 游猎 | 사파리",
+     "kenya": "n. 肯尼亚 | 케냐",
+     "see": "v. 看见 | 볼",
+     "lions": "n. 狮子（复数）| 사자",
+     "elephants": "n. 大象（复数）| 코끼리",
+     "giraffes": "n. 长颈鹿（复数）| 기린",
+     "wild": "n. 野外 | 야생"
+    },
+    "kg": {
+     "케냐에서": "肯尼亚 + 에서",
+     "사파리를": "游猎 + 를",
+     "하는": "하다 + 는",
+     "관광객들은": "观光客们 + 은",
+     "야생에서": "野生 + 에서",
+     "사자와": "狮子 + 와",
+     "코끼리와": "大象 + 와",
+     "기린을": "麒麟 + 을",
+     "볼": "보다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "in the wild",
+      "d": "in the wild = 在野外（自然环境中）；in captivity 圈养中。",
+      "ex": [
+       {
+        "en": "Pandas are rare in the wild.",
+        "zh": "野生大熊猫很少。",
+        "ko": "야생 판다는 드물다."
+       },
+       {
+        "en": "Animals live longer in captivity.",
+        "zh": "动物圈养时活得更久。",
+        "ko": "동물들은 사육될 때 더 오래 산다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "We went on safari last summer.",
+    "src": "",
+    "zh": "去年夏天我们去游猎了。",
+    "ko": "우리는 작년 여름에 사파리 여행을 갔다.",
+    "g": {
+     "went": "v. 去（go 过去式）| 갔다",
+     "safari": "n. 游猎 | 사파리",
+     "last": "adj. 上一个 | 작년",
+     "summer": "n. 夏天 | 여름"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "작년": "去年",
+     "여름에": "夏天 + 에",
+     "사파리": "游猎",
+     "여행을": "旅行 + 을",
+     "갔다": "가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go on safari",
+    "zh": "去游猎",
+    "ko": "사파리를 떠나다"
+   },
+   {
+    "en": "safari park",
+    "zh": "野生动物园",
+    "ko": "사파리 공원"
+   }
+  ]
+ },
+ {
+  "w": "parade",
+  "ipa": "/pəˈreɪd/",
+  "pos": "n./v.",
+  "zh": "游行；检阅；一连串；游行；炫耀",
+  "ko": "퍼레이드；행진；열병；과시하다",
+  "kor": "haengjin",
+  "mn": {
+   "r": "法语 parade“展示”",
+   "d": "a victory parade 胜利游行；a military parade 阅兵；parade one's knowledge 炫耀学识；rain on sb's parade 扫某人的兴。",
+   "fam": [
+    "procession 队伍",
+    "march 行进",
+    "show off 炫耀"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sorry to rain on your parade, but the concert has been cancelled.",
+    "src": "雅思风格",
+    "zh": "抱歉扫你的兴，音乐会取消了。",
+    "ko": "흥을 깨서 미안하지만 콘서트가 취소되었어.",
+    "g": {
+     "sorry": "adj. 抱歉的 | 미안하지만",
+     "rain": "v. 下雨（rain on sb's parade 扫兴）| 흥을 깨서",
+     "your": "pron. 你的 | ~",
+     "parade": "n. 游行 | 흥",
+     "concert": "n. 音乐会 | 콘서트",
+     "cancelled": "v. 取消（过去分词）| 취소되었어"
+    },
+    "kg": {
+     "흥을": "兴 + 을",
+     "깨서": "깨다 + 서",
+     "미안하지만": "抱歉 + 하지만",
+     "콘서트가": "音乐会 + 가",
+     "취소되었어": "取消 + 되었어"
+    },
+    "gram": [
+     {
+      "t": "rain on sb's parade",
+      "d": "rain on sb's parade = 给某人泼冷水、扫兴。",
+      "ex": [
+       {
+        "en": "I don't want to rain on your parade.",
+        "zh": "我不想扫你的兴。",
+        "ko": "네 흥을 깨고 싶진 않아."
+       },
+       {
+        "en": "He loves parading his wealth.",
+        "zh": "他喜欢炫富。",
+        "ko": "그는 부를 과시하기 좋아한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Thousands watched the victory parade.",
+    "src": "",
+    "zh": "数千人观看了胜利游行。",
+    "ko": "수천 명이 승리 퍼레이드를 지켜보았다.",
+    "g": {
+     "thousands": "n. 数千 | 수천",
+     "watched": "v. 观看（过去式）| 지켜보았다",
+     "victory": "n. 胜利 | 승리",
+     "parade": "n. 游行 | 퍼레이드"
+    },
+    "kg": {
+     "수천": "数千",
+     "명이": "名 + 이",
+     "승리": "胜利",
+     "퍼레이드를": "游行 + 를",
+     "지켜보았다": "지켜보다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "victory parade",
+    "zh": "胜利游行",
+    "ko": "승리 퍼레이드"
+   },
+   {
+    "en": "military parade",
+    "zh": "阅兵",
+    "ko": "열병식"
+   }
+  ]
+ },
+ {
+  "w": "haunt",
+  "ipa": "/hɔːnt/",
+  "pos": "v./n.",
+  "zh": "（鬼魂）出没；萦绕心头；困扰；常去的地方",
+  "ko": "（유령이）출몰하다；뇌리를 떠나지 않다；괴롭히다；자주 가는 곳",
+  "kor": "goerophida",
+  "mn": {
+   "r": "古法语 hanter“常去”",
+   "d": "a haunted house 鬼屋；be haunted by memories 被回忆困扰；come back to haunt sb 日后带来麻烦；a favourite haunt 常去之处。",
+   "fam": [
+    "frequent 常去",
+    "trouble 困扰",
+    "obsess 使着迷"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Bad decisions made in youth can come back to haunt you later in life.",
+    "src": "雅思风格",
+    "zh": "年轻时做出的错误决定可能会在日后困扰你。",
+    "ko": "젊을 때 내린 나쁜 결정은 나중에 다시 발목을 잡을 수 있다.",
+    "g": {
+     "bad": "adj. 坏的 | 나쁜",
+     "decisions": "n. 决定（复数）| 결정",
+     "made": "v. 做出（过去分词）| 내린",
+     "youth": "n. 青年时期 | 젊을 때",
+     "come": "v. 回来 | 다시",
+     "back": "adv. 回 | 다시",
+     "haunt": "v. 困扰 | 발목을 잡을",
+     "later": "adv. 后来 | 나중에",
+     "life": "n. 人生 | ~"
+    },
+    "kg": {
+     "젊을": "年轻 + 을",
+     "때": "时",
+     "내린": "내리다 + ㄴ",
+     "나쁜": "坏的",
+     "결정은": "决定 + 은",
+     "나중에": "以后",
+     "다시": "再",
+     "발목을": "脚踝 + 을",
+     "잡을": "잡다 + 을",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "come back to haunt",
+      "d": "come back to haunt sb = （过去的错误）日后困扰某人。",
+      "ex": [
+       {
+        "en": "His old tweets came back to haunt him.",
+        "zh": "他的旧推文让他吃了苦头。",
+        "ko": "그의 옛 트윗이 그의 발목을 잡았다."
+       },
+       {
+        "en": "This café is a favourite haunt of students.",
+        "zh": "这家咖啡馆是学生常去的地方。",
+        "ko": "이 카페는 학생들이 즐겨 찾는 곳이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ttae",
+     "jung",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "People say the castle is haunted.",
+    "src": "",
+    "zh": "人们说这城堡闹鬼。",
+    "ko": "사람들은 그 성에 귀신이 나온다고 한다.",
+    "g": {
+     "people": "n. 人们 | 사람들",
+     "say": "v. 说 | 한다",
+     "castle": "n. 城堡 | 성",
+     "haunted": "adj. 闹鬼的 | 귀신이 나온다고"
+    },
+    "kg": {
+     "사람들은": "人们 + 은",
+     "그": "那个",
+     "성에": "城 + 에",
+     "귀신이": "鬼神 + 이",
+     "나온다고": "나오다 + ㄴ다고",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "haunted house",
+    "zh": "鬼屋",
+    "ko": "귀신의 집"
+   },
+   {
+    "en": "come back to haunt",
+    "zh": "日后带来麻烦",
+    "ko": "발목을 잡다"
+   }
+  ]
+ },
+ {
+  "w": "attraction",
+  "ipa": "/əˈtrækʃn/",
+  "pos": "n.",
+  "zh": "吸引；吸引力；景点；有吸引力的事物",
+  "ko": "매력；끌림；명소；관광지",
+  "kor": "myeongso",
+  "mn": {
+   "r": "attract 吸引 + -ion",
+   "d": "tourist attraction 旅游景点；the main attraction 主要看点；physical attraction 外表吸引；gravitational attraction 引力；attractive 有魅力的。",
+   "fam": [
+    "appeal 吸引力",
+    "charm 魅力",
+    "sight 景点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Great Wall is one of the most popular tourist attractions in the world.",
+    "src": "雅思风格",
+    "zh": "长城是世界上最受欢迎的旅游景点之一。",
+    "ko": "만리장성은 세계에서 가장 인기 있는 관광 명소 중 하나이다.",
+    "g": {
+     "great": "adj. 伟大的（Great Wall 长城）| 만리",
+     "wall": "n. 墙 | 장성",
+     "one": "pron. 之一 | 하나",
+     "most": "adv. 最 | 가장",
+     "popular": "adj. 受欢迎的 | 인기 있는",
+     "tourist": "n. 游客 | 관광",
+     "attractions": "n. 景点（复数）| 명소",
+     "world": "n. 世界 | 세계"
+    },
+    "kg": {
+     "만리장성은": "万里长城 + 은",
+     "세계에서": "世界 + 에서",
+     "가장": "最",
+     "인기": "人气",
+     "있는": "有的",
+     "관광": "观光",
+     "명소": "名所",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "attract → attraction → attractive",
+      "d": "动词 attract → 名词 attraction → 形容词 attractive。",
+      "ex": [
+       {
+        "en": "The city attracts millions of visitors.",
+        "zh": "这座城市吸引数百万游客。",
+        "ko": "그 도시는 수백만 명의 방문객을 끌어들인다."
+       },
+       {
+        "en": "She finds him attractive.",
+        "zh": "她觉得他很有魅力。",
+        "ko": "그녀는 그가 매력적이라고 생각한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "What's the main attraction here?",
+    "src": "",
+    "zh": "这里的主要看点是什么？",
+    "ko": "여기서 가장 볼 만한 게 뭐예요?",
+    "g": {
+     "what's": "pron. 什么是 | 뭐예요",
+     "main": "adj. 主要的 | 가장",
+     "attraction": "n. 看点 | 볼 만한 게",
+     "here": "adv. 这里 | 여기서"
+    },
+    "kg": {
+     "여기서": "这里 + 서",
+     "가장": "最",
+     "볼": "보다 + ㄹ",
+     "만한": "值得的",
+     "게": "东西",
+     "뭐예요": "什么"
+    },
+    "gram": [],
+    "kgr": [
+     "manhada",
+     "yo",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "tourist attraction",
+    "zh": "旅游景点",
+    "ko": "관광 명소"
+   }
+  ]
+ },
+ {
+  "w": "memorial",
+  "ipa": "/məˈmɔːriəl/",
+  "pos": "n./adj.",
+  "zh": "纪念碑；纪念物；纪念的；追悼的",
+  "ko": "기념비；기념물；기념의；추모의",
+  "kor": "ginyeombi",
+  "mn": {
+   "r": "拉丁语 memoria“记忆”",
+   "d": "war memorial 战争纪念碑；memorial service 追悼会；a memorial to the victims 为遇难者立的纪念碑；Memorial Day 阵亡将士纪念日（美）；memory 记忆。",
+   "fam": [
+    "monument 纪念碑",
+    "tribute 致敬",
+    "commemorative 纪念的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A memorial was built to honour the soldiers who died in the war.",
+    "src": "雅思风格",
+    "zh": "人们建了一座纪念碑来纪念在战争中牺牲的士兵。",
+    "ko": "전쟁에서 전사한 군인들을 기리기 위해 기념비가 세워졌다.",
+    "g": {
+     "memorial": "n. 纪念碑 | 기념비",
+     "built": "v. 建造（过去分词）| 세워졌다",
+     "honour": "v. 纪念；向……致敬 | 기리기",
+     "soldiers": "n. 士兵（复数）| 군인들",
+     "died": "v. 死亡（过去式）| 전사한",
+     "war": "n. 战争 | 전쟁"
+    },
+    "kg": {
+     "전쟁에서": "战争 + 에서",
+     "전사한": "战死 + 한",
+     "군인들을": "军人们 + 을",
+     "기리기": "기리다 + 기",
+     "위해": "为了",
+     "기념비가": "纪念碑 + 가",
+     "세워졌다": "세워지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "a memorial to",
+      "d": "a memorial/monument to sb = 为某人而立的纪念碑（介词 to）。",
+      "ex": [
+       {
+        "en": "There is a statue in memory of the poet.",
+        "zh": "有一座纪念这位诗人的雕像。",
+        "ko": "그 시인을 기리는 동상이 있다."
+       },
+       {
+        "en": "The park is a memorial to the victims.",
+        "zh": "这座公园是为遇难者而建的纪念地。",
+        "ko": "그 공원은 희생자들을 위한 추모 공간이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "We attended a memorial service.",
+    "src": "",
+    "zh": "我们参加了追悼会。",
+    "ko": "우리는 추모식에 참석했다.",
+    "g": {
+     "attended": "v. 参加（过去式）| 참석했다",
+     "memorial": "adj. 追悼的 | 추모",
+     "service": "n. 仪式 | 식"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "추모식에": "追慕式 + 에",
+     "참석했다": "参席 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "war memorial",
+    "zh": "战争纪念碑",
+    "ko": "전쟁 기념비"
+   },
+   {
+    "en": "memorial service",
+    "zh": "追悼会",
+    "ko": "추모식"
+   }
+  ]
+ },
+ {
+  "w": "pyramid",
+  "ipa": "/ˈpɪrəmɪd/",
+  "pos": "n.",
+  "zh": "金字塔；角锥体；金字塔形结构",
+  "ko": "피라미드；각뿔；피라미드형 구조",
+  "kor": "piramideu",
+  "mn": {
+   "r": "希腊语 pyramis",
+   "d": "the Pyramids of Giza 吉萨金字塔；food pyramid 膳食金字塔；pyramid scheme 传销骗局；population pyramid 人口金字塔。",
+   "fam": [
+    "monument 纪念碑",
+    "triangle 三角形",
+    "hierarchy 等级制度"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A pyramid scheme promises high returns but only benefits the people at the top.",
+    "src": "雅思风格",
+    "zh": "传销骗局承诺高回报，但只让顶层的人获利。",
+    "ko": "다단계 사기는 높은 수익을 약속하지만 꼭대기에 있는 사람들만 이득을 본다.",
+    "g": {
+     "pyramid": "n. 金字塔（pyramid scheme 传销）| 다단계",
+     "scheme": "n. 计划；骗局 | 사기",
+     "promises": "v. 承诺 | 약속하지만",
+     "high": "adj. 高的 | 높은",
+     "returns": "n. 回报（复数）| 수익",
+     "only": "adv. 只 | ~만",
+     "benefits": "v. 使受益 | 이득을 본다",
+     "people": "n. 人们 | 사람들",
+     "top": "n. 顶端 | 꼭대기"
+    },
+    "kg": {
+     "다단계": "多段阶",
+     "사기는": "诈欺 + 는",
+     "높은": "高的",
+     "수익을": "收益 + 을",
+     "약속하지만": "约束 + 하지만",
+     "꼭대기에": "顶端 + 에",
+     "있는": "在的",
+     "사람들만": "人们 + 만",
+     "이득을": "利得 + 을",
+     "본다": "보다"
+    },
+    "gram": [
+     {
+      "t": "benefit 动词",
+      "d": "benefit sb = 使某人受益；benefit from sth = 从……中受益。",
+      "ex": [
+       {
+        "en": "The new law will benefit families.",
+        "zh": "新法律将惠及家庭。",
+        "ko": "새 법은 가정에 혜택을 줄 것이다."
+       },
+       {
+        "en": "Students benefit from small classes.",
+        "zh": "学生从小班教学中受益。",
+        "ko": "학생들은 소규모 수업에서 이득을 본다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We visited the pyramids in Egypt.",
+    "src": "",
+    "zh": "我们参观了埃及金字塔。",
+    "ko": "우리는 이집트의 피라미드를 방문했다.",
+    "g": {
+     "visited": "v. 参观（过去式）| 방문했다",
+     "pyramids": "n. 金字塔（复数）| 피라미드",
+     "egypt": "n. 埃及 | 이집트"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "이집트의": "埃及 + 의",
+     "피라미드를": "金字塔 + 를",
+     "방문했다": "访问 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pyramid scheme",
+    "zh": "传销骗局",
+    "ko": "다단계 사기"
+   },
+   {
+    "en": "food pyramid",
+    "zh": "膳食金字塔",
+    "ko": "식품 피라미드"
+   }
+  ]
+ },
+ {
+  "w": "port",
+  "ipa": "/pɔːt/",
+  "pos": "n.",
+  "zh": "港口；港市；（电脑）接口；（船/飞机）左舷；波特酒",
+  "ko": "항구；항구 도시；포트；좌현；포트와인",
+  "kor": "hanggu",
+  "mn": {
+   "r": "拉丁语 portus“港口”（passport、transport 同源）",
+   "d": "a busy port 繁忙港口；port of call 停靠港；USB port USB 接口；any port in a storm 饥不择食（困境中有路就走）。",
+   "fam": [
+    "harbour 港湾",
+    "dock 码头",
+    "socket 插口"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Busan is the largest port in Korea and one of the busiest in the world.",
+    "src": "雅思风格",
+    "zh": "釜山是韩国最大的港口，也是世界上最繁忙的港口之一。",
+    "ko": "부산은 한국 최대의 항구이자 세계에서 가장 붐비는 항구 중 하나이다.",
+    "g": {
+     "busan": "n. 釜山 | 부산",
+     "largest": "adj. 最大的 | 최대의",
+     "port": "n. 港口 | 항구",
+     "korea": "n. 韩国 | 한국",
+     "one": "pron. 之一 | 하나",
+     "busiest": "adj. 最繁忙的 | 가장 붐비는",
+     "world": "n. 世界 | 세계"
+    },
+    "kg": {
+     "부산은": "釜山 + 은",
+     "한국": "韩国",
+     "최대의": "最大 + 의",
+     "항구이자": "港口 + 이자",
+     "세계에서": "世界 + 에서",
+     "가장": "最",
+     "붐비는": "拥挤的",
+     "항구": "港口",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "port / harbour",
+      "d": "port 指港口城市/商港；harbour 指避风港湾（地理）。",
+      "ex": [
+       {
+        "en": "Ships shelter in the harbour.",
+        "zh": "船只在港湾避风。",
+        "ko": "배들이 항만에서 피항한다."
+       },
+       {
+        "en": "Rotterdam is a major port.",
+        "zh": "鹿特丹是主要港口。",
+        "ko": "로테르담은 주요 항구이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Plug it into the USB port.",
+    "src": "",
+    "zh": "把它插到 USB 接口上。",
+    "ko": "USB 포트에 꽂아라.",
+    "g": {
+     "plug": "v. 插入 | 꽂아라",
+     "usb": "n. USB | USB",
+     "port": "n. 接口 | 포트"
+    },
+    "kg": {
+     "USB": "USB",
+     "포트에": "接口 + 에",
+     "꽂아라": "꽂다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "port of call",
+    "zh": "停靠港",
+    "ko": "기항지"
+   },
+   {
+    "en": "USB port",
+    "zh": "USB 接口",
+    "ko": "USB 포트"
+   }
+  ]
+ },
+ {
+  "w": "visa",
+  "ipa": "/ˈviːzə/",
+  "pos": "n.",
+  "zh": "签证",
+  "ko": "비자；사증",
+  "kor": "bija",
+  "mn": {
+   "r": "拉丁语 charta visa“已查看的文件”",
+   "d": "apply for a visa 申请签证；student/work/tourist visa 学生/工作/旅游签证；visa-free 免签；visa extension 签证延期。",
+   "fam": [
+    "passport 护照",
+    "permit 许可证",
+    "entry 入境"
+   ]
+  },
+  "ex": [
+   {
+    "en": "International students must apply for a visa at least three months before their course starts.",
+    "src": "雅思风格",
+    "zh": "国际学生必须在课程开始前至少三个月申请签证。",
+    "ko": "유학생은 수업 시작 최소 3개월 전에 비자를 신청해야 한다.",
+    "g": {
+     "international": "adj. 国际的 | 유",
+     "students": "n. 学生（复数）| 학생",
+     "must": "aux. 必须 | ~야 한다",
+     "apply": "v. 申请 | 신청해야",
+     "visa": "n. 签证 | 비자",
+     "least": "n. 至少（at least）| 최소",
+     "three": "num. 三 | 3",
+     "months": "n. 月（复数）| 개월",
+     "before": "conj. 在……之前 | 전에",
+     "course": "n. 课程 | 수업",
+     "starts": "v. 开始 | 시작"
+    },
+    "kg": {
+     "유학생은": "留学生 + 은",
+     "수업": "授业",
+     "시작": "开始",
+     "최소": "最少",
+     "3개월": "3个月",
+     "전에": "前 + 에",
+     "비자를": "签证 + 를",
+     "신청해야": "申请 + 해야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "apply for / apply to",
+      "d": "apply for + 职位/签证/资格；apply to + 机构；apply to sb 适用于某人。",
+      "ex": [
+       {
+        "en": "She applied for a job at Samsung.",
+        "zh": "她申请了三星的工作。",
+        "ko": "그녀는 삼성에 입사 지원했다."
+       },
+       {
+        "en": "This rule applies to everyone.",
+        "zh": "这条规定适用于所有人。",
+        "ko": "이 규칙은 모두에게 적용된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Koreans can visit Japan visa-free.",
+    "src": "",
+    "zh": "韩国人可以免签去日本。",
+    "ko": "한국인은 비자 없이 일본을 방문할 수 있다.",
+    "g": {
+     "koreans": "n. 韩国人（复数）| 한국인",
+     "visit": "v. 访问 | 방문할",
+     "japan": "n. 日本 | 일본",
+     "visa-free": "adv. 免签地 | 비자 없이"
+    },
+    "kg": {
+     "한국인은": "韩国人 + 은",
+     "비자": "签证",
+     "없이": "没有地",
+     "일본을": "日本 + 을",
+     "방문할": "访问 + 할",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "apply for a visa",
+    "zh": "申请签证",
+    "ko": "비자를 신청하다"
+   },
+   {
+    "en": "visa-free",
+    "zh": "免签",
+    "ko": "무비자"
+   }
+  ]
+ },
+ {
+  "w": "traffic",
+  "ipa": "/ˈtræfɪk/",
+  "pos": "n./v.",
+  "zh": "交通；车流；（非法）交易；（网站）流量；非法买卖",
+  "ko": "교통；차량；불법 거래；트래픽；밀매하다",
+  "kor": "gyotong",
+  "mn": {
+   "r": "意大利语 traffico“贸易”",
+   "d": "不可数。heavy traffic 交通拥挤；traffic jam 堵车；traffic lights 红绿灯；drug/human trafficking 贩毒/人口贩卖；web traffic 网站流量。",
+   "fam": [
+    "vehicles 车辆",
+    "trade 贸易",
+    "congestion 拥堵"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Heavy traffic during rush hour adds an extra hour to my journey to work.",
+    "src": "雅思风格",
+    "zh": "高峰时段的拥堵让我上班路上多花一个小时。",
+    "ko": "출퇴근 시간의 극심한 교통 체증 때문에 출근길이 한 시간이나 더 걸린다.",
+    "g": {
+     "heavy": "adj. 拥堵的 | 극심한",
+     "traffic": "n. 交通 | 교통",
+     "during": "prep. 在……期间 | ~의",
+     "rush": "n. 高峰（rush hour）| 출퇴근",
+     "hour": "n. 小时 | 시간",
+     "adds": "v. 增加 | 더 걸린다",
+     "extra": "adj. 额外的 | 더",
+     "my": "pron. 我的 | ~",
+     "journey": "n. 路程 | 길",
+     "work": "n. 上班 | 출근"
+    },
+    "kg": {
+     "출퇴근": "出退勤",
+     "시간의": "时间 + 의",
+     "극심한": "极甚的",
+     "교통": "交通",
+     "체증": "滞症",
+     "때문에": "因为",
+     "출근길이": "上班路 + 이",
+     "한": "一",
+     "시간이나": "时间 + 이나",
+     "더": "更",
+     "걸린다": "걸리다"
+    },
+    "gram": [
+     {
+      "t": "traffic 不可数",
+      "d": "traffic 不可数：heavy/light traffic，不说 *many traffics。",
+      "ex": [
+       {
+        "en": "There's a lot of traffic today.",
+        "zh": "今天车很多。",
+        "ko": "오늘은 차가 많다."
+       },
+       {
+        "en": "Traffic was light this morning.",
+        "zh": "今早车很少。",
+        "ko": "오늘 아침엔 차가 적었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "We got stuck in traffic.",
+    "src": "",
+    "zh": "我们被堵在路上了。",
+    "ko": "우리는 차가 막혀서 꼼짝 못 했다.",
+    "g": {
+     "got": "v. 变得（get stuck 被困）| 꼼짝 못 했다",
+     "stuck": "adj. 被困的 | 막혀서",
+     "traffic": "n. 交通 | 차"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "차가": "车 + 가",
+     "막혀서": "막히다 + 어서",
+     "꼼짝": "动弹",
+     "못": "不能",
+     "했다": "하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "eoseo",
+     "an_mot",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "traffic jam",
+    "zh": "交通堵塞",
+    "ko": "교통 체증"
+   },
+   {
+    "en": "human trafficking",
+    "zh": "人口贩卖",
+    "ko": "인신매매"
+   }
+  ]
+ },
+ {
+  "w": "airline",
+  "ipa": "/ˈeəlaɪn/",
+  "pos": "n.",
+  "zh": "航空公司",
+  "ko": "항공사",
+  "kor": "hanggongsa",
+  "mn": {
+   "r": "air 空气 + line 线路",
+   "d": "a budget/low-cost airline 廉价航空公司；national airline 国家航空公司；airliner 客机。",
+   "fam": [
+    "carrier 航空公司",
+    "aviation 航空",
+    "airway 航线"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Low-cost airlines have made air travel affordable for millions of ordinary people.",
+    "src": "雅思风格",
+    "zh": "廉价航空公司让数百万普通人负担得起航空旅行。",
+    "ko": "저비용 항공사들은 수백만 명의 평범한 사람들이 비행기 여행을 할 수 있게 만들었다.",
+    "g": {
+     "low-cost": "adj. 低成本的 | 저비용",
+     "airlines": "n. 航空公司（复数）| 항공사들",
+     "made": "v. 使（过去分词）| 만들었다",
+     "air": "n. 航空 | 비행기",
+     "travel": "n. 旅行 | 여행",
+     "affordable": "adj. 负担得起的 | 할 수 있게",
+     "millions": "n. 数百万 | 수백만",
+     "ordinary": "adj. 普通的 | 평범한",
+     "people": "n. 人们 | 사람들"
+    },
+    "kg": {
+     "저비용": "低费用",
+     "항공사들은": "航空社们 + 은",
+     "수백만": "数百万",
+     "명의": "名 + 의",
+     "평범한": "平凡的",
+     "사람들이": "人们 + 이",
+     "비행기": "飞机",
+     "여행을": "旅行 + 을",
+     "할": "하다 + ㄹ",
+     "수": "可能",
+     "있게": "있다 + 게",
+     "만들었다": "만들다 过去式"
+    },
+    "gram": [
+     {
+      "t": "make + 宾语 + adj.",
+      "d": "make sth + adj. = 使某物变得……",
+      "ex": [
+       {
+        "en": "Technology has made life easier.",
+        "zh": "科技让生活更便利。",
+        "ko": "기술은 삶을 더 편하게 만들었다."
+       },
+       {
+        "en": "The news made her happy.",
+        "zh": "这消息让她很高兴。",
+        "ko": "그 소식에 그녀는 기뻐했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "ge_hada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Which airline are you flying with?",
+    "src": "",
+    "zh": "你坐哪家航空公司的飞机？",
+    "ko": "어느 항공사를 이용하세요?",
+    "g": {
+     "which": "det. 哪个 | 어느",
+     "airline": "n. 航空公司 | 항공사",
+     "flying": "v. 乘飞机（现在分词）| 이용하세요"
+    },
+    "kg": {
+     "어느": "哪个",
+     "항공사를": "航空社 + 를",
+     "이용하세요": "利用 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "budget airline",
+    "zh": "廉价航空",
+    "ko": "저비용 항공사"
+   }
+  ]
+ },
+ {
+  "w": "airplane",
+  "ipa": "/ˈeəpleɪn/",
+  "pos": "n.",
+  "zh": "（美）飞机",
+  "ko": "비행기",
+  "kor": "bihaenggi",
+  "mn": {
+   "r": "air + plane",
+   "d": "美 airplane = 英 aeroplane；口语都说 plane。board/get on a plane 登机；by plane 乘飞机。",
+   "fam": [
+    "aircraft 航空器",
+    "plane 飞机",
+    "jet 喷气式飞机"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The Wright brothers flew the first powered airplane in 1903.",
+    "src": "雅思风格",
+    "zh": "莱特兄弟于 1903 年驾驶了第一架动力飞机。",
+    "ko": "라이트 형제는 1903년에 최초의 동력 비행기를 조종했다.",
+    "g": {
+     "wright": "n. 莱特（姓）| 라이트",
+     "brothers": "n. 兄弟（复数）| 형제",
+     "flew": "v. 驾驶（fly 过去式）| 조종했다",
+     "first": "adj. 第一的 | 최초의",
+     "powered": "adj. 有动力的 | 동력",
+     "airplane": "n. 飞机 | 비행기"
+    },
+    "kg": {
+     "라이트": "莱特",
+     "형제는": "兄弟 + 는",
+     "1903년에": "1903年 + 에",
+     "최초의": "最初 + 의",
+     "동력": "动力",
+     "비행기를": "飞机 + 를",
+     "조종했다": "操纵 + 했다"
+    },
+    "gram": [
+     {
+      "t": "by + 交通工具",
+      "d": "by plane/train/car（无冠词）；on a/the plane 用冠词。",
+      "ex": [
+       {
+        "en": "We went to Jeju by plane.",
+        "zh": "我们坐飞机去济州。",
+        "ko": "우리는 비행기로 제주에 갔다."
+       },
+       {
+        "en": "I slept on the plane.",
+        "zh": "我在飞机上睡着了。",
+        "ko": "나는 비행기에서 잤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The airplane landed safely.",
+    "src": "",
+    "zh": "飞机安全着陆。",
+    "ko": "비행기가 안전하게 착륙했다.",
+    "g": {
+     "airplane": "n. 飞机 | 비행기",
+     "landed": "v. 着陆（过去式）| 착륙했다",
+     "safely": "adv. 安全地 | 안전하게"
+    },
+    "kg": {
+     "비행기가": "飞机 + 가",
+     "안전하게": "安全地",
+     "착륙했다": "着陆 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "by plane",
+    "zh": "乘飞机",
+    "ko": "비행기로"
+   }
+  ]
+ },
+ {
+  "w": "helicopter",
+  "ipa": "/ˈhelɪkɒptə(r)/",
+  "pos": "n.",
+  "zh": "直升机",
+  "ko": "헬리콥터",
+  "kor": "helikopteo",
+  "mn": {
+   "r": "希腊语 helix 螺旋 + pteron 翼",
+   "d": "口语 chopper。rescue helicopter 救援直升机；helicopter parent 直升机式父母（过度保护）；helipad 直升机停机坪。",
+   "fam": [
+    "chopper 直升机",
+    "aircraft 飞行器",
+    "drone 无人机"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Helicopter parents who control every detail of their children's lives may harm their independence.",
+    "src": "雅思风格",
+    "zh": "控制孩子生活每个细节的“直升机父母”可能会损害孩子的独立性。",
+    "ko": "자녀 삶의 모든 세부 사항을 통제하는 과잉보호 부모는 자녀의 독립성을 해칠 수 있다.",
+    "g": {
+     "helicopter": "n. 直升机（helicopter parent 过度保护的父母）| 과잉보호",
+     "parents": "n. 父母 | 부모",
+     "control": "v. 控制 | 통제하는",
+     "every": "det. 每个 | 모든",
+     "detail": "n. 细节 | 세부 사항",
+     "children's": "n. 孩子们的 | 자녀",
+     "lives": "n. 生活（复数）| 삶",
+     "harm": "v. 损害 | 해칠",
+     "independence": "n. 独立 | 독립성"
+    },
+    "kg": {
+     "자녀": "子女",
+     "삶의": "生活 + 의",
+     "모든": "所有",
+     "세부": "细部",
+     "사항을": "事项 + 을",
+     "통제하는": "统制 + 하는",
+     "과잉보호": "过剩保护",
+     "부모는": "父母 + 는",
+     "자녀의": "子女 + 의",
+     "독립성을": "独立性 + 을",
+     "해칠": "해치다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "may 表可能",
+      "d": "may/might + do = 可能会……（不确定推测）。",
+      "ex": [
+       {
+        "en": "It may rain later.",
+        "zh": "晚点可能下雨。",
+        "ko": "이따가 비가 올지도 모른다."
+       },
+       {
+        "en": "This might be the answer.",
+        "zh": "这可能就是答案。",
+        "ko": "이게 답일 수도 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "A rescue helicopter arrived quickly.",
+    "src": "",
+    "zh": "一架救援直升机很快赶到了。",
+    "ko": "구조 헬리콥터가 빠르게 도착했다.",
+    "g": {
+     "rescue": "n. 救援 | 구조",
+     "helicopter": "n. 直升机 | 헬리콥터",
+     "arrived": "v. 到达（过去式）| 도착했다",
+     "quickly": "adv. 迅速地 | 빠르게"
+    },
+    "kg": {
+     "구조": "救助",
+     "헬리콥터가": "直升机 + 가",
+     "빠르게": "快地",
+     "도착했다": "到着 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "helicopter parent",
+    "zh": "直升机父母",
+    "ko": "헬리콥터 부모"
+   }
+  ]
+ },
+ {
+  "w": "jet",
+  "ipa": "/dʒet/",
+  "pos": "n./v./adj.",
+  "zh": "喷气式飞机；喷射；喷嘴；乘喷气机旅行；乌黑的",
+  "ko": "제트기；분출；분사구；제트기로 여행하다；새까만",
+  "kor": "jeteugi",
+  "mn": {
+   "r": "法语 jeter“扔”",
+   "d": "private jet 私人飞机；jet lag 时差反应；a jet of water 一股水柱；jet-black hair 乌黑的头发；jet off to 飞往。",
+   "fam": [
+    "aircraft 飞机",
+    "spray 喷射",
+    "stream 流"
+   ]
+  },
+  "ex": [
+   {
+    "en": "After a twelve-hour flight, I suffered from terrible jet lag for several days.",
+    "src": "雅思风格",
+    "zh": "经过十二小时的飞行，我好几天都受严重的时差困扰。",
+    "ko": "12시간 비행 후 나는 며칠 동안 심한 시차 적응에 시달렸다.",
+    "g": {
+     "after": "prep. 在……之后 | 후",
+     "twelve-hour": "adj. 十二小时的 | 12시간",
+     "flight": "n. 飞行 | 비행",
+     "suffered": "v. 遭受（过去式）| 시달렸다",
+     "terrible": "adj. 严重的 | 심한",
+     "jet": "n. 喷气机（jet lag 时差）| 시차",
+     "lag": "n. 滞后 | 적응",
+     "several": "det. 几个 | 며칠",
+     "days": "n. 天（复数）| 동안"
+    },
+    "kg": {
+     "12시간": "12小时",
+     "비행": "飞行",
+     "후": "后",
+     "나는": "我 + 는",
+     "며칠": "几天",
+     "동안": "期间",
+     "심한": "严重的",
+     "시차": "时差",
+     "적응에": "适应 + 에",
+     "시달렸다": "受折磨"
+    },
+    "gram": [
+     {
+      "t": "jet lag",
+      "d": "have/suffer from jet lag = 有时差反应；jet-lagged 有时差的。",
+      "ex": [
+       {
+        "en": "I'm still jet-lagged.",
+        "zh": "我还在倒时差。",
+        "ko": "아직 시차 적응이 안 됐다."
+       },
+       {
+        "en": "Drink water to reduce jet lag.",
+        "zh": "多喝水减轻时差反应。",
+        "ko": "시차 피로를 줄이려면 물을 마셔라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She has jet-black hair.",
+    "src": "",
+    "zh": "她有一头乌黑的头发。",
+    "ko": "그녀는 새까만 머리를 가졌다.",
+    "g": {
+     "jet-black": "adj. 乌黑的 | 새까만",
+     "hair": "n. 头发 | 머리"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "새까만": "乌黑的",
+     "머리를": "头发 + 를",
+     "가졌다": "가지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "jet lag",
+    "zh": "时差反应",
+    "ko": "시차 적응"
+   },
+   {
+    "en": "private jet",
+    "zh": "私人飞机",
+    "ko": "전용기"
+   }
+  ]
+ },
+ {
+  "w": "parachute",
+  "ipa": "/ˈpærəʃuːt/",
+  "pos": "n./v.",
+  "zh": "降落伞；跳伞；空投",
+  "ko": "낙하산；낙하산으로 내리다；공중 투하하다",
+  "kor": "nakhasan",
+  "mn": {
+   "r": "法语 para- 防止 + chute 坠落",
+   "d": "parachute jump 跳伞；golden parachute 高管离职巨额补偿；parachute in 空降（任命外人担任要职）。",
+   "fam": [
+    "skydive 跳伞",
+    "drop 空投",
+    "glide 滑翔"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The CEO left the company with a golden parachute worth millions of dollars.",
+    "src": "雅思风格",
+    "zh": "这位首席执行官带着价值数百万美元的高额离职补偿离开了公司。",
+    "ko": "그 CEO는 수백만 달러에 달하는 거액의 퇴직 보상금을 받고 회사를 떠났다.",
+    "g": {
+     "ceo": "n. 首席执行官 | CEO",
+     "left": "v. 离开（leave 过去式）| 떠났다",
+     "company": "n. 公司 | 회사",
+     "golden": "adj. 金色的（golden parachute 巨额离职补偿）| 거액의",
+     "parachute": "n. 降落伞 | 퇴직 보상금",
+     "worth": "prep. 价值 | 달하는",
+     "millions": "n. 数百万 | 수백만",
+     "dollars": "n. 美元（复数）| 달러"
+    },
+    "kg": {
+     "그": "那个",
+     "CEO는": "CEO + 는",
+     "수백만": "数百万",
+     "달러에": "美元 + 에",
+     "달하는": "达到的",
+     "거액의": "巨额 + 의",
+     "퇴직": "退职",
+     "보상금을": "补偿金 + 을",
+     "받고": "받다 + 고",
+     "회사를": "公司 + 를",
+     "떠났다": "떠나다 过去式"
+    },
+    "gram": [
+     {
+      "t": "worth",
+      "d": "worth + 金额/n./doing = 价值……；值得……",
+      "ex": [
+       {
+        "en": "The painting is worth a fortune.",
+        "zh": "这幅画价值连城。",
+        "ko": "그 그림은 엄청난 가치가 있다."
+       },
+       {
+        "en": "The film is worth watching.",
+        "zh": "这部电影值得一看。",
+        "ko": "그 영화는 볼 만하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He made his first parachute jump.",
+    "src": "",
+    "zh": "他完成了第一次跳伞。",
+    "ko": "그는 첫 낙하산 점프를 했다.",
+    "g": {
+     "made": "v. 做（过去式）| 했다",
+     "his": "pron. 他的 | ~",
+     "first": "adj. 第一的 | 첫",
+     "parachute": "n. 降落伞 | 낙하산",
+     "jump": "n. 跳 | 점프"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "첫": "第一",
+     "낙하산": "落下伞",
+     "점프를": "跳 + 를",
+     "했다": "하다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "golden parachute",
+    "zh": "高额离职补偿",
+    "ko": "황금 낙하산"
+   }
+  ]
+ },
+ {
+  "w": "flight",
+  "ipa": "/flaɪt/",
+  "pos": "n.",
+  "zh": "航班；飞行；逃跑；（楼梯的）一段",
+  "ko": "항공편；비행；도주；（계단）한 층",
+  "kor": "hanggongpyeon",
+  "mn": {
+   "r": "古英语 flyht（fly 飞）",
+   "d": "catch/miss a flight 赶上/错过航班；a direct flight 直飞航班；flight attendant 空乘；take flight 逃走；a flight of stairs 一段楼梯；fight or flight 战或逃。",
+   "fam": [
+    "trip 旅程",
+    "escape 逃跑",
+    "aviation 飞行"
+   ]
+  },
+  "ex": [
+   {
+    "en": "When faced with danger, animals have a natural \"fight or flight\" response.",
+    "src": "雅思风格",
+    "zh": "面临危险时，动物会有天生的“战或逃”反应。",
+    "ko": "위험에 처하면 동물은 싸우거나 도망치는 본능적 반응을 보인다.",
+    "g": {
+     "faced": "v. 面临（face with 过去分词）| 처하면",
+     "danger": "n. 危险 | 위험",
+     "animals": "n. 动物（复数）| 동물",
+     "natural": "adj. 天生的 | 본능적",
+     "fight": "n. 战斗 | 싸우거나",
+     "flight": "n. 逃跑 | 도망치는",
+     "response": "n. 反应 | 반응"
+    },
+    "kg": {
+     "위험에": "危险 + 에",
+     "처하면": "处 + 하면",
+     "동물은": "动物 + 은",
+     "싸우거나": "싸우다 + 거나",
+     "도망치는": "逃亡 + 치는",
+     "본능적": "本能的",
+     "반응을": "反应 + 을",
+     "보인다": "보이다"
+    },
+    "gram": [
+     {
+      "t": "when faced with",
+      "d": "(when) faced with sth = 面对……时（过去分词短语作状语）。",
+      "ex": [
+       {
+        "en": "Faced with criticism, he resigned.",
+        "zh": "面对批评，他辞职了。",
+        "ko": "비판에 직면하자 그는 사임했다."
+       },
+       {
+        "en": "When faced with a choice, think carefully.",
+        "zh": "面临选择时要仔细考虑。",
+        "ko": "선택의 기로에서는 신중히 생각해라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeon",
+     "geona",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Our flight was delayed.",
+    "src": "",
+    "zh": "我们的航班延误了。",
+    "ko": "우리 항공편이 지연되었다.",
+    "g": {
+     "our": "pron. 我们的 | 우리",
+     "flight": "n. 航班 | 항공편",
+     "delayed": "v. 延误（过去分词）| 지연되었다"
+    },
+    "kg": {
+     "우리": "我们",
+     "항공편이": "航空便 + 이",
+     "지연되었다": "迟延 + 되었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "direct flight",
+    "zh": "直飞航班",
+    "ko": "직항편"
+   },
+   {
+    "en": "flight attendant",
+    "zh": "空乘",
+    "ko": "승무원"
+   }
+  ]
+ },
+ {
+  "w": "pilot",
+  "ipa": "/ˈpaɪlət/",
+  "pos": "n./v./adj.",
+  "zh": "飞行员；领航员；试点；驾驶；试行；试验性的",
+  "ko": "조종사；도선사；시범；조종하다；시험적으로 실시하다；시범의",
+  "kor": "jojongsa",
+  "mn": {
+   "r": "意大利语 pilota",
+   "d": "airline pilot 民航飞行员；autopilot 自动驾驶；on autopilot 机械地做事；a pilot scheme/study 试点方案/预研究；pilot a new course 试行新课程。",
+   "fam": [
+    "aviator 飞行员",
+    "trial 试验",
+    "test 测试"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The school is running a pilot programme to test a four-day week.",
+    "src": "雅思风格",
+    "zh": "这所学校正在开展试点项目，测试四天上学制。",
+    "ko": "그 학교는 주 4일제를 시험하기 위해 시범 프로그램을 운영하고 있다.",
+    "g": {
+     "school": "n. 学校 | 학교",
+     "running": "v. 开展（现在分词）| 운영하고 있다",
+     "pilot": "adj. 试点的 | 시범",
+     "programme": "n. 项目 | 프로그램",
+     "test": "v. 测试 | 시험하다",
+     "four-day": "adj. 四天的 | 4일제",
+     "week": "n. 周 | 주"
+    },
+    "kg": {
+     "그": "那个",
+     "학교는": "学校 + 는",
+     "주": "周",
+     "4일제를": "4日制 + 를",
+     "시험하기": "试验 + 하기",
+     "위해": "为了",
+     "시범": "示范",
+     "프로그램을": "项目 + 을",
+     "운영하고": "运营 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "on autopilot",
+      "d": "be on autopilot = 机械地、不假思索地做事。",
+      "ex": [
+       {
+        "en": "I drove home on autopilot.",
+        "zh": "我下意识地开车回了家。",
+        "ko": "나는 무의식적으로 운전해서 집에 왔다."
+       },
+       {
+        "en": "She works on autopilot.",
+        "zh": "她工作像机器一样。",
+        "ko": "그녀는 기계적으로 일한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "My brother is an airline pilot.",
+    "src": "",
+    "zh": "我哥哥是民航飞行员。",
+    "ko": "우리 형은 민항기 조종사이다.",
+    "g": {
+     "my": "pron. 我的 | 우리",
+     "brother": "n. 哥哥 | 형",
+     "airline": "n. 航空公司 | 민항기",
+     "pilot": "n. 飞行员 | 조종사"
+    },
+    "kg": {
+     "우리": "我们",
+     "형은": "哥哥 + 은",
+     "민항기": "民航机",
+     "조종사이다": "操纵士 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pilot scheme",
+    "zh": "试点方案",
+    "ko": "시범 사업"
+   },
+   {
+    "en": "autopilot",
+    "zh": "自动驾驶",
+    "ko": "자동 조종"
+   }
+  ]
+ },
+ {
+  "w": "passenger",
+  "ipa": "/ˈpæsɪndʒə(r)/",
+  "pos": "n.",
+  "zh": "乘客；旅客；（团队中）坐享其成者",
+  "ko": "승객；여객；무임승차자",
+  "kor": "seunggaek",
+  "mn": {
+   "r": "古法语 passager“过路人”（pass）",
+   "d": "passenger seat 副驾驶座；passenger train 客车；foot passenger 步行乘客（渡轮）；a passenger in the team 团队中混日子的人。",
+   "fam": [
+    "traveller 旅客",
+    "commuter 通勤者",
+    "rider 乘客"
+   ]
+  },
+  "ex": [
+   {
+    "en": "All passengers must fasten their seat belts during take-off and landing.",
+    "src": "雅思风格",
+    "zh": "所有乘客在起飞和降落时必须系好安全带。",
+    "ko": "모든 승객은 이착륙 시 안전벨트를 매야 한다.",
+    "g": {
+     "all": "det. 所有 | 모든",
+     "passengers": "n. 乘客（复数）| 승객",
+     "must": "aux. 必须 | ~야 한다",
+     "fasten": "v. 系紧 | 매야",
+     "their": "pron. 他们的 | ~",
+     "seat": "n. 座位 | 안전",
+     "belts": "n. 带（复数）| 벨트",
+     "during": "prep. 在……期间 | 시",
+     "take-off": "n. 起飞 | 이륙",
+     "landing": "n. 降落 | 착륙"
+    },
+    "kg": {
+     "모든": "所有",
+     "승객은": "乘客 + 은",
+     "이착륙": "离着陆",
+     "시": "时",
+     "안전벨트를": "安全带 + 를",
+     "매야": "매다 + 야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "fasten / tighten",
+      "d": "fasten 系牢（安全带/扣子）；tighten 拧紧、收紧。",
+      "ex": [
+       {
+        "en": "Please fasten your seat belt.",
+        "zh": "请系好安全带。",
+        "ko": "안전벨트를 매 주세요."
+       },
+       {
+        "en": "Tighten the lid.",
+        "zh": "把盖子拧紧。",
+        "ko": "뚜껑을 꽉 닫아라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She sat in the passenger seat.",
+    "src": "",
+    "zh": "她坐在副驾驶座上。",
+    "ko": "그녀는 조수석에 앉았다.",
+    "g": {
+     "sat": "v. 坐（sit 过去式）| 앉았다",
+     "passenger": "n. 乘客 | 조수",
+     "seat": "n. 座位 | 석"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "조수석에": "助手席 + 에",
+     "앉았다": "앉다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "passenger seat",
+    "zh": "副驾驶座",
+    "ko": "조수석"
+   }
+  ]
+ },
+ {
+  "w": "baggage",
+  "ipa": "/ˈbæɡɪdʒ/",
+  "pos": "n.",
+  "zh": "行李；（心理）包袱；成见",
+  "ko": "수하물；짐；（마음의）짐；선입견",
+  "kor": "suhamul",
+  "mn": {
+   "r": "古法语 bague“包裹”",
+   "d": "不可数（a piece of baggage）。baggage claim 行李提取处；excess baggage 超重行李；emotional baggage 情感包袱；cultural baggage 文化成见。",
+   "fam": [
+    "luggage 行李",
+    "bags 包",
+    "burden 负担"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He carries a lot of emotional baggage from his difficult childhood.",
+    "src": "雅思风格",
+    "zh": "他背负着艰难童年带来的沉重情感包袱。",
+    "ko": "그는 힘든 어린 시절에서 비롯된 마음의 짐을 많이 지고 있다.",
+    "g": {
+     "carries": "v. 背负 | 지고 있다",
+     "lot": "n. 大量（a lot of）| 많이",
+     "emotional": "adj. 情感的 | 마음의",
+     "baggage": "n. 包袱 | 짐",
+     "his": "pron. 他的 | ~",
+     "difficult": "adj. 艰难的 | 힘든",
+     "childhood": "n. 童年 | 어린 시절"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "힘든": "辛苦的",
+     "어린": "幼小的",
+     "시절에서": "时节 + 에서",
+     "비롯된": "源于的",
+     "마음의": "心 + 의",
+     "짐을": "行李 + 을",
+     "많이": "多",
+     "지고": "지다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "baggage 不可数",
+      "d": "baggage/luggage 不可数：a piece of baggage / two pieces of luggage。",
+      "ex": [
+       {
+        "en": "How many pieces of luggage do you have?",
+        "zh": "您有几件行李？",
+        "ko": "짐이 몇 개예요?"
+       },
+       {
+        "en": "Excess baggage costs extra.",
+        "zh": "超重行李要另付费。",
+        "ko": "초과 수하물은 추가 요금이 든다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "doeda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Collect your bags at baggage claim.",
+    "src": "",
+    "zh": "在行李提取处取行李。",
+    "ko": "수하물 찾는 곳에서 가방을 찾으세요.",
+    "g": {
+     "collect": "v. 领取 | 찾으세요",
+     "your": "pron. 你的 | ~",
+     "bags": "n. 包（复数）| 가방",
+     "baggage": "n. 行李 | 수하물",
+     "claim": "n. 认领 | 찾는 곳"
+    },
+    "kg": {
+     "수하물": "手荷物",
+     "찾는": "찾다 + 는",
+     "곳에서": "地方 + 에서",
+     "가방을": "包 + 을",
+     "찾으세요": "찾다 敬语"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "baggage claim",
+    "zh": "行李提取处",
+    "ko": "수하물 찾는 곳"
+   },
+   {
+    "en": "emotional baggage",
+    "zh": "情感包袱",
+    "ko": "마음의 짐"
+   }
+  ]
+ },
+ {
+  "w": "luggage",
+  "ipa": "/ˈlʌɡɪdʒ/",
+  "pos": "n.",
+  "zh": "（英）行李",
+  "ko": "짐；수하물",
+  "kor": "jim",
+  "mn": {
+   "r": "lug“拖拽”+ -age",
+   "d": "不可数，英式多用（美式 baggage）。hand luggage 手提行李；luggage rack 行李架；left-luggage office 行李寄存处。",
+   "fam": [
+    "baggage 行李",
+    "suitcase 手提箱",
+    "bags 包"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Passengers are allowed one piece of hand luggage weighing no more than seven kilograms.",
+    "src": "雅思风格",
+    "zh": "乘客可携带一件不超过七公斤的手提行李。",
+    "ko": "승객은 7킬로그램 이하의 기내 수하물 한 개를 가지고 탈 수 있다.",
+    "g": {
+     "passengers": "n. 乘客（复数）| 승객",
+     "allowed": "v. 允许（过去分词）| 탈 수 있다",
+     "one": "num. 一 | 한",
+     "piece": "n. 件 | 개",
+     "hand": "n. 手 | 기내",
+     "luggage": "n. 行李 | 수하물",
+     "weighing": "v. 重（现在分词）| 이하의",
+     "more": "adv. 更多（no more than 不超过）| 이하",
+     "seven": "num. 七 | 7",
+     "kilograms": "n. 公斤（复数）| 킬로그램"
+    },
+    "kg": {
+     "승객은": "乘客 + 은",
+     "7킬로그램": "7公斤",
+     "이하의": "以下 + 의",
+     "기내": "机内",
+     "수하물": "手荷物",
+     "한": "一",
+     "개를": "个 + 를",
+     "가지고": "带着",
+     "탈": "타다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "no more than",
+      "d": "no more than = 不超过、仅仅；not more than 同义（更客观）。",
+      "ex": [
+       {
+        "en": "It costs no more than $10.",
+        "zh": "它只要 10 美元。",
+        "ko": "그건 10달러밖에 안 한다."
+       },
+       {
+        "en": "Write no more than 250 words.",
+        "zh": "写不超过 250 词。",
+        "ko": "250단어 이내로 써라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "go",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Don't leave your luggage unattended.",
+    "src": "",
+    "zh": "请勿让行李离开视线。",
+    "ko": "짐을 방치하지 마세요.",
+    "g": {
+     "leave": "v. 留下 | 방치하지",
+     "your": "pron. 你的 | ~",
+     "luggage": "n. 行李 | 짐",
+     "unattended": "adj. 无人看管的 | 방치"
+    },
+    "kg": {
+     "짐을": "行李 + 을",
+     "방치하지": "放置 + 하지",
+     "마세요": "别"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hand luggage",
+    "zh": "手提行李",
+    "ko": "기내 수하물"
+   }
+  ]
+ },
+ {
+  "w": "suitcase",
+  "ipa": "/ˈsuːtkeɪs/",
+  "pos": "n.",
+  "zh": "手提箱；行李箱",
+  "ko": "여행 가방；캐리어",
+  "kor": "yeohaeng gabang",
+  "mn": {
+   "r": "suit 套装 + case 箱",
+   "d": "pack/unpack a suitcase 收拾/打开行李箱；live out of a suitcase 居无定所、经常出差。",
+   "fam": [
+    "luggage 行李",
+    "case 箱子",
+    "trunk 大箱子"
+   ]
+  },
+  "ex": [
+   {
+    "en": "As a consultant, she spends most of the year living out of a suitcase.",
+    "src": "雅思风格",
+    "zh": "作为顾问，她一年中大部分时间都在出差奔波。",
+    "ko": "컨설턴트로서 그녀는 1년의 대부분을 여행 가방 하나로 떠돌며 지낸다.",
+    "g": {
+     "consultant": "n. 顾问 | 컨설턴트",
+     "spends": "v. 度过 | 지낸다",
+     "most": "pron. 大部分 | 대부분",
+     "year": "n. 年 | 1년",
+     "living": "v. 生活（现在分词）| 떠돌며",
+     "out": "adv. 出（live out of a suitcase 居无定所）| 떠돌며",
+     "suitcase": "n. 行李箱 | 여행 가방"
+    },
+    "kg": {
+     "컨설턴트로서": "顾问 + 로서",
+     "그녀는": "她 + 는",
+     "1년의": "1年 + 의",
+     "대부분을": "大部分 + 을",
+     "여행": "旅行",
+     "가방": "包",
+     "하나로": "一个 + 로",
+     "떠돌며": "漂泊 + 며",
+     "지낸다": "지내다"
+    },
+    "gram": [
+     {
+      "t": "as 表身份",
+      "d": "as + 身份 = 作为……",
+      "ex": [
+       {
+        "en": "As a teacher, I care about students.",
+        "zh": "作为老师我关心学生。",
+        "ko": "교사로서 나는 학생들을 아낀다."
+       },
+       {
+        "en": "She works as an engineer.",
+        "zh": "她当工程师。",
+        "ko": "그녀는 엔지니어로 일한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I need to pack my suitcase.",
+    "src": "",
+    "zh": "我得收拾行李箱。",
+    "ko": "여행 가방을 싸야 한다.",
+    "g": {
+     "need": "v. 需要 | ~야 한다",
+     "pack": "v. 收拾 | 싸야",
+     "my": "pron. 我的 | ~",
+     "suitcase": "n. 行李箱 | 여행 가방"
+    },
+    "kg": {
+     "여행": "旅行",
+     "가방을": "包 + 을",
+     "싸야": "싸다 + 야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pack a suitcase",
+    "zh": "收拾行李箱",
+    "ko": "가방을 싸다"
+   }
+  ]
+ },
+ {
+  "w": "carry-on",
+  "ipa": "/ˈkæri ɒn/",
+  "pos": "n./adj.",
+  "zh": "随身行李；可带上飞机的",
+  "ko": "기내 반입 수하물；기내 반입의",
+  "kor": "ginae banip",
+  "mn": {
+   "r": "carry 携带 + on（上飞机）",
+   "d": "carry-on bag/luggage 随身行李；carry on 继续（动词短语）；checked baggage 托运行李。",
+   "fam": [
+    "hand luggage 手提行李",
+    "cabin bag 登机箱",
+    "checked bag 托运包"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Liquids in your carry-on bag must be in containers of 100 millilitres or less.",
+    "src": "雅思风格",
+    "zh": "随身行李中的液体必须装在 100 毫升或以下的容器中。",
+    "ko": "기내 반입 가방 속 액체는 100밀리리터 이하 용기에 담겨 있어야 한다.",
+    "g": {
+     "liquids": "n. 液体（复数）| 액체",
+     "your": "pron. 你的 | ~",
+     "carry-on": "adj. 随身携带的 | 기내 반입",
+     "bag": "n. 包 | 가방",
+     "must": "aux. 必须 | ~야 한다",
+     "containers": "n. 容器（复数）| 용기",
+     "millilitres": "n. 毫升（复数）| 밀리리터",
+     "less": "adv. 更少 | 이하"
+    },
+    "kg": {
+     "기내": "机内",
+     "반입": "搬入",
+     "가방": "包",
+     "속": "里面",
+     "액체는": "液体 + 는",
+     "100밀리리터": "100毫升",
+     "이하": "以下",
+     "용기에": "容器 + 에",
+     "담겨": "装 + 어",
+     "있어야": "있다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "or less / or more",
+      "d": "数量 + or less/more = ……或以下/以上。",
+      "ex": [
+       {
+        "en": "Children aged 5 or under travel free.",
+        "zh": "5 岁及以下儿童免费。",
+        "ko": "5세 이하 어린이는 무료다."
+       },
+       {
+        "en": "Groups of 10 or more get a discount.",
+        "zh": "10 人及以上团体有折扣。",
+        "ko": "10명 이상 단체는 할인된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "eo_itda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Is this bag OK as a carry-on?",
+    "src": "",
+    "zh": "这个包可以作为随身行李吗？",
+    "ko": "이 가방을 기내에 가지고 타도 되나요?",
+    "g": {
+     "bag": "n. 包 | 가방",
+     "ok": "adj. 可以的 | 되나요",
+     "carry-on": "n. 随身行李 | 기내에 가지고"
+    },
+    "kg": {
+     "이": "这",
+     "가방을": "包 + 을",
+     "기내에": "机内 + 에",
+     "가지고": "带着",
+     "타도": "타다 + 도",
+     "되나요": "可以吗"
+    },
+    "gram": [],
+    "kgr": [
+     "eodo_doeda",
+     "go",
+     "yo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "carry-on bag",
+    "zh": "随身行李",
+    "ko": "기내용 가방"
+   }
+  ]
+ },
+ {
+  "w": "freight",
+  "ipa": "/freɪt/",
+  "pos": "n./v.",
+  "zh": "货物；货运；运费；运送（货物）",
+  "ko": "화물；화물 운송；운임；운송하다",
+  "kor": "hwamul",
+  "mn": {
+   "r": "中古荷兰语 vrecht“运费”",
+   "d": "gh 不发音。freight train 货运火车；air freight 空运；freight charges 运费；cargo 船货。",
+   "fam": [
+    "cargo 货物",
+    "goods 商品",
+    "shipment 装运"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most international trade goods are transported by sea freight because it is cheaper.",
+    "src": "雅思风格",
+    "zh": "大多数国际贸易货物通过海运运输，因为更便宜。",
+    "ko": "대부분의 국제 무역 상품은 더 저렴하기 때문에 해상 화물로 운송된다.",
+    "g": {
+     "most": "det. 大多数 | 대부분",
+     "international": "adj. 国际的 | 국제",
+     "trade": "n. 贸易 | 무역",
+     "goods": "n. 货物 | 상품",
+     "transported": "v. 运输（过去分词）| 운송된다",
+     "sea": "n. 海 | 해상",
+     "freight": "n. 货运 | 화물",
+     "because": "conj. 因为 | 때문에",
+     "cheaper": "adj. 更便宜的 | 더 저렴하기"
+    },
+    "kg": {
+     "대부분의": "大部分 + 의",
+     "국제": "国际",
+     "무역": "贸易",
+     "상품은": "商品 + 은",
+     "더": "更",
+     "저렴하기": "低廉 + 하기",
+     "때문에": "因为",
+     "해상": "海上",
+     "화물로": "货物 + 로",
+     "운송된다": "运送 + 된다"
+    },
+    "gram": [
+     {
+      "t": "by sea/air/road",
+      "d": "by sea/air/rail/road = 经海运/空运/铁路/公路（无冠词）。",
+      "ex": [
+       {
+        "en": "The parcel was sent by air.",
+        "zh": "包裹空运寄出。",
+        "ko": "소포는 항공으로 보내졌다."
+       },
+       {
+        "en": "Goods are moved by road.",
+        "zh": "货物通过公路运输。",
+        "ko": "화물은 도로로 운송된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "doeda",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A freight train passed slowly.",
+    "src": "",
+    "zh": "一列货运火车缓缓驶过。",
+    "ko": "화물 열차가 천천히 지나갔다.",
+    "g": {
+     "freight": "n. 货运 | 화물",
+     "train": "n. 火车 | 열차",
+     "passed": "v. 经过（过去式）| 지나갔다",
+     "slowly": "adv. 缓慢地 | 천천히"
+    },
+    "kg": {
+     "화물": "货物",
+     "열차가": "列车 + 가",
+     "천천히": "慢慢地",
+     "지나갔다": "지나가다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "freight train",
+    "zh": "货运火车",
+    "ko": "화물 열차"
+   },
+   {
+    "en": "air freight",
+    "zh": "空运",
+    "ko": "항공 화물"
+   }
+  ]
+ }
+]

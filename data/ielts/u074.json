@@ -1,0 +1,2526 @@
+[
+ {
+  "w": "weld",
+  "ipa": "/weld/",
+  "pos": "v./n.",
+  "zh": "焊接；使结合；焊缝",
+  "ko": "용접하다；결합시키다；용접 부위",
+  "kor": "yongjeopada",
+  "mn": {
+   "r": "由 well“熔合”变化而来",
+   "d": "weld metal parts 焊接金属部件；welder 焊工；welding 焊接；weld together 紧密结合（团队）。",
+   "fam": [
+    "solder 软焊",
+    "fuse 熔合",
+    "join 连接"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The coach managed to weld a group of talented individuals into a winning team.",
+    "src": "雅思风格",
+    "zh": "教练成功地把一群有才华的个人凝聚成一支常胜队伍。",
+    "ko": "그 감독은 재능 있는 개인들을 하나로 묶어 이기는 팀으로 만들어 냈다.",
+    "g": {
+     "coach": "n. 教练 | 감독",
+     "managed": "v. 设法做到（过去式）| 만들어 냈다",
+     "weld": "v. 使结合 | 하나로 묶어",
+     "group": "n. 群 | ~들",
+     "talented": "adj. 有才华的 | 재능 있는",
+     "individuals": "n. 个人（复数）| 개인들",
+     "winning": "adj. 获胜的 | 이기는",
+     "team": "n. 队 | 팀"
+    },
+    "kg": {
+     "그": "那个",
+     "감독은": "监督 + 은",
+     "재능": "才能",
+     "있는": "有的",
+     "개인들을": "个人们 + 을",
+     "하나로": "一个 + 로",
+     "묶어": "묶다 + 어",
+     "이기는": "이기다 + 는",
+     "팀으로": "队 + 으로",
+     "만들어": "만들다 + 어",
+     "냈다": "내다 过去式"
+    },
+    "gram": [
+     {
+      "t": "weld/turn A into B",
+      "d": "weld/forge/turn A into B = 把 A 打造成 B。",
+      "ex": [
+       {
+        "en": "She forged the staff into a strong team.",
+        "zh": "她把员工打造成一支强队。",
+        "ko": "그녀는 직원들을 강한 팀으로 만들었다."
+       },
+       {
+        "en": "Hard times welded the community together.",
+        "zh": "艰难时期让社区团结起来。",
+        "ko": "어려운 시기가 공동체를 하나로 뭉치게 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_naeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He welded the two pipes together.",
+    "src": "",
+    "zh": "他把两根管子焊在一起。",
+    "ko": "그는 두 파이프를 용접해 붙였다.",
+    "g": {
+     "welded": "v. 焊接（过去式）| 용접해",
+     "two": "num. 两 | 두",
+     "pipes": "n. 管子（复数）| 파이프",
+     "together": "adv. 在一起 | 붙였다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "두": "两",
+     "파이프를": "管子 + 를",
+     "용접해": "熔接 + 해",
+     "붙였다": "붙이다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "welding torch",
+    "zh": "焊枪",
+    "ko": "용접 토치"
+   }
+  ]
+ },
+ {
+  "w": "saw",
+  "ipa": "/sɔː/",
+  "pos": "n./v.",
+  "zh": "锯；锯开；（see 的过去式）",
+  "ko": "톱；톱질하다",
+  "kor": "top",
+  "mn": {
+   "r": "古英语 sagu",
+   "d": "过去式 sawed，过去分词 sawn/sawed。chainsaw 链锯；sawdust 锯末；saw sth in half 锯成两半；see 的过去式也是 saw。",
+   "fam": [
+    "cut 切割",
+    "chainsaw 链锯",
+    "blade 刀片"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Illegal loggers used chainsaws to cut down hundreds of ancient trees.",
+    "src": "雅思风格",
+    "zh": "非法伐木者用链锯砍倒了数百棵古树。",
+    "ko": "불법 벌목꾼들은 전기톱으로 수백 그루의 고목을 베어 냈다.",
+    "g": {
+     "illegal": "adj. 非法的 | 불법",
+     "loggers": "n. 伐木者（复数）| 벌목꾼들",
+     "used": "v. 使用（过去式）| ~으로",
+     "chainsaws": "n. 链锯（复数）| 전기톱",
+     "cut": "v. 砍（cut down 砍倒）| 베어 냈다",
+     "hundreds": "n. 数百 | 수백",
+     "ancient": "adj. 古老的 | 고목",
+     "trees": "n. 树（复数）| 그루"
+    },
+    "kg": {
+     "불법": "不法",
+     "벌목꾼들은": "伐木工们 + 은",
+     "전기톱으로": "电锯 + 으로",
+     "수백": "数百",
+     "그루의": "棵 + 의",
+     "고목을": "古木 + 을",
+     "베어": "베다 + 어",
+     "냈다": "내다 过去式"
+    },
+    "gram": [
+     {
+      "t": "hundreds of",
+      "d": "hundreds/thousands/millions of + 复数 = 数以百/千/百万计的。",
+      "ex": [
+       {
+        "en": "Thousands of people protested.",
+        "zh": "数千人抗议。",
+        "ko": "수천 명이 항의했다."
+       },
+       {
+        "en": "Millions of years ago...",
+        "zh": "数百万年前……",
+        "ko": "수백만 년 전에..."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_naeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He sawed the board in half.",
+    "src": "",
+    "zh": "他把木板锯成两半。",
+    "ko": "그는 판자를 반으로 톱질했다.",
+    "g": {
+     "sawed": "v. 锯（过去式）| 톱질했다",
+     "board": "n. 木板 | 판자",
+     "half": "n. 一半 | 반"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "판자를": "板子 + 를",
+     "반으로": "半 + 으로",
+     "톱질했다": "锯 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "chainsaw",
+    "zh": "链锯",
+    "ko": "전기톱"
+   },
+   {
+    "en": "sawdust",
+    "zh": "锯末",
+    "ko": "톱밥"
+   }
+  ]
+ },
+ {
+  "w": "screw",
+  "ipa": "/skruː/",
+  "pos": "n./v.",
+  "zh": "螺丝钉；拧紧；（俚）搞砸；欺骗",
+  "ko": "나사；나사로 고정하다；망치다；속이다",
+  "kor": "nasa",
+  "mn": {
+   "r": "古法语 escroue",
+   "d": "tighten/loosen a screw 拧紧/松开螺丝；screwdriver 螺丝刀；screw up 搞砸；have a screw loose 脑子有毛病（口）。",
+   "fam": [
+    "bolt 螺栓",
+    "nail 钉子",
+    "twist 拧"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I completely screwed up the interview by arriving half an hour late.",
+    "src": "雅思风格",
+    "zh": "我迟到了半小时，把面试彻底搞砸了。",
+    "ko": "30분이나 늦게 도착해서 면접을 완전히 망쳤다.",
+    "g": {
+     "completely": "adv. 完全地 | 완전히",
+     "screwed": "v. 搞砸（screw up 过去式）| 망쳤다",
+     "up": "adv. （screw up）| 망쳤다",
+     "interview": "n. 面试 | 면접",
+     "arriving": "v. 到达（动名词）| 도착해서",
+     "half": "n. 一半 | 30분",
+     "hour": "n. 小时 | 30분",
+     "late": "adv. 迟 | 늦게"
+    },
+    "kg": {
+     "30분이나": "30分钟 + 이나",
+     "늦게": "晚地",
+     "도착해서": "到着 + 해서",
+     "면접을": "面接 + 을",
+     "완전히": "完全",
+     "망쳤다": "망치다 过去式"
+    },
+    "gram": [
+     {
+      "t": "screw up",
+      "d": "screw up / mess up = 搞砸（口语）；screw-up 名词“大错”。",
+      "ex": [
+       {
+        "en": "Don't mess it up this time.",
+        "zh": "这次别搞砸了。",
+        "ko": "이번엔 망치지 마."
+       },
+       {
+        "en": "It was a huge screw-up.",
+        "zh": "那是个大失误。",
+        "ko": "그건 큰 실수였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoseo",
+     "past",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Tighten the screws with a screwdriver.",
+    "src": "",
+    "zh": "用螺丝刀把螺丝拧紧。",
+    "ko": "드라이버로 나사를 조여라.",
+    "g": {
+     "tighten": "v. 拧紧 | 조여라",
+     "screws": "n. 螺丝（复数）| 나사",
+     "screwdriver": "n. 螺丝刀 | 드라이버"
+    },
+    "kg": {
+     "드라이버로": "螺丝刀 + 로",
+     "나사를": "螺丝 + 를",
+     "조여라": "조이다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "screw up",
+    "zh": "搞砸",
+    "ko": "망치다"
+   },
+   {
+    "en": "screwdriver",
+    "zh": "螺丝刀",
+    "ko": "드라이버"
+   }
+  ]
+ },
+ {
+  "w": "drill",
+  "ipa": "/drɪl/",
+  "pos": "n./v.",
+  "zh": "钻头；钻机；操练；演习；钻孔；反复训练",
+  "ko": "드릴；훈련；연습；구멍을 뚫다；반복 훈련시키다",
+  "kor": "hullyeon",
+  "mn": {
+   "r": "中古荷兰语 drillen“钻孔”",
+   "d": "fire drill 消防演习；an electric drill 电钻；drill for oil 钻探石油；drill pupils in grammar 反复训练学生语法；What's the drill? 程序是怎样的？",
+   "fam": [
+    "bore 钻孔",
+    "exercise 练习",
+    "practice 训练"
+   ]
+  },
+  "ex": [
+   {
+    "en": "All staff must take part in the fire drill held every three months.",
+    "src": "雅思风格",
+    "zh": "所有员工都必须参加每三个月一次的消防演习。",
+    "ko": "모든 직원은 석 달마다 열리는 소방 훈련에 참여해야 한다.",
+    "g": {
+     "all": "det. 所有 | 모든",
+     "staff": "n. 员工 | 직원",
+     "must": "aux. 必须 | ~야 한다",
+     "take": "v. 参加（take part in）| 참여해야",
+     "part": "n. 部分（take part in）| 참여",
+     "fire": "n. 火 | 소방",
+     "drill": "n. 演习 | 훈련",
+     "held": "v. 举行（hold 过去分词）| 열리는",
+     "every": "det. 每 | ~마다",
+     "three": "num. 三 | 석",
+     "months": "n. 月（复数）| 달"
+    },
+    "kg": {
+     "모든": "所有",
+     "직원은": "职员 + 은",
+     "석": "三",
+     "달마다": "月 + 마다",
+     "열리는": "열리다 + 는",
+     "소방": "消防",
+     "훈련에": "训练 + 에",
+     "참여해야": "参与 + 해야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "take part in",
+      "d": "take part in = participate in = 参加（活动）。",
+      "ex": [
+       {
+        "en": "Over 100 runners took part in the race.",
+        "zh": "一百多名跑者参加了比赛。",
+        "ko": "100명이 넘는 주자가 경주에 참가했다."
+       },
+       {
+        "en": "Everyone is welcome to participate.",
+        "zh": "欢迎大家参与。",
+        "ko": "누구나 참여할 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "mada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They are drilling for oil offshore.",
+    "src": "",
+    "zh": "他们正在海上钻探石油。",
+    "ko": "그들은 해상에서 석유를 시추하고 있다.",
+    "g": {
+     "drilling": "v. 钻探（现在分词）| 시추하고 있다",
+     "oil": "n. 石油 | 석유",
+     "offshore": "adv. 在海上 | 해상에서"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "해상에서": "海上 + 에서",
+     "석유를": "石油 + 를",
+     "시추하고": "试锥 + 하고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fire drill",
+    "zh": "消防演习",
+    "ko": "소방 훈련"
+   },
+   {
+    "en": "electric drill",
+    "zh": "电钻",
+    "ko": "전기 드릴"
+   }
+  ]
+ },
+ {
+  "w": "plumb",
+  "ipa": "/plʌm/",
+  "pos": "v./n./adv.",
+  "zh": "探测（深度）；铅锤；（美口）完全；正好",
+  "ko": "깊이를 재다；추；완전히；정확히",
+  "kor": "gipireul jaeda",
+  "mn": {
+   "r": "拉丁语 plumbum“铅”（plumber 水管工源于铅管）",
+   "d": "b 不发音。plumb the depths 探究深处；跌到谷底；plumb line 铅垂线；plumber 水管工；plumbing 管道系统。",
+   "fam": [
+    "fathom 探测",
+    "probe 探究",
+    "exactly 正好"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The novel plumbs the depths of human loneliness and despair.",
+    "src": "雅思风格",
+    "zh": "这部小说深入探究了人类孤独与绝望的深处。",
+    "ko": "그 소설은 인간의 외로움과 절망의 깊은 곳을 파고든다.",
+    "g": {
+     "novel": "n. 小说 | 소설",
+     "plumbs": "v. 探究 | 파고든다",
+     "depths": "n. 深处（复数）| 깊은 곳",
+     "human": "adj. 人类的 | 인간",
+     "loneliness": "n. 孤独 | 외로움",
+     "despair": "n. 绝望 | 절망"
+    },
+    "kg": {
+     "그": "那个",
+     "소설은": "小说 + 은",
+     "인간의": "人间 + 의",
+     "외로움과": "孤独 + 과",
+     "절망의": "绝望 + 의",
+     "깊은": "深的",
+     "곳을": "地方 + 을",
+     "파고든다": "钻研"
+    },
+    "gram": [
+     {
+      "t": "plumb the depths",
+      "d": "plumb the depths (of) = ①深入探究 ②跌至最低点。",
+      "ex": [
+       {
+        "en": "The team plumbed the depths this season.",
+        "zh": "球队本赛季跌至谷底。",
+        "ko": "그 팀은 이번 시즌 바닥을 쳤다."
+       },
+       {
+        "en": "His poems plumb the depths of grief.",
+        "zh": "他的诗深探悲伤。",
+        "ko": "그의 시는 슬픔의 심연을 파고든다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We need to call a plumber.",
+    "src": "",
+    "zh": "我们得叫个水管工。",
+    "ko": "배관공을 불러야 한다.",
+    "g": {
+     "need": "v. 需要 | ~야 한다",
+     "call": "v. 叫 | 불러야",
+     "plumber": "n. 水管工 | 배관공"
+    },
+    "kg": {
+     "배관공을": "配管工 + 을",
+     "불러야": "부르다 + 어야",
+     "한다": "하다"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "plumb the depths",
+    "zh": "探究深处；跌到谷底",
+    "ko": "심연을 파고들다"
+   },
+   {
+    "en": "plumber",
+    "zh": "水管工",
+    "ko": "배관공"
+   }
+  ]
+ },
+ {
+  "w": "viaduct",
+  "ipa": "/ˈvaɪədʌkt/",
+  "pos": "n.",
+  "zh": "高架桥；高架铁路",
+  "ko": "고가교；육교",
+  "kor": "gogagyo",
+  "mn": {
+   "r": "拉丁语 via 道路 + ducere 引导（aqueduct 渡槽）",
+   "d": "跨越山谷的多拱高架桥；aqueduct 渡槽；via 经由。",
+   "fam": [
+    "bridge 桥",
+    "overpass 立交桥",
+    "aqueduct 渡槽"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The railway crosses the valley on a stone viaduct built in the 19th century.",
+    "src": "雅思风格",
+    "zh": "铁路经由一座 19 世纪建造的石砌高架桥穿过山谷。",
+    "ko": "그 철도는 19세기에 지어진 석조 고가교를 통해 계곡을 건넌다.",
+    "g": {
+     "railway": "n. 铁路 | 철도",
+     "crosses": "v. 穿过 | 건넌다",
+     "valley": "n. 山谷 | 계곡",
+     "stone": "n. 石头 | 석조",
+     "viaduct": "n. 高架桥 | 고가교",
+     "built": "v. 建造（过去分词）| 지어진",
+     "century": "n. 世纪 | 세기"
+    },
+    "kg": {
+     "그": "那个",
+     "철도는": "铁道 + 는",
+     "19세기에": "19世纪 + 에",
+     "지어진": "建成的",
+     "석조": "石造",
+     "고가교를": "高架桥 + 를",
+     "통해": "通过",
+     "계곡을": "溪谷 + 을",
+     "건넌다": "건너다"
+    },
+    "gram": [
+     {
+      "t": "via",
+      "d": "via = 经由；通过（途径）。",
+      "ex": [
+       {
+        "en": "We flew to Paris via Dubai.",
+        "zh": "我们经迪拜飞往巴黎。",
+        "ko": "우리는 두바이를 경유해 파리로 갔다."
+       },
+       {
+        "en": "Send it via email.",
+        "zh": "通过邮件发送。",
+        "ko": "이메일로 보내라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Trains run along the viaduct.",
+    "src": "",
+    "zh": "火车沿高架桥行驶。",
+    "ko": "기차가 고가교를 따라 달린다.",
+    "g": {
+     "trains": "n. 火车（复数）| 기차",
+     "run": "v. 行驶 | 달린다",
+     "along": "prep. 沿着 | 따라",
+     "viaduct": "n. 高架桥 | 고가교"
+    },
+    "kg": {
+     "기차가": "汽车 + 가",
+     "고가교를": "高架桥 + 를",
+     "따라": "沿着",
+     "달린다": "달리다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "railway viaduct",
+    "zh": "铁路高架桥",
+    "ko": "철도 고가교"
+   }
+  ]
+ },
+ {
+  "w": "span",
+  "ipa": "/spæn/",
+  "pos": "n./v.",
+  "zh": "跨度；时距；一段时间；横跨；持续",
+  "ko": "폭；기간；범위；가로지르다；걸치다",
+  "kor": "gojida",
+  "mn": {
+   "r": "古英语 span“手掌张开的宽度”",
+   "d": "attention span 注意力持续时间；life span 寿命；over a span of ten years 在十年间；The bridge spans the river. 桥横跨河面；spanning three centuries 跨越三个世纪。",
+   "fam": [
+    "period 时期",
+    "extend 延伸",
+    "cross 横跨"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children today seem to have a much shorter attention span than in the past.",
+    "src": "雅思风格",
+    "zh": "如今孩子们的注意力持续时间似乎比过去短得多。",
+    "ko": "요즘 아이들은 예전보다 집중 시간이 훨씬 짧은 것 같다.",
+    "g": {
+     "children": "n. 孩子们 | 아이들",
+     "today": "adv. 如今 | 요즘",
+     "seem": "v. 似乎 | ~것 같다",
+     "much": "adv. 得多 | 훨씬",
+     "shorter": "adj. 更短的 | 짧은",
+     "attention": "n. 注意力 | 집중",
+     "span": "n. 持续时间 | 시간",
+     "past": "n. 过去 | 예전"
+    },
+    "kg": {
+     "요즘": "最近",
+     "아이들은": "孩子们 + 은",
+     "예전보다": "以前 + 보다",
+     "집중": "集中",
+     "시간이": "时间 + 이",
+     "훨씬": "远远",
+     "짧은": "短的",
+     "것": "东西",
+     "같다": "好像"
+    },
+    "gram": [
+     {
+      "t": "seem to do",
+      "d": "seem (to be) + adj. / seem to do = 似乎……",
+      "ex": [
+       {
+        "en": "He seems to know everything.",
+        "zh": "他似乎什么都知道。",
+        "ko": "그는 모든 걸 아는 것 같다."
+       },
+       {
+        "en": "She seems (to be) happy.",
+        "zh": "她看起来很开心。",
+        "ko": "그녀는 행복해 보인다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_gatda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Her career spanned four decades.",
+    "src": "",
+    "zh": "她的职业生涯跨越四十年。",
+    "ko": "그녀의 경력은 40년에 걸쳐 있다.",
+    "g": {
+     "her": "pron. 她的 | 그녀의",
+     "career": "n. 职业生涯 | 경력",
+     "spanned": "v. 跨越（过去式）| 걸쳐 있다",
+     "four": "num. 四 | 40",
+     "decades": "n. 十年（复数）| 년"
+    },
+    "kg": {
+     "그녀의": "她 + 의",
+     "경력은": "经历 + 은",
+     "40년에": "40年 + 에",
+     "걸쳐": "跨越",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "e_geolchyeo",
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "attention span",
+    "zh": "注意力持续时间",
+    "ko": "집중 시간"
+   },
+   {
+    "en": "life span",
+    "zh": "寿命",
+    "ko": "수명"
+   }
+  ]
+ },
+ {
+  "w": "dam",
+  "ipa": "/dæm/",
+  "pos": "n./v.",
+  "zh": "水坝；堤坝；筑坝拦水；抑制",
+  "ko": "댐；둑；댐을 쌓다；억제하다",
+  "kor": "daem",
+  "mn": {
+   "r": "中古荷兰语 dam",
+   "d": "build a dam 建坝；the Three Gorges Dam 三峡大坝；hydroelectric dam 水电站大坝；dam up 拦住；抑制（情绪）。",
+   "fam": [
+    "barrier 屏障",
+    "reservoir 水库",
+    "embankment 堤岸"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The dam provides electricity for millions of homes but has displaced thousands of villagers.",
+    "src": "雅思风格",
+    "zh": "这座大坝为数百万家庭供电，但也使数千村民流离失所。",
+    "ko": "그 댐은 수백만 가구에 전기를 공급하지만 수천 명의 주민을 이주시켰다.",
+    "g": {
+     "dam": "n. 水坝 | 댐",
+     "provides": "v. 提供 | 공급하지만",
+     "electricity": "n. 电力 | 전기",
+     "millions": "n. 数百万 | 수백만",
+     "homes": "n. 家庭（复数）| 가구",
+     "displaced": "v. 使迁离（过去分词）| 이주시켰다",
+     "thousands": "n. 数千 | 수천",
+     "villagers": "n. 村民（复数）| 주민"
+    },
+    "kg": {
+     "그": "那个",
+     "댐은": "水坝 + 은",
+     "수백만": "数百万",
+     "가구에": "家口 + 에",
+     "전기를": "电气 + 를",
+     "공급하지만": "供给 + 하지만",
+     "수천": "数千",
+     "명의": "名 + 의",
+     "주민을": "居民 + 을",
+     "이주시켰다": "移住 + 시켰다"
+    },
+    "gram": [
+     {
+      "t": "provide sth for sb",
+      "d": "provide sth for sb = provide sb with sth = 给某人提供某物。",
+      "ex": [
+       {
+        "en": "The school provides lunch for pupils.",
+        "zh": "学校为学生提供午餐。",
+        "ko": "학교는 학생들에게 점심을 제공한다."
+       },
+       {
+        "en": "We provide guests with towels.",
+        "zh": "我们为客人提供毛巾。",
+        "ko": "우리는 손님에게 수건을 제공한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "sikida",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Beavers build dams across rivers.",
+    "src": "",
+    "zh": "河狸在河上筑坝。",
+    "ko": "비버는 강을 가로질러 댐을 짓는다.",
+    "g": {
+     "beavers": "n. 河狸（复数）| 비버",
+     "build": "v. 建造 | 짓는다",
+     "dams": "n. 水坝（复数）| 댐",
+     "across": "prep. 横跨 | 가로질러",
+     "rivers": "n. 河流（复数）| 강"
+    },
+    "kg": {
+     "비버는": "河狸 + 는",
+     "강을": "江 + 을",
+     "가로질러": "横穿",
+     "댐을": "水坝 + 을",
+     "짓는다": "짓다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "hydroelectric dam",
+    "zh": "水电站大坝",
+    "ko": "수력 발전 댐"
+   }
+  ]
+ },
+ {
+  "w": "install",
+  "ipa": "/ɪnˈstɔːl/",
+  "pos": "v.",
+  "zh": "安装；设置；使就职；安顿",
+  "ko": "설치하다；설치；취임시키다；자리 잡게 하다",
+  "kor": "seolchihada",
+  "mn": {
+   "r": "中世纪拉丁语 in- 进入 + stallum 位置",
+   "d": "install software/solar panels 安装软件/太阳能板；installation 安装、装置艺术；instalment 分期付款；be installed as president 就任总统。",
+   "fam": [
+    "set up 安装",
+    "fit 安装",
+    "remove 移除"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many households have installed solar panels to reduce their electricity bills.",
+    "src": "雅思风格",
+    "zh": "许多家庭安装了太阳能板以降低电费。",
+    "ko": "많은 가정이 전기 요금을 줄이기 위해 태양광 패널을 설치했다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "households": "n. 家庭（复数）| 가정",
+     "installed": "v. 安装（过去分词）| 설치했다",
+     "solar": "adj. 太阳的 | 태양광",
+     "panels": "n. 板（复数）| 패널",
+     "reduce": "v. 减少 | 줄이다",
+     "their": "pron. 他们的 | ~",
+     "electricity": "n. 电 | 전기",
+     "bills": "n. 账单（复数）| 요금"
+    },
+    "kg": {
+     "많은": "多的",
+     "가정이": "家庭 + 이",
+     "전기": "电气",
+     "요금을": "料金 + 을",
+     "줄이기": "줄이다 + 기",
+     "위해": "为了",
+     "태양광": "太阳光",
+     "패널을": "板 + 을",
+     "설치했다": "设置 + 했다"
+    },
+    "gram": [
+     {
+      "t": "install / installation / instalment",
+      "d": "install 安装 → installation 安装/装置；instalment 分期付款的一期。",
+      "ex": [
+       {
+        "en": "Pay in monthly instalments.",
+        "zh": "按月分期付款。",
+        "ko": "매달 할부로 내라."
+       },
+       {
+        "en": "The installation took two hours.",
+        "zh": "安装用了两小时。",
+        "ko": "설치하는 데 두 시간 걸렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Please install the latest update.",
+    "src": "",
+    "zh": "请安装最新更新。",
+    "ko": "최신 업데이트를 설치해 주세요.",
+    "g": {
+     "please": "adv. 请 | 주세요",
+     "install": "v. 安装 | 설치해",
+     "latest": "adj. 最新的 | 최신",
+     "update": "n. 更新 | 업데이트"
+    },
+    "kg": {
+     "최신": "最新",
+     "업데이트를": "更新 + 를",
+     "설치해": "设置 + 해",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "install software",
+    "zh": "安装软件",
+    "ko": "소프트웨어를 설치하다"
+   }
+  ]
+ },
+ {
+  "w": "furnish",
+  "ipa": "/ˈfɜːnɪʃ/",
+  "pos": "v.",
+  "zh": "布置家具；提供；供应",
+  "ko": "가구를 비치하다；제공하다",
+  "kor": "gagureul bichihada",
+  "mn": {
+   "r": "古法语 furnir“提供”",
+   "d": "a fully furnished flat 家具齐全的公寓；furnish sb with information 向某人提供信息；furniture 家具（不可数）。",
+   "fam": [
+    "equip 装备",
+    "provide 提供",
+    "supply 供应"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The flat comes fully furnished, so you only need to bring your clothes.",
+    "src": "雅思风格",
+    "zh": "公寓家具齐全，你只需带衣服就行。",
+    "ko": "그 아파트는 가구가 모두 갖춰져 있어서 옷만 가져오면 된다.",
+    "g": {
+     "flat": "n. 公寓 | 아파트",
+     "comes": "v. 以……状态提供 | 갖춰져 있어서",
+     "fully": "adv. 完全地 | 모두",
+     "furnished": "adj. 带家具的 | 가구가 갖춰진",
+     "only": "adv. 只 | ~만",
+     "need": "v. 需要 | 되다",
+     "bring": "v. 带来 | 가져오면",
+     "your": "pron. 你的 | ~",
+     "clothes": "n. 衣服 | 옷"
+    },
+    "kg": {
+     "그": "那个",
+     "아파트는": "公寓 + 는",
+     "가구가": "家具 + 가",
+     "모두": "全部",
+     "갖춰져": "具备 + 어",
+     "있어서": "있다 + 어서",
+     "옷만": "衣服 + 만",
+     "가져오면": "가져오다 + 면",
+     "된다": "되다"
+    },
+    "gram": [
+     {
+      "t": "furnish sb with sth",
+      "d": "furnish/provide/supply sb with sth = 向某人提供某物。",
+      "ex": [
+       {
+        "en": "Can you furnish us with more details?",
+        "zh": "能给我们更多细节吗？",
+        "ko": "좀 더 자세한 정보를 주시겠어요?"
+       },
+       {
+        "en": "The hotel supplied us with maps.",
+        "zh": "酒店给我们提供了地图。",
+        "ko": "호텔에서 지도를 주었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "myeon",
+     "eoseo",
+     "handa"
+    ]
+   },
+   {
+    "en": "The room is simply furnished.",
+    "src": "",
+    "zh": "房间陈设简单。",
+    "ko": "그 방은 가구가 간소하게 갖춰져 있다.",
+    "g": {
+     "room": "n. 房间 | 방",
+     "simply": "adv. 简单地 | 간소하게",
+     "furnished": "adj. 带家具的 | 갖춰져"
+    },
+    "kg": {
+     "그": "那个",
+     "방은": "房间 + 은",
+     "가구가": "家具 + 가",
+     "간소하게": "简素地",
+     "갖춰져": "具备 + 어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "fully furnished",
+    "zh": "家具齐全的",
+    "ko": "가구가 완비된"
+   }
+  ]
+ },
+ {
+  "w": "placement",
+  "ipa": "/ˈpleɪsmənt/",
+  "pos": "n.",
+  "zh": "安置；放置；实习；分班",
+  "ko": "배치；배정；실습；반 배치",
+  "kor": "baechi",
+  "mn": {
+   "r": "place 放置 + -ment",
+   "d": "work placement 实习（英）；placement test 分班考试；product placement 植入广告；job placement 就业安置。",
+   "fam": [
+    "positioning 定位",
+    "internship 实习",
+    "arrangement 安排"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Students complete a six-month work placement in their third year of study.",
+    "src": "雅思风格",
+    "zh": "学生在第三学年完成为期六个月的实习。",
+    "ko": "학생들은 3학년 때 6개월간 현장 실습을 마친다.",
+    "g": {
+     "students": "n. 学生（复数）| 학생들",
+     "complete": "v. 完成 | 마친다",
+     "six-month": "adj. 六个月的 | 6개월간",
+     "work": "n. 工作 | 현장",
+     "placement": "n. 实习 | 실습",
+     "third": "num. 第三 | 3",
+     "year": "n. 学年 | 학년",
+     "study": "n. 学业 | ~때"
+    },
+    "kg": {
+     "학생들은": "学生们 + 은",
+     "3학년": "三年级",
+     "때": "时",
+     "6개월간": "6个月间",
+     "현장": "现场",
+     "실습을": "实习 + 을",
+     "마친다": "마치다"
+    },
+    "gram": [
+     {
+      "t": "product placement",
+      "d": "product placement = 影视中的植入式广告。",
+      "ex": [
+       {
+        "en": "The film is full of product placement.",
+        "zh": "这部电影满是植入广告。",
+        "ko": "그 영화는 간접 광고로 가득하다."
+       },
+       {
+        "en": "Take the placement test first.",
+        "zh": "先参加分班考试。",
+        "ko": "먼저 반 배치 시험을 봐라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The placement of the furniture matters.",
+    "src": "",
+    "zh": "家具的摆放很重要。",
+    "ko": "가구 배치가 중요하다.",
+    "g": {
+     "placement": "n. 摆放 | 배치",
+     "furniture": "n. 家具 | 가구",
+     "matters": "v. 要紧 | 중요하다"
+    },
+    "kg": {
+     "가구": "家具",
+     "배치가": "配置 + 가",
+     "중요하다": "重要"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "work placement",
+    "zh": "实习",
+    "ko": "현장 실습"
+   },
+   {
+    "en": "placement test",
+    "zh": "分班考试",
+    "ko": "반 배치 시험"
+   }
+  ]
+ },
+ {
+  "w": "layout",
+  "ipa": "/ˈleɪaʊt/",
+  "pos": "n.",
+  "zh": "布局；设计；版面安排",
+  "ko": "배치；구획；레이아웃",
+  "kor": "baechi",
+  "mn": {
+   "r": "由 lay out“布置”转化",
+   "d": "the layout of the city/office 城市/办公室布局；page layout 版面设计；lay out 布置、展开。",
+   "fam": [
+    "arrangement 布置",
+    "design 设计",
+    "plan 平面图"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The open-plan layout of the office encourages staff to communicate more freely.",
+    "src": "雅思风格",
+    "zh": "办公室的开放式布局鼓励员工更自由地交流。",
+    "ko": "사무실의 개방형 배치는 직원들이 더 자유롭게 소통하도록 장려한다.",
+    "g": {
+     "open-plan": "adj. 开放式的 | 개방형",
+     "layout": "n. 布局 | 배치",
+     "office": "n. 办公室 | 사무실",
+     "encourages": "v. 鼓励 | 장려한다",
+     "staff": "n. 员工 | 직원들",
+     "communicate": "v. 交流 | 소통하다",
+     "more": "adv. 更 | 더",
+     "freely": "adv. 自由地 | 자유롭게"
+    },
+    "kg": {
+     "사무실의": "事务室 + 의",
+     "개방형": "开放型",
+     "배치는": "配置 + 는",
+     "직원들이": "职员们 + 이",
+     "더": "更",
+     "자유롭게": "自由地",
+     "소통하도록": "疏通 + 하도록",
+     "장려한다": "奖励 + 한다"
+    },
+    "gram": [
+     {
+      "t": "encourage sb to do",
+      "d": "encourage sb to do = 鼓励某人做；discourage sb from doing = 劝阻。",
+      "ex": [
+       {
+        "en": "My parents encouraged me to travel.",
+        "zh": "父母鼓励我去旅行。",
+        "ko": "부모님은 내게 여행을 권하셨다."
+       },
+       {
+        "en": "High prices discourage people from buying.",
+        "zh": "高价使人们不愿购买。",
+        "ko": "높은 가격은 구매를 망설이게 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I like the layout of this website.",
+    "src": "",
+    "zh": "我喜欢这个网站的版面设计。",
+    "ko": "이 웹사이트의 레이아웃이 마음에 든다.",
+    "g": {
+     "like": "v. 喜欢 | 마음에 든다",
+     "layout": "n. 版面设计 | 레이아웃",
+     "website": "n. 网站 | 웹사이트"
+    },
+    "kg": {
+     "이": "这",
+     "웹사이트의": "网站 + 의",
+     "레이아웃이": "布局 + 이",
+     "마음에": "心 + 에",
+     "든다": "들다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "page layout",
+    "zh": "版面设计",
+    "ko": "페이지 레이아웃"
+   }
+  ]
+ },
+ {
+  "w": "design",
+  "ipa": "/dɪˈzaɪn/",
+  "pos": "n./v.",
+  "zh": "设计；图案；构思；意图；设计；计划",
+  "ko": "디자인；설계；무늬；의도；설계하다；계획하다",
+  "kor": "seolgye",
+  "mn": {
+   "r": "拉丁语 de- 出 + signare 标记",
+   "d": "by design 故意地（≠ by accident）；be designed to do 旨在……；graphic design 平面设计；designer 设计师；designer clothes 名牌服装。",
+   "fam": [
+    "plan 计划",
+    "pattern 图案",
+    "intention 意图"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new law is designed to protect workers from unfair dismissal.",
+    "src": "雅思风格",
+    "zh": "新法律旨在保护工人免遭不公平解雇。",
+    "ko": "새 법은 노동자를 부당 해고로부터 보호하기 위해 만들어졌다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "law": "n. 法律 | 법",
+     "designed": "v. 设计（be designed to 旨在）| 만들어졌다",
+     "protect": "v. 保护 | 보호하다",
+     "workers": "n. 工人（复数）| 노동자",
+     "unfair": "adj. 不公平的 | 부당",
+     "dismissal": "n. 解雇 | 해고"
+    },
+    "kg": {
+     "새": "新",
+     "법은": "法 + 은",
+     "노동자를": "劳动者 + 를",
+     "부당": "不当",
+     "해고로부터": "解雇 + 로부터",
+     "보호하기": "保护 + 하기",
+     "위해": "为了",
+     "만들어졌다": "만들어지다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be designed to do",
+      "d": "be designed to do / be intended to do = 旨在、用于……",
+      "ex": [
+       {
+        "en": "The course is designed to help beginners.",
+        "zh": "这门课专为初学者设计。",
+        "ko": "그 강좌는 초보자를 위해 만들어졌다."
+       },
+       {
+        "en": "Was it an accident or by design?",
+        "zh": "是意外还是故意的？",
+        "ko": "사고였어 아니면 고의였어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She studies fashion design.",
+    "src": "",
+    "zh": "她学时装设计。",
+    "ko": "그녀는 패션 디자인을 공부한다.",
+    "g": {
+     "studies": "v. 学习 | 공부한다",
+     "fashion": "n. 时装 | 패션",
+     "design": "n. 设计 | 디자인"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "패션": "时装",
+     "디자인을": "设计 + 을",
+     "공부한다": "工夫 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "by design",
+    "zh": "故意地",
+    "ko": "고의로"
+   },
+   {
+    "en": "graphic design",
+    "zh": "平面设计",
+    "ko": "그래픽 디자인"
+   }
+  ]
+ },
+ {
+  "w": "entrance",
+  "ipa": "/ˈentrəns/",
+  "pos": "n./v.",
+  "zh": "入口；进入；入场权；入学；使着迷",
+  "ko": "입구；입장；입학；넋을 빼앗다",
+  "kor": "ipgu",
+  "mn": {
+   "r": "enter 进入 + -ance；动词 /ɪnˈtrɑːns/（en- + trance 恍惚）",
+   "d": "main entrance 正门；entrance fee 门票；entrance exam 入学考试；make an entrance 引人注目地登场；entranced 着迷的。",
+   "fam": [
+    "entry 进入",
+    "doorway 门口",
+    "exit 出口"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Entrance to the museum is free, but visitors pay for special exhibitions.",
+    "src": "雅思风格",
+    "zh": "博物馆免费入场，但特展需付费。",
+    "ko": "박물관 입장은 무료이지만 특별 전시는 관람객이 돈을 내야 한다.",
+    "g": {
+     "entrance": "n. 入场 | 입장",
+     "museum": "n. 博物馆 | 박물관",
+     "free": "adj. 免费的 | 무료",
+     "visitors": "n. 参观者（复数）| 관람객",
+     "pay": "v. 付钱 | 돈을 내야",
+     "special": "adj. 特别的 | 특별",
+     "exhibitions": "n. 展览（复数）| 전시"
+    },
+    "kg": {
+     "박물관": "博物馆",
+     "입장은": "入场 + 은",
+     "무료이지만": "无料 + 이지만",
+     "특별": "特别",
+     "전시는": "展示 + 는",
+     "관람객이": "观览客 + 이",
+     "돈을": "钱 + 을",
+     "내야": "내다 + 야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "entrance to",
+      "d": "the entrance to + 地点（介词用 to）；entrance into 进入（行业）。",
+      "ex": [
+       {
+        "en": "The entrance to the park is on the left.",
+        "zh": "公园入口在左边。",
+        "ko": "공원 입구는 왼쪽에 있다."
+       },
+       {
+        "en": "Her entrance into politics surprised many.",
+        "zh": "她步入政坛让很多人意外。",
+        "ko": "그녀의 정계 입문은 많은 이들을 놀라게 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "jiman",
+     "si",
+     "handa"
+    ]
+   },
+   {
+    "en": "Meet me at the main entrance.",
+    "src": "",
+    "zh": "在正门等我。",
+    "ko": "정문에서 만나자.",
+    "g": {
+     "meet": "v. 见面 | 만나자",
+     "main": "adj. 主要的 | 정",
+     "entrance": "n. 入口 | 문"
+    },
+    "kg": {
+     "정문에서": "正门 + 에서",
+     "만나자": "만나다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "entrance exam",
+    "zh": "入学考试",
+    "ko": "입학시험"
+   },
+   {
+    "en": "entrance fee",
+    "zh": "门票",
+    "ko": "입장료"
+   }
+  ]
+ },
+ {
+  "w": "entry",
+  "ipa": "/ˈentri/",
+  "pos": "n.",
+  "zh": "进入；入口；参赛作品；条目；记录",
+  "ko": "진입；입구；출품작；항목；기재",
+  "kor": "jinip",
+  "mn": {
+   "r": "enter + -y",
+   "d": "No Entry 禁止入内；gain entry 获准进入；entry visa 入境签证；competition entries 参赛作品；dictionary entry 词条；data entry 数据录入。",
+   "fam": [
+    "entrance 入口",
+    "admission 准入",
+    "item 条目"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Over five hundred entries were submitted to the photography competition.",
+    "src": "雅思风格",
+    "zh": "摄影比赛收到了五百多件参赛作品。",
+    "ko": "사진 공모전에 500점이 넘는 작품이 출품되었다.",
+    "g": {
+     "over": "prep. 超过 | 넘는",
+     "five": "num. 五 | 500",
+     "hundred": "num. 百 | 500",
+     "entries": "n. 参赛作品（复数）| 작품",
+     "submitted": "v. 提交（过去分词）| 출품되었다",
+     "photography": "n. 摄影 | 사진",
+     "competition": "n. 比赛 | 공모전"
+    },
+    "kg": {
+     "사진": "写真",
+     "공모전에": "公募展 + 에",
+     "500점이": "500件 + 이",
+     "넘는": "超过的",
+     "작품이": "作品 + 이",
+     "출품되었다": "出品 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "entry 多义",
+      "d": "entry = ①进入 ②参赛作品 ③（词典/日记）条目。",
+      "ex": [
+       {
+        "en": "Look up the entry in a dictionary.",
+        "zh": "在词典里查这个词条。",
+        "ko": "사전에서 그 항목을 찾아봐라."
+       },
+       {
+        "en": "Thieves gained entry through a window.",
+        "zh": "窃贼从窗户进入。",
+        "ko": "도둑들은 창문으로 침입했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The sign says \"No Entry\".",
+    "src": "",
+    "zh": "牌子上写着“禁止入内”。",
+    "ko": "표지판에 \"출입 금지\"라고 쓰여 있다.",
+    "g": {
+     "sign": "n. 牌子 | 표지판",
+     "says": "v. 写着 | 쓰여 있다",
+     "entry": "n. 进入 | 출입"
+    },
+    "kg": {
+     "표지판에": "标识板 + 에",
+     "출입": "出入",
+     "금지라고": "禁止 + 라고",
+     "쓰여": "쓰이다 + 어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "dago",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "No Entry",
+    "zh": "禁止入内",
+    "ko": "출입 금지"
+   },
+   {
+    "en": "entry visa",
+    "zh": "入境签证",
+    "ko": "입국 비자"
+   }
+  ]
+ },
+ {
+  "w": "enter",
+  "ipa": "/ˈentə(r)/",
+  "pos": "v.",
+  "zh": "进入；参加；输入；开始（某阶段）",
+  "ko": "들어가다；참가하다；입력하다；（시기에）접어들다",
+  "kor": "deureogada",
+  "mn": {
+   "r": "拉丁语 intrare",
+   "d": "及物，不加 into（enter a room）；但 enter into 达成（协议）/开始（讨论）。enter a competition 参赛；enter your password 输入密码；enter a new era 进入新时代。",
+   "fam": [
+    "go into 进入",
+    "join 加入",
+    "input 输入"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The country has entered a period of rapid economic growth.",
+    "src": "雅思风格",
+    "zh": "该国已进入经济快速增长期。",
+    "ko": "그 나라는 급속한 경제 성장기에 접어들었다.",
+    "g": {
+     "country": "n. 国家 | 나라",
+     "entered": "v. 进入（过去分词）| 접어들었다",
+     "period": "n. 时期 | 기",
+     "rapid": "adj. 快速的 | 급속한",
+     "economic": "adj. 经济的 | 경제",
+     "growth": "n. 增长 | 성장"
+    },
+    "kg": {
+     "그": "那个",
+     "나라는": "国家 + 는",
+     "급속한": "急速的",
+     "경제": "经济",
+     "성장기에": "成长期 + 에",
+     "접어들었다": "进入 过去式"
+    },
+    "gram": [
+     {
+      "t": "enter 不加 into",
+      "d": "enter a room（√）enter into a room（×）；enter into an agreement 达成协议。",
+      "ex": [
+       {
+        "en": "Please knock before entering.",
+        "zh": "进来前请敲门。",
+        "ko": "들어오기 전에 노크해 주세요."
+       },
+       {
+        "en": "They entered into talks.",
+        "zh": "他们开始谈判。",
+        "ko": "그들은 협상에 들어갔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Enter your password.",
+    "src": "",
+    "zh": "输入你的密码。",
+    "ko": "비밀번호를 입력하세요.",
+    "g": {
+     "enter": "v. 输入 | 입력하세요",
+     "your": "pron. 你的 | ~",
+     "password": "n. 密码 | 비밀번호"
+    },
+    "kg": {
+     "비밀번호를": "秘密番号 + 를",
+     "입력하세요": "入力 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "enter a competition",
+    "zh": "参赛",
+    "ko": "대회에 참가하다"
+   }
+  ]
+ },
+ {
+  "w": "outside",
+  "ipa": "/ˌaʊtˈsaɪd/",
+  "pos": "adv./prep./n./adj.",
+  "zh": "在外面；在……外；外部；外面的；极小的（机会）",
+  "ko": "밖에；~밖에；바깥；외부의；희박한",
+  "kor": "bakke",
+  "mn": {
+   "r": "out + side",
+   "d": "wait outside 在外面等；outside the city 城外；outside help 外援；an outside chance 极小的可能；think outside the box 跳出思维定式。",
+   "fam": [
+    "exterior 外部",
+    "external 外部的",
+    "inside 里面"
+   ]
+  },
+  "ex": [
+   {
+    "en": "To solve the problem, we need to think outside the box.",
+    "src": "雅思风格",
+    "zh": "要解决这个问题，我们需要跳出常规思维。",
+    "ko": "이 문제를 해결하려면 틀에서 벗어나 생각해야 한다.",
+    "g": {
+     "solve": "v. 解决 | 해결하다",
+     "problem": "n. 问题 | 문제",
+     "need": "v. 需要 | ~야 한다",
+     "think": "v. 思考 | 생각해야",
+     "outside": "prep. 在……之外 | 벗어나",
+     "box": "n. 盒子；框框 | 틀"
+    },
+    "kg": {
+     "이": "这",
+     "문제를": "问题 + 를",
+     "해결하려면": "解决 + 하려면",
+     "틀에서": "框 + 에서",
+     "벗어나": "벗어나다 + 아",
+     "생각해야": "想 + 해야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "think outside the box",
+      "d": "think outside the box = 跳出思维定式、创新思考。",
+      "ex": [
+       {
+        "en": "Good designers think outside the box.",
+        "zh": "好的设计师善于创新思考。",
+        "ko": "좋은 디자이너는 틀을 깨고 생각한다."
+       },
+       {
+        "en": "They have an outside chance of winning.",
+        "zh": "他们获胜的可能性很小。",
+        "ko": "그들이 이길 가능성은 희박하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ryeomyeon",
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "The kids are playing outside.",
+    "src": "",
+    "zh": "孩子们在外面玩。",
+    "ko": "아이들이 밖에서 놀고 있다.",
+    "g": {
+     "kids": "n. 孩子们 | 아이들",
+     "playing": "v. 玩（现在分词）| 놀고 있다",
+     "outside": "adv. 在外面 | 밖에서"
+    },
+    "kg": {
+     "아이들이": "孩子们 + 이",
+     "밖에서": "外面 + 에서",
+     "놀고": "놀다 + 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "think outside the box",
+    "zh": "跳出思维定式",
+    "ko": "틀을 깨고 생각하다"
+   },
+   {
+    "en": "an outside chance",
+    "zh": "极小的可能",
+    "ko": "희박한 가능성"
+   }
+  ]
+ },
+ {
+  "w": "exit",
+  "ipa": "/ˈeksɪt/",
+  "pos": "n./v.",
+  "zh": "出口；退出；离开；退出（程序）",
+  "ko": "출구；퇴장；나가다；종료하다",
+  "kor": "chulgu",
+  "mn": {
+   "r": "拉丁语 exire“出去”",
+   "d": "emergency/fire exit 紧急出口；exit the motorway 驶离高速；make an exit 离场；Brexit 英国脱欧；exit strategy 退出策略。",
+   "fam": [
+    "way out 出口",
+    "leave 离开",
+    "entrance 入口"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In case of fire, leave the building by the nearest emergency exit.",
+    "src": "雅思风格",
+    "zh": "如遇火灾，请从最近的紧急出口离开大楼。",
+    "ko": "화재 시에는 가장 가까운 비상구로 건물을 빠져나가십시오.",
+    "g": {
+     "case": "n. 情况（in case of 万一）| 시에는",
+     "fire": "n. 火灾 | 화재",
+     "leave": "v. 离开 | 빠져나가십시오",
+     "building": "n. 建筑 | 건물",
+     "nearest": "adj. 最近的 | 가장 가까운",
+     "emergency": "n. 紧急情况 | 비상",
+     "exit": "n. 出口 | 구"
+    },
+    "kg": {
+     "화재": "火灾",
+     "시에는": "时 + 에는",
+     "가장": "最",
+     "가까운": "近的",
+     "비상구로": "非常口 + 로",
+     "건물을": "建物 + 을",
+     "빠져나가십시오": "离开 敬语命令"
+    },
+    "gram": [
+     {
+      "t": "in case of",
+      "d": "in case of + n. = 万一发生……时（告示常用）；in case + 从句 = 以防。",
+      "ex": [
+       {
+        "en": "In case of emergency, call 119.",
+        "zh": "紧急情况请拨 119。",
+        "ko": "비상시에는 119에 전화하세요."
+       },
+       {
+        "en": "Take an umbrella in case it rains.",
+        "zh": "带把伞以防下雨。",
+        "ko": "비가 올지 모르니 우산을 챙겨라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "seyo",
+     "p_obj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Click here to exit the program.",
+    "src": "",
+    "zh": "点击这里退出程序。",
+    "ko": "프로그램을 종료하려면 여기를 클릭하세요.",
+    "g": {
+     "click": "v. 点击 | 클릭하세요",
+     "here": "adv. 这里 | 여기",
+     "exit": "v. 退出 | 종료하다",
+     "program": "n. 程序 | 프로그램"
+    },
+    "kg": {
+     "프로그램을": "程序 + 을",
+     "종료하려면": "终了 + 하려면",
+     "여기를": "这里 + 를",
+     "클릭하세요": "点击 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "ryeomyeon",
+     "seyo",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "emergency exit",
+    "zh": "紧急出口",
+    "ko": "비상구"
+   },
+   {
+    "en": "exit strategy",
+    "zh": "退出策略",
+    "ko": "출구 전략"
+   }
+  ]
+ },
+ {
+  "w": "outward",
+  "ipa": "/ˈaʊtwəd/",
+  "pos": "adj./adv.",
+  "zh": "外表的；向外的；外出的；向外",
+  "ko": "겉보기의；바깥쪽의；가는；바깥쪽으로",
+  "kor": "geotbogiui",
+  "mn": {
+   "r": "out + -ward（方向）",
+   "d": "outward appearance 外表；outward journey 去程（≠ return journey 回程）；outwards 向外（英）；outwardly 表面上。",
+   "fam": [
+    "external 外部的",
+    "apparent 表面的",
+    "inward 向内的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Despite her outward calm, she was extremely nervous before the speech.",
+    "src": "雅思风格",
+    "zh": "尽管表面平静，演讲前她其实非常紧张。",
+    "ko": "겉으로는 침착해 보였지만 그녀는 연설 전에 몹시 긴장했다.",
+    "g": {
+     "despite": "prep. 尽管 | ~지만",
+     "her": "pron. 她的 | ~",
+     "outward": "adj. 表面的 | 겉으로는",
+     "calm": "n. 平静 | 침착해",
+     "extremely": "adv. 极其 | 몹시",
+     "nervous": "adj. 紧张的 | 긴장했다",
+     "before": "prep. 在……之前 | 전에",
+     "speech": "n. 演讲 | 연설"
+    },
+    "kg": {
+     "겉으로는": "表面 + 으로는",
+     "침착해": "沉着 + 해",
+     "보였지만": "보이다 + 었지만",
+     "그녀는": "她 + 는",
+     "연설": "演说",
+     "전에": "前 + 에",
+     "몹시": "非常",
+     "긴장했다": "紧张 + 했다"
+    },
+    "gram": [
+     {
+      "t": "despite + n.",
+      "d": "despite/in spite of + n./doing = 尽管（后不接从句）。",
+      "ex": [
+       {
+        "en": "Despite the rain, we went out.",
+        "zh": "尽管下雨我们还是出去了。",
+        "ko": "비가 왔지만 우리는 외출했다."
+       },
+       {
+        "en": "In spite of being tired, he kept working.",
+        "zh": "尽管累了他还在工作。",
+        "ko": "피곤했지만 그는 계속 일했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_boda",
+     "jiman",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The outward flight leaves at 9 a.m.",
+    "src": "",
+    "zh": "去程航班上午九点起飞。",
+    "ko": "가는 항공편은 오전 9시에 출발한다.",
+    "g": {
+     "outward": "adj. 去程的 | 가는",
+     "flight": "n. 航班 | 항공편",
+     "leaves": "v. 出发 | 출발한다"
+    },
+    "kg": {
+     "가는": "去的",
+     "항공편은": "航空便 + 은",
+     "오전": "午前",
+     "9시에": "9点 + 에",
+     "출발한다": "出发 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "outward appearance",
+    "zh": "外表",
+    "ko": "겉모습"
+   },
+   {
+    "en": "outward journey",
+    "zh": "去程",
+    "ko": "가는 길"
+   }
+  ]
+ },
+ {
+  "w": "exterior",
+  "ipa": "/ɪkˈstɪəriə(r)/",
+  "pos": "n./adj.",
+  "zh": "外部；外表；外面的；外部的",
+  "ko": "외부；외관；외부의",
+  "kor": "oegwan",
+  "mn": {
+   "r": "拉丁语 exterus“外面的”比较级",
+   "d": "the exterior of the building 建筑外观；a calm exterior 平静的外表；exterior walls 外墙；interior 内部（反义）。",
+   "fam": [
+    "outside 外面",
+    "surface 表面",
+    "interior 内部"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Beneath his tough exterior, he is actually a very gentle person.",
+    "src": "雅思风格",
+    "zh": "在他强硬的外表下，其实是个很温柔的人。",
+    "ko": "거친 겉모습과 달리 그는 사실 매우 다정한 사람이다.",
+    "g": {
+     "beneath": "prep. 在……之下 | 달리",
+     "his": "pron. 他的 | ~",
+     "tough": "adj. 强硬的 | 거친",
+     "exterior": "n. 外表 | 겉모습",
+     "actually": "adv. 实际上 | 사실",
+     "very": "adv. 很 | 매우",
+     "gentle": "adj. 温柔的 | 다정한",
+     "person": "n. 人 | 사람"
+    },
+    "kg": {
+     "거친": "粗犷的",
+     "겉모습과": "外表 + 과",
+     "달리": "不同于",
+     "그는": "他 + 는",
+     "사실": "事实",
+     "매우": "非常",
+     "다정한": "多情的",
+     "사람이다": "人 + 이다"
+    },
+    "gram": [
+     {
+      "t": "beneath / under",
+      "d": "beneath = under（更书面），常用于抽象：beneath the surface 在表面之下。",
+      "ex": [
+       {
+        "en": "Beneath the surface, there were problems.",
+        "zh": "表面之下存在问题。",
+        "ko": "겉으로 드러나지 않은 문제가 있었다."
+       },
+       {
+        "en": "The cat is under the table.",
+        "zh": "猫在桌子下。",
+        "ko": "고양이가 탁자 밑에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "wa_dalli",
+     "p_topic",
+     "p_wa"
+    ]
+   },
+   {
+    "en": "They painted the exterior of the house.",
+    "src": "",
+    "zh": "他们粉刷了房子外墙。",
+    "ko": "그들은 집 외관을 칠했다.",
+    "g": {
+     "painted": "v. 粉刷（过去式）| 칠했다",
+     "exterior": "n. 外部 | 외관",
+     "house": "n. 房子 | 집"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "집": "房子",
+     "외관을": "外观 + 을",
+     "칠했다": "漆 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "exterior walls",
+    "zh": "外墙",
+    "ko": "외벽"
+   }
+  ]
+ },
+ {
+  "w": "external",
+  "ipa": "/ɪkˈstɜːnl/",
+  "pos": "adj.",
+  "zh": "外部的；外界的；对外的；外用的",
+  "ko": "외부의；외적인；대외적인；외용의",
+  "kor": "oebuui",
+  "mn": {
+   "r": "拉丁语 externus",
+   "d": "external factors 外部因素；external examiner 校外考官；for external use only 仅限外用；external affairs 外交事务；internal 内部的（反义）。",
+   "fam": [
+    "outside 外面的",
+    "foreign 外国的",
+    "internal 内部的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The company's problems were caused by external factors such as rising fuel prices.",
+    "src": "雅思风格",
+    "zh": "公司的问题是由燃料价格上涨等外部因素造成的。",
+    "ko": "그 회사의 문제는 연료비 상승 같은 외부 요인 때문에 생겼다.",
+    "g": {
+     "company's": "n. 公司的 | 회사의",
+     "problems": "n. 问题（复数）| 문제",
+     "caused": "v. 引起（过去分词）| 생겼다",
+     "external": "adj. 外部的 | 외부",
+     "factors": "n. 因素（复数）| 요인",
+     "such": "adj. 像（such as）| 같은",
+     "rising": "adj. 上涨的 | 상승",
+     "fuel": "n. 燃料 | 연료",
+     "prices": "n. 价格（复数）| 비"
+    },
+    "kg": {
+     "그": "那个",
+     "회사의": "公司 + 의",
+     "문제는": "问题 + 는",
+     "연료비": "燃料费",
+     "상승": "上升",
+     "같은": "像……的",
+     "외부": "外部",
+     "요인": "要因",
+     "때문에": "因为",
+     "생겼다": "생기다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be caused by",
+      "d": "be caused by = 由……引起；cause sth = 导致某事。",
+      "ex": [
+       {
+        "en": "The fire was caused by a cigarette.",
+        "zh": "火灾是一根烟引起的。",
+        "ko": "그 화재는 담배 때문에 났다."
+       },
+       {
+        "en": "Stress can cause headaches.",
+        "zh": "压力会导致头痛。",
+        "ko": "스트레스는 두통을 일으킬 수 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "This cream is for external use only.",
+    "src": "",
+    "zh": "此药膏仅限外用。",
+    "ko": "이 크림은 외용으로만 사용하세요.",
+    "g": {
+     "cream": "n. 药膏 | 크림",
+     "external": "adj. 外用的 | 외용",
+     "use": "n. 使用 | 사용하세요",
+     "only": "adv. 仅 | ~만"
+    },
+    "kg": {
+     "이": "这",
+     "크림은": "药膏 + 은",
+     "외용으로만": "外用 + 으로만",
+     "사용하세요": "使用 + 하세요"
+    },
+    "gram": [],
+    "kgr": [
+     "seyo",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "external factors",
+    "zh": "外部因素",
+    "ko": "외부 요인"
+   }
+  ]
+ },
+ {
+  "w": "inner",
+  "ipa": "/ˈɪnə(r)/",
+  "pos": "adj.",
+  "zh": "内部的；里面的；内心的；核心的",
+  "ko": "내부의；안쪽의；내면의；핵심의",
+  "kor": "naemyeonui",
+  "mn": {
+   "r": "古英语 innera（in 的比较级）",
+   "d": "inner city 市中心贫民区；inner ear 内耳；inner peace 内心平静；the inner circle 核心圈子；outer 外部的（反义）。",
+   "fam": [
+    "internal 内部的",
+    "inside 里面的",
+    "outer 外部的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many inner-city schools struggle with overcrowded classrooms and limited funding.",
+    "src": "雅思风格",
+    "zh": "许多市中心贫民区学校都面临教室拥挤和经费有限的困境。",
+    "ko": "많은 도심 빈민가 학교들이 과밀 학급과 부족한 예산으로 어려움을 겪는다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "inner-city": "adj. 市中心贫民区的 | 도심 빈민가",
+     "schools": "n. 学校（复数）| 학교들",
+     "struggle": "v. 挣扎 | 어려움을 겪는다",
+     "overcrowded": "adj. 过度拥挤的 | 과밀",
+     "classrooms": "n. 教室（复数）| 학급",
+     "limited": "adj. 有限的 | 부족한",
+     "funding": "n. 资金 | 예산"
+    },
+    "kg": {
+     "많은": "多的",
+     "도심": "都心",
+     "빈민가": "贫民街",
+     "학교들이": "学校们 + 이",
+     "과밀": "过密",
+     "학급과": "学级 + 과",
+     "부족한": "不足的",
+     "예산으로": "预算 + 으로",
+     "어려움을": "困难 + 을",
+     "겪는다": "经历"
+    },
+    "gram": [
+     {
+      "t": "struggle with",
+      "d": "struggle with sth = 艰难应对……；struggle to do = 努力（艰难地）做。",
+      "ex": [
+       {
+        "en": "He struggles with maths.",
+        "zh": "他数学很吃力。",
+        "ko": "그는 수학을 어려워한다."
+       },
+       {
+        "en": "Families struggle to pay rent.",
+        "zh": "家庭难以支付房租。",
+        "ko": "가정들은 집세를 내느라 고생한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Meditation brings inner peace.",
+    "src": "",
+    "zh": "冥想带来内心的平静。",
+    "ko": "명상은 내면의 평화를 가져다준다.",
+    "g": {
+     "meditation": "n. 冥想 | 명상",
+     "brings": "v. 带来 | 가져다준다",
+     "inner": "adj. 内心的 | 내면의",
+     "peace": "n. 平静 | 평화"
+    },
+    "kg": {
+     "명상은": "冥想 + 은",
+     "내면의": "内面 + 의",
+     "평화를": "平和 + 를",
+     "가져다준다": "带来"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "inner city",
+    "zh": "市中心贫民区",
+    "ko": "도심 빈민가"
+   },
+   {
+    "en": "inner peace",
+    "zh": "内心平静",
+    "ko": "내면의 평화"
+   }
+  ]
+ },
+ {
+  "w": "interior",
+  "ipa": "/ɪnˈtɪəriə(r)/",
+  "pos": "n./adj.",
+  "zh": "内部；室内；内地；内部的；室内的",
+  "ko": "내부；실내；내륙；내부의；실내의",
+  "kor": "silnae",
+  "mn": {
+   "r": "拉丁语 interus 的比较级",
+   "d": "interior design 室内设计；the interior of a car 车内；the interior of Australia 澳大利亚内陆；Ministry of the Interior 内政部。",
+   "fam": [
+    "inside 内部",
+    "inland 内陆",
+    "exterior 外部"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She works as an interior designer, helping clients decorate their homes.",
+    "src": "雅思风格",
+    "zh": "她是一名室内设计师，帮助客户装饰住宅。",
+    "ko": "그녀는 인테리어 디자이너로 일하며 고객들의 집 꾸미기를 돕는다.",
+    "g": {
+     "works": "v. 工作 | 일하며",
+     "interior": "adj. 室内的 | 인테리어",
+     "designer": "n. 设计师 | 디자이너",
+     "helping": "v. 帮助（现在分词）| 돕는다",
+     "clients": "n. 客户（复数）| 고객들",
+     "decorate": "v. 装饰 | 꾸미기",
+     "their": "pron. 他们的 | ~의",
+     "homes": "n. 住宅（复数）| 집"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "인테리어": "室内装饰",
+     "디자이너로": "设计师 + 로",
+     "일하며": "工作 + 하며",
+     "고객들의": "顾客们 + 의",
+     "집": "房子",
+     "꾸미기를": "装饰 + 를",
+     "돕는다": "돕다"
+    },
+    "gram": [
+     {
+      "t": "work as",
+      "d": "work as + 职业 = 担任……工作。",
+      "ex": [
+       {
+        "en": "He works as a nurse.",
+        "zh": "他是一名护士。",
+        "ko": "그는 간호사로 일한다."
+       },
+       {
+        "en": "She worked as a waitress in college.",
+        "zh": "她大学时当过服务员。",
+        "ko": "그녀는 대학 시절 종업원으로 일했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "myeo",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The car has a leather interior.",
+    "src": "",
+    "zh": "这车是真皮内饰。",
+    "ko": "그 차는 내부가 가죽으로 되어 있다.",
+    "g": {
+     "car": "n. 汽车 | 차",
+     "leather": "n. 皮革 | 가죽",
+     "interior": "n. 内饰 | 내부"
+    },
+    "kg": {
+     "그": "那个",
+     "차는": "车 + 는",
+     "내부가": "内部 + 가",
+     "가죽으로": "皮革 + 으로",
+     "되어": "되다 + 어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "interior design",
+    "zh": "室内设计",
+    "ko": "실내 디자인"
+   }
+  ]
+ },
+ {
+  "w": "inward",
+  "ipa": "/ˈɪnwəd/",
+  "pos": "adj./adv.",
+  "zh": "内心的；向内的；输入的；向内",
+  "ko": "내적인；안쪽으로 향하는；유입되는；안쪽으로",
+  "kor": "naejeogin",
+  "mn": {
+   "r": "in + -ward",
+   "d": "inward investment 外来投资；inward-looking 内向的、闭关自守的；inwardly 内心里；outward 向外的（反义）。",
+   "fam": [
+    "internal 内部的",
+    "inner 内心的",
+    "outward 向外的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government is trying to attract more inward investment from foreign companies.",
+    "src": "雅思风格",
+    "zh": "政府正努力吸引更多外国公司的投资。",
+    "ko": "정부는 외국 기업들로부터 더 많은 해외 투자를 유치하려 하고 있다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "trying": "v. 努力（现在分词）| 하려 하고 있다",
+     "attract": "v. 吸引 | 유치하다",
+     "more": "det. 更多 | 더 많은",
+     "inward": "adj. 流入的 | 해외",
+     "investment": "n. 投资 | 투자",
+     "foreign": "adj. 外国的 | 외국",
+     "companies": "n. 公司（复数）| 기업들"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "외국": "外国",
+     "기업들로부터": "企业们 + 로부터",
+     "더": "更",
+     "많은": "多的",
+     "해외": "海外",
+     "투자를": "投资 + 를",
+     "유치하려": "诱致 + 하려",
+     "하고": "하다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "try to do vs try doing",
+      "d": "try to do = 努力做；try doing = 试着做（看效果）。",
+      "ex": [
+       {
+        "en": "I tried to open the door.",
+        "zh": "我努力想打开门。",
+        "ko": "나는 문을 열려고 애썼다."
+       },
+       {
+        "en": "Try restarting the computer.",
+        "zh": "试试重启电脑。",
+        "ko": "컴퓨터를 다시 시작해 봐."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "She smiled but inwardly felt sad.",
+    "src": "",
+    "zh": "她笑着，内心却很难过。",
+    "ko": "그녀는 웃었지만 속으로는 슬펐다.",
+    "g": {
+     "smiled": "v. 笑（过去式）| 웃었지만",
+     "inwardly": "adv. 内心里 | 속으로는",
+     "felt": "v. 感到（feel 过去式）| 슬펐다",
+     "sad": "adj. 难过的 | 슬펐다"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "웃었지만": "웃다 + 었지만",
+     "속으로는": "心里 + 으로는",
+     "슬펐다": "슬프다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "jiman",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "inward investment",
+    "zh": "外来投资",
+    "ko": "해외 투자 유입"
+   },
+   {
+    "en": "inward-looking",
+    "zh": "闭关自守的",
+    "ko": "내향적인"
+   }
+  ]
+ },
+ {
+  "w": "internal",
+  "ipa": "/ɪnˈtɜːnl/",
+  "pos": "adj.",
+  "zh": "内部的；体内的；国内的；内在的",
+  "ko": "내부의；체내의；국내의；내재적인",
+  "kor": "naebuui",
+  "mn": {
+   "r": "拉丁语 internus",
+   "d": "internal organs 内脏；internal affairs 内政；internal bleeding 内出血；internal memo 内部备忘录；internal flight 国内航班；internalize 内化。",
+   "fam": [
+    "inner 内部的",
+    "domestic 国内的",
+    "external 外部的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The company launched an internal investigation into the missing funds.",
+    "src": "雅思风格",
+    "zh": "公司对资金失踪一事展开了内部调查。",
+    "ko": "그 회사는 사라진 자금에 대해 내부 조사를 시작했다.",
+    "g": {
+     "company": "n. 公司 | 회사",
+     "launched": "v. 发起（过去式）| 시작했다",
+     "internal": "adj. 内部的 | 내부",
+     "investigation": "n. 调查 | 조사",
+     "missing": "adj. 失踪的 | 사라진",
+     "funds": "n. 资金（复数）| 자금"
+    },
+    "kg": {
+     "그": "那个",
+     "회사는": "公司 + 는",
+     "사라진": "消失的",
+     "자금에": "资金 + 에",
+     "대해": "关于",
+     "내부": "内部",
+     "조사를": "调查 + 를",
+     "시작했다": "开始 + 했다"
+    },
+    "gram": [
+     {
+      "t": "investigation into",
+      "d": "an investigation/inquiry into sth = 对……的调查（介词 into）。",
+      "ex": [
+       {
+        "en": "Police opened an inquiry into the death.",
+        "zh": "警方对死亡事件展开调查。",
+        "ko": "경찰은 그 죽음에 대한 조사에 착수했다."
+       },
+       {
+        "en": "Research into cancer is vital.",
+        "zh": "癌症研究至关重要。",
+        "ko": "암 연구는 매우 중요하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He suffered internal injuries.",
+    "src": "",
+    "zh": "他受了内伤。",
+    "ko": "그는 내상을 입었다.",
+    "g": {
+     "suffered": "v. 遭受（过去式）| 입었다",
+     "internal": "adj. 体内的 | 내",
+     "injuries": "n. 伤（复数）| 상"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "내상을": "内伤 + 을",
+     "입었다": "입다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "internal organs",
+    "zh": "内脏",
+    "ko": "내장 기관"
+   },
+   {
+    "en": "internal affairs",
+    "zh": "内政",
+    "ko": "내정"
+   }
+  ]
+ }
+]
