@@ -1,0 +1,2571 @@
+[
+ {
+  "w": "block",
+  "ipa": "/blɒk/",
+  "pos": "n./v.",
+  "zh": "街区；大楼；块；障碍；阻塞；封锁",
+  "ko": "블록；건물；덩어리；장애；막다；차단하다",
+  "kor": "makda",
+  "mn": {
+   "r": "中古荷兰语 blok“树干”",
+   "d": "a block of flats 一栋公寓楼；walk two blocks 走两个街区；writer's block 写作瓶颈；block the road 堵路；block out 遮挡；blockage 堵塞。",
+   "fam": [
+    "obstruct 阻碍",
+    "barrier 障碍",
+    "chunk 大块"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Fallen trees blocked the road and cut off the village for two days.",
+    "src": "雅思风格",
+    "zh": "倒下的树木堵住了道路，使村庄与外界隔绝了两天。",
+    "ko": "쓰러진 나무들이 도로를 막아 그 마을은 이틀 동안 고립되었다.",
+    "g": {
+     "fallen": "adj. 倒下的 | 쓰러진",
+     "trees": "n. 树（复数）| 나무들",
+     "blocked": "v. 堵住（过去式）| 막아",
+     "road": "n. 道路 | 도로",
+     "cut": "v. 切断（cut off 隔绝）| 고립되었다",
+     "village": "n. 村庄 | 마을",
+     "two": "num. 两 | 이틀",
+     "days": "n. 天（复数）| 이틀"
+    },
+    "kg": {
+     "쓰러진": "倒下的",
+     "나무들이": "树们 + 이",
+     "도로를": "道路 + 를",
+     "막아": "막다 + 아",
+     "그": "那个",
+     "마을은": "村庄 + 은",
+     "이틀": "两天",
+     "동안": "期间",
+     "고립되었다": "孤立 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "cut off",
+      "d": "cut off = 切断（供应）；使隔绝；打断（说话）。",
+      "ex": [
+       {
+        "en": "The storm cut off the power.",
+        "zh": "暴风雨切断了电力。",
+        "ko": "폭풍으로 전기가 끊겼다."
+       },
+       {
+        "en": "Don't cut me off when I'm talking.",
+        "zh": "我说话时别打断我。",
+        "ko": "내가 말할 때 끊지 마."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She lives two blocks away.",
+    "src": "",
+    "zh": "她住在两个街区外。",
+    "ko": "그녀는 두 블록 떨어진 곳에 산다.",
+    "g": {
+     "lives": "v. 居住 | 산다",
+     "two": "num. 两 | 두",
+     "blocks": "n. 街区（复数）| 블록",
+     "away": "adv. 离开 | 떨어진"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "두": "两",
+     "블록": "街区",
+     "떨어진": "离开的",
+     "곳에": "地方 + 에",
+     "산다": "살다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a block of flats",
+    "zh": "一栋公寓楼",
+    "ko": "아파트 한 동"
+   },
+   {
+    "en": "writer's block",
+    "zh": "写作瓶颈",
+    "ko": "창작의 벽"
+   }
+  ]
+ },
+ {
+  "w": "architecture",
+  "ipa": "/ˈɑːkɪtektʃə(r)/",
+  "pos": "n.",
+  "zh": "建筑学；建筑风格；（系统的）结构",
+  "ko": "건축학；건축 양식；구조",
+  "kor": "geonchuk",
+  "mn": {
+   "r": "希腊语 arkhi 首要 + tekton 工匠",
+   "d": "Gothic architecture 哥特式建筑；modern architecture 现代建筑；computer architecture 计算机体系结构；architect 建筑师；architectural 建筑的。",
+   "fam": [
+    "design 设计",
+    "construction 建造",
+    "structure 结构"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city is famous for its blend of traditional and modern architecture.",
+    "src": "雅思风格",
+    "zh": "这座城市以传统与现代建筑的融合而闻名。",
+    "ko": "그 도시는 전통 건축과 현대 건축의 조화로 유명하다.",
+    "g": {
+     "city": "n. 城市 | 도시",
+     "famous": "adj. 著名的 | 유명하다",
+     "its": "pron. 它的 | 그",
+     "blend": "n. 融合 | 조화",
+     "traditional": "adj. 传统的 | 전통",
+     "modern": "adj. 现代的 | 현대",
+     "architecture": "n. 建筑 | 건축"
+    },
+    "kg": {
+     "그": "那个",
+     "도시는": "都市 + 는",
+     "전통": "传统",
+     "건축과": "建筑 + 과",
+     "현대": "现代",
+     "건축의": "建筑 + 의",
+     "조화로": "调和 + 로",
+     "유명하다": "有名"
+    },
+    "gram": [
+     {
+      "t": "be famous for / as",
+      "d": "be famous for + 特点；be famous as + 身份。",
+      "ex": [
+       {
+        "en": "Paris is famous for its cafés.",
+        "zh": "巴黎以咖啡馆闻名。",
+        "ko": "파리는 카페로 유명하다."
+       },
+       {
+        "en": "She is famous as a writer.",
+        "zh": "她作为作家而出名。",
+        "ko": "그녀는 작가로 유명하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "si",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "He studies architecture at university.",
+    "src": "",
+    "zh": "他在大学学建筑。",
+    "ko": "그는 대학에서 건축학을 공부한다.",
+    "g": {
+     "studies": "v. 学习 | 공부한다",
+     "architecture": "n. 建筑学 | 건축학",
+     "university": "n. 大学 | 대학"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "대학에서": "大学 + 에서",
+     "건축학을": "建筑学 + 을",
+     "공부한다": "工夫 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "modern architecture",
+    "zh": "现代建筑",
+    "ko": "현대 건축"
+   }
+  ]
+ },
+ {
+  "w": "erection",
+  "ipa": "/ɪˈrekʃn/",
+  "pos": "n.",
+  "zh": "建造；竖立；建筑物",
+  "ko": "건립；설치；건축물",
+  "kor": "geollip",
+  "mn": {
+   "r": "erect 竖立 + -ion；拉丁语 e- 向上 + regere 直",
+   "d": "the erection of a statue 雕像的竖立；erect a monument/tent 立纪念碑/搭帐篷；erect adj. 直立的。正式用语，日常多说 building/putting up。",
+   "fam": [
+    "construction 建造",
+    "building 建筑",
+    "installation 安装"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Local residents protested against the erection of a phone mast near the school.",
+    "src": "雅思风格",
+    "zh": "当地居民抗议在学校附近竖立手机信号塔。",
+    "ko": "지역 주민들은 학교 근처에 휴대폰 기지국을 세우는 것에 항의했다.",
+    "g": {
+     "local": "adj. 当地的 | 지역",
+     "residents": "n. 居民（复数）| 주민들",
+     "protested": "v. 抗议（过去式）| 항의했다",
+     "against": "prep. 反对 | ~에",
+     "erection": "n. 竖立 | 세우는 것",
+     "phone": "n. 电话 | 휴대폰",
+     "mast": "n. 天线杆 | 기지국",
+     "near": "prep. 在……附近 | 근처에",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "지역": "地域",
+     "주민들은": "居民们 + 은",
+     "학교": "学校",
+     "근처에": "近处 + 에",
+     "휴대폰": "手机",
+     "기지국을": "基站 + 을",
+     "세우는": "세우다 + 는",
+     "것에": "事 + 에",
+     "항의했다": "抗议 + 했다"
+    },
+    "gram": [
+     {
+      "t": "protest against",
+      "d": "protest against/about sth（英）；美式可直接 protest sth。",
+      "ex": [
+       {
+        "en": "Students protested against the fee rise.",
+        "zh": "学生抗议涨学费。",
+        "ko": "학생들은 등록금 인상에 항의했다."
+       },
+       {
+        "en": "They protested the decision.",
+        "zh": "他们抗议这个决定。",
+        "ko": "그들은 그 결정에 항의했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The erection of the bridge took three years.",
+    "src": "",
+    "zh": "这座桥的建造花了三年。",
+    "ko": "그 다리를 세우는 데 3년이 걸렸다.",
+    "g": {
+     "erection": "n. 建造 | 세우는",
+     "bridge": "n. 桥 | 다리",
+     "took": "v. 花费（take 过去式）| 걸렸다",
+     "three": "num. 三 | 3",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "그": "那个",
+     "다리를": "桥 + 를",
+     "세우는": "세우다 + 는",
+     "데": "方面",
+     "3년이": "3年 + 이",
+     "걸렸다": "걸리다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "erect a monument",
+    "zh": "立纪念碑",
+    "ko": "기념비를 세우다"
+   }
+  ]
+ },
+ {
+  "w": "structure",
+  "ipa": "/ˈstrʌktʃə(r)/",
+  "pos": "n./v.",
+  "zh": "结构；构造；建筑物；组织；构建；安排",
+  "ko": "구조；구조물；조직；구성하다",
+  "kor": "gujo",
+  "mn": {
+   "r": "拉丁语 struere“堆砌、建造”",
+   "d": "the structure of a sentence/an essay 句子/文章结构；social structure 社会结构；a wooden structure 木结构建筑；structural 结构的；well-structured 结构清晰的。",
+   "fam": [
+    "framework 框架",
+    "construction 建筑物",
+    "organize 组织"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A well-structured essay has a clear introduction, body paragraphs and a conclusion.",
+    "src": "雅思风格",
+    "zh": "结构清晰的文章有明确的引言、主体段落和结论。",
+    "ko": "구조가 잘 짜인 에세이는 분명한 서론과 본론과 결론을 갖추고 있다.",
+    "g": {
+     "well-structured": "adj. 结构良好的 | 구조가 잘 짜인",
+     "essay": "n. 文章 | 에세이",
+     "clear": "adj. 清晰的 | 분명한",
+     "introduction": "n. 引言 | 서론",
+     "body": "n. 主体 | 본론",
+     "paragraphs": "n. 段落（复数）| 본론",
+     "conclusion": "n. 结论 | 결론"
+    },
+    "kg": {
+     "구조가": "构造 + 가",
+     "잘": "好",
+     "짜인": "짜이다 + ㄴ",
+     "에세이는": "文章 + 는",
+     "분명한": "分明的",
+     "서론과": "序论 + 과",
+     "본론과": "本论 + 과",
+     "결론을": "结论 + 을",
+     "갖추고": "具备 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "well- 复合形容词",
+      "d": "well + 过去分词 = 好好……的：well-known、well-paid、well-structured。",
+      "ex": [
+       {
+        "en": "She has a well-paid job.",
+        "zh": "她有份高薪工作。",
+        "ko": "그녀는 보수가 좋은 직업을 가졌다."
+       },
+       {
+        "en": "It's a well-known fact.",
+        "zh": "这是众所周知的事实。",
+        "ko": "그것은 잘 알려진 사실이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The structure is made of steel.",
+    "src": "",
+    "zh": "这个建筑是钢结构的。",
+    "ko": "그 구조물은 강철로 만들어졌다.",
+    "g": {
+     "structure": "n. 建筑物 | 구조물",
+     "made": "v. 制成（过去分词）| 만들어졌다",
+     "steel": "n. 钢 | 강철"
+    },
+    "kg": {
+     "그": "那个",
+     "구조물은": "构造物 + 은",
+     "강철로": "钢铁 + 로",
+     "만들어졌다": "만들어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "social structure",
+    "zh": "社会结构",
+    "ko": "사회 구조"
+   }
+  ]
+ },
+ {
+  "w": "construct",
+  "ipa": "/kənˈstrʌkt/",
+  "pos": "v./n.",
+  "zh": "建造；构造；构思；（理论）构想",
+  "ko": "건설하다；구성하다；구상",
+  "kor": "geonseolhada",
+  "mn": {
+   "r": "con- 共同 + struct 建造",
+   "d": "v. /kənˈstrʌkt/，n. /ˈkɒnstrʌkt/。construct a bridge/an argument 建桥/构建论点；construction 建设（under construction 在建中）；constructive 建设性的。",
+   "fam": [
+    "build 建造",
+    "assemble 组装",
+    "destroy 破坏"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new hospital is being constructed on the site of the old factory.",
+    "src": "雅思风格",
+    "zh": "新医院正在旧工厂原址上建造。",
+    "ko": "새 병원은 옛 공장 부지에 건설되고 있다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "hospital": "n. 医院 | 병원",
+     "being": "v. 正被（进行被动）| ~되고 있다",
+     "constructed": "v. 建造（过去分词）| 건설되고",
+     "site": "n. 地点 | 부지",
+     "old": "adj. 旧的 | 옛",
+     "factory": "n. 工厂 | 공장"
+    },
+    "kg": {
+     "새": "新",
+     "병원은": "病院 + 은",
+     "옛": "旧的",
+     "공장": "工场",
+     "부지에": "敷地 + 에",
+     "건설되고": "建设 + 되고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "现在进行时被动",
+      "d": "am/is/are being + done = 正在被……",
+      "ex": [
+       {
+        "en": "The road is being repaired.",
+        "zh": "路正在维修。",
+        "ko": "도로가 보수되고 있다."
+       },
+       {
+        "en": "You are being watched.",
+        "zh": "你正被监视。",
+        "ko": "너는 감시당하고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "doeda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "She constructed a strong argument.",
+    "src": "",
+    "zh": "她构建了一个有力的论点。",
+    "ko": "그녀는 탄탄한 논거를 구성했다.",
+    "g": {
+     "constructed": "v. 构建（过去式）| 구성했다",
+     "strong": "adj. 有力的 | 탄탄한",
+     "argument": "n. 论点 | 논거"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "탄탄한": "扎实的",
+     "논거를": "论据 + 를",
+     "구성했다": "构成 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "under construction",
+    "zh": "在建中",
+    "ko": "공사 중"
+   },
+   {
+    "en": "constructive criticism",
+    "zh": "建设性批评",
+    "ko": "건설적인 비판"
+   }
+  ]
+ },
+ {
+  "w": "obstruct",
+  "ipa": "/əbˈstrʌkt/",
+  "pos": "v.",
+  "zh": "阻塞；妨碍；阻挠",
+  "ko": "막다；방해하다；가로막다",
+  "kor": "banghaehada",
+  "mn": {
+   "r": "ob- 对着 + struct 建造（建在对面挡住）",
+   "d": "obstruct the view/traffic 挡住视线/阻碍交通；obstruct justice 妨碍司法；obstruction 障碍物；obstructive 阻挠的。",
+   "fam": [
+    "block 阻塞",
+    "hinder 妨碍",
+    "impede 阻碍"
+   ]
+  },
+  "ex": [
+   {
+    "en": "He was charged with obstructing the police in the course of their duties.",
+    "src": "雅思风格",
+    "zh": "他被控妨碍警察执行公务。",
+    "ko": "그는 경찰의 공무 집행을 방해한 혐의로 기소되었다.",
+    "g": {
+     "charged": "v. 指控（过去分词）| 기소되었다",
+     "obstructing": "v. 妨碍（动名词）| 방해한",
+     "police": "n. 警察 | 경찰",
+     "course": "n. 过程（in the course of）| 집행",
+     "their": "pron. 他们的 | ~의",
+     "duties": "n. 职责（复数）| 공무"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "경찰의": "警察 + 의",
+     "공무": "公务",
+     "집행을": "执行 + 을",
+     "방해한": "妨害 + 한",
+     "혐의로": "嫌疑 + 로",
+     "기소되었다": "起诉 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "be charged with",
+      "d": "be charged with + 罪名/doing = 被控……罪。",
+      "ex": [
+       {
+        "en": "He was charged with theft.",
+        "zh": "他被控盗窃。",
+        "ko": "그는 절도 혐의로 기소되었다."
+       },
+       {
+        "en": "She was charged with drink-driving.",
+        "zh": "她被控酒驾。",
+        "ko": "그녀는 음주 운전 혐의로 기소되었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A tall building obstructs our view.",
+    "src": "",
+    "zh": "一栋高楼挡住了我们的视线。",
+    "ko": "높은 건물이 우리 시야를 가린다.",
+    "g": {
+     "tall": "adj. 高的 | 높은",
+     "building": "n. 建筑 | 건물",
+     "obstructs": "v. 阻挡 | 가린다",
+     "our": "pron. 我们的 | 우리",
+     "view": "n. 视野 | 시야"
+    },
+    "kg": {
+     "높은": "高的",
+     "건물이": "建物 + 이",
+     "우리": "我们",
+     "시야를": "视野 + 를",
+     "가린다": "가리다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "obstruct justice",
+    "zh": "妨碍司法",
+    "ko": "사법 방해"
+   }
+  ]
+ },
+ {
+  "w": "establish",
+  "ipa": "/ɪˈstæblɪʃ/",
+  "pos": "v.",
+  "zh": "建立；创立；确立；证实；使立足",
+  "ko": "설립하다；확립하다；입증하다；자리 잡게 하다",
+  "kor": "seollipada",
+  "mn": {
+   "r": "拉丁语 stabilis“稳固的”",
+   "d": "establish a company 创立公司；establish a reputation 树立声誉；establish the cause 查明原因；well-established 根基牢固的；establishment 机构；the Establishment 权势集团。",
+   "fam": [
+    "found 创办",
+    "set up 建立",
+    "prove 证明"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists have not yet established a clear link between the two diseases.",
+    "src": "雅思风格",
+    "zh": "科学家尚未证实这两种疾病之间有明确联系。",
+    "ko": "과학자들은 아직 두 질병 사이의 명확한 연관성을 입증하지 못했다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들",
+     "yet": "adv. 尚（未）| 아직",
+     "established": "v. 证实（过去分词）| 입증하지",
+     "clear": "adj. 明确的 | 명확한",
+     "link": "n. 联系 | 연관성",
+     "between": "prep. 在……之间 | 사이의",
+     "two": "num. 两 | 두",
+     "diseases": "n. 疾病（复数）| 질병"
+    },
+    "kg": {
+     "과학자들은": "科学家们 + 은",
+     "아직": "尚",
+     "두": "两",
+     "질병": "疾病",
+     "사이의": "之间 + 의",
+     "명확한": "明确的",
+     "연관성을": "关联性 + 을",
+     "입증하지": "立证 + 하지",
+     "못했다": "没能"
+    },
+    "gram": [
+     {
+      "t": "establish 多义",
+      "d": "establish 可指“建立（机构）”和“查明、证实（事实）”。",
+      "ex": [
+       {
+        "en": "The school was established in 1900.",
+        "zh": "这所学校建于 1900 年。",
+        "ko": "그 학교는 1900년에 설립되었다."
+       },
+       {
+        "en": "Police are trying to establish the facts.",
+        "zh": "警方正试图查明事实。",
+        "ko": "경찰은 사실을 밝히려 하고 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_motada",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They established a charity.",
+    "src": "",
+    "zh": "他们创立了一家慈善机构。",
+    "ko": "그들은 자선 단체를 설립했다.",
+    "g": {
+     "established": "v. 创立（过去式）| 설립했다",
+     "charity": "n. 慈善机构 | 자선 단체"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "자선": "慈善",
+     "단체를": "团体 + 를",
+     "설립했다": "设立 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "well-established",
+    "zh": "根基牢固的",
+    "ko": "자리 잡은"
+   },
+   {
+    "en": "establish a reputation",
+    "zh": "树立声誉",
+    "ko": "명성을 쌓다"
+   }
+  ]
+ },
+ {
+  "w": "build",
+  "ipa": "/bɪld/",
+  "pos": "v./n.",
+  "zh": "建造；建立；增强；体格",
+  "ko": "짓다；쌓다；키우다；체격",
+  "kor": "jitda",
+  "mn": {
+   "r": "古英语 byldan",
+   "d": "过去式 built。build a house 盖房；build confidence/trust 建立信心/信任；build up 逐渐增强；muscular build 健壮体格；building 建筑物。",
+   "fam": [
+    "construct 建造",
+    "develop 发展",
+    "physique 体格"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Volunteering abroad helped her build confidence and communication skills.",
+    "src": "雅思风格",
+    "zh": "海外志愿服务帮助她建立了自信和沟通能力。",
+    "ko": "해외 봉사 활동은 그녀가 자신감과 의사소통 능력을 키우는 데 도움이 되었다.",
+    "g": {
+     "volunteering": "n. 志愿服务 | 봉사 활동",
+     "abroad": "adv. 在国外 | 해외",
+     "helped": "v. 帮助（过去式）| 도움이 되었다",
+     "build": "v. 建立 | 키우다",
+     "confidence": "n. 自信 | 자신감",
+     "communication": "n. 沟通 | 의사소통",
+     "skills": "n. 技能（复数）| 능력"
+    },
+    "kg": {
+     "해외": "海外",
+     "봉사": "奉仕",
+     "활동은": "活动 + 은",
+     "그녀가": "她 + 가",
+     "자신감과": "自信感 + 과",
+     "의사소통": "意思沟通",
+     "능력을": "能力 + 을",
+     "키우는": "키우다 + 는",
+     "데": "方面",
+     "도움이": "帮助 + 이",
+     "되었다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "build up",
+      "d": "build up = 逐渐增加/增强；积累。",
+      "ex": [
+       {
+        "en": "Traffic builds up after 5 p.m.",
+        "zh": "5 点后交通逐渐拥堵。",
+        "ko": "오후 5시 이후 교통량이 늘어난다."
+       },
+       {
+        "en": "Build up your strength slowly.",
+        "zh": "慢慢增强体力。",
+        "ko": "체력을 천천히 길러라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_de_space",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They built a new school.",
+    "src": "",
+    "zh": "他们建了一所新学校。",
+    "ko": "그들은 새 학교를 지었다.",
+    "g": {
+     "built": "v. 建造（build 过去式）| 지었다",
+     "new": "adj. 新的 | 새",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "새": "新",
+     "학교를": "学校 + 를",
+     "지었다": "짓다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "build confidence",
+    "zh": "建立自信",
+    "ko": "자신감을 키우다"
+   },
+   {
+    "en": "build up",
+    "zh": "逐渐增强",
+    "ko": "쌓아 올리다"
+   }
+  ]
+ },
+ {
+  "w": "found",
+  "ipa": "/faʊnd/",
+  "pos": "v.",
+  "zh": "创立；创办；建立在……基础上；（find 的过去式）",
+  "ko": "설립하다；창설하다；~에 기초를 두다",
+  "kor": "seollipada",
+  "mn": {
+   "r": "拉丁语 fundus“底部”（fund、fundamental 同源）",
+   "d": "规则变化 found–founded–founded（勿与 find–found 混）。found a company 创办公司；be founded on 建立在……之上；founder 创始人；foundation 基础；基金会。",
+   "fam": [
+    "establish 建立",
+    "set up 创办",
+    "base 以……为基础"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The university was founded in 1885 and is founded on the principle of equal access.",
+    "src": "雅思风格",
+    "zh": "这所大学创立于 1885 年，以机会平等为原则。",
+    "ko": "그 대학은 1885년에 설립되었으며 평등한 기회라는 원칙에 기초를 두고 있다.",
+    "g": {
+     "university": "n. 大学 | 대학",
+     "founded": "v. 创立；以……为基础（过去分词）| 설립되었으며",
+     "principle": "n. 原则 | 원칙",
+     "equal": "adj. 平等的 | 평등한",
+     "access": "n. 机会；入学 | 기회"
+    },
+    "kg": {
+     "그": "那个",
+     "대학은": "大学 + 은",
+     "1885년에": "1885年 + 에",
+     "설립되었으며": "设立 + 되었으며",
+     "평등한": "平等的",
+     "기회라는": "机会 + 라는",
+     "원칙에": "原则 + 에",
+     "기초를": "基础 + 를",
+     "두고": "두다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "find vs found",
+      "d": "find–found–found 找到；found–founded–founded 创立。",
+      "ex": [
+       {
+        "en": "I found my keys.",
+        "zh": "我找到钥匙了。",
+        "ko": "열쇠를 찾았다."
+       },
+       {
+        "en": "He founded a start-up.",
+        "zh": "他创办了一家初创公司。",
+        "ko": "그는 스타트업을 창업했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "myeo",
+     "daneun",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Who founded this company?",
+    "src": "",
+    "zh": "这家公司是谁创办的？",
+    "ko": "이 회사는 누가 설립했어?",
+    "g": {
+     "who": "pron. 谁 | 누가",
+     "founded": "v. 创办（过去式）| 설립했어",
+     "company": "n. 公司 | 회사"
+    },
+    "kg": {
+     "이": "这",
+     "회사는": "公司 + 는",
+     "누가": "谁 + 가",
+     "설립했어": "设立 + 했어"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be founded on",
+    "zh": "以……为基础",
+    "ko": "~에 기초하다"
+   },
+   {
+    "en": "founding father",
+    "zh": "开国元勋；创始人",
+    "ko": "창시자"
+   }
+  ]
+ },
+ {
+  "w": "concrete",
+  "ipa": "/ˈkɒŋkriːt/",
+  "pos": "n./adj.",
+  "zh": "混凝土；具体的；有形的；确凿的",
+  "ko": "콘크리트；구체적인；실재하는；확실한",
+  "kor": "guchejeogin",
+  "mn": {
+   "r": "拉丁语 con- 一起 + crescere 生长（凝结在一起）",
+   "d": "reinforced concrete 钢筋混凝土；concrete jungle 钢筋水泥丛林；concrete evidence/proposal 确凿证据/具体建议；abstract 抽象的（反义）。",
+   "fam": [
+    "specific 具体的",
+    "tangible 有形的",
+    "abstract 抽象的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The police have no concrete evidence linking him to the crime.",
+    "src": "雅思风格",
+    "zh": "警方没有确凿证据把他与这起犯罪联系起来。",
+    "ko": "경찰은 그를 그 범죄와 연결할 확실한 증거가 없다.",
+    "g": {
+     "police": "n. 警察 | 경찰",
+     "concrete": "adj. 确凿的 | 확실한",
+     "evidence": "n. 证据 | 증거",
+     "linking": "v. 联系（现在分词）| 연결할",
+     "him": "pron. 他 | 그를",
+     "crime": "n. 犯罪 | 범죄"
+    },
+    "kg": {
+     "경찰은": "警察 + 은",
+     "그를": "他 + 를",
+     "그": "那个",
+     "범죄와": "犯罪 + 와",
+     "연결할": "连结 + 할",
+     "확실한": "确实的",
+     "증거가": "证据 + 가",
+     "없다": "没有"
+    },
+    "gram": [
+     {
+      "t": "concrete vs abstract",
+      "d": "concrete 具体的 ↔ abstract 抽象的；雅思写作常要求 give concrete examples。",
+      "ex": [
+       {
+        "en": "Can you give a concrete example?",
+        "zh": "能举个具体例子吗？",
+        "ko": "구체적인 예를 들어 줄 수 있어?"
+       },
+       {
+        "en": "Love is an abstract idea.",
+        "zh": "爱是个抽象概念。",
+        "ko": "사랑은 추상적인 개념이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The floor is made of concrete.",
+    "src": "",
+    "zh": "地板是混凝土的。",
+    "ko": "바닥은 콘크리트로 되어 있다.",
+    "g": {
+     "floor": "n. 地板 | 바닥",
+     "made": "v. 制成（过去分词）| 되어 있다",
+     "concrete": "n. 混凝土 | 콘크리트"
+    },
+    "kg": {
+     "바닥은": "地面 + 은",
+     "콘크리트로": "混凝土 + 로",
+     "되어": "되다 + 어",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "concrete evidence",
+    "zh": "确凿证据",
+    "ko": "확실한 증거"
+   },
+   {
+    "en": "concrete jungle",
+    "zh": "水泥丛林",
+    "ko": "콘크리트 정글"
+   }
+  ]
+ },
+ {
+  "w": "steel",
+  "ipa": "/stiːl/",
+  "pos": "n./v./adj.",
+  "zh": "钢；钢铁业；使坚强；钢制的",
+  "ko": "강철；철강업；마음을 단단히 먹다；강철의",
+  "kor": "gangcheol",
+  "mn": {
+   "r": "古英语 stēle",
+   "d": "stainless steel 不锈钢；steel industry 钢铁业；nerves of steel 钢铁般的意志；steel oneself for 为……做好心理准备。与 steal 偷同音。",
+   "fam": [
+    "iron 铁",
+    "metal 金属",
+    "brace 使做好准备"
+   ]
+  },
+  "ex": [
+   {
+    "en": "She steeled herself for the bad news before opening the letter.",
+    "src": "雅思风格",
+    "zh": "拆信前她做好了面对坏消息的心理准备。",
+    "ko": "그녀는 편지를 열기 전에 나쁜 소식에 대비해 마음을 단단히 먹었다.",
+    "g": {
+     "steeled": "v. 使坚强（过去式）| 마음을 단단히 먹었다",
+     "herself": "pron. 她自己 | 그녀는",
+     "bad": "adj. 坏的 | 나쁜",
+     "news": "n. 消息 | 소식",
+     "before": "prep. 在……之前 | 전에",
+     "opening": "v. 打开（动名词）| 열기",
+     "letter": "n. 信 | 편지"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "편지를": "信 + 를",
+     "열기": "열다 + 기",
+     "전에": "前 + 에",
+     "나쁜": "坏的",
+     "소식에": "消息 + 에",
+     "대비해": "对备 + 해",
+     "마음을": "心 + 을",
+     "단단히": "牢牢地",
+     "먹었다": "먹다 过去式"
+    },
+    "gram": [
+     {
+      "t": "steel/brace oneself for",
+      "d": "steel/brace oneself for sth = 为（坏事）做好心理准备。",
+      "ex": [
+       {
+        "en": "Brace yourself for some bad news.",
+        "zh": "准备好听坏消息。",
+        "ko": "나쁜 소식에 마음의 준비를 해."
+       },
+       {
+        "en": "He has nerves of steel.",
+        "zh": "他意志如钢。",
+        "ko": "그는 강철 같은 신경을 가졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "gi_jeone",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The bridge is made of steel.",
+    "src": "",
+    "zh": "这座桥是钢造的。",
+    "ko": "그 다리는 강철로 만들어졌다.",
+    "g": {
+     "bridge": "n. 桥 | 다리",
+     "made": "v. 制成（过去分词）| 만들어졌다",
+     "steel": "n. 钢 | 강철"
+    },
+    "kg": {
+     "그": "那个",
+     "다리는": "桥 + 는",
+     "강철로": "钢铁 + 로",
+     "만들어졌다": "만들어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "stainless steel",
+    "zh": "不锈钢",
+    "ko": "스테인리스강"
+   },
+   {
+    "en": "nerves of steel",
+    "zh": "钢铁意志",
+    "ko": "강철 같은 신경"
+   }
+  ]
+ },
+ {
+  "w": "stability",
+  "ipa": "/stəˈbɪləti/",
+  "pos": "n.",
+  "zh": "稳定；稳定性；安定",
+  "ko": "안정；안정성",
+  "kor": "anjeong",
+  "mn": {
+   "r": "stable 稳定的 + -ity",
+   "d": "political/economic stability 政治/经济稳定；emotional stability 情绪稳定；stabilize 使稳定；instability 不稳定。",
+   "fam": [
+    "steadiness 稳定",
+    "security 安全",
+    "instability 不稳定"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Foreign investors are attracted by the country's political and economic stability.",
+    "src": "雅思风格",
+    "zh": "外国投资者被该国的政治和经济稳定所吸引。",
+    "ko": "외국 투자자들은 그 나라의 정치적 경제적 안정성에 끌린다.",
+    "g": {
+     "foreign": "adj. 外国的 | 외국",
+     "investors": "n. 投资者（复数）| 투자자들",
+     "attracted": "v. 吸引（过去分词）| 끌린다",
+     "country's": "n. 国家的 | 나라의",
+     "political": "adj. 政治的 | 정치적",
+     "economic": "adj. 经济的 | 경제적",
+     "stability": "n. 稳定 | 안정성"
+    },
+    "kg": {
+     "외국": "外国",
+     "투자자들은": "投资者们 + 은",
+     "그": "那个",
+     "나라의": "国家 + 의",
+     "정치적": "政治的",
+     "경제적": "经济的",
+     "안정성에": "安定性 + 에",
+     "끌린다": "被吸引"
+    },
+    "gram": [
+     {
+      "t": "stable → stability → stabilize",
+      "d": "形容词 stable → 名词 stability → 动词 stabilize；反义 unstable/instability。",
+      "ex": [
+       {
+        "en": "Prices have stabilized.",
+        "zh": "物价已趋稳定。",
+        "ko": "물가가 안정되었다."
+       },
+       {
+        "en": "The region suffers from instability.",
+        "zh": "该地区动荡不安。",
+        "ko": "그 지역은 불안정에 시달린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Children need stability at home.",
+    "src": "",
+    "zh": "孩子在家需要安定感。",
+    "ko": "아이들에게는 가정의 안정이 필요하다.",
+    "g": {
+     "children": "n. 孩子们 | 아이들",
+     "need": "v. 需要 | 필요하다",
+     "stability": "n. 安定 | 안정",
+     "home": "n. 家 | 가정"
+    },
+    "kg": {
+     "아이들에게는": "孩子们 + 에게는",
+     "가정의": "家庭 + 의",
+     "안정이": "安定 + 이",
+     "필요하다": "必要"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_ege"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "economic stability",
+    "zh": "经济稳定",
+    "ko": "경제적 안정"
+   }
+  ]
+ },
+ {
+  "w": "site",
+  "ipa": "/saɪt/",
+  "pos": "n./v.",
+  "zh": "地点；场所；遗址；网站；使坐落于",
+  "ko": "장소；부지；유적지；웹사이트；위치시키다",
+  "kor": "buji",
+  "mn": {
+   "r": "拉丁语 situs“位置”",
+   "d": "与 sight 视力、cite 引用同音。building site 建筑工地；historic site 历史遗址；World Heritage Site 世界遗产；website 网站；on site 现场。",
+   "fam": [
+    "location 位置",
+    "place 地方",
+    "spot 地点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The temple has been listed as a UNESCO World Heritage Site since 1995.",
+    "src": "雅思风格",
+    "zh": "这座寺庙自 1995 年起被列为联合国教科文组织世界遗产。",
+    "ko": "그 사찰은 1995년부터 유네스코 세계 문화유산으로 등재되어 있다.",
+    "g": {
+     "temple": "n. 寺庙 | 사찰",
+     "listed": "v. 列入（过去分词）| 등재되어",
+     "unesco": "n. 联合国教科文组织 | 유네스코",
+     "world": "n. 世界 | 세계",
+     "heritage": "n. 遗产 | 유산",
+     "site": "n. 遗址 | 문화유산",
+     "since": "prep. 自从 | ~부터"
+    },
+    "kg": {
+     "그": "那个",
+     "사찰은": "寺刹 + 은",
+     "1995년부터": "1995年 + 부터",
+     "유네스코": "UNESCO",
+     "세계": "世界",
+     "문화유산으로": "文化遗产 + 으로",
+     "등재되어": "登载 + 되어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "site / sight / cite",
+      "d": "site 地点；sight 视力、景象；cite 引用——同音易混。",
+      "ex": [
+       {
+        "en": "The Grand Canyon is an amazing sight.",
+        "zh": "大峡谷是壮观的景象。",
+        "ko": "그랜드 캐니언은 놀라운 광경이다."
+       },
+       {
+        "en": "Please cite your sources.",
+        "zh": "请注明引用来源。",
+        "ko": "출처를 밝혀 주세요."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Wear a helmet on the building site.",
+    "src": "",
+    "zh": "在建筑工地要戴安全帽。",
+    "ko": "공사 현장에서는 안전모를 써라.",
+    "g": {
+     "wear": "v. 戴 | 쓰다",
+     "helmet": "n. 头盔 | 안전모",
+     "building": "n. 建筑 | 공사",
+     "site": "n. 工地 | 현장"
+    },
+    "kg": {
+     "공사": "工事",
+     "현장에서는": "现场 + 에서는",
+     "안전모를": "安全帽 + 를",
+     "써라": "쓰다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj",
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "building site",
+    "zh": "建筑工地",
+    "ko": "공사 현장"
+   },
+   {
+    "en": "heritage site",
+    "zh": "遗产地",
+    "ko": "유적지"
+   }
+  ]
+ },
+ {
+  "w": "venue",
+  "ipa": "/ˈvenjuː/",
+  "pos": "n.",
+  "zh": "（活动）场所；会场；举办地",
+  "ko": "개최지；행사장；장소",
+  "kor": "gaechoeji",
+  "mn": {
+   "r": "古法语 venue“到来”（拉丁 venire 来）",
+   "d": "a concert/wedding venue 音乐会/婚礼场地；the venue for the Olympics 奥运会举办地；change of venue 更换场地。",
+   "fam": [
+    "location 地点",
+    "site 场所",
+    "arena 竞技场"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The stadium will serve as the main venue for the opening ceremony.",
+    "src": "雅思风格",
+    "zh": "这座体育场将作为开幕式的主会场。",
+    "ko": "그 경기장은 개막식의 주 행사장으로 쓰일 것이다.",
+    "g": {
+     "stadium": "n. 体育场 | 경기장",
+     "serve": "v. 用作（serve as）| 쓰일",
+     "main": "adj. 主要的 | 주",
+     "venue": "n. 会场 | 행사장",
+     "opening": "adj. 开幕的 | 개막",
+     "ceremony": "n. 典礼 | 식"
+    },
+    "kg": {
+     "그": "那个",
+     "경기장은": "竞技场 + 은",
+     "개막식의": "开幕式 + 의",
+     "주": "主",
+     "행사장으로": "行事场 + 으로",
+     "쓰일": "쓰이다 + ㄹ",
+     "것이다": "将"
+    },
+    "gram": [
+     {
+      "t": "serve as",
+      "d": "serve as = 用作；担任。",
+      "ex": [
+       {
+        "en": "The sofa can serve as a bed.",
+        "zh": "沙发可以当床用。",
+        "ko": "소파를 침대로 쓸 수 있다."
+       },
+       {
+        "en": "She served as mayor for ten years.",
+        "zh": "她当了十年市长。",
+        "ko": "그녀는 10년간 시장을 지냈다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "p_topic",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "The venue has changed.",
+    "src": "",
+    "zh": "场地变了。",
+    "ko": "장소가 바뀌었다.",
+    "g": {
+     "venue": "n. 场地 | 장소",
+     "changed": "v. 改变（过去分词）| 바뀌었다"
+    },
+    "kg": {
+     "장소가": "场所 + 가",
+     "바뀌었다": "바뀌다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "wedding venue",
+    "zh": "婚礼场地",
+    "ko": "결혼식장"
+   }
+  ]
+ },
+ {
+  "w": "landmark",
+  "ipa": "/ˈlændmɑːk/",
+  "pos": "n./adj.",
+  "zh": "地标；里程碑；划时代的",
+  "ko": "랜드마크；획기적 사건；획기적인",
+  "kor": "raendeumakeu",
+  "mn": {
+   "r": "land 陆地 + mark 标记",
+   "d": "a famous landmark 著名地标；a landmark decision/case 里程碑式的判决/案例；a landmark in history 历史上的里程碑。",
+   "fam": [
+    "monument 纪念碑",
+    "milestone 里程碑",
+    "turning point 转折点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The court's landmark ruling gave women the right to vote for the first time.",
+    "src": "雅思风格",
+    "zh": "法院具有里程碑意义的裁决首次赋予女性选举权。",
+    "ko": "법원의 획기적인 판결로 여성은 처음으로 투표권을 얻었다.",
+    "g": {
+     "court's": "n. 法院的 | 법원의",
+     "landmark": "adj. 划时代的 | 획기적인",
+     "ruling": "n. 裁决 | 판결",
+     "gave": "v. 给予（give 过去式）| 얻었다",
+     "women": "n. 女性 | 여성",
+     "right": "n. 权利 | 권",
+     "vote": "v. 投票 | 투표",
+     "first": "adj. 第一的 | 처음",
+     "time": "n. 次 | ~으로"
+    },
+    "kg": {
+     "법원의": "法院 + 의",
+     "획기적인": "划时代的",
+     "판결로": "判决 + 로",
+     "여성은": "女性 + 은",
+     "처음으로": "首次",
+     "투표권을": "投票权 + 을",
+     "얻었다": "얻다 过去式"
+    },
+    "gram": [
+     {
+      "t": "for the first time",
+      "d": "for the first time = 第一次（状语）；the first time + 从句 = 第一次……时。",
+      "ex": [
+       {
+        "en": "I saw snow for the first time.",
+        "zh": "我第一次看到雪。",
+        "ko": "나는 처음으로 눈을 봤다."
+       },
+       {
+        "en": "The first time I met her, I was nervous.",
+        "zh": "第一次见她时我很紧张。",
+        "ko": "그녀를 처음 만났을 때 긴장했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The tower is a famous landmark.",
+    "src": "",
+    "zh": "这座塔是著名地标。",
+    "ko": "그 탑은 유명한 랜드마크이다.",
+    "g": {
+     "tower": "n. 塔 | 탑",
+     "famous": "adj. 著名的 | 유명한",
+     "landmark": "n. 地标 | 랜드마크"
+    },
+    "kg": {
+     "그": "那个",
+     "탑은": "塔 + 은",
+     "유명한": "有名的",
+     "랜드마크이다": "地标 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "landmark decision",
+    "zh": "里程碑式的决定",
+    "ko": "획기적인 결정"
+   }
+  ]
+ },
+ {
+  "w": "situated",
+  "ipa": "/ˈsɪtʃueɪtɪd/",
+  "pos": "adj.",
+  "zh": "位于……的；处于……境地的",
+  "ko": "위치한；（~한）처지에 있는",
+  "kor": "wichihan",
+  "mn": {
+   "r": "situate 使位于（拉丁 situs 位置）",
+   "d": "be situated in/on/near 位于；be well situated to do 处于有利地位做……；situation 情况。",
+   "fam": [
+    "located 位于",
+    "positioned 位于",
+    "placed 放置"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The hotel is conveniently situated within walking distance of the station.",
+    "src": "雅思风格",
+    "zh": "酒店位置便利，步行即可到达车站。",
+    "ko": "그 호텔은 역에서 걸어갈 수 있는 거리에 편리하게 위치해 있다.",
+    "g": {
+     "hotel": "n. 酒店 | 호텔",
+     "conveniently": "adv. 便利地 | 편리하게",
+     "situated": "adj. 位于……的 | 위치해 있다",
+     "within": "prep. 在……之内 | ~에",
+     "walking": "n. 步行 | 걸어갈",
+     "distance": "n. 距离 | 거리",
+     "station": "n. 车站 | 역"
+    },
+    "kg": {
+     "그": "那个",
+     "호텔은": "酒店 + 은",
+     "역에서": "站 + 에서",
+     "걸어갈": "걸어가다 + ㄹ",
+     "수": "可能",
+     "있는": "有的",
+     "거리에": "距离 + 에",
+     "편리하게": "便利地",
+     "위치해": "位置 + 해",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "within walking distance",
+      "d": "within walking distance (of) = 步行可达的距离内。",
+      "ex": [
+       {
+        "en": "The beach is within walking distance.",
+        "zh": "海滩步行就能到。",
+        "ko": "해변은 걸어갈 수 있는 거리에 있다."
+       },
+       {
+        "en": "Is there a shop within walking distance?",
+        "zh": "步行范围内有商店吗？",
+        "ko": "걸어갈 만한 거리에 가게가 있나요?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "eo_itda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "The village is situated in a valley.",
+    "src": "",
+    "zh": "村庄位于山谷中。",
+    "ko": "그 마을은 계곡에 자리 잡고 있다.",
+    "g": {
+     "village": "n. 村庄 | 마을",
+     "situated": "adj. 位于 | 자리 잡고 있다",
+     "valley": "n. 山谷 | 계곡"
+    },
+    "kg": {
+     "그": "那个",
+     "마을은": "村庄 + 은",
+     "계곡에": "溪谷 + 에",
+     "자리": "位置",
+     "잡고": "잡다 + 고",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be situated in",
+    "zh": "位于",
+    "ko": "~에 위치하다"
+   }
+  ]
+ },
+ {
+  "w": "locate",
+  "ipa": "/ləʊˈkeɪt/",
+  "pos": "v.",
+  "zh": "找到……的位置；使坐落于；设立在",
+  "ko": "위치를 찾아내다；위치시키다；자리 잡다",
+  "kor": "chajanaeda",
+  "mn": {
+   "r": "拉丁语 locus“地方”",
+   "d": "locate the missing child 找到失踪儿童；be located in 位于；location 位置、外景地；relocate 迁移；local 当地的。",
+   "fam": [
+    "find 找到",
+    "pinpoint 精确定位",
+    "situate 使位于"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Rescue teams used drones to locate survivors trapped under the rubble.",
+    "src": "雅思风格",
+    "zh": "救援队用无人机定位被困在瓦砾下的幸存者。",
+    "ko": "구조대는 드론을 이용해 잔해 아래 갇힌 생존자들의 위치를 찾았다.",
+    "g": {
+     "rescue": "n. 救援 | 구조",
+     "teams": "n. 队（复数）| 대",
+     "used": "v. 使用（过去式）| 이용해",
+     "drones": "n. 无人机（复数）| 드론",
+     "locate": "v. 找到位置 | 위치를 찾았다",
+     "survivors": "n. 幸存者（复数）| 생존자들",
+     "trapped": "adj. 被困的 | 갇힌",
+     "under": "prep. 在……之下 | 아래",
+     "rubble": "n. 瓦砾 | 잔해"
+    },
+    "kg": {
+     "구조대는": "救助队 + 는",
+     "드론을": "无人机 + 을",
+     "이용해": "利用 + 해",
+     "잔해": "残骸",
+     "아래": "下面",
+     "갇힌": "갇히다 + ㄴ",
+     "생존자들의": "生存者们 + 의",
+     "위치를": "位置 + 를",
+     "찾았다": "찾다 过去式"
+    },
+    "gram": [
+     {
+      "t": "be located in/at",
+      "d": "be located/situated in/at/near = 位于。",
+      "ex": [
+       {
+        "en": "Our office is located downtown.",
+        "zh": "我们公司在市中心。",
+        "ko": "우리 사무실은 시내에 있다."
+       },
+       {
+        "en": "The factory is located near the port.",
+        "zh": "工厂位于港口附近。",
+        "ko": "그 공장은 항구 근처에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "I can't locate the file.",
+    "src": "",
+    "zh": "我找不到那个文件。",
+    "ko": "그 파일을 찾을 수가 없다.",
+    "g": {
+     "locate": "v. 找到 | 찾다",
+     "file": "n. 文件 | 파일"
+    },
+    "kg": {
+     "그": "那个",
+     "파일을": "文件 + 을",
+     "찾을": "찾다 + 을",
+     "수가": "可能 + 가",
+     "없다": "没有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be located in",
+    "zh": "位于",
+    "ko": "~에 위치하다"
+   }
+  ]
+ },
+ {
+  "w": "reside",
+  "ipa": "/rɪˈzaɪd/",
+  "pos": "v.",
+  "zh": "居住；（权力等）属于；存在于",
+  "ko": "거주하다；（권한이）있다；존재하다",
+  "kor": "geojuhada",
+  "mn": {
+   "r": "拉丁语 re- 后 + sedere 坐（留下来）",
+   "d": "正式用语。reside in/at 居住于；Power resides with the people. 权力属于人民；resident 居民；residence 住所；residential 住宅的。",
+   "fam": [
+    "live 居住",
+    "dwell 居住",
+    "inhabit 栖居"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Applicants must have resided in the country for at least five years.",
+    "src": "雅思风格",
+    "zh": "申请人必须在该国居住至少五年。",
+    "ko": "지원자는 그 나라에 최소 5년 이상 거주했어야 한다.",
+    "g": {
+     "applicants": "n. 申请人（复数）| 지원자",
+     "must": "aux. 必须 | ~야 한다",
+     "resided": "v. 居住（过去分词）| 거주했어야",
+     "country": "n. 国家 | 나라",
+     "least": "n. 最少（at least）| 최소",
+     "five": "num. 五 | 5",
+     "years": "n. 年（复数）| 년"
+    },
+    "kg": {
+     "지원자는": "志愿者 + 는",
+     "그": "那个",
+     "나라에": "国家 + 에",
+     "최소": "最少",
+     "5년": "5年",
+     "이상": "以上",
+     "거주했어야": "居住 + 했어야",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "must have done",
+      "d": "must have done = ①必须已经完成（要求）②一定做过（推测）。",
+      "ex": [
+       {
+        "en": "You must have finished by Friday.",
+        "zh": "你必须在周五前完成。",
+        "ko": "금요일까지 끝냈어야 한다."
+       },
+       {
+        "en": "He must have forgotten.",
+        "zh": "他一定是忘了。",
+        "ko": "그는 잊어버린 게 틀림없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "She resides in Seoul.",
+    "src": "",
+    "zh": "她居住在首尔。",
+    "ko": "그녀는 서울에 거주한다.",
+    "g": {
+     "resides": "v. 居住 | 거주한다",
+     "seoul": "n. 首尔 | 서울"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "서울에": "首尔 + 에",
+     "거주한다": "居住 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "reside in",
+    "zh": "居住于",
+    "ko": "~에 거주하다"
+   }
+  ]
+ },
+ {
+  "w": "inhabit",
+  "ipa": "/ɪnˈhæbɪt/",
+  "pos": "v.",
+  "zh": "居住于；栖息于",
+  "ko": "살다；서식하다",
+  "kor": "seosikada",
+  "mn": {
+   "r": "in- 在内 + habitare 居住（habit 同源）",
+   "d": "及物动词，不加介词：inhabit an island。inhabitant 居民；inhabited 有人居住的；uninhabited 无人居住的；habitat 栖息地。",
+   "fam": [
+    "live in 居住",
+    "occupy 占据",
+    "populate 居住于"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The island is inhabited by rare species of birds found nowhere else on Earth.",
+    "src": "雅思风格",
+    "zh": "这座岛上栖息着地球上其他地方找不到的珍稀鸟类。",
+    "ko": "그 섬에는 지구상 다른 곳에서는 볼 수 없는 희귀 조류가 서식한다.",
+    "g": {
+     "island": "n. 岛 | 섬",
+     "inhabited": "v. 栖息（过去分词）| 서식한다",
+     "rare": "adj. 珍稀的 | 희귀",
+     "species": "n. 物种 | 조류",
+     "birds": "n. 鸟（复数）| 조류",
+     "found": "v. 发现（find 过去分词）| 볼 수",
+     "nowhere": "adv. 无处 | 없는",
+     "else": "adv. 其他 | 다른",
+     "earth": "n. 地球 | 지구"
+    },
+    "kg": {
+     "그": "那个",
+     "섬에는": "岛 + 에는",
+     "지구상": "地球上",
+     "다른": "别的",
+     "곳에서는": "地方 + 에서는",
+     "볼": "보다 + ㄹ",
+     "수": "可能",
+     "없는": "没有的",
+     "희귀": "稀贵",
+     "조류가": "鸟类 + 가",
+     "서식한다": "栖息 + 한다"
+    },
+    "gram": [
+     {
+      "t": "inhabit 及物",
+      "d": "inhabit sth（无介词）= live in sth。",
+      "ex": [
+       {
+        "en": "Few people inhabit the desert.",
+        "zh": "很少有人住在沙漠。",
+        "ko": "사막에 사는 사람은 거의 없다."
+       },
+       {
+        "en": "Polar bears live in the Arctic.",
+        "zh": "北极熊生活在北极。",
+        "ko": "북극곰은 북극에 산다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The area is not inhabited.",
+    "src": "",
+    "zh": "该地区无人居住。",
+    "ko": "그 지역에는 사람이 살지 않는다.",
+    "g": {
+     "area": "n. 地区 | 지역",
+     "inhabited": "adj. 有人居住的 | 살지"
+    },
+    "kg": {
+     "그": "那个",
+     "지역에는": "地域 + 에는",
+     "사람이": "人 + 이",
+     "살지": "살다 + 지",
+     "않는다": "不"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_anta",
+     "ji_whether",
+     "handa",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "uninhabited island",
+    "zh": "无人岛",
+    "ko": "무인도"
+   }
+  ]
+ },
+ {
+  "w": "migrate",
+  "ipa": "/maɪˈɡreɪt/",
+  "pos": "v.",
+  "zh": "迁徙；移居；迁移（数据）",
+  "ko": "이동하다；이주하다；이전하다",
+  "kor": "ijuhada",
+  "mn": {
+   "r": "拉丁语 migrare“迁移”",
+   "d": "birds migrate south 鸟类南迁；migrate to cities 移居城市；migration 迁徙；migrant 移民、候鸟；immigrate 移入；emigrate 移出。",
+   "fam": [
+    "move 移动",
+    "relocate 迁移",
+    "emigrate 移居国外"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Every year, millions of people migrate from rural areas to cities in search of work.",
+    "src": "雅思风格",
+    "zh": "每年数以百万计的人从农村迁往城市找工作。",
+    "ko": "매년 수백만 명이 일자리를 찾아 농촌에서 도시로 이주한다.",
+    "g": {
+     "every": "det. 每个 | 매",
+     "year": "n. 年 | 년",
+     "millions": "n. 数百万 | 수백만",
+     "people": "n. 人们 | 명",
+     "migrate": "v. 迁移 | 이주한다",
+     "rural": "adj. 农村的 | 농촌",
+     "areas": "n. 地区（复数）| ~에서",
+     "cities": "n. 城市（复数）| 도시",
+     "search": "n. 寻找（in search of）| 찾아",
+     "work": "n. 工作 | 일자리"
+    },
+    "kg": {
+     "매년": "每年",
+     "수백만": "数百万",
+     "명이": "名 + 이",
+     "일자리를": "工作 + 를",
+     "찾아": "찾다 + 아",
+     "농촌에서": "农村 + 에서",
+     "도시로": "都市 + 로",
+     "이주한다": "移住 + 한다"
+    },
+    "gram": [
+     {
+      "t": "migrate / immigrate / emigrate",
+      "d": "migrate 迁移（泛指）；immigrate to 移入；emigrate from 移出。",
+      "ex": [
+       {
+        "en": "His family immigrated to Canada.",
+        "zh": "他家移民到了加拿大。",
+        "ko": "그의 가족은 캐나다로 이민 갔다."
+       },
+       {
+        "en": "Many emigrated from Ireland.",
+        "zh": "许多人从爱尔兰移居国外。",
+        "ko": "많은 사람이 아일랜드를 떠나 이민했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Swallows migrate south in winter.",
+    "src": "",
+    "zh": "燕子冬天南迁。",
+    "ko": "제비는 겨울에 남쪽으로 이동한다.",
+    "g": {
+     "swallows": "n. 燕子（复数）| 제비",
+     "migrate": "v. 迁徙 | 이동한다",
+     "south": "adv. 向南 | 남쪽으로",
+     "winter": "n. 冬天 | 겨울"
+    },
+    "kg": {
+     "제비는": "燕子 + 는",
+     "겨울에": "冬天 + 에",
+     "남쪽으로": "南边 + 으로",
+     "이동한다": "移动 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "migrate south",
+    "zh": "南迁",
+    "ko": "남쪽으로 이동하다"
+   }
+  ]
+ },
+ {
+  "w": "settle",
+  "ipa": "/ˈsetl/",
+  "pos": "v.",
+  "zh": "定居；解决；安顿；结算；（尘埃）落定",
+  "ko": "정착하다；해결하다；자리 잡다；정산하다；가라앉다",
+  "kor": "jeongchakada",
+  "mn": {
+   "r": "古英语 setl“座位”",
+   "d": "settle down 安定下来；settle in 适应新环境；settle a dispute 解决争端；settle the bill 结账；settlement 定居点、和解；settler 移民。",
+   "fam": [
+    "resolve 解决",
+    "colonize 殖民",
+    "calm 平静"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The two sides finally settled their dispute out of court.",
+    "src": "雅思风格",
+    "zh": "双方最终庭外和解了纠纷。",
+    "ko": "양측은 마침내 법정 밖에서 분쟁을 해결했다.",
+    "g": {
+     "two": "num. 两 | 양",
+     "sides": "n. 方（复数）| 측",
+     "finally": "adv. 最终 | 마침내",
+     "settled": "v. 解决（过去式）| 해결했다",
+     "their": "pron. 他们的 | ~",
+     "dispute": "n. 纠纷 | 분쟁",
+     "court": "n. 法庭 | 법정"
+    },
+    "kg": {
+     "양측은": "两侧 + 은",
+     "마침내": "终于",
+     "법정": "法庭",
+     "밖에서": "外面 + 에서",
+     "분쟁을": "纷争 + 을",
+     "해결했다": "解决 + 했다"
+    },
+    "gram": [
+     {
+      "t": "settle down / settle in",
+      "d": "settle down 安定下来（成家）；settle in 适应新居/新工作。",
+      "ex": [
+       {
+        "en": "He wants to settle down and have kids.",
+        "zh": "他想安定下来生孩子。",
+        "ko": "그는 정착해서 아이를 갖고 싶어 한다."
+       },
+       {
+        "en": "Have you settled in yet?",
+        "zh": "你适应新环境了吗？",
+        "ko": "이제 좀 적응했어?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "His family settled in Australia.",
+    "src": "",
+    "zh": "他家在澳大利亚定居了。",
+    "ko": "그의 가족은 호주에 정착했다.",
+    "g": {
+     "his": "pron. 他的 | 그의",
+     "family": "n. 家人 | 가족",
+     "settled": "v. 定居（过去式）| 정착했다",
+     "australia": "n. 澳大利亚 | 호주"
+    },
+    "kg": {
+     "그의": "他 + 의",
+     "가족은": "家族 + 은",
+     "호주에": "澳洲 + 에",
+     "정착했다": "定着 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "settle down",
+    "zh": "安定下来",
+    "ko": "정착하다"
+   },
+   {
+    "en": "settle a dispute",
+    "zh": "解决争端",
+    "ko": "분쟁을 해결하다"
+   }
+  ]
+ },
+ {
+  "w": "dwelling",
+  "ipa": "/ˈdwelɪŋ/",
+  "pos": "n.",
+  "zh": "住处；住宅；寓所",
+  "ko": "주거；주택；거처",
+  "kor": "jugeo",
+  "mn": {
+   "r": "dwell 居住 + -ing",
+   "d": "正式/书面用语。dwell 居住（过去式 dwelt）；dwell on 老是想着、详述；cave dwellings 窑洞；city dwellers 城市居民。",
+   "fam": [
+    "residence 住所",
+    "house 房子",
+    "abode 住所"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Archaeologists discovered the remains of ancient cave dwellings in the valley.",
+    "src": "雅思风格",
+    "zh": "考古学家在山谷中发现了古代洞穴住所的遗迹。",
+    "ko": "고고학자들은 그 계곡에서 고대 동굴 주거지의 유적을 발견했다.",
+    "g": {
+     "archaeologists": "n. 考古学家（复数）| 고고학자들",
+     "discovered": "v. 发现（过去式）| 발견했다",
+     "remains": "n. 遗迹 | 유적",
+     "ancient": "adj. 古代的 | 고대",
+     "cave": "n. 洞穴 | 동굴",
+     "dwellings": "n. 住所（复数）| 주거지",
+     "valley": "n. 山谷 | 계곡"
+    },
+    "kg": {
+     "고고학자들은": "考古学者们 + 은",
+     "그": "那个",
+     "계곡에서": "溪谷 + 에서",
+     "고대": "古代",
+     "동굴": "洞窟",
+     "주거지의": "住居地 + 의",
+     "유적을": "遗迹 + 을",
+     "발견했다": "发见 + 했다"
+    },
+    "gram": [
+     {
+      "t": "dwell on",
+      "d": "dwell on/upon sth = 老想着（不愉快的事）；详述。",
+      "ex": [
+       {
+        "en": "Don't dwell on the past.",
+        "zh": "别老想着过去。",
+        "ko": "과거에 연연하지 마."
+       },
+       {
+        "en": "Let's not dwell on details.",
+        "zh": "咱们别纠结细节。",
+        "ko": "세부 사항에 매달리지 말자."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The village has about 50 dwellings.",
+    "src": "",
+    "zh": "这个村大约有 50 户住宅。",
+    "ko": "그 마을에는 주택이 약 50채 있다.",
+    "g": {
+     "village": "n. 村庄 | 마을",
+     "about": "adv. 大约 | 약",
+     "dwellings": "n. 住宅（复数）| 주택"
+    },
+    "kg": {
+     "그": "那个",
+     "마을에는": "村庄 + 에는",
+     "주택이": "住宅 + 이",
+     "약": "约",
+     "50채": "50栋",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "city dwellers",
+    "zh": "城市居民",
+    "ko": "도시 거주자"
+   }
+  ]
+ },
+ {
+  "w": "skyscraper",
+  "ipa": "/ˈskaɪskreɪpə(r)/",
+  "pos": "n.",
+  "zh": "摩天大楼",
+  "ko": "마천루；고층 빌딩",
+  "kor": "macheollu",
+  "mn": {
+   "r": "sky 天空 + scrape 刮 + -er",
+   "d": "韩语 마천루 = 摩天楼。high-rise 高层建筑；tower block 塔楼（英）。",
+   "fam": [
+    "high-rise 高楼",
+    "tower 塔楼",
+    "building 建筑"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city's skyline is dominated by glass-and-steel skyscrapers.",
+    "src": "雅思风格",
+    "zh": "这座城市的天际线以玻璃钢结构的摩天大楼为主。",
+    "ko": "그 도시의 스카이라인은 유리와 강철로 된 마천루들이 지배하고 있다.",
+    "g": {
+     "city's": "n. 城市的 | 도시의",
+     "skyline": "n. 天际线 | 스카이라인",
+     "dominated": "v. 支配（过去分词）| 지배하고 있다",
+     "glass-and-steel": "adj. 玻璃钢结构的 | 유리와 강철로 된",
+     "skyscrapers": "n. 摩天大楼（复数）| 마천루들"
+    },
+    "kg": {
+     "그": "那个",
+     "도시의": "都市 + 의",
+     "스카이라인은": "天际线 + 은",
+     "유리와": "玻璃 + 와",
+     "강철로": "钢铁 + 로",
+     "된": "되다 + ㄴ",
+     "마천루들이": "摩天楼们 + 이",
+     "지배하고": "支配 + 하고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be dominated by",
+      "d": "be dominated by = 以……为主；被……主导。",
+      "ex": [
+       {
+        "en": "The market is dominated by two firms.",
+        "zh": "市场被两家公司主导。",
+        "ko": "시장은 두 회사가 장악하고 있다."
+       },
+       {
+        "en": "The room was dominated by a huge bed.",
+        "zh": "房间里最显眼的是一张大床。",
+        "ko": "방 안은 커다란 침대가 차지하고 있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Dubai has many skyscrapers.",
+    "src": "",
+    "zh": "迪拜有许多摩天大楼。",
+    "ko": "두바이에는 고층 빌딩이 많다.",
+    "g": {
+     "dubai": "n. 迪拜 | 두바이",
+     "many": "det. 许多 | 많다",
+     "skyscrapers": "n. 摩天大楼（复数）| 고층 빌딩"
+    },
+    "kg": {
+     "두바이에는": "迪拜 + 에는",
+     "고층": "高层",
+     "빌딩이": "大楼 + 이",
+     "많다": "多"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "high-rise building",
+    "zh": "高层建筑",
+    "ko": "고층 건물"
+   }
+  ]
+ },
+ {
+  "w": "villa",
+  "ipa": "/ˈvɪlə/",
+  "pos": "n.",
+  "zh": "别墅；（度假）别墅；（古罗马）庄园",
+  "ko": "빌라；별장",
+  "kor": "byeoljang",
+  "mn": {
+   "r": "拉丁语 villa“乡间宅邸”（village 同源）",
+   "d": "英语 villa 指独栋别墅/度假屋；韩语 빌라 多指低层公寓，注意区别。holiday villa 度假别墅。",
+   "fam": [
+    "mansion 豪宅",
+    "cottage 小屋",
+    "chalet 小木屋"
+   ]
+  },
+  "ex": [
+   {
+    "en": "We rented a villa with a private pool for our family holiday.",
+    "src": "雅思风格",
+    "zh": "家庭度假时我们租了一栋带私人泳池的别墅。",
+    "ko": "우리는 가족 휴가로 개인 수영장이 딸린 별장을 빌렸다.",
+    "g": {
+     "rented": "v. 租（过去式）| 빌렸다",
+     "villa": "n. 别墅 | 별장",
+     "private": "adj. 私人的 | 개인",
+     "pool": "n. 泳池 | 수영장",
+     "our": "pron. 我们的 | 우리",
+     "family": "n. 家庭 | 가족",
+     "holiday": "n. 假期 | 휴가"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "가족": "家族",
+     "휴가로": "休假 + 로",
+     "개인": "个人",
+     "수영장이": "游泳场 + 이",
+     "딸린": "附带的",
+     "별장을": "别庄 + 을",
+     "빌렸다": "빌리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "with 表伴随特征",
+      "d": "n. + with + n. = 带有……的：a house with a garden。",
+      "ex": [
+       {
+        "en": "I want a room with a view.",
+        "zh": "我想要个能看风景的房间。",
+        "ko": "전망 좋은 방을 원해요."
+       },
+       {
+        "en": "A girl with long hair came in.",
+        "zh": "一个长发女孩走了进来。",
+        "ko": "머리가 긴 소녀가 들어왔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They own a villa in Spain.",
+    "src": "",
+    "zh": "他们在西班牙有栋别墅。",
+    "ko": "그들은 스페인에 별장이 있다.",
+    "g": {
+     "own": "v. 拥有 | 있다",
+     "villa": "n. 别墅 | 별장",
+     "spain": "n. 西班牙 | 스페인"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "스페인에": "西班牙 + 에",
+     "별장이": "别庄 + 이",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "holiday villa",
+    "zh": "度假别墅",
+    "ko": "휴양 별장"
+   }
+  ]
+ },
+ {
+  "w": "mansion",
+  "ipa": "/ˈmænʃn/",
+  "pos": "n.",
+  "zh": "大厦；豪宅；宅第",
+  "ko": "대저택；맨션",
+  "kor": "daejeotaek",
+  "mn": {
+   "r": "拉丁语 mansio“住所”（manor 同源）",
+   "d": "英语 mansion 指豪宅；韩语 맨션 常指公寓楼，注意差别。a country mansion 乡间宅邸；the Executive Mansion 总统官邸。",
+   "fam": [
+    "villa 别墅",
+    "palace 宫殿",
+    "estate 庄园"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The old mansion has been converted into a luxury hotel.",
+    "src": "雅思风格",
+    "zh": "这座老宅已改建成豪华酒店。",
+    "ko": "그 오래된 대저택은 고급 호텔로 개조되었다.",
+    "g": {
+     "old": "adj. 老的 | 오래된",
+     "mansion": "n. 豪宅 | 대저택",
+     "converted": "v. 改建（过去分词）| 개조되었다",
+     "luxury": "adj. 豪华的 | 고급",
+     "hotel": "n. 酒店 | 호텔"
+    },
+    "kg": {
+     "그": "那个",
+     "오래된": "旧的",
+     "대저택은": "大邸宅 + 은",
+     "고급": "高级",
+     "호텔로": "酒店 + 로",
+     "개조되었다": "改造 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "convert A into B",
+      "d": "convert A into/to B = 把 A 改造/转换成 B。",
+      "ex": [
+       {
+        "en": "They converted the garage into a gym.",
+        "zh": "他们把车库改成了健身房。",
+        "ko": "그들은 차고를 체육관으로 개조했다."
+       },
+       {
+        "en": "Convert dollars into euros.",
+        "zh": "把美元换成欧元。",
+        "ko": "달러를 유로로 바꿔라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doeda",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He lives in a huge mansion.",
+    "src": "",
+    "zh": "他住在一座巨大的豪宅里。",
+    "ko": "그는 거대한 저택에 산다.",
+    "g": {
+     "lives": "v. 居住 | 산다",
+     "huge": "adj. 巨大的 | 거대한",
+     "mansion": "n. 豪宅 | 저택"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "거대한": "巨大的",
+     "저택에": "邸宅 + 에",
+     "산다": "살다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "country mansion",
+    "zh": "乡间宅邸",
+    "ko": "시골 대저택"
+   }
+  ]
+ },
+ {
+  "w": "apartment",
+  "ipa": "/əˈpɑːtmənt/",
+  "pos": "n.",
+  "zh": "（美）公寓；一套房间",
+  "ko": "아파트；（공동 주택의）한 세대",
+  "kor": "apateu",
+  "mn": {
+   "r": "意大利语 appartare“分开”",
+   "d": "美 apartment = 英 flat；apartment building/block 公寓楼。韩语 아파트 即高层公寓。",
+   "fam": [
+    "flat 公寓（英）",
+    "condo 共管公寓",
+    "studio 单间公寓"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Most families in Seoul live in high-rise apartments rather than detached houses.",
+    "src": "雅思风格",
+    "zh": "首尔大多数家庭住高层公寓而不是独栋房屋。",
+    "ko": "서울의 대부분의 가정은 단독 주택보다 고층 아파트에 산다.",
+    "g": {
+     "most": "det. 大多数 | 대부분",
+     "families": "n. 家庭（复数）| 가정",
+     "seoul": "n. 首尔 | 서울",
+     "live": "v. 居住 | 산다",
+     "high-rise": "adj. 高层的 | 고층",
+     "apartments": "n. 公寓（复数）| 아파트",
+     "rather": "adv. 而不是（rather than）| 보다",
+     "detached": "adj. 独立的 | 단독",
+     "houses": "n. 房屋（复数）| 주택"
+    },
+    "kg": {
+     "서울의": "首尔 + 의",
+     "대부분의": "大部分 + 의",
+     "가정은": "家庭 + 은",
+     "단독": "单独",
+     "주택보다": "住宅 + 보다",
+     "고층": "高层",
+     "아파트에": "公寓 + 에",
+     "산다": "살다"
+    },
+    "gram": [
+     {
+      "t": "rather than",
+      "d": "A rather than B = 是 A 而不是 B；前后形式平行。",
+      "ex": [
+       {
+        "en": "I'd walk rather than drive.",
+        "zh": "我宁愿走路也不开车。",
+        "ko": "운전보다 걷고 싶다."
+       },
+       {
+        "en": "He chose quality rather than price.",
+        "zh": "他看重质量而非价格。",
+        "ko": "그는 가격보다 품질을 택했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "My apartment is on the tenth floor.",
+    "src": "",
+    "zh": "我的公寓在十楼。",
+    "ko": "내 아파트는 10층에 있다.",
+    "g": {
+     "my": "pron. 我的 | 내",
+     "apartment": "n. 公寓 | 아파트",
+     "tenth": "num. 第十 | 10",
+     "floor": "n. 楼层 | 층"
+    },
+    "kg": {
+     "내": "我的",
+     "아파트는": "公寓 + 는",
+     "10층에": "10层 + 에",
+     "있다": "在"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "apartment building",
+    "zh": "公寓楼",
+    "ko": "아파트 건물"
+   }
+  ]
+ }
+]
