@@ -1,0 +1,2788 @@
+[
+ {
+  "w": "sandwich",
+  "ipa": "/ˈsænwɪtʃ/",
+  "pos": "n./v.",
+  "zh": "三明治；夹在中间",
+  "ko": "샌드위치；사이에 끼우다",
+  "kor": "saendeuwichi",
+  "mn": {
+   "r": "以 18 世纪桑威奇伯爵命名（据说他为不离牌桌而发明）",
+   "d": "a ham sandwich 火腿三明治；be sandwiched between 被夹在……之间；sandwich course 工读交替课程（英）。",
+   "fam": [
+    "roll 面包卷",
+    "burger 汉堡",
+    "squeeze 挤"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Our small house is sandwiched between two huge office buildings.",
+    "src": "雅思风格",
+    "zh": "我们的小房子被夹在两栋巨大的办公楼之间。",
+    "ko": "우리의 작은 집은 거대한 사무용 건물 두 채 사이에 끼어 있다.",
+    "g": {
+     "our": "pron. 我们的 | 우리의",
+     "small": "adj. 小的 | 작은",
+     "house": "n. 房子 | 집",
+     "sandwiched": "v. 夹在中间（过去分词）| 끼어 있다",
+     "between": "prep. 在……之间 | 사이에",
+     "two": "num. 两 | 두",
+     "huge": "adj. 巨大的 | 거대한",
+     "office": "n. 办公室 | 사무용",
+     "buildings": "n. 建筑（复数）| 건물"
+    },
+    "kg": {
+     "우리의": "我们 + 의",
+     "작은": "小的",
+     "집은": "房子 + 은",
+     "거대한": "巨大的",
+     "사무용": "事务用",
+     "건물": "建筑",
+     "두": "两",
+     "채": "栋",
+     "사이에": "之间 + 에",
+     "끼어": "끼다 + 어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be sandwiched between",
+      "d": "be sandwiched between A and B = 被夹在 A 和 B 之间。",
+      "ex": [
+       {
+        "en": "I was sandwiched between two large men on the bus.",
+        "zh": "公交上我被夹在两个大块头之间。",
+        "ko": "버스에서 덩치 큰 두 남자 사이에 끼었다."
+       },
+       {
+        "en": "The meeting is sandwiched between two classes.",
+        "zh": "会议夹在两节课之间。",
+        "ko": "회의는 두 수업 사이에 끼어 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "I had a sandwich for lunch.",
+    "src": "",
+    "zh": "我午饭吃了个三明治。",
+    "ko": "점심으로 샌드위치를 먹었다.",
+    "g": {
+     "had": "v. 吃（have 过去式）| 먹었다",
+     "sandwich": "n. 三明治 | 샌드위치",
+     "lunch": "n. 午饭 | 점심"
+    },
+    "kg": {
+     "점심으로": "午饭 + 으로",
+     "샌드위치를": "三明治 + 를",
+     "먹었다": "먹다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ham sandwich",
+    "zh": "火腿三明治",
+    "ko": "햄 샌드위치"
+   }
+  ]
+ },
+ {
+  "w": "salad",
+  "ipa": "/ˈsæləd/",
+  "pos": "n.",
+  "zh": "沙拉；色拉",
+  "ko": "샐러드",
+  "kor": "saelleodeu",
+  "mn": {
+   "r": "拉丁语 sal“盐”（古罗马用盐调味蔬菜）",
+   "d": "同源 salt、salary。green salad 蔬菜沙拉；fruit salad 水果沙拉；salad dressing 沙拉酱；one's salad days 青涩年少时。",
+   "fam": [
+    "vegetables 蔬菜",
+    "greens 绿叶菜",
+    "dressing 调料"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Adding a side salad to every meal is an easy way to eat more vegetables.",
+    "src": "雅思风格",
+    "zh": "每餐加一份配菜沙拉是多吃蔬菜的简单方法。",
+    "ko": "매 끼니에 샐러드를 곁들이는 것은 채소를 더 많이 먹는 쉬운 방법이다.",
+    "g": {
+     "adding": "v. 添加（动名词）| 곁들이는 것",
+     "side": "adj. 附带的 | 곁들이다",
+     "salad": "n. 沙拉 | 샐러드",
+     "every": "det. 每 | 매",
+     "meal": "n. 一餐 | 끼니",
+     "easy": "adj. 简单的 | 쉬운",
+     "way": "n. 方法 | 방법",
+     "eat": "v. 吃 | 먹다",
+     "more": "adj. 更多的 | 더 많이",
+     "vegetables": "n. 蔬菜（复数）| 채소"
+    },
+    "kg": {
+     "매": "每",
+     "끼니에": "餐 + 에",
+     "샐러드를": "沙拉 + 를",
+     "곁들이는": "搭配 + 는",
+     "것은": "事 + 은",
+     "채소를": "菜蔬 + 를",
+     "더": "更",
+     "많이": "多",
+     "먹는": "먹다 + 는",
+     "쉬운": "容易的",
+     "방법이다": "方法 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a way to do / of doing",
+      "d": "a way to do = a way of doing = ……的方法。",
+      "ex": [
+       {
+        "en": "Walking is a good way to relax.",
+        "zh": "散步是放松的好方法。",
+        "ko": "산책은 긴장을 푸는 좋은 방법이다."
+       },
+       {
+        "en": "Is there a way of fixing it?",
+        "zh": "有办法修好吗？",
+        "ko": "고칠 방법이 있을까?"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I'll have the chicken salad.",
+    "src": "",
+    "zh": "我要鸡肉沙拉。",
+    "ko": "치킨 샐러드로 할게요.",
+    "g": {
+     "have": "v. 点（餐）| ~로 하다",
+     "chicken": "n. 鸡肉 | 치킨",
+     "salad": "n. 沙拉 | 샐러드"
+    },
+    "kg": {
+     "치킨": "鸡",
+     "샐러드로": "沙拉 + 로",
+     "할게요": "하다 + ㄹ게요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_ro"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "salad dressing",
+    "zh": "沙拉酱",
+    "ko": "샐러드드레싱"
+   }
+  ]
+ },
+ {
+  "w": "food",
+  "ipa": "/fuːd/",
+  "pos": "n.",
+  "zh": "食物；食品；养料",
+  "ko": "음식；식품；양식",
+  "kor": "eumsik",
+  "mn": {
+   "r": "古英语 fōda",
+   "d": "fast food 快餐；junk food 垃圾食品；food security 粮食安全；food for thought 值得深思的事；processed food 加工食品。",
+   "fam": [
+    "meal 餐",
+    "cuisine 菜肴",
+    "nutrition 营养"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The lecture gave me plenty of food for thought about my career.",
+    "src": "雅思风格",
+    "zh": "这场讲座让我对自己的职业有了很多思考。",
+    "ko": "그 강연은 내 진로에 대해 생각할 거리를 많이 주었다.",
+    "g": {
+     "lecture": "n. 讲座 | 강연",
+     "gave": "v. 给（give 过去式）| 주었다",
+     "plenty": "n. 大量（plenty of）| 많이",
+     "food": "n. 食物（food for thought 值得思考的事）| 거리",
+     "thought": "n. 思考 | 생각",
+     "about": "prep. 关于 | ~에 대해",
+     "my": "pron. 我的 | 내",
+     "career": "n. 职业 | 진로"
+    },
+    "kg": {
+     "그": "那个",
+     "강연은": "讲演 + 은",
+     "내": "我的",
+     "진로에": "进路 + 에",
+     "대해": "关于",
+     "생각할": "想 + 할",
+     "거리를": "材料 + 를",
+     "많이": "多",
+     "주었다": "주다 过去式"
+    },
+    "gram": [
+     {
+      "t": "food for thought",
+      "d": "food for thought = 引人深思的东西。",
+      "ex": [
+       {
+        "en": "Her speech provided food for thought.",
+        "zh": "她的演讲发人深省。",
+        "ko": "그녀의 연설은 생각할 거리를 주었다."
+       },
+       {
+        "en": "That's food for thought.",
+        "zh": "这值得想一想。",
+        "ko": "곰곰이 생각해 볼 일이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Junk food is bad for your health.",
+    "src": "",
+    "zh": "垃圾食品对健康有害。",
+    "ko": "정크 푸드는 건강에 나쁘다.",
+    "g": {
+     "junk": "n. 垃圾 | 정크",
+     "food": "n. 食物 | 푸드",
+     "bad": "adj. 有害的 | 나쁜",
+     "your": "pron. 你的 | 너의",
+     "health": "n. 健康 | 건강"
+    },
+    "kg": {
+     "정크": "垃圾",
+     "푸드는": "食物 + 는",
+     "건강에": "健康 + 에",
+     "나쁘다": "坏"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "junk food",
+    "zh": "垃圾食品",
+    "ko": "정크 푸드"
+   },
+   {
+    "en": "food security",
+    "zh": "粮食安全",
+    "ko": "식량 안보"
+   }
+  ]
+ },
+ {
+  "w": "diet",
+  "ipa": "/ˈdaɪət/",
+  "pos": "n./v.",
+  "zh": "饮食；规定饮食；节食；（定期的）大量（信息/娱乐）",
+  "ko": "식단；식이 요법；다이어트；다이어트하다",
+  "kor": "sikdan",
+  "mn": {
+   "r": "希腊语 diaita“生活方式”",
+   "d": "a balanced/healthy diet 均衡/健康饮食；be on a diet 在节食；go on a diet 开始节食；dietary adj. 饮食的；a diet of reality TV 大量真人秀节目。",
+   "fam": [
+    "nutrition 营养",
+    "food 食物",
+    "fast 禁食"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Children who grow up on a diet of violent video games may become more aggressive.",
+    "src": "雅思风格",
+    "zh": "在大量暴力电子游戏中长大的孩子可能变得更具攻击性。",
+    "ko": "폭력적인 비디오 게임을 많이 하며 자란 아이들은 더 공격적이 될 수 있다.",
+    "g": {
+     "children": "n. 孩子们 | 아이들",
+     "grow": "v. 成长（grow up）| 자라다",
+     "diet": "n. 大量（接触）| 많이 하며",
+     "violent": "adj. 暴力的 | 폭력적인",
+     "video": "n. 视频 | 비디오",
+     "games": "n. 游戏（复数）| 게임",
+     "become": "v. 变得 | 되다",
+     "more": "adv. 更 | 더",
+     "aggressive": "adj. 有攻击性的 | 공격적"
+    },
+    "kg": {
+     "폭력적인": "暴力的",
+     "비디오": "视频",
+     "게임을": "游戏 + 을",
+     "많이": "多",
+     "하며": "하다 + 며",
+     "자란": "자라다 + ㄴ",
+     "아이들은": "孩子们 + 은",
+     "더": "更",
+     "공격적이": "攻击的 + 이",
+     "될": "되다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "be on a diet",
+      "d": "be on a diet 在节食；go on a diet 开始节食。",
+      "ex": [
+       {
+        "en": "I'm on a diet, so no cake.",
+        "zh": "我在节食，不吃蛋糕。",
+        "ko": "다이어트 중이라 케이크는 안 먹어."
+       },
+       {
+        "en": "She went on a diet before the wedding.",
+        "zh": "她婚前开始节食。",
+        "ko": "그녀는 결혼식 전에 다이어트를 시작했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeo",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Eat a balanced diet.",
+    "src": "",
+    "zh": "饮食要均衡。",
+    "ko": "균형 잡힌 식사를 해라.",
+    "g": {
+     "eat": "v. 吃 | 하다",
+     "balanced": "adj. 均衡的 | 균형 잡힌",
+     "diet": "n. 饮食 | 식사"
+    },
+    "kg": {
+     "균형": "均衡",
+     "잡힌": "抓住的",
+     "식사를": "食事 + 를",
+     "해라": "하다 命令"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "balanced diet",
+    "zh": "均衡饮食",
+    "ko": "균형 잡힌 식단"
+   },
+   {
+    "en": "go on a diet",
+    "zh": "开始节食",
+    "ko": "다이어트를 시작하다"
+   }
+  ]
+ },
+ {
+  "w": "appetite",
+  "ipa": "/ˈæpɪtaɪt/",
+  "pos": "n.",
+  "zh": "食欲；胃口；欲望；爱好",
+  "ko": "식욕；입맛；욕구；의욕",
+  "kor": "sigyok",
+  "mn": {
+   "r": "拉丁语 appetere“追求”：ad + petere 寻求",
+   "d": "pet＝寻求（compete、petition）。lose one's appetite 没胃口；an appetite for 对……的渴望；whet sb's appetite 吊起胃口；appetising 开胃的。",
+   "fam": [
+    "hunger 饥饿",
+    "desire 欲望",
+    "craving 渴望"
+   ]
+  },
+  "ex": [
+   {
+    "en": "There is a growing public appetite for news about celebrities' private lives.",
+    "src": "雅思风格",
+    "zh": "公众对名人私生活新闻的兴趣越来越大。",
+    "ko": "유명인의 사생활에 관한 뉴스에 대한 대중의 욕구가 커지고 있다.",
+    "g": {
+     "growing": "adj. 日益增长的 | 커지고 있다",
+     "public": "adj. 公众的 | 대중",
+     "appetite": "n. 欲望 | 욕구",
+     "news": "n. 新闻 | 뉴스",
+     "about": "prep. 关于 | ~에 관한",
+     "celebrities'": "n. 名人的 | 유명인의",
+     "private": "adj. 私人的 | 사",
+     "lives": "n. 生活（复数）| 생활"
+    },
+    "kg": {
+     "유명인의": "有名人 + 의",
+     "사생활에": "私生活 + 에",
+     "관한": "关于的",
+     "뉴스에": "新闻 + 에",
+     "대한": "对……的",
+     "대중의": "大众 + 의",
+     "욕구가": "欲求 + 가",
+     "커지고": "커지다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "whet sb's appetite",
+      "d": "whet sb's appetite (for sth) = 激起某人（对……的）兴趣。",
+      "ex": [
+       {
+        "en": "The trailer whetted my appetite for the film.",
+        "zh": "预告片吊起了我对电影的胃口。",
+        "ko": "예고편이 영화에 대한 기대를 높였다."
+       },
+       {
+        "en": "The trip whetted her appetite for travel.",
+        "zh": "这次旅行激起了她对旅行的兴趣。",
+        "ko": "그 여행으로 그녀는 여행에 맛을 들였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "e_daehan",
+     "e_gwanhan",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I've lost my appetite.",
+    "src": "",
+    "zh": "我没胃口了。",
+    "ko": "입맛이 없어졌다.",
+    "g": {
+     "lost": "v. 失去（lose 过去分词）| 없어졌다",
+     "my": "pron. 我的 | 나의",
+     "appetite": "n. 食欲 | 입맛"
+    },
+    "kg": {
+     "입맛이": "胃口 + 이",
+     "없어졌다": "없어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "lose one's appetite",
+    "zh": "没胃口",
+    "ko": "입맛을 잃다"
+   },
+   {
+    "en": "an appetite for",
+    "zh": "对……的渴望",
+    "ko": "~에 대한 욕구"
+   }
+  ]
+ },
+ {
+  "w": "treat",
+  "ipa": "/triːt/",
+  "pos": "v./n.",
+  "zh": "对待；看待；治疗；处理；请客；款待；乐事",
+  "ko": "대하다；여기다；치료하다；처리하다；대접하다；즐거움",
+  "kor": "daehada",
+  "mn": {
+   "r": "拉丁语 tractare“处理”",
+   "d": "treat sb with respect 尊重对待某人；treat A as B 把 A 当作 B；treat a disease 治病；treat sb to sth 请某人吃/享受；It's my treat. 我请客；treatment n. 治疗；对待。",
+   "fam": [
+    "handle 处理",
+    "cure 治愈",
+    "entertain 款待"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Customers expect to be treated with respect, whatever the size of their purchase.",
+    "src": "雅思风格",
+    "zh": "无论购买多少，顾客都希望受到尊重。",
+    "ko": "고객은 구매 규모와 관계없이 존중받기를 기대한다.",
+    "g": {
+     "customers": "n. 顾客（复数）| 고객",
+     "expect": "v. 期望 | 기대하다",
+     "treated": "v. 对待（过去分词）| 받다",
+     "respect": "n. 尊重 | 존중",
+     "whatever": "det. 无论什么 | 관계없이",
+     "size": "n. 规模 | 규모",
+     "their": "pron. 他们的 | 그들의",
+     "purchase": "n. 购买 | 구매"
+    },
+    "kg": {
+     "고객은": "顾客 + 은",
+     "구매": "购买",
+     "규모와": "规模 + 와",
+     "관계없이": "无关地",
+     "존중받기를": "尊重 + 받기 + 를",
+     "기대한다": "期待 + 한다"
+    },
+    "gram": [
+     {
+      "t": "It's my treat",
+      "d": "It's my treat. / This is on me. = 我请客；treat sb to sth 请某人……",
+      "ex": [
+       {
+        "en": "Put your money away — it's my treat.",
+        "zh": "把钱收起来，我请客。",
+        "ko": "돈 넣어 둬, 내가 살게."
+       },
+       {
+        "en": "He treated us to dinner.",
+        "zh": "他请我们吃了晚饭。",
+        "ko": "그가 우리에게 저녁을 샀다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The disease can be treated easily.",
+    "src": "",
+    "zh": "这种病很容易治疗。",
+    "ko": "그 병은 쉽게 치료될 수 있다.",
+    "g": {
+     "disease": "n. 疾病 | 병",
+     "treated": "v. 治疗（过去分词）| 치료되다",
+     "easily": "adv. 容易地 | 쉽게"
+    },
+    "kg": {
+     "그": "那个",
+     "병은": "病 + 은",
+     "쉽게": "容易地",
+     "치료될": "治疗 + 될",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "doeda",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "treat sb with respect",
+    "zh": "尊重地对待某人",
+    "ko": "존중하며 대하다"
+   },
+   {
+    "en": "my treat",
+    "zh": "我请客",
+    "ko": "내가 살게"
+   }
+  ]
+ },
+ {
+  "w": "cater",
+  "ipa": "/ˈkeɪtə(r)/",
+  "pos": "v.",
+  "zh": "提供饮食；承办宴席；满足需要；迎合",
+  "ko": "음식을 공급하다；출장 요리를 하다；충족시키다；영합하다",
+  "kor": "chungjoksikida",
+  "mn": {
+   "r": "古法语 acater“采购”",
+   "d": "cater for/to 满足需要；迎合（cater for all tastes 满足各种口味）；catering 餐饮业；caterer 承办宴席者。",
+   "fam": [
+    "provide 提供",
+    "serve 服务",
+    "accommodate 照顾到"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The library caters for readers of all ages, from toddlers to retired people.",
+    "src": "雅思风格",
+    "zh": "图书馆满足从幼儿到退休老人所有年龄段读者的需求。",
+    "ko": "그 도서관은 유아부터 은퇴자까지 모든 연령대의 독자를 위한 서비스를 제공한다.",
+    "g": {
+     "library": "n. 图书馆 | 도서관",
+     "caters": "v. 满足需要（cater for）| 제공하다",
+     "readers": "n. 读者（复数）| 독자",
+     "all": "det. 所有 | 모든",
+     "ages": "n. 年龄（复数）| 연령대",
+     "from": "prep. 从 | ~부터",
+     "toddlers": "n. 幼儿（复数）| 유아",
+     "retired": "adj. 退休的 | 은퇴",
+     "people": "n. 人们 | 자"
+    },
+    "kg": {
+     "그": "那个",
+     "도서관은": "图书馆 + 은",
+     "유아부터": "幼儿 + 부터",
+     "은퇴자까지": "隐退者 + 까지",
+     "모든": "所有",
+     "연령대의": "年龄带 + 의",
+     "독자를": "读者 + 를",
+     "위한": "为了的",
+     "서비스를": "服务 + 를",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [
+     {
+      "t": "cater for / to",
+      "d": "cater for（英）= 满足……的需要；cater to = 迎合（常含贬义）。",
+      "ex": [
+       {
+        "en": "The hotel caters for business travellers.",
+        "zh": "酒店面向商务旅客。",
+        "ko": "그 호텔은 비즈니스 여행객을 대상으로 한다."
+       },
+       {
+        "en": "TV shows cater to the lowest common denominator.",
+        "zh": "电视节目迎合低俗口味。",
+        "ko": "TV 프로그램은 저급한 취향에 영합한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Who is catering the wedding?",
+    "src": "",
+    "zh": "谁来承办婚宴？",
+    "ko": "결혼식 출장 요리는 누가 맡아?",
+    "g": {
+     "catering": "v. 承办宴席（现在分词）| 출장 요리",
+     "wedding": "n. 婚礼 | 결혼식"
+    },
+    "kg": {
+     "결혼식": "结婚式",
+     "출장": "出张",
+     "요리는": "料理 + 는",
+     "누가": "谁",
+     "맡아": "맡다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "cater for",
+    "zh": "满足需要",
+    "ko": "~의 요구를 충족시키다"
+   },
+   {
+    "en": "catering industry",
+    "zh": "餐饮业",
+    "ko": "외식 산업"
+   }
+  ]
+ },
+ {
+  "w": "provision",
+  "ipa": "/prəˈvɪʒn/",
+  "pos": "n./v.",
+  "zh": "提供；供应；准备；（法律）条款；（provisions）食物供给",
+  "ko": "제공；공급；대비；조항；식량",
+  "kor": "jegong",
+  "mn": {
+   "r": "拉丁语 providere：pro 前 + videre 看（预见）",
+   "d": "provide 提供；the provision of healthcare 医疗服务的提供；make provision for 为……做准备；under the provisions of the law 根据法律条款；provisional 临时的。",
+   "fam": [
+    "supply 供应",
+    "clause 条款",
+    "arrangement 安排"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government is responsible for the provision of free education for all children.",
+    "src": "雅思风格",
+    "zh": "政府负责为所有儿童提供免费教育。",
+    "ko": "정부는 모든 아동에게 무상 교육을 제공할 책임이 있다.",
+    "g": {
+     "government": "n. 政府 | 정부",
+     "responsible": "adj. 负责的 | 책임이 있다",
+     "provision": "n. 提供 | 제공",
+     "free": "adj. 免费的 | 무상",
+     "education": "n. 教育 | 교육",
+     "all": "det. 所有 | 모든",
+     "children": "n. 儿童 | 아동"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "모든": "所有",
+     "아동에게": "儿童 + 에게",
+     "무상": "无偿",
+     "교육을": "教育 + 을",
+     "제공할": "提供 + 할",
+     "책임이": "责任 + 이",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "make provision for",
+      "d": "make provision for sth/sb = 为……做好准备/安排。",
+      "ex": [
+       {
+        "en": "Make provision for your retirement.",
+        "zh": "为退休做好准备。",
+        "ko": "노후를 대비해라."
+       },
+       {
+        "en": "The law makes no provision for this case.",
+        "zh": "法律对此情况没有规定。",
+        "ko": "법에는 이 경우에 대한 조항이 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "They ran out of provisions.",
+    "src": "",
+    "zh": "他们的食物吃完了。",
+    "ko": "그들은 식량이 떨어졌다.",
+    "g": {
+     "ran": "v. 用完（run out of）| 떨어졌다",
+     "out": "adv. 完 | 떨어지다",
+     "provisions": "n. 食物供给 | 식량"
+    },
+    "kg": {
+     "그들은": "他们 + 은",
+     "식량이": "粮食 + 이",
+     "떨어졌다": "떨어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the provision of",
+    "zh": "……的提供",
+    "ko": "~의 제공"
+   },
+   {
+    "en": "make provision for",
+    "zh": "为……做准备",
+    "ko": "~에 대비하다"
+   }
+  ]
+ },
+ {
+  "w": "edible",
+  "ipa": "/ˈedəbl/",
+  "pos": "adj.",
+  "zh": "可食用的；能吃的",
+  "ko": "먹을 수 있는；식용의",
+  "kor": "sigyongui",
+  "mn": {
+   "r": "拉丁语 edere“吃”",
+   "d": "edible mushrooms 可食用蘑菇；edible insects 可食用昆虫；inedible 不能吃的。",
+   "fam": [
+    "eatable 能吃的",
+    "consumable 可食用的",
+    "poisonous 有毒的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Edible insects could become an important source of protein in the future.",
+    "src": "雅思风格",
+    "zh": "可食用昆虫未来可能成为重要的蛋白质来源。",
+    "ko": "식용 곤충은 미래에 중요한 단백질 공급원이 될 수 있다.",
+    "g": {
+     "edible": "adj. 可食用的 | 식용",
+     "insects": "n. 昆虫（复数）| 곤충",
+     "become": "v. 成为 | 되다",
+     "important": "adj. 重要的 | 중요한",
+     "source": "n. 来源 | 공급원",
+     "protein": "n. 蛋白质 | 단백질",
+     "future": "n. 未来 | 미래"
+    },
+    "kg": {
+     "식용": "食用",
+     "곤충은": "昆虫 + 은",
+     "미래에": "未来 + 에",
+     "중요한": "重要的",
+     "단백질": "蛋白质",
+     "공급원이": "供给源 + 이",
+     "될": "되다 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "could 表推测",
+      "d": "could/may/might + do = 可能（表推测，could 不表过去）。",
+      "ex": [
+       {
+        "en": "It could rain later.",
+        "zh": "晚些可能下雨。",
+        "ko": "나중에 비가 올 수도 있다."
+       },
+       {
+        "en": "This might be the answer.",
+        "zh": "这也许就是答案。",
+        "ko": "이게 답일지도 모른다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Are these berries edible?",
+    "src": "",
+    "zh": "这些浆果能吃吗？",
+    "ko": "이 열매들은 먹을 수 있어?",
+    "g": {
+     "berries": "n. 浆果（复数）| 열매들",
+     "edible": "adj. 能吃的 | 먹을 수 있는"
+    },
+    "kg": {
+     "이": "这",
+     "열매들은": "果实们 + 은",
+     "먹을": "먹다 + 을",
+     "수": "可能",
+     "있어": "있다"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "edible mushrooms",
+    "zh": "可食用蘑菇",
+    "ko": "식용 버섯"
+   }
+  ]
+ },
+ {
+  "w": "recipe",
+  "ipa": "/ˈresəpi/",
+  "pos": "n.",
+  "zh": "食谱；烹饪法；秘诀；方法；导致……的原因",
+  "ko": "조리법；레시피；비결；원인",
+  "kor": "joribeop",
+  "mn": {
+   "r": "拉丁语 recipe“拿着”（药方开头）",
+   "d": "注意读三音节 /ˈresəpi/。a recipe for chocolate cake 巧克力蛋糕的做法；a recipe for success 成功秘诀；a recipe for disaster 祸根。",
+   "fam": [
+    "formula 配方",
+    "method 方法",
+    "secret 秘诀"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Cutting staff while increasing workloads is a recipe for disaster.",
+    "src": "雅思风格",
+    "zh": "一边裁员一边增加工作量必然导致灾难。",
+    "ko": "업무량을 늘리면서 인원을 줄이는 것은 재앙을 부르는 일이다.",
+    "g": {
+     "cutting": "v. 削减（动名词）| 줄이는 것",
+     "staff": "n. 员工 | 인원",
+     "while": "conj. 同时 | ~면서",
+     "increasing": "v. 增加（动名词）| 늘리다",
+     "workloads": "n. 工作量（复数）| 업무량",
+     "recipe": "n. 导致……的原因 | 부르는 일",
+     "disaster": "n. 灾难 | 재앙"
+    },
+    "kg": {
+     "업무량을": "业务量 + 을",
+     "늘리면서": "늘리다 + 면서",
+     "인원을": "人员 + 을",
+     "줄이는": "줄이다 + 는",
+     "것은": "事 + 은",
+     "재앙을": "灾殃 + 을",
+     "부르는": "부르다 + 는",
+     "일이다": "事 + 이다"
+    },
+    "gram": [
+     {
+      "t": "a recipe for",
+      "d": "a recipe for success/disaster = 成功的秘诀/灾难的根源。",
+      "ex": [
+       {
+        "en": "Hard work is the recipe for success.",
+        "zh": "努力是成功的秘诀。",
+        "ko": "노력이 성공의 비결이다."
+       },
+       {
+        "en": "Mixing alcohol and driving is a recipe for disaster.",
+        "zh": "酒后驾车是灾祸之源。",
+        "ko": "음주 운전은 재앙을 부른다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "myeonseo",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Can you give me the recipe?",
+    "src": "",
+    "zh": "能把做法告诉我吗？",
+    "ko": "레시피 좀 알려 줄래?",
+    "g": {
+     "give": "v. 给 | 알려 주다",
+     "recipe": "n. 食谱 | 레시피"
+    },
+    "kg": {
+     "레시피": "食谱",
+     "좀": "请",
+     "알려": "알리다 + 어",
+     "줄래": "주다 + ㄹ래"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "lae"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a recipe for disaster",
+    "zh": "祸根",
+    "ko": "재앙의 원인"
+   },
+   {
+    "en": "a recipe for success",
+    "zh": "成功秘诀",
+    "ko": "성공의 비결"
+   }
+  ]
+ },
+ {
+  "w": "restaurant",
+  "ipa": "/ˈrestrɒnt/",
+  "pos": "n.",
+  "zh": "餐馆；饭店",
+  "ko": "식당；레스토랑",
+  "kor": "sikdang",
+  "mn": {
+   "r": "法语 restaurer“恢复（体力）”",
+   "d": "同源 restore。a Chinese restaurant 中餐馆；fast-food restaurant 快餐店；book a table at a restaurant 在餐馆订座；restaurateur 餐馆老板。",
+   "fam": [
+    "café 咖啡馆",
+    "diner 小餐馆",
+    "eatery 饭馆"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The number of people eating in restaurants fell sharply during the pandemic.",
+    "src": "雅思风格",
+    "zh": "疫情期间在餐馆就餐的人数急剧下降。",
+    "ko": "팬데믹 기간 동안 식당에서 식사하는 사람들의 수가 급격히 줄었다.",
+    "g": {
+     "number": "n. 数量 | 수",
+     "people": "n. 人们 | 사람들",
+     "eating": "v. 吃（现在分词）| 식사하는",
+     "restaurants": "n. 餐馆（复数）| 식당",
+     "fell": "v. 下降（fall 过去式）| 줄었다",
+     "sharply": "adv. 急剧地 | 급격히",
+     "during": "prep. 在……期间 | 기간 동안",
+     "pandemic": "n. 疫情 | 팬데믹"
+    },
+    "kg": {
+     "팬데믹": "大流行",
+     "기간": "期间",
+     "동안": "期间",
+     "식당에서": "食堂 + 에서",
+     "식사하는": "食事 + 하는",
+     "사람들의": "人们 + 의",
+     "수가": "数 + 가",
+     "급격히": "急剧地",
+     "줄었다": "줄다 过去式"
+    },
+    "gram": [
+     {
+      "t": "the number of / a number of",
+      "d": "the number of + 复数（谓语单数）= ……的数量；a number of + 复数（谓语复数）= 许多。",
+      "ex": [
+       {
+        "en": "The number of students is rising.",
+        "zh": "学生人数在增加。",
+        "ko": "학생 수가 늘고 있다."
+       },
+       {
+        "en": "A number of students are absent.",
+        "zh": "许多学生缺席。",
+        "ko": "많은 학생이 결석했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Let's book a table at that restaurant.",
+    "src": "",
+    "zh": "我们在那家餐馆订个座吧。",
+    "ko": "그 식당에 자리를 예약하자.",
+    "g": {
+     "book": "v. 预订 | 예약하다",
+     "table": "n. 桌子 | 자리",
+     "restaurant": "n. 餐馆 | 식당"
+    },
+    "kg": {
+     "그": "那个",
+     "식당에": "食堂 + 에",
+     "자리를": "座位 + 를",
+     "예약하자": "预约 + 하자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "book a table",
+    "zh": "订座",
+    "ko": "자리를 예약하다"
+   }
+  ]
+ },
+ {
+  "w": "refectory",
+  "ipa": "/rɪˈfektri/",
+  "pos": "n.",
+  "zh": "（学校/修道院的）食堂；餐厅",
+  "ko": "（학교·수도원의）식당",
+  "kor": "sikdang",
+  "mn": {
+   "r": "拉丁语 reficere“恢复（体力）”",
+   "d": "较正式、英式，多指大学或修道院食堂；同义 canteen、dining hall、cafeteria。",
+   "fam": [
+    "canteen 食堂",
+    "dining hall 餐厅",
+    "cafeteria 自助餐厅"
+   ]
+  },
+  "ex": [
+   {
+    "en": "First-year students usually eat their meals together in the college refectory.",
+    "src": "雅思风格",
+    "zh": "一年级学生通常在学院食堂一起用餐。",
+    "ko": "1학년 학생들은 보통 대학 식당에서 함께 식사한다.",
+    "g": {
+     "first-year": "adj. 一年级的 | 1학년",
+     "students": "n. 学生（复数）| 학생들",
+     "usually": "adv. 通常 | 보통",
+     "eat": "v. 吃 | 식사하다",
+     "their": "pron. 他们的 | 그들의",
+     "meals": "n. 饭（复数）| 식사",
+     "together": "adv. 一起 | 함께",
+     "college": "n. 学院 | 대학",
+     "refectory": "n. 食堂 | 식당"
+    },
+    "kg": {
+     "1학년": "1年级",
+     "학생들은": "学生们 + 은",
+     "보통": "通常",
+     "대학": "大学",
+     "식당에서": "食堂 + 에서",
+     "함께": "一起",
+     "식사한다": "食事 + 한다"
+    },
+    "gram": [
+     {
+      "t": "频率副词位置",
+      "d": "usually/often/always 放在实义动词前、be 动词后。",
+      "ex": [
+       {
+        "en": "She usually walks to school.",
+        "zh": "她通常走路上学。",
+        "ko": "그녀는 보통 걸어서 등교한다."
+       },
+       {
+        "en": "He is always late.",
+        "zh": "他总是迟到。",
+        "ko": "그는 항상 늦는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The refectory opens at seven.",
+    "src": "",
+    "zh": "食堂七点开门。",
+    "ko": "식당은 7시에 연다.",
+    "g": {
+     "refectory": "n. 食堂 | 식당",
+     "opens": "v. 开门 | 열다",
+     "seven": "num. 七 | 7"
+    },
+    "kg": {
+     "식당은": "食堂 + 은",
+     "7시에": "7点 + 에",
+     "연다": "열다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "college refectory",
+    "zh": "学院食堂",
+    "ko": "대학 식당"
+   }
+  ]
+ },
+ {
+  "w": "cafeteria",
+  "ipa": "/ˌkæfəˈtɪəriə/",
+  "pos": "n.",
+  "zh": "自助餐厅；（单位/学校）食堂",
+  "ko": "카페테리아；구내식당",
+  "kor": "gunaesikdang",
+  "mn": {
+   "r": "美洲西班牙语 cafetería“咖啡店”",
+   "d": "school/staff cafeteria 学校/员工食堂；顾客自己取餐、付款。",
+   "fam": [
+    "canteen 食堂",
+    "refectory 食堂",
+    "food court 美食广场"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The school cafeteria now offers healthier options such as salads and fresh fruit.",
+    "src": "雅思风格",
+    "zh": "学校食堂现在提供沙拉、新鲜水果等更健康的选择。",
+    "ko": "학교 구내식당은 이제 샐러드와 신선한 과일 같은 더 건강한 메뉴를 제공한다.",
+    "g": {
+     "school": "n. 学校 | 학교",
+     "cafeteria": "n. 食堂 | 구내식당",
+     "now": "adv. 现在 | 이제",
+     "offers": "v. 提供 | 제공하다",
+     "healthier": "adj. 更健康的 | 더 건강한",
+     "options": "n. 选择（复数）| 메뉴",
+     "such": "adj. 像（such as）| 같은",
+     "salads": "n. 沙拉（复数）| 샐러드",
+     "fresh": "adj. 新鲜的 | 신선한",
+     "fruit": "n. 水果 | 과일"
+    },
+    "kg": {
+     "학교": "学校",
+     "구내식당은": "院内食堂 + 은",
+     "이제": "现在",
+     "샐러드와": "沙拉 + 와",
+     "신선한": "新鲜的",
+     "과일": "水果",
+     "같은": "像……的",
+     "더": "更",
+     "건강한": "健康的",
+     "메뉴를": "菜单 + 를",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [
+     {
+      "t": "offer",
+      "d": "offer sb sth / offer sth to sb = 提供；offer to do 主动提出做。",
+      "ex": [
+       {
+        "en": "They offered me a job.",
+        "zh": "他们给了我一份工作。",
+        "ko": "그들은 나에게 일자리를 제안했다."
+       },
+       {
+        "en": "He offered to drive me home.",
+        "zh": "他主动提出开车送我回家。",
+        "ko": "그가 집까지 태워 주겠다고 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Let's meet in the cafeteria.",
+    "src": "",
+    "zh": "我们在食堂见吧。",
+    "ko": "구내식당에서 만나자.",
+    "g": {
+     "meet": "v. 见面 | 만나다",
+     "cafeteria": "n. 食堂 | 구내식당"
+    },
+    "kg": {
+     "구내식당에서": "院内食堂 + 에서",
+     "만나자": "만나다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "p_eseo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "staff cafeteria",
+    "zh": "员工食堂",
+    "ko": "직원 식당"
+   }
+  ]
+ },
+ {
+  "w": "buffet",
+  "ipa": "/ˈbʊfeɪ/ (自助餐) /ˈbʌfɪt/ (v.)",
+  "pos": "n./v.",
+  "zh": "自助餐；（车站）小吃部；（/ˈbʌfɪt/）连续猛击；冲击",
+  "ko": "뷔페；간이식당；세게 치다；뒤흔들다",
+  "kor": "bwipe",
+  "mn": {
+   "r": "法语 buffet“餐具柜”；动词来自古法语 bufe“打”",
+   "d": "a buffet lunch 自助午餐；all-you-can-eat buffet 吃到饱自助；buffet car 餐车；be buffeted by winds 被狂风吹打；buffeted by economic problems 受经济问题冲击。",
+   "fam": [
+    "smorgasbord 自助餐",
+    "batter 连续猛击",
+    "pound 猛击"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The small boat was buffeted by strong winds and high waves.",
+    "src": "雅思风格",
+    "zh": "小船被狂风巨浪不断冲击。",
+    "ko": "작은 배는 강한 바람과 높은 파도에 뒤흔들렸다.",
+    "g": {
+     "small": "adj. 小的 | 작은",
+     "boat": "n. 船 | 배",
+     "buffeted": "v. 冲击（过去分词）| 뒤흔들렸다",
+     "strong": "adj. 强的 | 강한",
+     "winds": "n. 风（复数）| 바람",
+     "high": "adj. 高的 | 높은",
+     "waves": "n. 波浪（复数）| 파도"
+    },
+    "kg": {
+     "작은": "小的",
+     "배는": "船 + 는",
+     "강한": "强的",
+     "바람과": "风 + 과",
+     "높은": "高的",
+     "파도에": "波涛 + 에",
+     "뒤흔들렸다": "뒤흔들리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "一词两读",
+      "d": "buffet 读 /ˈbʊfeɪ/ 指自助餐；读 /ˈbʌfɪt/ 指冲击。",
+      "ex": [
+       {
+        "en": "We had a buffet dinner.",
+        "zh": "我们吃了自助晚餐。",
+        "ko": "우리는 뷔페 저녁을 먹었다."
+       },
+       {
+        "en": "The economy was buffeted by inflation.",
+        "zh": "经济受到通胀冲击。",
+        "ko": "경제가 인플레이션에 흔들렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The hotel serves a breakfast buffet.",
+    "src": "",
+    "zh": "酒店供应自助早餐。",
+    "ko": "그 호텔은 조식 뷔페를 제공한다.",
+    "g": {
+     "hotel": "n. 酒店 | 호텔",
+     "serves": "v. 供应 | 제공하다",
+     "breakfast": "n. 早餐 | 조식",
+     "buffet": "n. 自助餐 | 뷔페"
+    },
+    "kg": {
+     "그": "那个",
+     "호텔은": "酒店 + 은",
+     "조식": "早餐",
+     "뷔페를": "自助餐 + 를",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "buffet lunch",
+    "zh": "自助午餐",
+    "ko": "뷔페 점심"
+   },
+   {
+    "en": "be buffeted by",
+    "zh": "受到……冲击",
+    "ko": "~에 흔들리다"
+   }
+  ]
+ },
+ {
+  "w": "barbecue",
+  "ipa": "/ˈbɑːbɪkjuː/",
+  "pos": "n./v.",
+  "zh": "烧烤；烤肉架；烧烤聚会；烧烤",
+  "ko": "바비큐；바비큐 파티；숯불에 굽다",
+  "kor": "babikyu",
+  "mn": {
+   "r": "加勒比泰诺语 barbacoa“木架”",
+   "d": "缩写 BBQ。have a barbecue 举行烧烤聚会；barbecue sauce 烧烤酱；Korean barbecue 韩式烤肉。",
+   "fam": [
+    "grill 烤架",
+    "roast 烤",
+    "cookout 户外烹饪"
+   ]
+  },
+  "ex": [
+   {
+    "en": "On summer weekends, many families have a barbecue in their back garden.",
+    "src": "雅思风格",
+    "zh": "夏天的周末，许多家庭在后院烧烤。",
+    "ko": "여름 주말이면 많은 가족들이 뒤뜰에서 바비큐를 한다.",
+    "g": {
+     "summer": "n. 夏天 | 여름",
+     "weekends": "n. 周末（复数）| 주말",
+     "many": "det. 许多 | 많은",
+     "families": "n. 家庭（复数）| 가족들",
+     "have": "v. 举行 | 하다",
+     "barbecue": "n. 烧烤 | 바비큐",
+     "their": "pron. 他们的 | 그들의",
+     "back": "adj. 后面的 | 뒤",
+     "garden": "n. 花园 | 뜰"
+    },
+    "kg": {
+     "여름": "夏天",
+     "주말이면": "周末 + 이면",
+     "많은": "许多",
+     "가족들이": "家族们 + 이",
+     "뒤뜰에서": "后院 + 에서",
+     "바비큐를": "烧烤 + 를",
+     "한다": "하다"
+    },
+    "gram": [
+     {
+      "t": "have + 活动名词",
+      "d": "have a party/barbecue/meeting/rest = 举行/进行……",
+      "ex": [
+       {
+        "en": "Let's have a party.",
+        "zh": "我们开个派对吧。",
+        "ko": "파티하자."
+       },
+       {
+        "en": "We had a long meeting.",
+        "zh": "我们开了个长会。",
+        "ko": "우리는 긴 회의를 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Have you tried Korean barbecue?",
+    "src": "",
+    "zh": "你吃过韩式烤肉吗？",
+    "ko": "한국식 바비큐 먹어 봤어?",
+    "g": {
+     "tried": "v. 尝试（try 过去分词）| 먹어 봤어",
+     "korean": "adj. 韩国的 | 한국식",
+     "barbecue": "n. 烧烤 | 바비큐"
+    },
+    "kg": {
+     "한국식": "韩国式",
+     "바비큐": "烧烤",
+     "먹어": "먹다 + 어",
+     "봤어": "보다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_boda",
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have a barbecue",
+    "zh": "举行烧烤聚会",
+    "ko": "바비큐를 하다"
+   }
+  ]
+ },
+ {
+  "w": "supper",
+  "ipa": "/ˈsʌpə(r)/",
+  "pos": "n.",
+  "zh": "晚餐；（睡前的）夜宵",
+  "ko": "저녁 식사；야식",
+  "kor": "jeonyeok siksa",
+  "mn": {
+   "r": "古法语 soper“吃晚饭”，与 soup 同源",
+   "d": "比 dinner 更随便、更清淡的晚饭；have supper 吃晚饭；the Last Supper 最后的晚餐。",
+   "fam": [
+    "dinner 晚餐",
+    "evening meal 晚饭",
+    "snack 小吃"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In many British homes, supper is a light meal eaten late in the evening.",
+    "src": "雅思风格",
+    "zh": "在许多英国家庭，supper 是晚上较晚时吃的清淡一餐。",
+    "ko": "많은 영국 가정에서 supper는 저녁 늦게 먹는 가벼운 식사이다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "british": "adj. 英国的 | 영국",
+     "homes": "n. 家庭（复数）| 가정",
+     "supper": "n. 晚餐 | supper",
+     "light": "adj. 清淡的 | 가벼운",
+     "meal": "n. 一餐 | 식사",
+     "eaten": "v. 吃（eat 过去分词）| 먹는",
+     "late": "adv. 晚 | 늦게",
+     "evening": "n. 晚上 | 저녁"
+    },
+    "kg": {
+     "많은": "许多",
+     "영국": "英国",
+     "가정에서": "家庭 + 에서",
+     "supper는": "supper + 는",
+     "저녁": "晚上",
+     "늦게": "晚",
+     "먹는": "먹다 + 는",
+     "가벼운": "轻的",
+     "식사이다": "食事 + 이다"
+    },
+    "gram": [
+     {
+      "t": "三餐不加冠词",
+      "d": "have breakfast/lunch/supper/dinner 一般不加冠词；有形容词修饰时加 a。",
+      "ex": [
+       {
+        "en": "What time do you have supper?",
+        "zh": "你几点吃晚饭？",
+        "ko": "저녁은 몇 시에 먹어?"
+       },
+       {
+        "en": "We had a lovely dinner.",
+        "zh": "我们吃了一顿很棒的晚餐。",
+        "ko": "우리는 멋진 저녁을 먹었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_eseo"
+    ]
+   },
+   {
+    "en": "Supper is ready!",
+    "src": "",
+    "zh": "晚饭好了！",
+    "ko": "저녁 다 됐어!",
+    "g": {
+     "supper": "n. 晚饭 | 저녁",
+     "ready": "adj. 准备好的 | 다 됐다"
+    },
+    "kg": {
+     "저녁": "晚饭",
+     "다": "全",
+     "됐어": "되다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "have supper",
+    "zh": "吃晚饭",
+    "ko": "저녁을 먹다"
+   }
+  ]
+ },
+ {
+  "w": "banquet",
+  "ipa": "/ˈbæŋkwɪt/",
+  "pos": "n.",
+  "zh": "宴会；盛宴",
+  "ko": "연회；만찬",
+  "kor": "yeonhoe",
+  "mn": {
+   "r": "意大利语 banchetto“小长凳”",
+   "d": "正式隆重的宴会。a state banquet 国宴；wedding banquet 婚宴；banquet hall 宴会厅。",
+   "fam": [
+    "feast 盛宴",
+    "dinner party 晚宴",
+    "reception 招待会"
+   ]
+  },
+  "ex": [
+   {
+    "en": "A state banquet was held at the palace in honour of the visiting president.",
+    "src": "雅思风格",
+    "zh": "宫殿举行国宴，招待来访的总统。",
+    "ko": "방문한 대통령을 기리기 위해 궁전에서 국빈 만찬이 열렸다.",
+    "g": {
+     "state": "n. 国家 | 국빈",
+     "banquet": "n. 宴会 | 만찬",
+     "held": "v. 举行（hold 过去分词）| 열렸다",
+     "palace": "n. 宫殿 | 궁전",
+     "honour": "n. 敬意（in honour of）| 기리기 위해",
+     "visiting": "adj. 来访的 | 방문한",
+     "president": "n. 总统 | 대통령"
+    },
+    "kg": {
+     "방문한": "访问的",
+     "대통령을": "总统 + 을",
+     "기리기": "纪念 + 기",
+     "위해": "为了",
+     "궁전에서": "宫殿 + 에서",
+     "국빈": "国宾",
+     "만찬이": "晚餐 + 이",
+     "열렸다": "열리다 过去式"
+    },
+    "gram": [
+     {
+      "t": "in honour of",
+      "d": "in honour of sb/sth = 为纪念/向……致敬。",
+      "ex": [
+       {
+        "en": "The street is named in honour of a poet.",
+        "zh": "这条街以一位诗人命名以示纪念。",
+        "ko": "그 거리는 한 시인을 기려 이름 붙여졌다."
+       },
+       {
+        "en": "A party was held in her honour.",
+        "zh": "为她举行了派对。",
+        "ko": "그녀를 위해 파티가 열렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "The wedding banquet lasted for hours.",
+    "src": "",
+    "zh": "婚宴持续了好几个小时。",
+    "ko": "결혼 피로연은 몇 시간 동안 이어졌다.",
+    "g": {
+     "wedding": "n. 婚礼 | 결혼",
+     "banquet": "n. 宴会 | 피로연",
+     "lasted": "v. 持续（过去式）| 이어졌다",
+     "hours": "n. 小时（复数）| 시간"
+    },
+    "kg": {
+     "결혼": "结婚",
+     "피로연은": "披露宴 + 은",
+     "몇": "几",
+     "시간": "时间",
+     "동안": "期间",
+     "이어졌다": "이어지다 过去式"
+    },
+    "gram": [],
+    "kgr": [
+     "dongan",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "state banquet",
+    "zh": "国宴",
+    "ko": "국빈 만찬"
+   }
+  ]
+ },
+ {
+  "w": "refreshment",
+  "ipa": "/rɪˈfreʃmənt/",
+  "pos": "n.",
+  "zh": "（常 refreshments）茶点；饮料；提神；恢复精力",
+  "ko": "다과；음료；원기 회복",
+  "kor": "dagwa",
+  "mn": {
+   "r": "refresh 使恢复精神 + -ment",
+   "d": "Light refreshments will be served. 将提供茶点；refreshing adj. 令人耳目一新的。",
+   "fam": [
+    "snack 小吃",
+    "drinks 饮料",
+    "nourishment 营养"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Light refreshments will be provided during the break between the two talks.",
+    "src": "雅思风格",
+    "zh": "两场讲座中间休息时将提供茶点。",
+    "ko": "두 강연 사이 쉬는 시간에 간단한 다과가 제공될 것이다.",
+    "g": {
+     "light": "adj. 少量的 | 간단한",
+     "refreshments": "n. 茶点 | 다과",
+     "provided": "v. 提供（过去分词）| 제공되다",
+     "during": "prep. 在……期间 | ~에",
+     "break": "n. 休息 | 쉬는 시간",
+     "between": "prep. 在……之间 | 사이",
+     "two": "num. 两 | 두",
+     "talks": "n. 讲座（复数）| 강연"
+    },
+    "kg": {
+     "두": "两",
+     "강연": "讲演",
+     "사이": "之间",
+     "쉬는": "쉬다 + 는",
+     "시간에": "时间 + 에",
+     "간단한": "简单的",
+     "다과가": "茶果 + 가",
+     "제공될": "提供 + 될",
+     "것이다": "将会"
+    },
+    "gram": [
+     {
+      "t": "将来被动 will be done",
+      "d": "will be + 过去分词 = 将被……（通知、公告常用）。",
+      "ex": [
+       {
+        "en": "The results will be announced tomorrow.",
+        "zh": "结果将于明天公布。",
+        "ko": "결과는 내일 발표될 것이다."
+       },
+       {
+        "en": "Lunch will be served at noon.",
+        "zh": "午餐中午供应。",
+        "ko": "점심은 정오에 제공된다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "That was a refreshing change.",
+    "src": "",
+    "zh": "那真是令人耳目一新的变化。",
+    "ko": "그건 신선한 변화였다.",
+    "g": {
+     "refreshing": "adj. 令人耳目一新的 | 신선한",
+     "change": "n. 变化 | 변화"
+    },
+    "kg": {
+     "그건": "那个 + 是",
+     "신선한": "新鲜的",
+     "변화였다": "变化 + 였다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "light refreshments",
+    "zh": "茶点",
+    "ko": "간단한 다과"
+   }
+  ]
+ },
+ {
+  "w": "snack",
+  "ipa": "/snæk/",
+  "pos": "n./v.",
+  "zh": "小吃；零食；点心；吃零食",
+  "ko": "간식；스낵；군것질하다",
+  "kor": "gansik",
+  "mn": {
+   "r": "中古荷兰语 snacken“咬”",
+   "d": "have a snack 吃点心；snack bar 小吃店；healthy snacks 健康零食；snack on nuts 吃坚果当零食。",
+   "fam": [
+    "nibble 少量食物",
+    "refreshment 茶点",
+    "meal 正餐"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Snacking between meals is one of the main causes of weight gain.",
+    "src": "雅思风格",
+    "zh": "餐间吃零食是体重增加的主要原因之一。",
+    "ko": "식사 사이에 군것질하는 것은 체중 증가의 주요 원인 중 하나이다.",
+    "g": {
+     "snacking": "v. 吃零食（动名词）| 군것질하는 것",
+     "between": "prep. 在……之间 | 사이에",
+     "meals": "n. 餐（复数）| 식사",
+     "one": "pron. 之一 | 하나",
+     "main": "adj. 主要的 | 주요",
+     "causes": "n. 原因（复数）| 원인",
+     "weight": "n. 体重 | 체중",
+     "gain": "n. 增加 | 증가"
+    },
+    "kg": {
+     "식사": "食事",
+     "사이에": "之间 + 에",
+     "군것질하는": "吃零食 + 하는",
+     "것은": "事 + 은",
+     "체중": "体重",
+     "증가의": "增加 + 의",
+     "주요": "主要",
+     "원인": "原因",
+     "중": "中",
+     "하나이다": "一个 + 이다"
+    },
+    "gram": [
+     {
+      "t": "snack on",
+      "d": "snack on sth = 吃……当零食。",
+      "ex": [
+       {
+        "en": "I snack on fruit instead of chips.",
+        "zh": "我吃水果当零食而不是薯片。",
+        "ko": "나는 과자 대신 과일을 간식으로 먹는다."
+       },
+       {
+        "en": "Kids love snacking on popcorn.",
+        "zh": "孩子们爱吃爆米花。",
+        "ko": "아이들은 팝콘 먹는 걸 좋아한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_e"
+    ]
+   },
+   {
+    "en": "Let's grab a quick snack.",
+    "src": "",
+    "zh": "我们随便吃点东西吧。",
+    "ko": "간단히 간식 좀 먹자.",
+    "g": {
+     "grab": "v. 匆匆吃 | 먹다",
+     "quick": "adj. 快的 | 간단히",
+     "snack": "n. 小吃 | 간식"
+    },
+    "kg": {
+     "간단히": "简单地",
+     "간식": "间食（零食）",
+     "좀": "一点",
+     "먹자": "먹다 + 자"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "healthy snacks",
+    "zh": "健康零食",
+    "ko": "건강한 간식"
+   },
+   {
+    "en": "snack bar",
+    "zh": "小吃店",
+    "ko": "스낵바"
+   }
+  ]
+ },
+ {
+  "w": "appetiser",
+  "ipa": "/ˈæpɪtaɪzə(r)/",
+  "pos": "n.",
+  "zh": "开胃菜；开胃食品",
+  "ko": "애피타이저；전채 요리",
+  "kor": "jeonchae yori",
+  "mn": {
+   "r": "appetite 食欲 + -iser",
+   "d": "美式 appetizer；英式也叫 starter。appetising adj. 开胃的。the appetiser for 前奏、序幕。",
+   "fam": [
+    "starter 头盘",
+    "hors d'oeuvre 冷盘",
+    "main course 主菜"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The friendly match was just an appetiser for the big tournament next month.",
+    "src": "雅思风格",
+    "zh": "这场友谊赛只是下个月大赛的前奏。",
+    "ko": "그 친선 경기는 다음 달 큰 대회의 전초전에 불과했다.",
+    "g": {
+     "friendly": "adj. 友谊的 | 친선",
+     "match": "n. 比赛 | 경기",
+     "just": "adv. 只是 | ~에 불과하다",
+     "appetiser": "n. 开胃菜（前奏）| 전초전",
+     "big": "adj. 大的 | 큰",
+     "tournament": "n. 锦标赛 | 대회",
+     "next": "adj. 下一个 | 다음",
+     "month": "n. 月 | 달"
+    },
+    "kg": {
+     "그": "那个",
+     "친선": "亲善",
+     "경기는": "竞技 + 는",
+     "다음": "下",
+     "달": "月",
+     "큰": "大的",
+     "대회의": "大会 + 의",
+     "전초전에": "前哨战 + 에",
+     "불과했다": "不过 + 했다"
+    },
+    "gram": [
+     {
+      "t": "三道菜",
+      "d": "starter/appetiser 头盘 → main course 主菜 → dessert 甜点。",
+      "ex": [
+       {
+        "en": "What would you like for your main course?",
+        "zh": "主菜您想点什么？",
+        "ko": "메인 요리는 무엇으로 하시겠어요?"
+       },
+       {
+        "en": "We skipped dessert.",
+        "zh": "我们没吃甜点。",
+        "ko": "우리는 디저트를 건너뛰었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "We ordered two appetisers.",
+    "src": "",
+    "zh": "我们点了两道开胃菜。",
+    "ko": "우리는 애피타이저 두 개를 주문했다.",
+    "g": {
+     "ordered": "v. 点（菜）（过去式）| 주문했다",
+     "two": "num. 两 | 두",
+     "appetisers": "n. 开胃菜（复数）| 애피타이저"
+    },
+    "kg": {
+     "우리는": "我们 + 는",
+     "애피타이저": "开胃菜",
+     "두": "两",
+     "개를": "个 + 를",
+     "주문했다": "注文 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "starter",
+    "zh": "头盘",
+    "ko": "전채"
+   }
+  ]
+ },
+ {
+  "w": "cuisine",
+  "ipa": "/kwɪˈziːn/",
+  "pos": "n.",
+  "zh": "烹饪；菜肴；（某地的）风味",
+  "ko": "요리；요리법",
+  "kor": "yori",
+  "mn": {
+   "r": "法语 cuisine“厨房”，拉丁 coquere“烹饪”",
+   "d": "同源 cook、kitchen。Korean/Italian cuisine 韩国/意大利菜；local cuisine 当地风味；haute cuisine 高级法国菜。",
+   "fam": [
+    "cooking 烹饪",
+    "food 食物",
+    "dishes 菜肴"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Korean cuisine is known for its use of fermented foods such as kimchi.",
+    "src": "雅思风格",
+    "zh": "韩国菜以使用泡菜等发酵食品著称。",
+    "ko": "한국 요리는 김치 같은 발효 식품을 사용하는 것으로 알려져 있다.",
+    "g": {
+     "korean": "adj. 韩国的 | 한국",
+     "cuisine": "n. 菜肴 | 요리",
+     "known": "v. 知名（be known for）| 알려져 있다",
+     "its": "pron. 它的 | 그",
+     "use": "n. 使用 | 사용",
+     "fermented": "adj. 发酵的 | 발효",
+     "foods": "n. 食品（复数）| 식품",
+     "such": "adj. 像（such as）| 같은",
+     "kimchi": "n. 泡菜 | 김치"
+    },
+    "kg": {
+     "한국": "韩国",
+     "요리는": "料理 + 는",
+     "김치": "泡菜",
+     "같은": "像……的",
+     "발효": "发酵",
+     "식품을": "食品 + 을",
+     "사용하는": "使用 + 하는",
+     "것으로": "东西 + 으로",
+     "알려져": "알려지다 + 어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "be known for / as",
+      "d": "be known for + 特点；be known as + 名称/身份。",
+      "ex": [
+       {
+        "en": "Italy is known for its pasta.",
+        "zh": "意大利以意面闻名。",
+        "ko": "이탈리아는 파스타로 유명하다."
+       },
+       {
+        "en": "Seoul is known as a 24-hour city.",
+        "zh": "首尔被称为 24 小时城市。",
+        "ko": "서울은 24시간 도시로 알려져 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I love trying local cuisine.",
+    "src": "",
+    "zh": "我喜欢尝试当地美食。",
+    "ko": "나는 현지 요리를 맛보는 걸 좋아한다.",
+    "g": {
+     "love": "v. 喜爱 | 좋아하다",
+     "trying": "v. 尝试（动名词）| 맛보다",
+     "local": "adj. 当地的 | 현지",
+     "cuisine": "n. 菜肴 | 요리"
+    },
+    "kg": {
+     "나는": "我 + 는",
+     "현지": "现地",
+     "요리를": "料理 + 를",
+     "맛보는": "品尝 + 는",
+     "걸": "것을",
+     "좋아한다": "좋아하다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "local cuisine",
+    "zh": "当地风味",
+    "ko": "현지 요리"
+   }
+  ]
+ },
+ {
+  "w": "menu",
+  "ipa": "/ˈmenjuː/",
+  "pos": "n.",
+  "zh": "菜单；（计算机）菜单",
+  "ko": "메뉴；차림표",
+  "kor": "menyu",
+  "mn": {
+   "r": "法语 menu“详细列表”，拉丁 minutus“小的”",
+   "d": "on the menu 在菜单上；set menu 套餐；drop-down menu 下拉菜单。",
+   "fam": [
+    "list 清单",
+    "bill of fare 菜单",
+    "options 选项"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many restaurants now include calorie information on their menus.",
+    "src": "雅思风格",
+    "zh": "许多餐馆现在在菜单上标注卡路里信息。",
+    "ko": "많은 식당이 이제 메뉴에 칼로리 정보를 표시한다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "restaurants": "n. 餐馆（复数）| 식당",
+     "now": "adv. 现在 | 이제",
+     "include": "v. 包括 | 표시하다",
+     "calorie": "n. 卡路里 | 칼로리",
+     "information": "n. 信息 | 정보",
+     "their": "pron. 他们的 | 그들의",
+     "menus": "n. 菜单（复数）| 메뉴"
+    },
+    "kg": {
+     "많은": "许多",
+     "식당이": "食堂 + 이",
+     "이제": "现在",
+     "메뉴에": "菜单 + 에",
+     "칼로리": "卡路里",
+     "정보를": "情报 + 를",
+     "표시한다": "表示 + 한다"
+    },
+    "gram": [
+     {
+      "t": "on the menu",
+      "d": "on the menu = 在菜单上；（喻）在议程上。",
+      "ex": [
+       {
+        "en": "What's on the menu tonight?",
+        "zh": "今晚吃什么？",
+        "ko": "오늘 저녁 메뉴는 뭐야?"
+       },
+       {
+        "en": "Tax cuts are not on the menu.",
+        "zh": "减税不在考虑之列。",
+        "ko": "감세는 논의 대상이 아니다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Could we see the menu, please?",
+    "src": "",
+    "zh": "请给我们看看菜单好吗？",
+    "ko": "메뉴판 좀 볼 수 있을까요?",
+    "g": {
+     "could": "modal. 能 | ~ㄹ 수 있을까요",
+     "see": "v. 看 | 보다",
+     "menu": "n. 菜单 | 메뉴판",
+     "please": "adv. 请 | 좀"
+    },
+    "kg": {
+     "메뉴판": "菜单",
+     "좀": "请",
+     "볼": "보다 + ㄹ",
+     "수": "可能",
+     "있을까요": "있다 + 을까요"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "kka",
+     "yo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "set menu",
+    "zh": "套餐",
+    "ko": "세트 메뉴"
+   }
+  ]
+ },
+ {
+  "w": "order",
+  "ipa": "/ˈɔːdə(r)/",
+  "pos": "n./v.",
+  "zh": "顺序；秩序；命令；订单；点菜；命令；订购",
+  "ko": "순서；질서；명령；주문；주문하다；명령하다",
+  "kor": "jumun",
+  "mn": {
+   "r": "拉丁语 ordo“行列”",
+   "d": "in order 按顺序；in order to 为了；out of order 出故障；law and order 法律与秩序；place an order 下订单；order sb to do 命令某人做。",
+   "fam": [
+    "sequence 顺序",
+    "command 命令",
+    "request 订购"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The names are listed in alphabetical order, not in order of importance.",
+    "src": "雅思风格",
+    "zh": "名字按字母顺序排列，而不是按重要性排序。",
+    "ko": "이름은 중요도 순이 아니라 알파벳 순으로 나열되어 있다.",
+    "g": {
+     "names": "n. 名字（复数）| 이름",
+     "listed": "v. 列出（过去分词）| 나열되어 있다",
+     "alphabetical": "adj. 字母的 | 알파벳",
+     "order": "n. 顺序 | 순",
+     "importance": "n. 重要性 | 중요도"
+    },
+    "kg": {
+     "이름은": "名字 + 은",
+     "중요도": "重要度",
+     "순이": "顺 + 이",
+     "아니라": "不是而是",
+     "알파벳": "字母",
+     "순으로": "顺 + 으로",
+     "나열되어": "罗列 + 되어",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "out of order",
+      "d": "out of order = 出故障；（行为）不当。",
+      "ex": [
+       {
+        "en": "The lift is out of order.",
+        "zh": "电梯坏了。",
+        "ko": "엘리베이터가 고장 났다."
+       },
+       {
+        "en": "That comment was out of order.",
+        "zh": "那句话太过分了。",
+        "ko": "그 말은 선을 넘었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "doeda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Are you ready to order?",
+    "src": "",
+    "zh": "您准备好点菜了吗？",
+    "ko": "주문하시겠어요?",
+    "g": {
+     "ready": "adj. 准备好的 | ~시겠어요",
+     "order": "v. 点菜 | 주문하다"
+    },
+    "kg": {
+     "주문하시겠어요": "注文 + 하시겠어요"
+    },
+    "gram": [],
+    "kgr": [
+     "gess",
+     "yo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in order",
+    "zh": "按顺序",
+    "ko": "순서대로"
+   },
+   {
+    "en": "out of order",
+    "zh": "出故障",
+    "ko": "고장 난"
+   }
+  ]
+ },
+ {
+  "w": "takeaway",
+  "ipa": "/ˈteɪkəweɪ/",
+  "pos": "n./adj.",
+  "zh": "（英）外卖；外卖餐馆；要点；外卖的",
+  "ko": "테이크아웃；포장 음식；요점；포장의",
+  "kor": "pojang eumsik",
+  "mn": {
+   "r": "take away 带走",
+   "d": "美式 takeout。order a takeaway 叫外卖；a Chinese takeaway 中餐外卖店；the key takeaway 核心要点。",
+   "fam": [
+    "takeout 外卖（美）",
+    "delivery 外送",
+    "point 要点"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The key takeaway from the report is that young people are reading less.",
+    "src": "雅思风格",
+    "zh": "这份报告的核心要点是年轻人阅读越来越少。",
+    "ko": "그 보고서의 핵심 요점은 젊은이들이 책을 덜 읽는다는 것이다.",
+    "g": {
+     "key": "adj. 关键的 | 핵심",
+     "takeaway": "n. 要点 | 요점",
+     "from": "prep. 来自 | ~의",
+     "report": "n. 报告 | 보고서",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人们 | 이들",
+     "reading": "v. 阅读（现在分词）| 읽다",
+     "less": "adv. 更少 | 덜"
+    },
+    "kg": {
+     "그": "那个",
+     "보고서의": "报告书 + 의",
+     "핵심": "核心",
+     "요점은": "要点 + 은",
+     "젊은이들이": "年轻人们 + 이",
+     "책을": "书 + 을",
+     "덜": "少",
+     "읽는다는": "읽다 + 는다는",
+     "것이다": "事 + 이다"
+    },
+    "gram": [
+     {
+      "t": "表语从句 that",
+      "d": "主语 + be + that 从句：The problem is that ...",
+      "ex": [
+       {
+        "en": "The truth is that we're late.",
+        "zh": "事实是我们迟到了。",
+        "ko": "사실은 우리가 늦었다는 것이다."
+       },
+       {
+        "en": "The point is that it works.",
+        "zh": "关键是它管用。",
+        "ko": "요점은 그것이 효과가 있다는 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "daneun",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Let's get a takeaway tonight.",
+    "src": "",
+    "zh": "今晚叫外卖吧。",
+    "ko": "오늘 밤엔 포장 음식 시켜 먹자.",
+    "g": {
+     "get": "v. 叫 | 시키다",
+     "takeaway": "n. 外卖 | 포장 음식",
+     "tonight": "adv. 今晚 | 오늘 밤"
+    },
+    "kg": {
+     "오늘": "今天",
+     "밤엔": "晚上 + 엔",
+     "포장": "包装",
+     "음식": "饮食",
+     "시켜": "시키다 + 어",
+     "먹자": "먹다 + 자"
+    },
+    "gram": [],
+    "kgr": [
+     "sikida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "order a takeaway",
+    "zh": "叫外卖",
+    "ko": "배달 음식을 시키다"
+   },
+   {
+    "en": "key takeaway",
+    "zh": "核心要点",
+    "ko": "핵심 요점"
+   }
+  ]
+ },
+ {
+  "w": "chef",
+  "ipa": "/ʃef/",
+  "pos": "n.",
+  "zh": "厨师；主厨",
+  "ko": "요리사；셰프；주방장",
+  "kor": "yorisa",
+  "mn": {
+   "r": "法语 chef de cuisine“厨房的首领”，与 chief 同源",
+   "d": "head chef 主厨；pastry chef 糕点师；celebrity chef 明星厨师。注意 ch 读 /ʃ/。",
+   "fam": [
+    "cook 厨师",
+    "cuisine 烹饪",
+    "kitchen 厨房"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Celebrity chefs on TV have encouraged many people to cook at home.",
+    "src": "雅思风格",
+    "zh": "电视上的明星厨师鼓励了许多人在家做饭。",
+    "ko": "TV에 나오는 유명 셰프들은 많은 사람들이 집에서 요리하도록 장려했다.",
+    "g": {
+     "celebrity": "n. 名人 | 유명",
+     "chefs": "n. 厨师（复数）| 셰프들",
+     "tv": "n. 电视 | TV",
+     "encouraged": "v. 鼓励（过去分词）| 장려했다",
+     "many": "det. 许多 | 많은",
+     "people": "n. 人们 | 사람들",
+     "cook": "v. 做饭 | 요리하다",
+     "home": "n. 家 | 집"
+    },
+    "kg": {
+     "TV에": "电视 + 에",
+     "나오는": "出现的",
+     "유명": "有名",
+     "셰프들은": "厨师们 + 은",
+     "많은": "许多",
+     "사람들이": "人们 + 이",
+     "집에서": "家 + 에서",
+     "요리하도록": "料理 + 하도록",
+     "장려했다": "奖励 + 했다"
+    },
+    "gram": [
+     {
+      "t": "encourage sb to do",
+      "d": "encourage sb to do = 鼓励某人做；discourage sb from doing 劝阻某人做。",
+      "ex": [
+       {
+        "en": "My parents encouraged me to travel.",
+        "zh": "父母鼓励我去旅行。",
+        "ko": "부모님은 내게 여행을 권하셨다."
+       },
+       {
+        "en": "Taxes discourage people from smoking.",
+        "zh": "税收劝阻人们吸烟。",
+        "ko": "세금은 사람들이 담배를 피우지 않게 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "doro",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He works as a chef in a hotel.",
+    "src": "",
+    "zh": "他在酒店当厨师。",
+    "ko": "그는 호텔에서 요리사로 일한다.",
+    "g": {
+     "works": "v. 工作 | 일하다",
+     "chef": "n. 厨师 | 요리사",
+     "hotel": "n. 酒店 | 호텔"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "호텔에서": "酒店 + 에서",
+     "요리사로": "料理师 + 로",
+     "일한다": "工作 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "head chef",
+    "zh": "主厨",
+    "ko": "주방장"
+   }
+  ]
+ },
+ {
+  "w": "gourmet",
+  "ipa": "/ˈɡʊəmeɪ/",
+  "pos": "n./adj.",
+  "zh": "美食家；精美的；美食的",
+  "ko": "미식가；고급의；미식의",
+  "kor": "misikga",
+  "mn": {
+   "r": "法语 gourmet“品酒师”",
+   "d": "t 不发音。gourmet food 美味佳肴；a gourmet restaurant 美食餐厅；gourmand 贪吃的人。",
+   "fam": [
+    "foodie 吃货",
+    "epicure 美食家",
+    "connoisseur 鉴赏家"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The city has become a destination for gourmets from all over the world.",
+    "src": "雅思风格",
+    "zh": "这座城市已成为全世界美食家的目的地。",
+    "ko": "그 도시는 전 세계 미식가들의 여행지가 되었다.",
+    "g": {
+     "city": "n. 城市 | 도시",
+     "become": "v. 成为（过去分词）| 되었다",
+     "destination": "n. 目的地 | 여행지",
+     "gourmets": "n. 美食家（复数）| 미식가들",
+     "from": "prep. 来自 | ~의",
+     "all": "adv. 全部（all over）| 전",
+     "over": "prep. 遍及 | 전",
+     "world": "n. 世界 | 세계"
+    },
+    "kg": {
+     "그": "那个",
+     "도시는": "都市 + 는",
+     "전": "全",
+     "세계": "世界",
+     "미식가들의": "美食家们 + 의",
+     "여행지가": "旅行地 + 가",
+     "되었다": "되다 过去式"
+    },
+    "gram": [
+     {
+      "t": "all over the world",
+      "d": "all over the world/country = 全世界/全国各地。",
+      "ex": [
+       {
+        "en": "People all over the world love music.",
+        "zh": "全世界的人都爱音乐。",
+        "ko": "전 세계 사람들이 음악을 사랑한다."
+       },
+       {
+        "en": "She has travelled all over Asia.",
+        "zh": "她游遍了亚洲。",
+        "ko": "그녀는 아시아 곳곳을 여행했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "si",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "They serve gourmet burgers.",
+    "src": "",
+    "zh": "他们供应精品汉堡。",
+    "ko": "그곳은 고급 버거를 판다.",
+    "g": {
+     "serve": "v. 供应 | 팔다",
+     "gourmet": "adj. 精美的 | 고급",
+     "burgers": "n. 汉堡（复数）| 버거"
+    },
+    "kg": {
+     "그곳은": "那里 + 은",
+     "고급": "高级",
+     "버거를": "汉堡 + 를",
+     "판다": "팔다 现在时"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "gourmet food",
+    "zh": "美食",
+    "ko": "고급 음식"
+   }
+  ]
+ },
+ {
+  "w": "vegetarian",
+  "ipa": "/ˌvedʒəˈteəriən/",
+  "pos": "n./adj.",
+  "zh": "素食者；素食的",
+  "ko": "채식주의자；채식의",
+  "kor": "chaesikjuuija",
+  "mn": {
+   "r": "vegetable 蔬菜 + -arian",
+   "d": "vegetarian dishes 素菜；go/become vegetarian 开始吃素；vegan 纯素食者（不吃任何动物产品）。",
+   "fam": [
+    "vegan 纯素食者",
+    "herbivore 食草动物",
+    "meat-eater 肉食者"
+   ]
+  },
+  "ex": [
+   {
+    "en": "More and more young people are becoming vegetarian for environmental reasons.",
+    "src": "雅思风格",
+    "zh": "越来越多的年轻人出于环保原因开始吃素。",
+    "ko": "점점 더 많은 젊은이들이 환경적인 이유로 채식주의자가 되고 있다.",
+    "g": {
+     "more": "adj. 更多（more and more 越来越多）| 점점 더 많은",
+     "young": "adj. 年轻的 | 젊은",
+     "people": "n. 人们 | 이들",
+     "becoming": "v. 成为（现在分词）| 되고 있다",
+     "vegetarian": "adj. 素食的 | 채식주의자",
+     "environmental": "adj. 环境的 | 환경적인",
+     "reasons": "n. 原因（复数）| 이유"
+    },
+    "kg": {
+     "점점": "渐渐",
+     "더": "更",
+     "많은": "多的",
+     "젊은이들이": "年轻人们 + 이",
+     "환경적인": "环境的",
+     "이유로": "理由 + 로",
+     "채식주의자가": "菜食主义者 + 가",
+     "되고": "되다 + 고",
+     "있다": "在"
+    },
+    "gram": [
+     {
+      "t": "for ... reasons",
+      "d": "for health/environmental/religious reasons = 出于健康/环保/宗教原因。",
+      "ex": [
+       {
+        "en": "He quit smoking for health reasons.",
+        "zh": "他出于健康原因戒烟了。",
+        "ko": "그는 건강상의 이유로 담배를 끊었다."
+       },
+       {
+        "en": "For security reasons, bags are checked.",
+        "zh": "出于安全原因，包要检查。",
+        "ko": "보안상의 이유로 가방을 검사한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "p_subj",
+     "p_ro"
+    ]
+   },
+   {
+    "en": "Do you have vegetarian options?",
+    "src": "",
+    "zh": "你们有素食可选吗？",
+    "ko": "채식 메뉴 있나요?",
+    "g": {
+     "have": "v. 有 | 있다",
+     "vegetarian": "adj. 素食的 | 채식",
+     "options": "n. 选择（复数）| 메뉴"
+    },
+    "kg": {
+     "채식": "菜食",
+     "메뉴": "菜单",
+     "있나요": "있다 + 나요"
+    },
+    "gram": [],
+    "kgr": [
+     "yo"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "go vegetarian",
+    "zh": "开始吃素",
+    "ko": "채식을 시작하다"
+   }
+  ]
+ },
+ {
+  "w": "cutlery",
+  "ipa": "/ˈkʌtləri/",
+  "pos": "n.",
+  "zh": "（英）刀叉餐具；刀具",
+  "ko": "식기류（나이프·포크·스푼）；칼붙이",
+  "kor": "sikgiryu",
+  "mn": {
+   "r": "古法语 coutel“刀”",
+   "d": "不可数。英 cutlery = 美 silverware/flatware；plastic cutlery 塑料餐具；a set of cutlery 一套餐具。",
+   "fam": [
+    "silverware 银器",
+    "utensils 用具",
+    "crockery 陶瓷餐具"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Several countries have banned single-use plastic cutlery to reduce waste.",
+    "src": "雅思风格",
+    "zh": "一些国家已禁止一次性塑料餐具以减少垃圾。",
+    "ko": "여러 나라가 쓰레기를 줄이기 위해 일회용 플라스틱 식기를 금지했다.",
+    "g": {
+     "several": "det. 几个 | 여러",
+     "countries": "n. 国家（复数）| 나라",
+     "banned": "v. 禁止（过去分词）| 금지했다",
+     "single-use": "adj. 一次性的 | 일회용",
+     "plastic": "adj. 塑料的 | 플라스틱",
+     "cutlery": "n. 餐具 | 식기",
+     "reduce": "v. 减少 | 줄이다",
+     "waste": "n. 垃圾 | 쓰레기"
+    },
+    "kg": {
+     "여러": "多个",
+     "나라가": "国家 + 가",
+     "쓰레기를": "垃圾 + 를",
+     "줄이기": "줄이다 + 기",
+     "위해": "为了",
+     "일회용": "一次用",
+     "플라스틱": "塑料",
+     "식기를": "食器 + 를",
+     "금지했다": "禁止 + 했다"
+    },
+    "gram": [
+     {
+      "t": "cutlery vs crockery",
+      "d": "cutlery 刀叉勺；crockery 碗盘杯（陶瓷类）；都不可数。",
+      "ex": [
+       {
+        "en": "Put the crockery in the cupboard.",
+        "zh": "把碗盘放进橱柜。",
+        "ko": "그릇을 찬장에 넣어라."
+       },
+       {
+        "en": "Lay the cutlery on the table.",
+        "zh": "把刀叉摆上桌。",
+        "ko": "식탁에 수저를 놓아라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Where do you keep the cutlery?",
+    "src": "",
+    "zh": "你们刀叉放在哪儿？",
+    "ko": "수저는 어디에 둬?",
+    "g": {
+     "keep": "v. 存放 | 두다",
+     "cutlery": "n. 刀叉餐具 | 수저"
+    },
+    "kg": {
+     "수저는": "匙箸 + 는",
+     "어디에": "哪里 + 에",
+     "둬": "두다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "plastic cutlery",
+    "zh": "塑料餐具",
+    "ko": "플라스틱 식기"
+   }
+  ]
+ }
+]
