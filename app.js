@@ -350,8 +350,15 @@ async function route() {
   if (h.startsWith('#/list')) return list(h.includes('q=1'));
   if (h.startsWith('#/w/')) return wordPage(decodeURIComponent(h.slice(4)));
   if (h.startsWith('#/set')) return settings();
-  const m = h.match(/book=(\w+)/);
-  if (m && BOOKS[m[1]]) { await switchBook(m[1]); const u = h.match(/u=(\d+)/); if (u) { const sd = selDays(); if (!sd.includes(+u[1])) sd.push(+u[1]); save(); } history.replaceState(null, '', '#/'); }
+  // 书里的二维码：?book=ielts&u=24（放在 # 前面，微信等扫码器会丢掉 # 后的内容）；旧版 #/?book=… 仍兼容
+  const qs = location.search + '&' + h;
+  const m = qs.match(/[?&]book=(\w+)/);
+  if (m && BOOKS[m[1]]) {
+    await switchBook(m[1]);
+    const u = qs.match(/[?&]u=(\d+)/), it = u && IDX.days.find(d => d.d === +u[1]);
+    if (it) { S.set.daysBy[bookId()] = [it.d]; save(); toast(`已切换到 ${BOOK().short} · 单元 ${unitLabel(it)}`); }
+    history.replaceState(null, '', location.pathname + '#/');
+  }
   curWord = null; return home();
 }
 document.addEventListener('click', e => {
