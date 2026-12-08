@@ -1,0 +1,2493 @@
+[
+ {
+  "w": "finish",
+  "ipa": "/ˈfɪnɪʃ/",
+  "pos": "v./n.",
+  "zh": "完成；结束；吃完；终点；结尾；（表面）涂层",
+  "ko": "끝내다；마치다；다 먹다；결승점；끝；마감 칠",
+  "kor": "kkeutnaeda",
+  "mn": {
+   "r": "拉丁语 finis“终点”（final/finite 同源）",
+   "d": "finish doing 做完某事（不接 to do）；finish off 完成、吃光；finish line 终点线；from start to finish 自始至终。",
+   "fam": [
+    "complete 完成",
+    "end 结束",
+    "start 开始"
+   ]
+  },
+  "ex": [
+   {
+    "en": "You can watch TV after you finish doing your homework.",
+    "src": "雅思风格",
+    "zh": "你做完作业以后才可以看电视。",
+    "ko": "숙제를 다 끝낸 후에 TV를 봐도 된다.",
+    "g": {
+     "watch": "v. 看 | 봐도",
+     "tv": "n. 电视 | TV를",
+     "after": "conj. 在……之后 | 후에",
+     "finish": "v. 完成 | 끝낸",
+     "doing": "v. 做（动名词）| 다",
+     "homework": "n. 作业 | 숙제를",
+     "can": "aux. 可以 | 된다",
+     "your": "det. 你的 | ~"
+    },
+    "kg": {
+     "숙제를": "宿题 + 를",
+     "다": "全部",
+     "끝낸": "结束的",
+     "후에": "后 + 에",
+     "TV를": "电视 + 를",
+     "봐도": "看也",
+     "된다": "可以"
+    },
+    "gram": [
+     {
+      "t": "finish doing",
+      "d": "finish/enjoy/avoid/mind + doing（不接 to do）。",
+      "ex": [
+       {
+        "en": "Have you finished reading the book?",
+        "zh": "你读完那本书了吗？",
+        "ko": "그 책 다 읽었어?"
+       },
+       {
+        "en": "She finished the race in second place.",
+        "zh": "她以第二名跑完比赛。",
+        "ko": "그녀는 2위로 경주를 마쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eodo_doeda",
+     "n_hue",
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I've finished my dinner.",
+    "src": "",
+    "zh": "我吃完晚饭了。",
+    "ko": "저녁을 다 먹었다.",
+    "g": {
+     "finished": "v. 吃完（过去分词）| 다 먹었다",
+     "dinner": "n. 晚饭 | 저녁을",
+     "my": "det. 我的 | ~"
+    },
+    "kg": {
+     "저녁을": "晚饭 + 을",
+     "다": "全部",
+     "먹었다": "吃了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "finish doing",
+    "zh": "做完某事",
+    "ko": "~하는 것을 끝내다"
+   },
+   {
+    "en": "from start to finish",
+    "zh": "自始至终",
+    "ko": "처음부터 끝까지"
+   }
+  ]
+ },
+ {
+  "w": "immediately",
+  "ipa": "/ɪˈmiːdiətli/",
+  "pos": "adv./conj.",
+  "zh": "立即；马上；直接地；紧接着；一……就",
+  "ko": "즉시；곧바로；직접；바로 옆에；~하자마자",
+  "kor": "jeuksi",
+  "mn": {
+   "r": "im 无 + medi 中间 + -ate + -ly（中间无间隔）",
+   "d": "immediately after 紧接在……之后；immediate 立即的、直接的；immediate family 直系亲属；Immediately I saw him, I knew. 我一见他就知道了。",
+   "fam": [
+    "at once 立刻",
+    "instantly 即刻",
+    "later 以后"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The government must take action immediately to reduce carbon emissions.",
+    "src": "雅思风格",
+    "zh": "政府必须立即采取行动减少碳排放。",
+    "ko": "정부는 탄소 배출을 줄이기 위해 즉시 조치를 취해야 한다.",
+    "g": {
+     "government": "n. 政府 | 정부는",
+     "must": "aux. 必须 | 해야 한다",
+     "take": "v. 采取 | 취해야",
+     "action": "n. 行动 | 조치를",
+     "immediately": "adv. 立即 | 즉시",
+     "reduce": "v. 减少 | 줄이기",
+     "carbon": "n. 碳 | 탄소",
+     "emissions": "n. 排放（复数）| 배출을"
+    },
+    "kg": {
+     "정부는": "政府 + 는",
+     "탄소": "碳素",
+     "배출을": "排出 + 을",
+     "줄이기": "减少 + 기",
+     "위해": "为了",
+     "즉시": "即时",
+     "조치를": "措施 + 를",
+     "취해야": "采取 + 해야",
+     "한다": "做"
+    },
+    "gram": [
+     {
+      "t": "immediately 作连词",
+      "d": "Immediately/As soon as + 从句 = 一……就（英式）。",
+      "ex": [
+       {
+        "en": "Immediately he arrived, he started work.",
+        "zh": "他一到就开始工作。",
+        "ko": "그는 도착하자마자 일을 시작했다."
+       },
+       {
+        "en": "Call me immediately after the meeting.",
+        "zh": "会一结束马上给我打电话。",
+        "ko": "회의 끝나자마자 전화해."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "eoya_hada",
+     "handa",
+     "nominal"
+    ]
+   },
+   {
+    "en": "Come here immediately!",
+    "src": "",
+    "zh": "马上过来！",
+    "ko": "당장 이리 와!",
+    "g": {
+     "come": "v. 来 | 와",
+     "here": "adv. 这里 | 이리",
+     "immediately": "adv. 马上 | 당장"
+    },
+    "kg": {
+     "당장": "当场",
+     "이리": "这边",
+     "와": "来"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "immediately after",
+    "zh": "紧接在……之后",
+    "ko": "~직후에"
+   }
+  ]
+ },
+ {
+  "w": "instant",
+  "ipa": "/ˈɪnstənt/",
+  "pos": "adj./n.",
+  "zh": "立即的；速食的；瞬间；刹那",
+  "ko": "즉각적인；인스턴트의；순간；찰나",
+  "kor": "sungan",
+  "mn": {
+   "r": "拉丁语 instare“迫近”",
+   "d": "instant noodles 方便面；instant coffee 速溶咖啡；an instant success 立即成功；for an instant 片刻；the instant (that) 一……就；instantly 立即。",
+   "fam": [
+    "immediate 立即的",
+    "moment 片刻",
+    "gradual 逐渐的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Social media allows people to share information with instant feedback.",
+    "src": "雅思风格",
+    "zh": "社交媒体让人们分享信息并获得即时反馈。",
+    "ko": "소셜 미디어는 사람들이 정보를 공유하고 즉각적인 반응을 얻게 해 준다.",
+    "g": {
+     "social": "adj. 社交的 | 소셜",
+     "media": "n. 媒体 | 미디어는",
+     "allows": "v. 允许 | 해 준다",
+     "people": "n. 人们 | 사람들이",
+     "share": "v. 分享 | 공유하고",
+     "information": "n. 信息 | 정보를",
+     "instant": "adj. 即时的 | 즉각적인",
+     "feedback": "n. 反馈 | 반응을 얻게"
+    },
+    "kg": {
+     "소셜": "社交",
+     "미디어는": "媒体 + 는",
+     "사람들이": "人们 + 이",
+     "정보를": "情报 + 를",
+     "공유하고": "共有 + 하고",
+     "즉각적인": "即刻的",
+     "반응을": "反应 + 을",
+     "얻게": "得到 + 게",
+     "해": "做",
+     "준다": "给"
+    },
+    "gram": [
+     {
+      "t": "the instant (that)",
+      "d": "the instant/moment (that) + 从句 = 一……就。",
+      "ex": [
+       {
+        "en": "The instant I saw her, I recognised her.",
+        "zh": "我一看见她就认出来了。",
+        "ko": "그녀를 보는 순간 알아봤다."
+       },
+       {
+        "en": "For an instant, nobody spoke.",
+        "zh": "片刻间无人说话。",
+        "ko": "잠시 아무도 말하지 않았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "eo_juda",
+     "go",
+     "handa"
+    ]
+   },
+   {
+    "en": "I'll have instant noodles.",
+    "src": "",
+    "zh": "我吃方便面吧。",
+    "ko": "라면 먹을래.",
+    "g": {
+     "have": "v. 吃 | 먹을래",
+     "instant": "adj. 速食的 | ~",
+     "noodles": "n. 面条（复数）| 라면"
+    },
+    "kg": {
+     "라면": "方便面",
+     "먹을래": "要吃"
+    },
+    "gram": [],
+    "kgr": [
+     "lae",
+     "myeon"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "instant noodles",
+    "zh": "方便面",
+    "ko": "라면"
+   },
+   {
+    "en": "instant feedback",
+    "zh": "即时反馈",
+    "ko": "즉각적인 반응"
+   }
+  ]
+ },
+ {
+  "w": "moment",
+  "ipa": "/ˈməʊmənt/",
+  "pos": "n.",
+  "zh": "片刻；瞬间；时刻；时机",
+  "ko": "잠깐；순간；시점；때",
+  "kor": "jamkkan",
+  "mn": {
+   "r": "拉丁语 momentum“运动、瞬间”",
+   "d": "at the moment 此刻；for the moment 暂时；in a moment 马上；the moment (that) 一……就；momentary 短暂的；momentous 重大的。",
+   "fam": [
+    "instant 瞬间",
+    "second 秒",
+    "age 很久"
+   ]
+  },
+  "ex": [
+   {
+    "en": "I'm afraid the manager is busy at the moment; could you call back later?",
+    "src": "雅思风格",
+    "zh": "恐怕经理此刻很忙，您能稍后再打来吗？",
+    "ko": "죄송하지만 지금 매니저가 바쁩니다. 나중에 다시 전화해 주시겠어요?",
+    "g": {
+     "afraid": "adj. 恐怕 | 죄송하지만",
+     "manager": "n. 经理 | 매니저가",
+     "busy": "adj. 忙的 | 바쁩니다",
+     "moment": "n. 此刻（at the moment）| 지금",
+     "could": "aux. 能 | 주시겠어요",
+     "call": "v. 打电话 | 전화해",
+     "back": "adv. 回 | 다시",
+     "later": "adv. 稍后 | 나중에"
+    },
+    "kg": {
+     "죄송하지만": "抱歉但",
+     "지금": "现在",
+     "매니저가": "经理 + 가",
+     "바쁩니다": "忙",
+     "나중에": "以后",
+     "다시": "再",
+     "전화해": "打电话",
+     "주시겠어요?": "可以吗（敬）"
+    },
+    "gram": [
+     {
+      "t": "moment 短语",
+      "d": "at the moment 此刻；in a moment 马上；for the moment 暂时。",
+      "ex": [
+       {
+        "en": "I'll be with you in a moment.",
+        "zh": "我马上就来。",
+        "ko": "곧 갈게요."
+       },
+       {
+        "en": "That was the best moment of my life.",
+        "zh": "那是我一生中最美好的时刻。",
+        "ko": "그때가 내 인생 최고의 순간이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "jung",
+     "jiman",
+     "hamnida"
+    ]
+   },
+   {
+    "en": "Wait a moment, please.",
+    "src": "",
+    "zh": "请稍等。",
+    "ko": "잠깐만 기다려 주세요.",
+    "g": {
+     "wait": "v. 等 | 기다려",
+     "moment": "n. 片刻 | 잠깐만",
+     "please": "adv. 请 | 주세요"
+    },
+    "kg": {
+     "잠깐만": "一会儿",
+     "기다려": "等",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "at the moment",
+    "zh": "此刻",
+    "ko": "지금"
+   },
+   {
+    "en": "in a moment",
+    "zh": "马上",
+    "ko": "곧"
+   }
+  ]
+ },
+ {
+  "w": "minute",
+  "ipa": "/ˈmɪnɪt/ /maɪˈnjuːt/",
+  "pos": "n./adj.",
+  "zh": "分钟；片刻；会议记录；微小的；详细的",
+  "ko": "분；잠깐；회의록；아주 작은；상세한",
+  "kor": "bun",
+  "mn": {
+   "r": "拉丁语 minutus“细小的”",
+   "d": "名 /ˈmɪnɪt/ 分钟、片刻；the minutes 会议记录；形 /maɪˈnjuːt/ 微小的、细致的：minute details 细节。the last minute 最后一刻。",
+   "fam": [
+    "moment 片刻",
+    "tiny 微小的",
+    "huge 巨大的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The scientist examined the minute particles under a powerful microscope.",
+    "src": "雅思风格",
+    "zh": "科学家在高倍显微镜下检查这些微小颗粒。",
+    "ko": "과학자는 강력한 현미경으로 미세한 입자를 관찰했다.",
+    "g": {
+     "scientist": "n. 科学家 | 과학자는",
+     "examined": "v. 检查（过去式）| 관찰했다",
+     "minute": "adj. 微小的 | 미세한",
+     "particles": "n. 颗粒（复数）| 입자를",
+     "under": "prep. 在……下 | ~으로",
+     "powerful": "adj. 强大的 | 강력한",
+     "microscope": "n. 显微镜 | 현미경으로"
+    },
+    "kg": {
+     "과학자는": "科学者 + 는",
+     "강력한": "强力的",
+     "현미경으로": "显微镜 + 으로",
+     "미세한": "微细的",
+     "입자를": "粒子 + 를",
+     "관찰했다": "观察 + 했다"
+    },
+    "gram": [
+     {
+      "t": "minute 两读两义",
+      "d": "/ˈmɪnɪt/ 分钟；/maɪˈnjuːt/ 微小的。at the last minute 在最后一刻。",
+      "ex": [
+       {
+        "en": "He always does things at the last minute.",
+        "zh": "他总是拖到最后一刻做事。",
+        "ko": "그는 항상 마지막 순간에 일을 한다."
+       },
+       {
+        "en": "She took the minutes of the meeting.",
+        "zh": "她做了会议记录。",
+        "ko": "그녀가 회의록을 작성했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Give me five minutes.",
+    "src": "",
+    "zh": "给我五分钟。",
+    "ko": "5분만 줘.",
+    "g": {
+     "give": "v. 给 | 줘",
+     "five": "num. 五 | 5",
+     "minutes": "n. 分钟（复数）| 분만"
+    },
+    "kg": {
+     "5분만": "仅5分钟",
+     "줘": "给"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "at the last minute",
+    "zh": "最后一刻",
+    "ko": "마지막 순간에"
+   },
+   {
+    "en": "minute details",
+    "zh": "细节",
+    "ko": "세부 사항"
+   }
+  ]
+ },
+ {
+  "w": "prior",
+  "ipa": "/ˈpraɪə(r)/",
+  "pos": "adj.",
+  "zh": "先前的；优先的；（prior to）在……之前",
+  "ko": "이전의；우선하는；~에 앞서",
+  "kor": "ijeon",
+  "mn": {
+   "r": "拉丁语 prior“更前的”",
+   "d": "prior to = before（正式）；prior knowledge 预备知识；prior experience 先前经验；priority 优先事项；prioritise 优先处理。",
+   "fam": [
+    "previous 以前的",
+    "earlier 更早的",
+    "subsequent 随后的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "No prior experience is required for this position, as full training will be provided.",
+    "src": "雅思风格",
+    "zh": "该职位不需要先前经验，因为会提供全面培训。",
+    "ko": "전면적인 교육이 제공되므로 이 직책에는 이전 경력이 필요하지 않다.",
+    "g": {
+     "prior": "adj. 先前的 | 이전",
+     "experience": "n. 经验 | 경력이",
+     "required": "v. 需要（过去分词）| 필요하지 않다",
+     "position": "n. 职位 | 직책에는",
+     "full": "adj. 全面的 | 전면적인",
+     "training": "n. 培训 | 교육이",
+     "provided": "v. 提供（过去分词）| 제공되므로"
+    },
+    "kg": {
+     "전면적인": "全面的",
+     "교육이": "教育 + 이",
+     "제공되므로": "提供 + 되므로",
+     "이": "这",
+     "직책에는": "职责 + 에는",
+     "이전": "以前",
+     "경력이": "经历 + 이",
+     "필요하지": "必要 + 하지",
+     "않다": "不"
+    },
+    "gram": [
+     {
+      "t": "prior to",
+      "d": "prior to + n./doing = before（正式写作）。",
+      "ex": [
+       {
+        "en": "Please arrive 30 minutes prior to departure.",
+        "zh": "请在出发前30分钟到达。",
+        "ko": "출발 30분 전에 도착하세요."
+       },
+       {
+        "en": "Safety is our top priority.",
+        "zh": "安全是我们的首要任务。",
+        "ko": "안전이 우리의 최우선 과제다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "nikka",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I have a prior engagement.",
+    "src": "",
+    "zh": "我已经有约了。",
+    "ko": "선약이 있어요.",
+    "g": {
+     "have": "v. 有 | 있어요",
+     "prior": "adj. 先前的 | 선",
+     "engagement": "n. 约会 | 약이"
+    },
+    "kg": {
+     "선약이": "先约 + 이",
+     "있어요": "有"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prior to",
+    "zh": "在……之前",
+    "ko": "~에 앞서"
+   },
+   {
+    "en": "prior experience",
+    "zh": "先前经验",
+    "ko": "이전 경력"
+   }
+  ]
+ },
+ {
+  "w": "former",
+  "ipa": "/ˈfɔːmə(r)/",
+  "pos": "adj./n.",
+  "zh": "以前的；前任的；（两者中）前者",
+  "ko": "이전의；전임의；전자",
+  "kor": "jeonim",
+  "mn": {
+   "r": "fore 前 + -mer（比较级）",
+   "d": "former president 前总统；in former times 从前；the former ... the latter ... 前者……后者……；formerly 以前。",
+   "fam": [
+    "previous 以前的",
+    "ex- 前任",
+    "latter 后者"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Of the two options, the former is cheaper, but the latter is more reliable.",
+    "src": "雅思风格",
+    "zh": "两个选项中，前者更便宜，但后者更可靠。",
+    "ko": "두 가지 선택지 중 전자가 더 저렴하지만 후자가 더 믿을 만하다.",
+    "g": {
+     "two": "num. 两 | 두",
+     "options": "n. 选项（复数）| 선택지",
+     "former": "n. 前者 | 전자가",
+     "cheaper": "adj. 更便宜的 | 더 저렴하지만",
+     "latter": "n. 后者 | 후자가",
+     "more": "adv. 更 | 더",
+     "reliable": "adj. 可靠的 | 믿을 만하다"
+    },
+    "kg": {
+     "두": "两",
+     "가지": "种",
+     "선택지": "选择项",
+     "중": "中",
+     "전자가": "前者 + 가",
+     "더": "更",
+     "저렴하지만": "低廉但",
+     "후자가": "后者 + 가",
+     "믿을": "可信的",
+     "만하다": "值得"
+    },
+    "gram": [
+     {
+      "t": "the former / the latter",
+      "d": "the former 前者；the latter 后者（雅思写作避免重复）。",
+      "ex": [
+       {
+        "en": "He is a former Olympic champion.",
+        "zh": "他是前奥运冠军。",
+        "ko": "그는 전 올림픽 챔피언이다."
+       },
+       {
+        "en": "The building was formerly a school.",
+        "zh": "这栋楼以前是所学校。",
+        "ko": "그 건물은 예전에 학교였다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "manhada",
+     "jiman",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "She's my former boss.",
+    "src": "",
+    "zh": "她是我以前的老板。",
+    "ko": "그녀는 내 전 상사다.",
+    "g": {
+     "former": "adj. 以前的 | 전",
+     "boss": "n. 老板 | 상사다",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "그녀는": "她 + 는",
+     "내": "我的",
+     "전": "前",
+     "상사다": "上司 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the former",
+    "zh": "前者",
+    "ko": "전자"
+   },
+   {
+    "en": "former president",
+    "zh": "前总统",
+    "ko": "전 대통령"
+   }
+  ]
+ },
+ {
+  "w": "preceding",
+  "ipa": "/prɪˈsiːdɪŋ/",
+  "pos": "adj.",
+  "zh": "在前的；前面的；前述的",
+  "ko": "앞선；이전의；앞서 말한",
+  "kor": "apseon",
+  "mn": {
+   "r": "pre 前 + cede 走 + -ing",
+   "d": "the preceding year 前一年；the preceding chapter 上一章；precede 在……之前；following 下面的。",
+   "fam": [
+    "previous 以前的",
+    "prior 先前的",
+    "following 随后的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Sales rose by ten percent compared with the preceding year.",
+    "src": "雅思风格",
+    "zh": "与前一年相比，销售额增长了百分之十。",
+    "ko": "전년도에 비해 매출이 10퍼센트 증가했다.",
+    "g": {
+     "sales": "n. 销售额 | 매출이",
+     "rose": "v. 增长（rise 过去式）| 증가했다",
+     "ten": "num. 十 | 10",
+     "percent": "n. 百分之 | 퍼센트",
+     "compared": "v. 比较（过去分词）| 비해",
+     "preceding": "adj. 前面的 | 전",
+     "year": "n. 年 | 년도에"
+    },
+    "kg": {
+     "전년도에": "前年度 + 에",
+     "비해": "比较",
+     "매출이": "卖出 + 이",
+     "10퍼센트": "10%",
+     "증가했다": "增加 + 했다"
+    },
+    "gram": [
+     {
+      "t": "precede",
+      "d": "precede vt. 在……之前（无需介词）：A preceded B。",
+      "ex": [
+       {
+        "en": "Lightning precedes thunder.",
+        "zh": "闪电先于雷声。",
+        "ko": "번개가 천둥보다 먼저 온다."
+       },
+       {
+        "en": "See the preceding page.",
+        "zh": "见前一页。",
+        "ko": "앞 페이지를 보라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Read the preceding chapter.",
+    "src": "",
+    "zh": "读一下前一章。",
+    "ko": "앞 장을 읽어라.",
+    "g": {
+     "read": "v. 读 | 읽어라",
+     "preceding": "adj. 前面的 | 앞",
+     "chapter": "n. 章 | 장을"
+    },
+    "kg": {
+     "앞": "前",
+     "장을": "章 + 을",
+     "읽어라": "读吧"
+    },
+    "gram": [],
+    "kgr": [
+     "ga_ra",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "the preceding year",
+    "zh": "前一年",
+    "ko": "전년도"
+   }
+  ]
+ },
+ {
+  "w": "precedent",
+  "ipa": "/ˈpresɪdənt/",
+  "pos": "n.",
+  "zh": "先例；判例；惯例",
+  "ko": "선례；판례；관례",
+  "kor": "seollye",
+  "mn": {
+   "r": "pre 前 + cede 走 + -ent（走在前面的事）",
+   "d": "set a precedent 开先例；without precedent 史无前例；unprecedented 前所未有的（写作高频）。",
+   "fam": [
+    "example 先例",
+    "model 范例",
+    "novelty 新奇事物"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The court's decision could set a precedent for similar cases in the future.",
+    "src": "雅思风格",
+    "zh": "法院的判决可能为将来类似案件开创先例。",
+    "ko": "법원의 판결은 앞으로 유사한 사건에 선례가 될 수 있다.",
+    "g": {
+     "court's": "n. 法院的 | 법원의",
+     "decision": "n. 判决 | 판결은",
+     "could": "aux. 可能 | 수 있다",
+     "set": "v. 设立 | 될",
+     "precedent": "n. 先例 | 선례가",
+     "similar": "adj. 类似的 | 유사한",
+     "cases": "n. 案件（复数）| 사건에",
+     "future": "n. 将来 | 앞으로"
+    },
+    "kg": {
+     "법원의": "法院 + 의",
+     "판결은": "判决 + 은",
+     "앞으로": "今后",
+     "유사한": "类似的",
+     "사건에": "事件 + 에",
+     "선례가": "先例 + 가",
+     "될": "成为的",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "unprecedented",
+      "d": "unprecedented = 前所未有的（写作高频替换 never seen before）。",
+      "ex": [
+       {
+        "en": "The country faces an unprecedented crisis.",
+        "zh": "国家面临前所未有的危机。",
+        "ko": "그 나라는 전례 없는 위기에 직면했다."
+       },
+       {
+        "en": "There is no precedent for this.",
+        "zh": "这没有先例。",
+        "ko": "이것은 선례가 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "It sets a bad precedent.",
+    "src": "",
+    "zh": "这开了个坏先例。",
+    "ko": "나쁜 선례를 남긴다.",
+    "g": {
+     "sets": "v. 开创 | 남긴다",
+     "bad": "adj. 坏的 | 나쁜",
+     "precedent": "n. 先例 | 선례를"
+    },
+    "kg": {
+     "나쁜": "坏的",
+     "선례를": "先例 + 를",
+     "남긴다": "留下"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "set a precedent",
+    "zh": "开先例",
+    "ko": "선례를 남기다"
+   },
+   {
+    "en": "without precedent",
+    "zh": "史无前例",
+    "ko": "전례 없이"
+   }
+  ]
+ },
+ {
+  "w": "foremost",
+  "ipa": "/ˈfɔːməʊst/",
+  "pos": "adj./adv.",
+  "zh": "最重要的；最著名的；首先",
+  "ko": "가장 중요한；일류의；맨 먼저",
+  "kor": "gajang",
+  "mn": {
+   "r": "fore 前 + most 最",
+   "d": "first and foremost 首先、最重要的是；the foremost expert 最顶尖的专家；leading 一流的。",
+   "fam": [
+    "leading 主要的",
+    "chief 首要的",
+    "minor 次要的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "First and foremost, a good teacher must be patient with students.",
+    "src": "雅思风格",
+    "zh": "首先，一位好老师必须对学生有耐心。",
+    "ko": "무엇보다도 좋은 교사는 학생들에게 인내심이 있어야 한다.",
+    "g": {
+     "first": "adv. 首先 | 무엇보다도",
+     "foremost": "adv. 最重要地 | 무엇보다도",
+     "good": "adj. 好的 | 좋은",
+     "teacher": "n. 老师 | 교사는",
+     "must": "aux. 必须 | 있어야 한다",
+     "patient": "adj. 有耐心的 | 인내심이",
+     "students": "n. 学生（复数）| 학생들에게"
+    },
+    "kg": {
+     "무엇보다도": "比什么都",
+     "좋은": "好的",
+     "교사는": "教师 + 는",
+     "학생들에게": "学生们 + 에게",
+     "인내심이": "忍耐心 + 이",
+     "있어야": "要有",
+     "한다": "做"
+    },
+    "gram": [
+     {
+      "t": "first and foremost",
+      "d": "first and foremost = 首先、最重要的是（强调第一点）。",
+      "ex": [
+       {
+        "en": "She is one of the world's foremost scientists.",
+        "zh": "她是世界顶尖的科学家之一。",
+        "ko": "그녀는 세계 최고의 과학자 중 한 명이다."
+       },
+       {
+        "en": "Safety comes first and foremost.",
+        "zh": "安全永远是第一位的。",
+        "ko": "안전이 무엇보다 우선이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He is a foremost expert.",
+    "src": "",
+    "zh": "他是顶尖专家。",
+    "ko": "그는 일류 전문가다.",
+    "g": {
+     "foremost": "adj. 最著名的 | 일류",
+     "expert": "n. 专家 | 전문가다"
+    },
+    "kg": {
+     "그는": "他 + 는",
+     "일류": "一流",
+     "전문가다": "专家 + 다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "first and foremost",
+    "zh": "首先",
+    "ko": "무엇보다도"
+   }
+  ]
+ },
+ {
+  "w": "opening",
+  "ipa": "/ˈəʊpnɪŋ/",
+  "pos": "n./adj.",
+  "zh": "开幕；开始；空缺；孔；开幕的；开头的",
+  "ko": "개막；시작；빈자리；구멍；개막의；첫",
+  "kor": "gaemak",
+  "mn": {
+   "r": "open + -ing",
+   "d": "opening ceremony 开幕式；opening hours 营业时间；job opening 职位空缺；opening remarks 开场白。",
+   "fam": [
+    "beginning 开端",
+    "vacancy 空缺",
+    "closing 结束"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Millions of people watched the opening ceremony of the Olympic Games.",
+    "src": "雅思风格",
+    "zh": "数百万人观看了奥运会开幕式。",
+    "ko": "수백만 명이 올림픽 개막식을 시청했다.",
+    "g": {
+     "millions": "n. 数百万 | 수백만",
+     "people": "n. 人 | 명이",
+     "watched": "v. 观看（过去式）| 시청했다",
+     "opening": "adj. 开幕的 | 개막",
+     "ceremony": "n. 仪式 | 식을",
+     "olympic": "adj. 奥林匹克的 | 올림픽",
+     "games": "n. 运动会 | 올림픽"
+    },
+    "kg": {
+     "수백만": "数百万",
+     "명이": "名 + 이",
+     "올림픽": "奥运",
+     "개막식을": "开幕式 + 을",
+     "시청했다": "视听 + 했다"
+    },
+    "gram": [
+     {
+      "t": "opening 常见搭配",
+      "d": "opening hours 营业时间；a job opening 职位空缺。",
+      "ex": [
+       {
+        "en": "What are the opening hours?",
+        "zh": "营业时间是几点？",
+        "ko": "영업시간이 어떻게 돼요?"
+       },
+       {
+        "en": "There are no openings at the moment.",
+        "zh": "目前没有空缺职位。",
+        "ko": "현재 빈자리가 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "The opening was great.",
+    "src": "",
+    "zh": "开头很棒。",
+    "ko": "시작이 좋았다.",
+    "g": {
+     "opening": "n. 开头 | 시작이",
+     "great": "adj. 很棒的 | 좋았다"
+    },
+    "kg": {
+     "시작이": "开始 + 이",
+     "좋았다": "好了"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "opening ceremony",
+    "zh": "开幕式",
+    "ko": "개막식"
+   },
+   {
+    "en": "opening hours",
+    "zh": "营业时间",
+    "ko": "영업시간"
+   }
+  ]
+ },
+ {
+  "w": "initially",
+  "ipa": "/ɪˈnɪʃəli/",
+  "pos": "adv.",
+  "zh": "最初；起初；开始",
+  "ko": "처음에；초기에；애초에",
+  "kor": "cheoeume",
+  "mn": {
+   "r": "initial 最初的 + -ly",
+   "d": "initial 最初的、首字母；initiate 发起；initiative 主动性、倡议。initially = at first（写作替换）。",
+   "fam": [
+    "at first 起初",
+    "originally 最初",
+    "finally 最后"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Initially, the project was expected to cost one million pounds.",
+    "src": "雅思风格",
+    "zh": "起初该项目预计花费一百万英镑。",
+    "ko": "처음에는 그 사업에 100만 파운드가 들 것으로 예상되었다.",
+    "g": {
+     "initially": "adv. 起初 | 처음에는",
+     "project": "n. 项目 | 사업에",
+     "expected": "v. 预计（过去分词）| 예상되었다",
+     "cost": "v. 花费 | 들",
+     "one": "num. 一 | 100만",
+     "million": "num. 百万 | 100만",
+     "pounds": "n. 英镑（复数）| 파운드가"
+    },
+    "kg": {
+     "처음에는": "起初",
+     "그": "那个",
+     "사업에": "事业 + 에",
+     "100만": "100万",
+     "파운드가": "英镑 + 가",
+     "들": "花费的",
+     "것으로": "将 + 으로",
+     "예상되었다": "预想 + 되었다"
+    },
+    "gram": [
+     {
+      "t": "initially 图表/写作",
+      "d": "Initially ... but later ... 起初……后来……（描述变化）。",
+      "ex": [
+       {
+        "en": "Initially sales were low, but they later increased.",
+        "zh": "起初销量低，后来增加了。",
+        "ko": "처음에는 판매가 저조했지만 나중에 늘었다."
+       },
+       {
+        "en": "Her initial reaction was surprise.",
+        "zh": "她最初的反应是吃惊。",
+        "ko": "그녀의 첫 반응은 놀람이었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "I initially said no.",
+    "src": "",
+    "zh": "我起初拒绝了。",
+    "ko": "처음엔 거절했다.",
+    "g": {
+     "initially": "adv. 起初 | 처음엔",
+     "said": "v. 说（过去式）| 거절했다"
+    },
+    "kg": {
+     "처음엔": "起初",
+     "거절했다": "拒绝 + 했다"
+    },
+    "gram": [],
+    "kgr": [
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "initially planned",
+    "zh": "原计划",
+    "ko": "처음 계획된"
+   }
+  ]
+ },
+ {
+  "w": "intermediate",
+  "ipa": "/ˌɪntəˈmiːdiət/",
+  "pos": "adj./n.",
+  "zh": "中级的；中间的；中级学生；中间物",
+  "ko": "중급의；중간의；중급자；중간물",
+  "kor": "junggeup",
+  "mn": {
+   "r": "inter 在……之间 + medi 中间 + -ate",
+   "d": "intermediate level 中级水平；an intermediate stage 中间阶段；beginner 初学者；advanced 高级的。",
+   "fam": [
+    "middle 中间的",
+    "average 中等的",
+    "advanced 高级的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The course is designed for students at an intermediate level of English.",
+    "src": "雅思风格",
+    "zh": "这门课程是为英语中级水平的学生设计的。",
+    "ko": "그 강좌는 중급 수준의 영어 학습자를 위해 만들어졌다.",
+    "g": {
+     "course": "n. 课程 | 강좌는",
+     "designed": "v. 设计（过去分词）| 만들어졌다",
+     "students": "n. 学生（复数）| 학습자를",
+     "intermediate": "adj. 中级的 | 중급",
+     "level": "n. 水平 | 수준의",
+     "english": "n. 英语 | 영어"
+    },
+    "kg": {
+     "그": "那个",
+     "강좌는": "讲座 + 는",
+     "중급": "中级",
+     "수준의": "水准 + 의",
+     "영어": "英语",
+     "학습자를": "学习者 + 를",
+     "위해": "为了",
+     "만들어졌다": "被做成了"
+    },
+    "gram": [
+     {
+      "t": "be designed for",
+      "d": "be designed for sb/sth = 为……而设计；be designed to do 旨在做……",
+      "ex": [
+       {
+        "en": "This app is designed to help beginners.",
+        "zh": "这个应用旨在帮助初学者。",
+        "ko": "이 앱은 초보자를 돕기 위해 만들어졌다."
+       },
+       {
+        "en": "It's an intermediate stage.",
+        "zh": "这是中间阶段。",
+        "ko": "중간 단계다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "giwihae",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "My Korean is intermediate.",
+    "src": "",
+    "zh": "我的韩语是中级水平。",
+    "ko": "내 한국어는 중급이다.",
+    "g": {
+     "korean": "n. 韩语 | 한국어는",
+     "intermediate": "adj. 中级的 | 중급이다",
+     "my": "det. 我的 | 내"
+    },
+    "kg": {
+     "내": "我的",
+     "한국어는": "韩国语 + 는",
+     "중급이다": "中级 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_topic",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "intermediate level",
+    "zh": "中级水平",
+    "ko": "중급 수준"
+   }
+  ]
+ },
+ {
+  "w": "midst",
+  "ipa": "/mɪdst/",
+  "pos": "n.",
+  "zh": "中间；当中",
+  "ko": "한가운데；와중",
+  "kor": "wajung",
+  "mn": {
+   "r": "mid 中间 + -st",
+   "d": "in the midst of 在……之中（常指困难或忙碌时期）；in our midst 在我们当中。",
+   "fam": [
+    "middle 中间",
+    "centre 中心",
+    "edge 边缘"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The country was in the midst of an economic crisis when the election took place.",
+    "src": "雅思风格",
+    "zh": "选举举行时，该国正处于经济危机之中。",
+    "ko": "선거가 치러졌을 때 그 나라는 경제 위기의 한가운데 있었다.",
+    "g": {
+     "country": "n. 国家 | 나라는",
+     "midst": "n. 中间（in the midst of）| 한가운데",
+     "economic": "adj. 经济的 | 경제",
+     "crisis": "n. 危机 | 위기의",
+     "election": "n. 选举 | 선거가",
+     "took": "v. 发生（take place 过去式）| 치러졌을",
+     "place": "n. 地点（take place 发生）| 때"
+    },
+    "kg": {
+     "선거가": "选举 + 가",
+     "치러졌을": "举行了的",
+     "때": "时候",
+     "그": "那个",
+     "나라는": "国家 + 는",
+     "경제": "经济",
+     "위기의": "危机 + 의",
+     "한가운데": "正中间",
+     "있었다": "在了"
+    },
+    "gram": [
+     {
+      "t": "in the midst of",
+      "d": "in the midst of + n./doing = 正在……之中。",
+      "ex": [
+       {
+        "en": "We were in the midst of moving house.",
+        "zh": "我们正在搬家。",
+        "ko": "우리는 한창 이사 중이었다."
+       },
+       {
+        "en": "The meeting will take place in Seoul.",
+        "zh": "会议将在首尔举行。",
+        "ko": "그 회의는 서울에서 열린다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "neunde",
+     "daneun",
+     "past"
+    ]
+   },
+   {
+    "en": "In the midst of chaos.",
+    "src": "",
+    "zh": "在一片混乱之中。",
+    "ko": "혼란의 와중에.",
+    "g": {
+     "midst": "n. 中间 | 와중에",
+     "chaos": "n. 混乱 | 혼란의"
+    },
+    "kg": {
+     "혼란의": "混乱 + 의",
+     "와중에": "涡中 + 에"
+    },
+    "gram": [],
+    "kgr": [
+     "p_e",
+     "p_ui"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in the midst of",
+    "zh": "在……之中",
+    "ko": "~의 한가운데"
+   }
+  ]
+ },
+ {
+  "w": "meantime",
+  "ipa": "/ˈmiːntaɪm/",
+  "pos": "n./adv.",
+  "zh": "其间；同时；与此同时",
+  "ko": "그동안；그 사이；한편",
+  "kor": "geudongan",
+  "mn": {
+   "r": "mean 中间 + time",
+   "d": "in the meantime 在此期间；for the meantime 暂时。常与 meanwhile 互换。",
+   "fam": [
+    "meanwhile 同时",
+    "interim 过渡期",
+    "afterwards 之后"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The new library will open next year; in the meantime, students can use the old one.",
+    "src": "雅思风格",
+    "zh": "新图书馆明年开放，在此期间学生可以使用旧馆。",
+    "ko": "새 도서관은 내년에 문을 연다. 그동안 학생들은 기존 도서관을 이용할 수 있다.",
+    "g": {
+     "new": "adj. 新的 | 새",
+     "library": "n. 图书馆 | 도서관은",
+     "open": "v. 开放 | 문을 연다",
+     "next": "adj. 下一个 | 내년에",
+     "year": "n. 年 | 내년에",
+     "meantime": "n. 其间（in the meantime）| 그동안",
+     "students": "n. 学生（复数）| 학생들은",
+     "use": "v. 使用 | 이용할",
+     "old": "adj. 旧的 | 기존",
+     "one": "pron. 那个 | 도서관을",
+     "can": "aux. 可以 | 수 있다"
+    },
+    "kg": {
+     "새": "新",
+     "도서관은": "图书馆 + 은",
+     "내년에": "明年 + 에",
+     "문을": "门 + 을",
+     "연다.": "开",
+     "그동안": "这期间",
+     "학생들은": "学生们 + 은",
+     "기존": "既存",
+     "도서관을": "图书馆 + 을",
+     "이용할": "利用 + ㄹ",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "in the meantime",
+      "d": "in the meantime = 在此期间（两个事件之间的时段）。",
+      "ex": [
+       {
+        "en": "The doctor will see you soon. In the meantime, please fill in this form.",
+        "zh": "医生很快会见你，这期间请填表。",
+        "ko": "곧 진료해 드릴게요. 그동안 이 양식을 작성해 주세요."
+       },
+       {
+        "en": "I'll wait in the meantime.",
+        "zh": "这期间我会等着。",
+        "ko": "그동안 기다릴게."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "dongan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "In the meantime, relax.",
+    "src": "",
+    "zh": "这段时间放松一下。",
+    "ko": "그동안 쉬어.",
+    "g": {
+     "meantime": "n. 其间 | 그동안",
+     "relax": "v. 放松 | 쉬어"
+    },
+    "kg": {
+     "그동안": "这期间",
+     "쉬어": "休息"
+    },
+    "gram": [],
+    "kgr": [
+     "dongan"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in the meantime",
+    "zh": "在此期间",
+    "ko": "그동안"
+   }
+  ]
+ },
+ {
+  "w": "meanwhile",
+  "ipa": "/ˈmiːnwaɪl/",
+  "pos": "adv.",
+  "zh": "与此同时；在此期间；（对比）而",
+  "ko": "그동안에；한편；반면에",
+  "kor": "hanpyeon",
+  "mn": {
+   "r": "mean 中间 + while 一段时间",
+   "d": "Meanwhile, ... 与此同时（写作中表并列对比）。图表作文：Meanwhile, the figure for B fell. 与此同时，B 的数据下降了。",
+   "fam": [
+    "simultaneously 同时",
+    "in the meantime 其间",
+    "later 后来"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The number of cars increased sharply; meanwhile, the use of buses declined.",
+    "src": "雅思风格",
+    "zh": "汽车数量急剧增加，与此同时公交车的使用减少了。",
+    "ko": "자동차 수는 급격히 늘었다. 한편 버스 이용은 감소했다.",
+    "g": {
+     "number": "n. 数量 | 수는",
+     "cars": "n. 汽车（复数）| 자동차",
+     "increased": "v. 增加（过去式）| 늘었다",
+     "sharply": "adv. 急剧地 | 급격히",
+     "meanwhile": "adv. 与此同时 | 한편",
+     "use": "n. 使用 | 이용은",
+     "buses": "n. 公交车（复数）| 버스",
+     "declined": "v. 减少（过去式）| 감소했다"
+    },
+    "kg": {
+     "자동차": "自动车",
+     "수는": "数 + 는",
+     "급격히": "急剧地",
+     "늘었다.": "增加了",
+     "한편": "一方面",
+     "버스": "公交",
+     "이용은": "利用 + 은",
+     "감소했다": "减少 + 했다"
+    },
+    "gram": [
+     {
+      "t": "meanwhile 图表对比",
+      "d": "Meanwhile = 与此同时/而（连接两个对比趋势）。",
+      "ex": [
+       {
+        "en": "Meanwhile, the figure for Japan remained stable.",
+        "zh": "与此同时，日本的数据保持稳定。",
+        "ko": "한편 일본의 수치는 안정적이었다."
+       },
+       {
+        "en": "I cooked; meanwhile, she set the table.",
+        "zh": "我做饭，她同时摆好了桌子。",
+        "ko": "나는 요리했고 그동안 그녀는 상을 차렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Meanwhile, I'll wait.",
+    "src": "",
+    "zh": "这期间我等着。",
+    "ko": "그동안 기다릴게.",
+    "g": {
+     "meanwhile": "adv. 在此期间 | 그동안",
+     "wait": "v. 等 | 기다릴게"
+    },
+    "kg": {
+     "그동안": "这期间",
+     "기다릴게": "会等"
+    },
+    "gram": [],
+    "kgr": [
+     "dongan"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "meanwhile",
+    "zh": "与此同时",
+    "ko": "한편"
+   }
+  ]
+ },
+ {
+  "w": "simultaneous",
+  "ipa": "/ˌsɪmlˈteɪniəs/",
+  "pos": "adj.",
+  "zh": "同时的；同时发生的",
+  "ko": "동시의；동시에 일어나는",
+  "kor": "dongsi",
+  "mn": {
+   "r": "拉丁语 simul“同时”（similar 同源）",
+   "d": "simultaneous interpretation 同声传译；simultaneously 同时地；at the same time 同时。",
+   "fam": [
+    "concurrent 同时发生的",
+    "synchronous 同步的",
+    "consecutive 连续的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "The conference provides simultaneous interpretation in five languages.",
+    "src": "雅思风格",
+    "zh": "会议提供五种语言的同声传译。",
+    "ko": "그 회의는 5개 언어로 동시통역을 제공한다.",
+    "g": {
+     "conference": "n. 会议 | 회의는",
+     "provides": "v. 提供 | 제공한다",
+     "simultaneous": "adj. 同时的 | 동시",
+     "interpretation": "n. 口译 | 통역을",
+     "five": "num. 五 | 5개",
+     "languages": "n. 语言（复数）| 언어로"
+    },
+    "kg": {
+     "그": "那个",
+     "회의는": "会议 + 는",
+     "5개": "5个",
+     "언어로": "言语 + 로",
+     "동시통역을": "同时通译 + 을",
+     "제공한다": "提供 + 한다"
+    },
+    "gram": [
+     {
+      "t": "simultaneously",
+      "d": "simultaneously = at the same time（写作替换）。",
+      "ex": [
+       {
+        "en": "The two events happened simultaneously.",
+        "zh": "两件事同时发生。",
+        "ko": "두 사건이 동시에 일어났다."
+       },
+       {
+        "en": "You can't do both simultaneously.",
+        "zh": "你不能同时做两件事。",
+        "ko": "두 가지를 동시에 할 수는 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "There were simultaneous explosions.",
+    "src": "",
+    "zh": "发生了同时爆炸。",
+    "ko": "동시 폭발이 있었다.",
+    "g": {
+     "simultaneous": "adj. 同时的 | 동시",
+     "explosions": "n. 爆炸（复数）| 폭발이"
+    },
+    "kg": {
+     "동시": "同时",
+     "폭발이": "爆发 + 이",
+     "있었다": "有过"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "simultaneous interpretation",
+    "zh": "同声传译",
+    "ko": "동시통역"
+   }
+  ]
+ },
+ {
+  "w": "ongoing",
+  "ipa": "/ˈɒnɡəʊɪŋ/",
+  "pos": "adj.",
+  "zh": "进行中的；持续的；不断发展的",
+  "ko": "진행 중인；계속되는；발전 중인",
+  "kor": "jinhaeng",
+  "mn": {
+   "r": "on 继续 + going",
+   "d": "ongoing research 进行中的研究；an ongoing problem 持续存在的问题；ongoing negotiations 正在进行的谈判。",
+   "fam": [
+    "continuing 持续的",
+    "current 当前的",
+    "finished 已完成的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Climate change is an ongoing problem that requires global cooperation.",
+    "src": "雅思风格",
+    "zh": "气候变化是一个需要全球合作的持续性问题。",
+    "ko": "기후 변화는 국제적인 협력이 필요한 지속적인 문제다.",
+    "g": {
+     "climate": "n. 气候 | 기후",
+     "change": "n. 变化 | 변화는",
+     "ongoing": "adj. 持续的 | 지속적인",
+     "problem": "n. 问题 | 문제다",
+     "requires": "v. 需要 | 필요한",
+     "global": "adj. 全球的 | 국제적인",
+     "cooperation": "n. 合作 | 협력이"
+    },
+    "kg": {
+     "기후": "气候",
+     "변화는": "变化 + 는",
+     "국제적인": "国际的",
+     "협력이": "协力 + 이",
+     "필요한": "必要的",
+     "지속적인": "持续的",
+     "문제다": "问题 + 다"
+    },
+    "gram": [
+     {
+      "t": "ongoing 作前置定语",
+      "d": "ongoing 多用在名词前：an ongoing debate 持续的争论。",
+      "ex": [
+       {
+        "en": "There is an ongoing debate about AI.",
+        "zh": "关于人工智能的争论仍在继续。",
+        "ko": "인공지능에 대한 논쟁이 계속되고 있다."
+       },
+       {
+        "en": "The investigation is ongoing.",
+        "zh": "调查仍在进行。",
+        "ko": "조사는 진행 중이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Talks are ongoing.",
+    "src": "",
+    "zh": "谈判在进行中。",
+    "ko": "협상이 진행 중이다.",
+    "g": {
+     "talks": "n. 谈判（复数）| 협상이",
+     "ongoing": "adj. 进行中的 | 진행 중이다"
+    },
+    "kg": {
+     "협상이": "协商 + 이",
+     "진행": "进行",
+     "중이다": "中 + 이다"
+    },
+    "gram": [],
+    "kgr": [
+     "p_subj",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "ongoing research",
+    "zh": "进行中的研究",
+    "ko": "진행 중인 연구"
+   }
+  ]
+ },
+ {
+  "w": "everlasting",
+  "ipa": "/ˌevəˈlɑːstɪŋ/",
+  "pos": "adj.",
+  "zh": "永恒的；永久的；无休止的",
+  "ko": "영원한；영구적인；끝없는",
+  "kor": "yeongwon",
+  "mn": {
+   "r": "ever 永远 + lasting 持久的",
+   "d": "everlasting love 永恒的爱；everlasting peace 永久和平；last 持续；long-lasting 持久的。",
+   "fam": [
+    "eternal 永恒的",
+    "permanent 永久的",
+    "temporary 暂时的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Many ancient cultures believed in the idea of everlasting life after death.",
+    "src": "雅思风格",
+    "zh": "许多古代文化都相信死后永生的观念。",
+    "ko": "많은 고대 문화는 사후의 영원한 삶이라는 개념을 믿었다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "ancient": "adj. 古代的 | 고대",
+     "cultures": "n. 文化（复数）| 문화는",
+     "believed": "v. 相信（过去式）| 믿었다",
+     "idea": "n. 观念 | 개념을",
+     "everlasting": "adj. 永恒的 | 영원한",
+     "life": "n. 生命 | 삶이라는",
+     "after": "prep. 在……之后 | 사후의",
+     "death": "n. 死亡 | 사후의"
+    },
+    "kg": {
+     "많은": "许多",
+     "고대": "古代",
+     "문화는": "文化 + 는",
+     "사후의": "死后 + 의",
+     "영원한": "永远的",
+     "삶이라는": "人生 + 이라는",
+     "개념을": "概念 + 을",
+     "믿었다": "相信了"
+    },
+    "gram": [
+     {
+      "t": "believe in",
+      "d": "believe in = 信仰、相信……的存在/价值；believe sb = 相信某人的话。",
+      "ex": [
+       {
+        "en": "Do you believe in ghosts?",
+        "zh": "你相信有鬼吗？",
+        "ko": "유령을 믿어?"
+       },
+       {
+        "en": "They promised everlasting friendship.",
+        "zh": "他们许诺永远的友谊。",
+        "ko": "그들은 영원한 우정을 약속했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "daneun",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It was everlasting love.",
+    "src": "",
+    "zh": "那是永恒的爱。",
+    "ko": "영원한 사랑이었다.",
+    "g": {
+     "everlasting": "adj. 永恒的 | 영원한",
+     "love": "n. 爱 | 사랑이었다"
+    },
+    "kg": {
+     "영원한": "永远的",
+     "사랑이었다": "爱 + 이었다"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "everlasting love",
+    "zh": "永恒的爱",
+    "ko": "영원한 사랑"
+   }
+  ]
+ },
+ {
+  "w": "permanent",
+  "ipa": "/ˈpɜːmənənt/",
+  "pos": "adj./n.",
+  "zh": "永久的；长期的；固定的；烫发",
+  "ko": "영구적인；상설의；정규의；파마",
+  "kor": "yeonggu",
+  "mn": {
+   "r": "per 贯穿 + manere 停留",
+   "d": "permanent job 固定工作；permanent residence 永久居留；permanent damage 永久性损伤；permanently 永久地；perm 烫发。",
+   "fam": [
+    "lasting 持久的",
+    "stable 稳定的",
+    "temporary 临时的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Exposure to loud noise over a long period can cause permanent hearing damage.",
+    "src": "雅思风格",
+    "zh": "长期暴露在噪音中可能导致永久性听力损伤。",
+    "ko": "오랜 기간 큰 소음에 노출되면 영구적인 청력 손상이 생길 수 있다.",
+    "g": {
+     "exposure": "n. 暴露 | 노출되면",
+     "loud": "adj. 大声的 | 큰",
+     "noise": "n. 噪音 | 소음에",
+     "over": "prep. 在……期间 | 기간",
+     "long": "adj. 长的 | 오랜",
+     "period": "n. 时期 | 기간",
+     "can": "aux. 可能 | 수 있다",
+     "cause": "v. 导致 | 생길",
+     "permanent": "adj. 永久的 | 영구적인",
+     "hearing": "n. 听力 | 청력",
+     "damage": "n. 损伤 | 손상이"
+    },
+    "kg": {
+     "오랜": "长久的",
+     "기간": "期间",
+     "큰": "大的",
+     "소음에": "噪音 + 에",
+     "노출되면": "露出 + 되면",
+     "영구적인": "永久的",
+     "청력": "听力",
+     "손상이": "损伤 + 이",
+     "생길": "产生的",
+     "수": "可能",
+     "있다": "有"
+    },
+    "gram": [
+     {
+      "t": "permanent vs temporary",
+      "d": "permanent 永久的 ↔ temporary 临时的。",
+      "ex": [
+       {
+        "en": "She found a permanent job.",
+        "zh": "她找到了一份固定工作。",
+        "ko": "그녀는 정규직 일자리를 구했다."
+       },
+       {
+        "en": "This is only a temporary solution.",
+        "zh": "这只是临时解决办法。",
+        "ko": "이것은 임시 해결책일 뿐이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "myeon",
+     "doeda",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Is this permanent?",
+    "src": "",
+    "zh": "这是永久的吗？",
+    "ko": "이거 영구적이야?",
+    "g": {
+     "permanent": "adj. 永久的 | 영구적이야"
+    },
+    "kg": {
+     "이거": "这个",
+     "영구적이야?": "永久的吗"
+    },
+    "gram": [],
+    "kgr": [
+     "ida"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "permanent job",
+    "zh": "固定工作",
+    "ko": "정규직"
+   },
+   {
+    "en": "permanent damage",
+    "zh": "永久性损伤",
+    "ko": "영구적 손상"
+   }
+  ]
+ },
+ {
+  "w": "punctual",
+  "ipa": "/ˈpʌŋktʃuəl/",
+  "pos": "adj.",
+  "zh": "准时的；守时的",
+  "ko": "시간을 잘 지키는；정시의",
+  "kor": "sigan",
+  "mn": {
+   "r": "拉丁语 punctum“点”（准点）",
+   "d": "be punctual for 准时参加；punctuality 守时；on time 准时；point/punctuation 同源。",
+   "fam": [
+    "on time 准时",
+    "prompt 及时的",
+    "late 迟到的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "In many cultures, being punctual for meetings is a sign of respect.",
+    "src": "雅思风格",
+    "zh": "在许多文化中，开会准时是尊重的表现。",
+    "ko": "많은 문화권에서 회의 시간을 잘 지키는 것은 존중의 표시다.",
+    "g": {
+     "many": "det. 许多 | 많은",
+     "cultures": "n. 文化（复数）| 문화권에서",
+     "being": "v. 是（动名词）| 것은",
+     "punctual": "adj. 准时的 | 시간을 잘 지키는",
+     "meetings": "n. 会议（复数）| 회의",
+     "sign": "n. 标志 | 표시다",
+     "respect": "n. 尊重 | 존중의"
+    },
+    "kg": {
+     "많은": "许多",
+     "문화권에서": "文化圈 + 에서",
+     "회의": "会议",
+     "시간을": "时间 + 을",
+     "잘": "好好地",
+     "지키는": "遵守的",
+     "것은": "事 + 은",
+     "존중의": "尊重 + 의",
+     "표시다": "表示 + 다"
+    },
+    "gram": [
+     {
+      "t": "动名词作主语",
+      "d": "Being punctual is ... = 守时是……（动名词作主语，谓语用单数）。",
+      "ex": [
+       {
+        "en": "Learning languages is fun.",
+        "zh": "学语言很有趣。",
+        "ko": "언어를 배우는 것은 재미있다."
+       },
+       {
+        "en": "Punctuality is important in Japan.",
+        "zh": "在日本守时很重要。",
+        "ko": "일본에서는 시간 엄수가 중요하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "p_topic",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "Please be punctual.",
+    "src": "",
+    "zh": "请准时。",
+    "ko": "시간을 지켜 주세요.",
+    "g": {
+     "please": "adv. 请 | 주세요",
+     "punctual": "adj. 准时的 | 시간을 지켜"
+    },
+    "kg": {
+     "시간을": "时间 + 을",
+     "지켜": "遵守",
+     "주세요": "请"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_juda",
+     "p_obj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be punctual",
+    "zh": "准时",
+    "ko": "시간을 지키다"
+   }
+  ]
+ },
+ {
+  "w": "duration",
+  "ipa": "/djuˈreɪʃn/",
+  "pos": "n.",
+  "zh": "持续时间；期间",
+  "ko": "지속 기간；기간",
+  "kor": "gigan",
+  "mn": {
+   "r": "拉丁语 durare“持续”（durable/during 同源）",
+   "d": "for the duration of 在……期间；short/long duration 短/长时期；durable 耐用的。",
+   "fam": [
+    "period 时期",
+    "length 时长",
+    "instant 瞬间"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Mobile phones must be switched off for the duration of the exam.",
+    "src": "雅思风格",
+    "zh": "考试期间手机必须关机。",
+    "ko": "시험 시간 동안 휴대폰은 반드시 꺼 두어야 한다.",
+    "g": {
+     "mobile": "adj. 移动的 | 휴대",
+     "phones": "n. 电话（复数）| 폰은",
+     "must": "aux. 必须 | 반드시",
+     "switched": "v. 关（switch off 过去分词）| 꺼",
+     "off": "adv. 关掉 | 두어야 한다",
+     "duration": "n. 持续时间 | 동안",
+     "exam": "n. 考试 | 시험"
+    },
+    "kg": {
+     "시험": "考试",
+     "시간": "时间",
+     "동안": "期间",
+     "휴대폰은": "手机 + 은",
+     "반드시": "必须",
+     "꺼": "关掉",
+     "두어야": "放着 + 어야",
+     "한다": "做"
+    },
+    "gram": [
+     {
+      "t": "for the duration of",
+      "d": "for the duration of + n. = 在……整个期间。",
+      "ex": [
+       {
+        "en": "He stayed for the duration of the war.",
+        "zh": "他在整个战争期间都待着。",
+        "ko": "그는 전쟁 기간 내내 머물렀다."
+       },
+       {
+        "en": "The course is of six months' duration.",
+        "zh": "课程为期六个月。",
+        "ko": "그 과정은 6개월 과정이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "dongan",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "What's the duration?",
+    "src": "",
+    "zh": "持续多长时间？",
+    "ko": "기간이 얼마나 돼요?",
+    "g": {
+     "duration": "n. 持续时间 | 기간이"
+    },
+    "kg": {
+     "기간이": "期间 + 이",
+     "얼마나": "多少",
+     "돼요?": "是"
+    },
+    "gram": [],
+    "kgr": [
+     "yo",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "for the duration of",
+    "zh": "在……期间",
+    "ko": "~동안 내내"
+   }
+  ]
+ },
+ {
+  "w": "consecutive",
+  "ipa": "/kənˈsekjətɪv/",
+  "pos": "adj.",
+  "zh": "连续的；连贯的",
+  "ko": "연속적인；잇따른",
+  "kor": "yeonsok",
+  "mn": {
+   "r": "con 共同 + sequi 跟随",
+   "d": "for three consecutive years 连续三年；the fifth consecutive day 连续第五天；consecutively 连续地。",
+   "fam": [
+    "successive 连续的",
+    "continuous 不断的",
+    "intermittent 间歇的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Unemployment has fallen for the third consecutive month.",
+    "src": "雅思风格",
+    "zh": "失业率已连续第三个月下降。",
+    "ko": "실업률이 석 달 연속 하락했다.",
+    "g": {
+     "unemployment": "n. 失业率 | 실업률이",
+     "fallen": "v. 下降（fall 过去分词）| 하락했다",
+     "third": "num. 第三 | 석",
+     "consecutive": "adj. 连续的 | 연속",
+     "month": "n. 月 | 달",
+     "has": "aux. 已经 | ~"
+    },
+    "kg": {
+     "실업률이": "失业率 + 이",
+     "석": "三",
+     "달": "月",
+     "연속": "连续",
+     "하락했다": "下落 + 했다"
+    },
+    "gram": [
+     {
+      "t": "序数 + consecutive",
+      "d": "for the second/third consecutive year = 连续第二/三年（图表高频）。",
+      "ex": [
+       {
+        "en": "The team won for five consecutive seasons.",
+        "zh": "球队连续五个赛季获胜。",
+        "ko": "그 팀은 다섯 시즌 연속 우승했다."
+       },
+       {
+        "en": "It rained on three consecutive days.",
+        "zh": "连续下了三天雨。",
+        "ko": "사흘 연속 비가 내렸다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Two consecutive wins!",
+    "src": "",
+    "zh": "两连胜！",
+    "ko": "2연승!",
+    "g": {
+     "two": "num. 两 | 2",
+     "consecutive": "adj. 连续的 | 연",
+     "wins": "n. 胜利（复数）| 승"
+    },
+    "kg": {
+     "2연승!": "2连胜"
+    },
+    "gram": [],
+    "kgr": []
+   }
+  ],
+  "phr": [
+   {
+    "en": "consecutive years",
+    "zh": "连续几年",
+    "ko": "연속된 해"
+   }
+  ]
+ },
+ {
+  "w": "periodically",
+  "ipa": "/ˌpɪəriˈɒdɪkli/",
+  "pos": "adv.",
+  "zh": "定期地；周期性地；偶尔",
+  "ko": "주기적으로；정기적으로；이따금",
+  "kor": "jugijeok",
+  "mn": {
+   "r": "period 周期 + -ic + -ally",
+   "d": "periodic 周期的；periodical 期刊；check periodically 定期检查；the periodic table 元素周期表。",
+   "fam": [
+    "regularly 定期地",
+    "occasionally 偶尔",
+    "constantly 不断地"
+   ]
+  },
+  "ex": [
+   {
+    "en": "You should periodically back up important files to avoid losing data.",
+    "src": "雅思风格",
+    "zh": "你应该定期备份重要文件以免丢失数据。",
+    "ko": "데이터 손실을 피하려면 중요한 파일을 주기적으로 백업해야 한다.",
+    "g": {
+     "should": "aux. 应该 | 해야 한다",
+     "periodically": "adv. 定期地 | 주기적으로",
+     "back": "adv. 备份（back up）| 백업해야",
+     "up": "adv. 备份（back up）| 백업해야",
+     "important": "adj. 重要的 | 중요한",
+     "files": "n. 文件（复数）| 파일을",
+     "avoid": "v. 避免 | 피하려면",
+     "losing": "v. 丢失（动名词）| 손실을",
+     "data": "n. 数据 | 데이터"
+    },
+    "kg": {
+     "데이터": "数据",
+     "손실을": "损失 + 을",
+     "피하려면": "避免的话",
+     "중요한": "重要的",
+     "파일을": "文件 + 을",
+     "주기적으로": "周期的 + 으로",
+     "백업해야": "备份 + 해야",
+     "한다": "做"
+    },
+    "gram": [
+     {
+      "t": "back up",
+      "d": "back up = 备份；支持（back sb up）。名词 backup。",
+      "ex": [
+       {
+        "en": "Always keep a backup.",
+        "zh": "总要留个备份。",
+        "ko": "항상 백업을 해 둬라."
+       },
+       {
+        "en": "Check the tyres periodically.",
+        "zh": "定期检查轮胎。",
+        "ko": "타이어를 정기적으로 점검하라."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ryeomyeon",
+     "handa",
+     "p_obj"
+    ]
+   },
+   {
+    "en": "I check it periodically.",
+    "src": "",
+    "zh": "我定期检查它。",
+    "ko": "주기적으로 확인한다.",
+    "g": {
+     "check": "v. 检查 | 확인한다",
+     "periodically": "adv. 定期地 | 주기적으로"
+    },
+    "kg": {
+     "주기적으로": "周期性地",
+     "확인한다": "确认 + 한다"
+    },
+    "gram": [],
+    "kgr": [
+     "handa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "check periodically",
+    "zh": "定期检查",
+    "ko": "주기적으로 점검하다"
+   }
+  ]
+ },
+ {
+  "w": "imminent",
+  "ipa": "/ˈɪmɪnənt/",
+  "pos": "adj.",
+  "zh": "即将发生的；迫在眉睫的",
+  "ko": "임박한；곧 닥칠",
+  "kor": "imbak",
+  "mn": {
+   "r": "拉丁语 imminere“悬于上方”",
+   "d": "imminent danger 迫在眉睫的危险；be in imminent danger of 面临……的紧迫危险；an imminent storm 即将来临的风暴。注意区分 eminent 著名的。",
+   "fam": [
+    "impending 即将发生的",
+    "approaching 临近的",
+    "distant 遥远的"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Scientists warned that many species are in imminent danger of extinction.",
+    "src": "雅思风格",
+    "zh": "科学家警告许多物种正面临灭绝的紧迫危险。",
+    "ko": "과학자들은 많은 종이 멸종 위기에 임박해 있다고 경고했다.",
+    "g": {
+     "scientists": "n. 科学家（复数）| 과학자들은",
+     "warned": "v. 警告（过去式）| 경고했다",
+     "many": "det. 许多 | 많은",
+     "species": "n. 物种 | 종이",
+     "imminent": "adj. 迫在眉睫的 | 임박해",
+     "danger": "n. 危险 | 위기에",
+     "extinction": "n. 灭绝 | 멸종"
+    },
+    "kg": {
+     "과학자들은": "科学者们 + 은",
+     "많은": "许多",
+     "종이": "种 + 이",
+     "멸종": "灭种",
+     "위기에": "危机 + 에",
+     "임박해": "临迫 + 해",
+     "있다고": "在 + 다고",
+     "경고했다": "警告 + 했다"
+    },
+    "gram": [
+     {
+      "t": "imminent vs eminent",
+      "d": "imminent 即将发生的；eminent 著名的、杰出的（易混词）。",
+      "ex": [
+       {
+        "en": "He is an eminent professor.",
+        "zh": "他是位著名教授。",
+        "ko": "그는 저명한 교수다."
+       },
+       {
+        "en": "A storm is imminent.",
+        "zh": "风暴即将来临。",
+        "ko": "폭풍이 임박했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_itda",
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Rain is imminent.",
+    "src": "",
+    "zh": "马上要下雨了。",
+    "ko": "곧 비가 올 것 같다.",
+    "g": {
+     "rain": "n. 雨 | 비가",
+     "imminent": "adj. 即将发生的 | 곧"
+    },
+    "kg": {
+     "곧": "马上",
+     "비가": "雨 + 가",
+     "올": "来的",
+     "것": "事",
+     "같다": "好像"
+    },
+    "gram": [],
+    "kgr": [
+     "geot_gatda",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "imminent danger",
+    "zh": "迫在眉睫的危险",
+    "ko": "임박한 위험"
+   }
+  ]
+ },
+ {
+  "w": "incidentally",
+  "ipa": "/ˌɪnsɪˈdentli/",
+  "pos": "adv.",
+  "zh": "顺便说一下；附带地；偶然地",
+  "ko": "그런데；덧붙여 말하면；우연히",
+  "kor": "geureonde",
+  "mn": {
+   "r": "incident 事件 + -al + -ly",
+   "d": "incidentally = by the way（顺便提一句）；incidental 附带的、偶然的；incident 事件。",
+   "fam": [
+    "by the way 顺便说",
+    "accidentally 偶然地",
+    "deliberately 故意地"
+   ]
+  },
+  "ex": [
+   {
+    "en": "Incidentally, have you heard that the library will be closed next week?",
+    "src": "雅思风格",
+    "zh": "顺便问一下，你听说图书馆下周要关闭了吗？",
+    "ko": "그런데 다음 주에 도서관이 문을 닫는다는 얘기 들었어?",
+    "g": {
+     "incidentally": "adv. 顺便说一下 | 그런데",
+     "heard": "v. 听说（hear 过去分词）| 들었어",
+     "library": "n. 图书馆 | 도서관이",
+     "closed": "adj. 关闭的 | 문을 닫는다는",
+     "next": "adj. 下一个 | 다음",
+     "week": "n. 周 | 주에",
+     "have": "aux. 已经 | ~"
+    },
+    "kg": {
+     "그런데": "不过",
+     "다음": "下",
+     "주에": "周 + 에",
+     "도서관이": "图书馆 + 이",
+     "문을": "门 + 을",
+     "닫는다는": "关的",
+     "얘기": "话",
+     "들었어?": "听说了吗"
+    },
+    "gram": [
+     {
+      "t": "话题转换词",
+      "d": "Incidentally / By the way 顺便说一下（口语转换话题）。",
+      "ex": [
+       {
+        "en": "By the way, where did you park?",
+        "zh": "顺便问一下，你车停哪了？",
+        "ko": "그런데 차 어디에 세웠어?"
+       },
+       {
+        "en": "Incidentally, the food was excellent.",
+        "zh": "顺便说一句，食物很棒。",
+        "ko": "덧붙이자면 음식이 훌륭했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neunde",
+     "daneun",
+     "past",
+     "p_subj"
+    ]
+   },
+   {
+    "en": "Incidentally, I'm free tomorrow.",
+    "src": "",
+    "zh": "顺便说下，我明天有空。",
+    "ko": "그런데 나 내일 한가해.",
+    "g": {
+     "incidentally": "adv. 顺便说一下 | 그런데",
+     "free": "adj. 有空的 | 한가해",
+     "tomorrow": "adv. 明天 | 내일"
+    },
+    "kg": {
+     "그런데": "不过",
+     "나": "我",
+     "내일": "明天",
+     "한가해": "有空"
+    },
+    "gram": [],
+    "kgr": [
+     "neunde"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "incidentally",
+    "zh": "顺便说一下",
+    "ko": "그런데"
+   }
+  ]
+ }
+]
