@@ -61,7 +61,7 @@ if ('speechSynthesis' in window) { refreshVoices(); speechSynthesis.onvoiceschan
 function pickVoice(lang) {
   const want = lang === 'ko' ? S.set.koVoice : S.set.enVoice;
   if (want) { const v = voices.find(v => v.voiceURI === want); if (v) return v; }
-  const pref = lang === 'ko' ? 'ko' : S.set.enLang;
+  const pref = lang === 'ko' ? 'ko' : lang === 'zh' ? 'zh' : S.set.enLang;
   const cand = voices.filter(v => v.lang.replace('_', '-').toLowerCase().startsWith(pref.toLowerCase()));
   return cand.find(v => /natural|enhanced|premium|neural|google/i.test(v.name)) || cand[0] || null;
 }
@@ -69,7 +69,7 @@ function pickVoice(lang) {
 function speak(text, lang, rate) {
   const t = String(text || '').trim(); if (!t) return;
   const short = t.length <= 40 && !/[.!?。！？,，;；:：]/.test(t) && t.split(/\s+/).length <= 4;
-  if (S.set.src !== 'sys' && short && navigator.onLine !== false) { playOnline(t, lang, rate).catch(() => { ttsLog('在线发音不可用，改用系统语音'); speakSystem(t, lang, rate || S.set.rate); }); return; }
+  if (lang !== 'zh' && S.set.src !== 'sys' && short && navigator.onLine !== false) { playOnline(t, lang, rate).catch(() => { ttsLog('在线发音不可用，改用系统语音'); speakSystem(t, lang, rate || S.set.rate); }); return; }
   speakSystem(t, lang, rate || S.set.rate);
 }
 const AU = new Audio(); AU.preload = 'auto';
@@ -97,8 +97,8 @@ function speakSystem(text, lang, rate) {
   try { speechSynthesis.resume(); } catch (e) {}
   const u = new SpeechSynthesisUtterance(text);
   const v = pickVoice(lang);
-  u.lang = lang === 'ko' ? 'ko-KR' : S.set.enLang;
-  if (v) u.voice = v; else if (lang === 'ko') toast('没找到韩语语音，请在系统设置里下载韩语语音包');
+  u.lang = lang === 'ko' ? 'ko-KR' : lang === 'zh' ? 'zh-CN' : S.set.enLang;
+  if (v) u.voice = v; else if (lang === 'ko' && voices.length) toast(/iPhone|iPad|Mac/.test(navigator.userAgent) ? '手机里没有韩语语音：设置 → 辅助功能 → 朗读内容 → 声音 → 韩语，下载一个' : '手机里没有韩语语音：设置里搜索“文字转语音”，安装韩语语音数据（或安装 Google 语音服务）', 5000);
   u.rate = rate || S.set.rate;
   u.onstart = () => ttsLog('开始发音 ✓');
   u.onend = () => ttsLog('发音结束');
@@ -119,7 +119,7 @@ document.addEventListener('touchend', () => {
 /* ========== 工具 ========== */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-function toast(m) { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(t._h); t._h = setTimeout(() => t.hidden = true, 2200); }
+function toast(m, ms) { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(t._h); t._h = setTimeout(() => t.hidden = true, ms || 2200); }
 function sayBtn(text, lang, label) { return `<button class="say${lang === 'ko' ? ' ko' : ''}" data-say="${esc(text)}" data-lang="${lang}"${label === '🐢' ? ' data-rate="0.6"' : ''} aria-label="${label === '🐢' ? '慢速发音' : '发音'}">${label || '🔊'}</button>`; }
 function setTitle(t, back) { $('#title').textContent = t; $('#backBtn').hidden = !back; }
 function stageOf(w) { const p = S.prog[w]; return p ? p.s : -1; }
@@ -244,7 +244,7 @@ function exBlock(e, i, stem, hideTrans) {
   let h = `<div class="ex">${e.src ? `<span class="src">${e.src === '雅思风格' ? '雅思例句' : '真题 · ' + esc(e.src)}</span>` : `<span class="src" style="background:none;padding:0">例句</span>`}
     <div class="sent">${tokensEn(e.en, i, stem)} ${sayBtn(e.en, 'en')}</div>
     <div class="${hideTrans ? 'blur' : ''} trans">
-    <div class="zh">${esc(e.zh)}</div>
+    <div class="zh">${esc(e.zh)} ${sayBtn(e.zh, 'zh')}</div>
     <div class="sent ko">${tokensKo(e.ko, i)} ${sayBtn(e.ko, 'ko')}</div>`;
   for (const g of e.gram || []) {
     h += `<details class="gram"><summary>${esc(g.t)}</summary><p>${esc(g.d)}</p>`;
