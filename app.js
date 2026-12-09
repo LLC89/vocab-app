@@ -180,7 +180,7 @@ async function home() {
   $('#goList').onclick = () => { listTab = 'all'; go('#/list'); };
   $('#goFav').onclick = () => { listTab = 'fav'; go('#/list'); };
   $('#goRev').onclick = () => go('#/review');
-  $('#goSearch').onclick = () => go('#/list?q=1');
+  $('#goSearch').onclick = () => go('#/find');
   document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { S.set.daily = Math.min(200, Math.max(5, S.set.daily + +b.dataset.step)); save(); home(); });
   document.querySelectorAll('.day').forEach(b => b.onclick = () => {
     const d = +b.dataset.day, it = IDX.days.find(x => x.d === d);
@@ -273,6 +273,7 @@ function onTokenEn(el) {
   if (gloss) { const [zh, ko] = gloss.split('|'); h += `<div class="mean" style="font-size:16px">${esc(zh)}</div>${ko ? `<div class="ko-line" style="font-size:16px">${esc(ko.trim())} ${sayBtn(ko.trim().split(/[；;,，]/)[0], 'ko')}</div>` : ''}`; }
   if (head) { const i = IDX.dict[head]; h += `<div class="muted" style="margin-top:6px">核心词 <b>${esc(head)}</b> ${esc(i[0])}：${esc(i[1])} ${esc(i[2])} · ${esc(i[3])}</div>`; if (!curWord || head !== curWord.w) h += `<span class="lk" data-open="${esc(head)}">查看词卡 ›</span>`; }
   if (!gloss && !head) h += `<div class="muted">这是一个常见基础词，点 🔊 听发音。</div>`;
+  h += `<span class="lk" data-find="${esc(tok)}">🔍 在哪儿出现过 ›</span>`;
   showPop(h);
 }
 function onTokenKo(el) {
@@ -281,7 +282,7 @@ function onTokenKo(el) {
   let gloss = e && e.kg ? (e.kg[t] || e.kg[raw]) : null;
   if (!gloss && curWord) for (const x of curWord.ex) if (x.kg && x.kg[t]) { gloss = x.kg[t]; break; }
   const fd = { zh: gloss || '', sen: e ? e.ko : '', sen2: e ? e.zh : '', src: curWord ? curWord.w : '' };
-  showPop(`<div class="pw" style="color:var(--ko)">${esc(t)} ${sayBtn(t, 'ko')} ${sayBtn(t, 'ko', '🐢')} ${starBtn('ko', t, fd)}</div><div class="mean" style="font-size:16px">${esc(gloss || '暂无该词块的解析')}</div>`);
+  showPop(`<div class="pw" style="color:var(--ko)">${esc(t)} ${sayBtn(t, 'ko')} ${sayBtn(t, 'ko', '🐢')} ${starBtn('ko', t, fd)}</div><div class="mean" style="font-size:16px">${esc(gloss || '暂无该词块的解析')}</div><span class="lk" data-find="${esc(t)}">🔍 在哪儿出现过 ›</span>`);
 }
 
 /* ========== 视图：学习 ========== */
@@ -289,7 +290,7 @@ let Q = [], qi = 0, sessionDone = 0;
 async function learn() {
   setTitle('背单词', true);
   const due = dueList(), nw = newList();
-  Q = [...due.slice(0, 200), ...nw]; qi = 0; sessionDone = 0;
+  Q = [...due.slice(0, 200), ...nw]; qi = 0; sessionDone = 0; gradedAt = -1;
   if (!Q.length) { $('#view').innerHTML = `<div class="card"><p>今天的任务完成啦 🎉</p><button class="btn" onclick="go('#/')">回首页</button></div>`; return; }
   showCard();
 }
@@ -301,17 +302,32 @@ async function showCard() {
   const isNew = !S.prog[w];
   $('#view').innerHTML = `<div class="prog">${qi + 1} / ${Q.length} · ${isNew ? '新词' : '复习'}</div>` + wordHead(x, info, true) +
     `<div class="card">${exBlock(x.ex[0], 0, stemOf(x.w), true)}</div><div id="more"></div>`;
-  setAnswer(`<button class="btn b-yes" data-g="2">认识</button><button class="btn b-mid" data-g="1">模糊</button><button class="btn b-no" data-g="0">不认识</button>`, g => reveal(w, +g));
+  setAnswer(`${qi > 0 ? PREV_BTN : ''}<button class="btn b-yes" data-g="2">认识</button><button class="btn b-mid" data-g="1">模糊</button><button class="btn b-no" data-g="0">不认识</button>`, g => g === 'prev' ? peek(qi - 1) : reveal(w, +g));
   if (S.set.auto) setTimeout(() => speak(x.w, 'en'), 150);
 }
+const PREV_BTN = `<button class="btn ghost prev" data-g="prev" aria-label="上一个">‹ 上一个</button>`;
+let gradedAt = -1; // 当前这张（Q[qi]）是否已经答过
 function reveal(w, g) {
-  grade(w, g); sessionDone++;
+  grade(w, g); sessionDone++; gradedAt = qi;
   if (g === 0) Q.splice(Math.min(qi + 6, Q.length), 0, w); // 稍后再考一次
   const x = curWord;
   $('#view').innerHTML = `<div class="prog">${qi + 1} / ${Q.length}</div>` + wordHead(x, IDX.dict[w], false) + wordBody(x, false);
-  setAnswer(`${g === 2 ? `<button class="btn ghost" data-g="wrong" style="flex:.6">记错了</button>` : ''}<button class="btn" data-g="next">下一个 ›</button>`, a => {
+  setAnswer(`${qi > 0 ? PREV_BTN : ''}${g === 2 ? `<button class="btn ghost" data-g="wrong" style="flex:.6">记错了</button>` : ''}<button class="btn" data-g="next">下一个 ›</button>`, a => {
+    if (a === 'prev') return peek(qi - 1);
     if (a === 'wrong') { const p = S.prog[w]; p.s = 1; p.lapse++; p.due = Date.now() + 10 * 60000; save(); Q.splice(Math.min(qi + 6, Q.length), 0, w); toast('已标为不认识，稍后再复习'); }
     qi++; showCard(); window.scrollTo(0, 0);
+  });
+}
+// 回看前面背过的词（只看，不重新打分）
+async function peek(i) {
+  hidePop(); window.scrollTo(0, 0);
+  const w = Q[i], x = await getWord(w); curWord = x;
+  $('#view').innerHTML = `<div class="prog">回看 ${i + 1} / ${Q.length}</div>` + wordHead(x, IDX.dict[w], false) + wordBody(x, false);
+  setAnswer(`${i > 0 ? PREV_BTN : ''}<button class="btn" data-g="next">下一个 ›</button>`, a => {
+    if (a === 'prev') return peek(i - 1);
+    if (i + 1 < qi || (i + 1 === qi && gradedAt === qi)) return peek(i + 1);
+    if (i === qi) { qi++; return showCard(); } // 当前这张已答过，继续往后
+    showCard();
   });
 }
 function setAnswer(html, fn) {
@@ -397,6 +413,53 @@ async function wordPage(w) {
   $('#view').innerHTML = wordHead(x, IDX.dict[w], false) + wordBody(x, false);
 }
 
+/* ========== 视图：搜索（这个词在哪儿出现过） ========== */
+let findQ = '', allLoaded = false;
+async function loadAll(onProg) {
+  if (allLoaded) return;
+  const ds = IDX.days.filter(d => d.ok); let n = 0;
+  await Promise.all(ds.map(d => loadDay(d.d).then(() => onProg && onProg(++n, ds.length))));
+  allLoaded = true;
+}
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function hl(s, re) { return esc(s).replace(re, m => `<mark>${m}</mark>`); }
+async function find(q0) {
+  setTitle('搜索', true);
+  if (q0 != null) findQ = q0;
+  $('#view').innerHTML = `<input type="search" id="fq" placeholder="输入英语、韩语或中文，查它在哪儿出现过" value="${esc(findQ)}" autocomplete="off" autocapitalize="off"><div id="fr" style="margin-top:10px"></div>`;
+  const run = async () => {
+    const q = findQ.trim(), box = $('#fr');
+    if (!q) { box.innerHTML = '<p class="muted">可以搜单词（如 climate）、韩语（如 기후）或中文（如 气候）。会列出：单词本身，以及它出现过的所有例句、语法例句和搭配。</p>'; return; }
+    if (!allLoaded) { box.innerHTML = '<p class="muted" id="ld">正在载入全部单词…</p>'; await loadAll((a, b) => { const l = $('#ld'); if (l) l.textContent = `正在载入全部单词… ${a}/${b}`; }); if (q !== findQ.trim()) return; }
+    const isEn = /^[A-Za-z][A-Za-z'’ \-]*$/.test(q), ql = q.toLowerCase();
+    const re = isEn ? new RegExp(`\\b${reEsc(q)}[a-z]*`, 'gi') : new RegExp(reEsc(q), 'g');
+    const test = s => { re.lastIndex = 0; return !!s && re.test(s); };
+    const heads = Object.keys(IDX.dict).filter(w => isEn ? w.toLowerCase().startsWith(ql) : (IDX.dict[w][2].includes(q) || IDX.dict[w][3].includes(q))).slice(0, 30);
+    const hits = []; let more = 0;
+    for (const d of IDX.days) {
+      const m = DATA[d.d]; if (!m) continue;
+      for (const x of Object.values(m)) {
+        const add = (kind, en, zh, ko) => { if (hits.length >= 200) { more++; return; } hits.push({ w: x.w, d, kind, en, zh, ko }); };
+        x.ex.forEach((e, i) => { if (test(e.en) || test(e.ko) || test(e.zh)) add(i ? '例句' : '例句', e.en, e.zh, e.ko);
+          for (const g of e.gram || []) for (const gx of g.ex || []) if (test(gx.en) || test(gx.ko) || test(gx.zh)) add('语法例句', gx.en, gx.zh, gx.ko); });
+        for (const p of x.phr || []) if (test(p.en) || test(p.ko) || test(p.zh)) add('搭配', p.en, p.zh, p.ko);
+      }
+    }
+    re.lastIndex = 0;
+    let h = '';
+    if (heads.length) h += `<div class="card list"><b>单词</b>${heads.map(w => `<div class="it" data-open="${esc(w)}"><b>${esc(w)}</b><span>${esc(IDX.dict[w][2])}</span></div>`).join('')}</div>`;
+    h += `<div class="card"><b>出现过 ${hits.length + more} 次</b>${hits.length ? '' : '<p class="muted">没有找到</p>'}` +
+      hits.map(r => `<div class="fhit" data-open="${esc(r.w)}"><div class="fsrc">${esc(r.kind)} · 单词 <b>${esc(r.w)}</b> · ${esc(r.d.ch ? r.d.ch.replace(/^第(\d+)章.*/, '第$1章') + ' ' + unitLabel(r.d) : unitLabel(r.d))}</div>
+        <div>${hl(r.en, re)}</div><div class="zh">${hl(r.zh, re)}</div><div class="kos">${hl(r.ko, re)}</div></div>`).join('') +
+      (more ? `<p class="muted">还有 ${more} 处没列出，请输入更具体的词</p>` : '') + '</div>';
+    box.innerHTML = h;
+  };
+  let t = 0;
+  $('#fq').oninput = e => { findQ = e.target.value; clearTimeout(t); t = setTimeout(run, 300); };
+  run();
+  if (!findQ) $('#fq').focus();
+}
+
 /* ========== 视图：设置 ========== */
 function settings() {
   setTitle('设置', true); refreshVoices();
@@ -446,6 +509,7 @@ async function route() {
   if (h.startsWith('#/list')) return list(h.includes('q=1'));
   if (h.startsWith('#/w/')) return wordPage(decodeURIComponent(h.slice(4)));
   if (h.startsWith('#/set')) return settings();
+  if (h.startsWith('#/find')) { const fm = h.match(/q=([^&]*)/); return find(fm ? decodeURIComponent(fm[1]) : null); }
   // 书里的二维码：?book=ielts&u=24（放在 # 前面，微信等扫码器会丢掉 # 后的内容）；旧版 #/?book=… 仍兼容
   const qs = location.search + '&' + h;
   const m = qs.match(/[?&]book=(\w+)/);
@@ -460,6 +524,7 @@ async function route() {
 document.addEventListener('click', e => {
   const fv = e.target.closest('[data-fav]'); if (fv) { e.stopPropagation(); toggleFav(fv); return; }
   const sb = e.target.closest('[data-say]'); if (sb) { e.stopPropagation(); speak(sb.dataset.say, sb.dataset.lang, sb.dataset.rate ? +sb.dataset.rate : undefined); return; }
+  const fd = e.target.closest('[data-find]'); if (fd) { hidePop(); go('#/find?q=' + encodeURIComponent(fd.dataset.find)); return; }
   const op = e.target.closest('[data-open]'); if (op) { hidePop(); go('#/w/' + encodeURIComponent(op.dataset.open)); return; }
   const te = e.target.closest('.t[data-en]'); if (te && !te.closest('.blur')) { hidePop(); te.classList.add('act'); onTokenEn(te); speak(te.dataset.en, 'en'); return; }
   const tk = e.target.closest('.t[data-ko]'); if (tk && !tk.closest('.blur')) { hidePop(); tk.classList.add('act'); onTokenKo(tk); speak(tk.dataset.ko.replace(/[^\p{L}\p{N}]/gu, ''), 'ko'); return; }
@@ -468,6 +533,7 @@ document.addEventListener('click', e => {
 });
 $('#backBtn').onclick = () => { if (location.hash.startsWith('#/w/') && history.length > 1) history.back(); else go('#/'); };
 $('#setBtn').onclick = () => go('#/set');
+$('#findBtn').onclick = () => go('#/find');
 window.addEventListener('hashchange', route);
 loadIndex().then(route).catch(e => { $('#view').innerHTML = `<div class="card">加载失败：${esc(e.message)}</div>`; });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -117,3 +117,9 @@ label{display:block;margin:12px 0 4px;font-size:14px;color:var(--sub)}
 .btn.rev small{font-size:12px;opacity:.85;font-weight:400}
 .btn.rev:disabled{opacity:.5}
 .tabs button{padding:8px 2px;font-size:14px}
+.fhit{padding:10px 2px;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.fhit .fsrc{font-size:12px;color:var(--sub);margin-bottom:2px}
+.fhit .kos{color:var(--ko);font-size:14px}.fhit .zh{font-size:14px}
+mark{background:#ffe58a;color:inherit;border-radius:3px;padding:0 1px}
+.btn.prev{flex:.7}
+.pop .lk{margin-left:10px}

@@ -1,0 +1,3899 @@
+[
+ {
+  "w": "perplex",
+  "ipa": "/pəˈpleks/",
+  "pos": "v.",
+  "zh": "使困惑，使为难",
+  "ko": "당황하게 하다；난처하게 하다",
+  "kor": "danghwanghage hada",
+  "ex": [
+   {
+    "en": "The idea arose because of the perplexing behavior of the women in the plant.",
+    "src": "英语一 2010 完形",
+    "zh": "这个想法的产生，是因为工厂里的女工们那种令人困惑的行为。",
+    "ko": "그 생각은 공장에 있던 여성들의 당혹스러운 행동 때문에 생겨났다.",
+    "g": {
+     "idea": "n. 想法 | 생각",
+     "arose": "v. 产生（arise 的过去式）| 생겨났다",
+     "perplexing": "adj. 令人困惑的 | 당혹스러운",
+     "behavior": "n. 行为 | 행동",
+     "women": "n. 女性（woman 复数）| 여성들",
+     "plant": "n. 工厂 | 공장"
+    },
+    "kg": {
+     "그": "指示冠形词，“那个”",
+     "생각은": "생각（想法）+ 은（主题助词）",
+     "공장에": "공장（工厂）+ 에（在…）",
+     "있던": "있다（在）+ -던（过去持续的定语形）",
+     "여성들의": "여성（女性）+ 들（复数）+ 의（所有格）",
+     "당혹스러운": "당혹스럽다（令人困惑）的定语形",
+     "행동": "名词，“行为”",
+     "때문에": "名词，“由于”，前面接名词表示原因",
+     "생겨났다": "생겨나다（产生）的过去时"
+    },
+    "gram": [
+     {
+      "t": "because of + 名词",
+      "d": "because of 是介词短语，后面接名词或名词短语；because 则后面接完整的句子。",
+      "ex": [
+       {
+        "en": "We stayed home because of the rain.",
+        "zh": "因为下雨我们待在家里。",
+        "ko": "우리는 비 때문에 집에 있었다."
+       },
+       {
+        "en": "He was late because of the traffic.",
+        "zh": "他因为堵车迟到了。",
+        "ko": "그는 교통 체증 때문에 늦었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttaemune",
+     "deon",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "His strange answer perplexed everyone in the room.",
+    "src": "",
+    "zh": "他奇怪的回答让房间里的每个人都困惑不已。",
+    "ko": "그의 이상한 대답은 방 안의 모든 사람을 당황하게 했다.",
+    "g": {
+     "strange": "adj. 奇怪的 | 이상한",
+     "answer": "n. 回答 | 대답",
+     "perplexed": "v. 使困惑（perplex 的过去式）| 당황하게 했다",
+     "everyone": "pron. 每个人 | 모든 사람",
+     "room": "n. 房间 | 방"
+    },
+    "kg": {
+     "그의": "그（他）+ 의（所有格）",
+     "이상한": "이상하다（奇怪）的定语形",
+     "대답은": "대답（回答）+ 은（主题助词）",
+     "방": "名词，“房间”",
+     "안의": "안（里面）+ 의（所有格）",
+     "모든": "冠形词，“所有的”",
+     "사람을": "사람（人）+ 을（宾格助词）",
+     "당황하게": "당황하다（慌张）+ -게（使…）",
+     "했다": "하다（做）的过去时，-게 하다 = “使…”"
+    },
+    "gram": [
+     {
+      "t": "使役结构 -게 하다",
+      "d": "韩语 -게 하다 相当于英语“使…”。perplex 本身就含有“使困惑”的意思，所以翻成韩语要用 당황하게 하다。",
+      "ex": [
+       {
+        "en": "The news made me happy.",
+        "zh": "这个消息让我很高兴。",
+        "ko": "그 소식은 나를 기쁘게 했다."
+       },
+       {
+        "en": "The movie made them cry.",
+        "zh": "这部电影让他们哭了。",
+        "ko": "그 영화는 그들을 울게 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "perplexed look",
+    "zh": "困惑的表情",
+    "ko": "당황한 표정"
+   },
+   {
+    "en": "be perplexed by",
+    "zh": "对…感到困惑",
+    "ko": "~에 당황하다"
+   }
+  ],
+  "mn": {
+   "r": "per 完全 + plex 缠绕（=plectere）",
+   "d": "完全缠住→使困惑。be perplexed by 被……难住；perplexing 令人困惑的。",
+   "fam": [
+    "puzzle 使困惑",
+    "confuse 使糊涂",
+    "clarify 澄清"
+   ]
+  }
+ },
+ {
+  "w": "plead",
+  "ipa": "/pliːd/",
+  "pos": "v.",
+  "zh": "恳求；辩护；（在法庭上）申辩",
+  "ko": "간청하다；변론하다",
+  "kor": "gancheonghada",
+  "ex": [
+   {
+    "en": "The prisoner pleaded with the judge for a second chance.",
+    "src": "",
+    "zh": "囚犯恳求法官再给他一次机会。",
+    "ko": "죄수는 판사에게 한 번 더 기회를 달라고 간청했다.",
+    "g": {
+     "prisoner": "n. 囚犯 | 죄수",
+     "pleaded": "v. 恳求（plead 的过去式）| 간청했다",
+     "judge": "n. 法官 | 판사",
+     "second": "adj. 第二的 | 두 번째의",
+     "chance": "n. 机会 | 기회"
+    },
+    "kg": {
+     "죄수는": "죄수（囚犯）+ 는（主题助词）",
+     "판사에게": "판사（法官）+ 에게（对…）",
+     "한": "数冠形词，“一”",
+     "번": "依存名词，“次”",
+     "더": "副词，“更、再”",
+     "기회를": "기회（机会）+ 를（宾格助词）",
+     "달라고": "달라다（给我）+ -고（引用），“要求给我”",
+     "간청했다": "간청하다（恳求）的过去时"
+    },
+    "gram": [
+     {
+      "t": "plead with sb. for sth.",
+      "d": "plead with sb. for sth. 表示“向某人恳求某物”，with 后面接人，for 后面接所求之物。",
+      "ex": [
+       {
+        "en": "She pleaded with him for help.",
+        "zh": "她恳求他帮忙。",
+        "ko": "그녀는 그에게 도움을 간청했다."
+       },
+       {
+        "en": "They pleaded with the guard for mercy.",
+        "zh": "他们向守卫求情。",
+        "ko": "그들은 경비원에게 자비를 간청했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "dago",
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "He pleaded guilty to the charge in court.",
+    "src": "",
+    "zh": "他在法庭上对这项指控认罪。",
+    "ko": "그는 법정에서 혐의를 인정했다.",
+    "g": {
+     "pleaded": "v. 申辩（plead 的过去式）| 인정했다",
+     "guilty": "adj. 有罪的 | 유죄의",
+     "charge": "n. 指控 | 혐의",
+     "court": "n. 法庭 | 법정"
+    },
+    "kg": {
+     "그는": "그（他）+ 는（主题助词）",
+     "법정에서": "법정（法庭）+ 에서（在…地点）",
+     "혐의를": "혐의（嫌疑）+ 를（宾格助词）",
+     "인정했다": "인정하다（承认）的过去时"
+    },
+    "gram": [
+     {
+      "t": "plead guilty / not guilty",
+      "d": "plead guilty 是法律用语，表示“认罪”；plead not guilty 表示“不认罪”。这里 plead 是“（在法庭上）作出答辩”的意思。",
+      "ex": [
+       {
+        "en": "The man pleaded not guilty.",
+        "zh": "那个男人表示不认罪。",
+        "ko": "그 남자는 무죄를 주장했다."
+       },
+       {
+        "en": "She will plead guilty tomorrow.",
+        "zh": "她明天将认罪。",
+        "ko": "그녀는 내일 유죄를 인정할 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "plead for mercy",
+    "zh": "乞求怜悯",
+    "ko": "자비를 간청하다"
+   },
+   {
+    "en": "plead guilty",
+    "zh": "认罪",
+    "ko": "유죄를 인정하다"
+   },
+   {
+    "en": "plead with sb.",
+    "zh": "恳求某人",
+    "ko": "~에게 간청하다"
+   }
+  ],
+  "mn": {
+   "r": "古法语 plaid“诉讼”",
+   "d": "恳求；辩护。plead with sb 恳求某人；plead guilty 认罪。",
+   "fam": [
+    "beg 乞求",
+    "appeal 呼吁",
+    "demand 要求"
+   ]
+  }
+ },
+ {
+  "w": "pleasant",
+  "ipa": "/ˈpleznt/",
+  "pos": "adj.",
+  "zh": "令人愉快的，宜人的；友好的",
+  "ko": "즐거운；쾌적한；상냥한",
+  "kor": "jeulgeoun",
+  "ex": [
+   {
+    "en": "The commuters thought their ride would be more pleasant if they sat on their own.",
+    "src": "英语二 2015 完形",
+    "zh": "通勤者们认为，如果自己独坐，这段路程会更愉快。",
+    "ko": "통근자들은 혼자 앉으면 이동하는 시간이 더 즐거울 것이라고 생각했다.",
+    "g": {
+     "commuters": "n. 通勤者（commuter 复数）| 통근자들",
+     "thought": "v. 认为（think 的过去式）| 생각했다",
+     "ride": "n. 乘车路程 | 이동, 탑승",
+     "pleasant": "adj. 愉快的 | 즐거운",
+     "sat": "v. 坐（sit 的过去式）| 앉다",
+     "own": "adj. 自己的 | 혼자"
+    },
+    "kg": {
+     "통근자들은": "통근자（通勤者）+ 들（复数）+ 은（主题助词）",
+     "혼자": "副词，“独自”",
+     "앉으면": "앉다（坐）+ -(으)면（如果）",
+     "이동하는": "이동하다（移动）的定语形",
+     "시간이": "시간（时间）+ 이（主格助词）",
+     "더": "副词，“更”",
+     "즐거울": "즐겁다（愉快）的将来定语形 -ㄹ",
+     "것이라고": "것（…的事）+ 이다 + -라고（引用，“说是…”）",
+     "생각했다": "생각하다（认为）的过去时"
+    },
+    "gram": [
+     {
+      "t": "宾语从句中的 would",
+      "d": "thought 是过去时，后面宾语从句里用 would be，表示“过去将来”的想法，这叫时态呼应。if they sat 是条件从句。",
+      "ex": [
+       {
+        "en": "She said she would come.",
+        "zh": "她说她会来。",
+        "ko": "그녀는 오겠다고 말했다."
+       },
+       {
+        "en": "I thought it would rain.",
+        "zh": "我以为会下雨。",
+        "ko": "나는 비가 올 것이라고 생각했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "myeon",
+     "dago",
+     "past"
+    ]
+   },
+   {
+    "en": "We had a pleasant walk along the river yesterday.",
+    "src": "",
+    "zh": "我们昨天沿着河边愉快地散了步。",
+    "ko": "우리는 어제 강가를 따라 즐거운 산책을 했다.",
+    "g": {
+     "had": "v. 有，进行（have 的过去式）| 하다",
+     "pleasant": "adj. 愉快的 | 즐거운",
+     "walk": "n. 散步 | 산책",
+     "along": "prep. 沿着 | ~을 따라",
+     "river": "n. 河 | 강",
+     "yesterday": "adv. 昨天 | 어제"
+    },
+    "kg": {
+     "우리는": "우리（我们）+ 는（主题助词）",
+     "어제": "副词，“昨天”",
+     "강가를": "강가（河边）+ 를（宾格助词）",
+     "따라": "따르다（沿着）的连接形，-을/를 따라 = “沿着…”",
+     "즐거운": "즐겁다（愉快）的定语形",
+     "산책을": "산책（散步）+ 을（宾格助词）",
+     "했다": "하다（做）的过去时，산책을 하다 = “散步”"
+    },
+    "gram": [
+     {
+      "t": "have a + 名词",
+      "d": "have a walk, have a rest, have a look 里的 have 不表示“有”，而是“进行（某个短暂动作）”。",
+      "ex": [
+       {
+        "en": "Let's have a rest.",
+        "zh": "我们休息一下吧。",
+        "ko": "좀 쉬자."
+       },
+       {
+        "en": "She had a quick look at the menu.",
+        "zh": "她快速看了一眼菜单。",
+        "ko": "그녀는 메뉴를 얼른 훑어보았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a pleasant surprise",
+    "zh": "惊喜",
+    "ko": "기분 좋은 놀라움"
+   },
+   {
+    "en": "pleasant weather",
+    "zh": "宜人的天气",
+    "ko": "쾌적한 날씨"
+   }
+  ],
+  "mn": {
+   "r": "please 使高兴 + -ant",
+   "d": "令人愉快的。a pleasant surprise 惊喜；pleasure 愉快；unpleasant 令人不快的。",
+   "fam": [
+    "enjoyable 愉快的",
+    "agreeable 宜人的",
+    "unpleasant 不愉快的"
+   ]
+  }
+ },
+ {
+  "w": "application",
+  "ipa": "/ˌæplɪˈkeɪʃn/",
+  "pos": "n.",
+  "zh": "申请；应用，运用；应用程序",
+  "ko": "신청；적용；응용 프로그램",
+  "kor": "sincheong",
+  "ex": [
+   {
+    "en": "New, disruptive technology sometimes demands novel applications of the Constitution's protections.",
+    "src": "英语一 2015 阅读 Text 2",
+    "zh": "新的颠覆性技术有时需要以全新的方式适用宪法的保护条款。",
+    "ko": "새롭고 파괴적인 기술은 때때로 헌법의 보호 조항을 새롭게 적용할 것을 요구한다.",
+    "g": {
+     "new": "adj. 新的 | 새로운",
+     "disruptive": "adj. 颠覆性的 | 파괴적인",
+     "technology": "n. 技术 | 기술",
+     "sometimes": "adv. 有时 | 때때로",
+     "demands": "v. 要求（demand 的三单）| 요구하다",
+     "novel": "adj. 新颖的 | 새로운",
+     "applications": "n. 应用（application 复数）| 적용",
+     "Constitution's": "n. 宪法的 | 헌법의",
+     "protections": "n. 保护条款（protection 复数）| 보호 조항"
+    },
+    "kg": {
+     "새롭고": "새롭다（新）+ -고（并且）",
+     "파괴적인": "파괴적（颠覆性的）+ 이다 的定语形",
+     "기술은": "기술（技术）+ 은（主题助词）",
+     "때때로": "副词，“有时”",
+     "헌법의": "헌법（宪法）+ 의（所有格）",
+     "보호": "名词，“保护”",
+     "조항을": "조항（条款）+ 을（宾格助词）",
+     "새롭게": "새롭다（新）+ -게（副词化）",
+     "적용할": "적용하다（适用）的将来定语形",
+     "것을": "것（事）+ 을（宾格助词）",
+     "요구한다": "요구하다（要求）的现在时"
+    },
+    "gram": [
+     {
+      "t": "名词所有格 of 结构",
+      "d": "applications of the Constitution's protections 里 of 表示动作的对象：对宪法保护条款的“运用”。application 后面接 of 表示“…的应用”。",
+      "ex": [
+       {
+        "en": "the application of new technology",
+        "zh": "新技术的应用",
+        "ko": "새 기술의 적용"
+       },
+       {
+        "en": "the use of force",
+        "zh": "武力的使用",
+        "ko": "무력의 사용"
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "go",
+     "ge",
+     "handa"
+    ]
+   },
+   {
+    "en": "I sent my application to the university last week.",
+    "src": "",
+    "zh": "我上周把申请材料寄给了那所大学。",
+    "ko": "나는 지난주에 대학교에 입학 지원서를 보냈다.",
+    "g": {
+     "sent": "v. 寄（send 的过去式）| 보냈다",
+     "application": "n. 申请（书）| 지원서",
+     "university": "n. 大学 | 대학교",
+     "last": "adj. 上一个 | 지난",
+     "week": "n. 周 | 주"
+    },
+    "kg": {
+     "나는": "나（我）+ 는（主题助词）",
+     "지난주에": "지난주（上周）+ 에（在…时）",
+     "대학교에": "대학교（大学）+ 에（向…）",
+     "입학": "名词，“入学”",
+     "지원서를": "지원서（申请书）+ 를（宾格助词）",
+     "보냈다": "보내다（寄）的过去时"
+    },
+    "gram": [
+     {
+      "t": "last week 不加介词",
+      "d": "last week, next month, this year 等时间表达前面不加 in/on。",
+      "ex": [
+       {
+        "en": "I saw him last night.",
+        "zh": "我昨晚见过他。",
+        "ko": "나는 어젯밤에 그를 봤다."
+       },
+       {
+        "en": "We will travel next month.",
+        "zh": "我们下个月去旅行。",
+        "ko": "우리는 다음 달에 여행을 갈 것이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "job application",
+    "zh": "工作申请",
+    "ko": "입사 지원서"
+   },
+   {
+    "en": "mobile application",
+    "zh": "手机应用",
+    "ko": "모바일 앱"
+   },
+   {
+    "en": "practical application",
+    "zh": "实际应用",
+    "ko": "실제 적용"
+   }
+  ],
+  "mn": {
+   "r": "ap 向 + plic 折叠、贴（=plicare）+ -ation",
+   "d": "贴上去→应用；申请。job application 求职申请；apply 申请、应用；app 应用程序。",
+   "fam": [
+    "request 请求",
+    "use 应用",
+    "rejection 拒绝"
+   ]
+  }
+ },
+ {
+  "w": "applicant",
+  "ipa": "/ˈæplɪkənt/",
+  "pos": "n.",
+  "zh": "申请人，求职者",
+  "ko": "지원자；신청자",
+  "kor": "jiwonja",
+  "ex": [
+   {
+    "en": "If we know female job screeners are more likely to reject attractive female applicants, we can help screeners understand their biases.",
+    "src": "英语二 2013 阅读 Text 3",
+    "zh": "如果我们知道女性招聘筛选者更可能拒绝有魅力的女性申请人，我们就能帮助筛选者认识自己的偏见。",
+    "ko": "여성 채용 담당자들이 매력적인 여성 지원자를 탈락시키는 경향이 더 크다는 것을 알면 우리는 그들이 자신의 편견을 이해하도록 도울 수 있다.",
+    "g": {
+     "know": "v. 知道 | 알다",
+     "female": "adj. 女性的 | 여성의",
+     "job": "n. 工作 | 일, 채용",
+     "screeners": "n. 筛选者（screener 复数）| 선별 담당자",
+     "likely": "adj. 可能的 | ~할 가능성이 큰",
+     "reject": "v. 拒绝，淘汰 | 탈락시키다",
+     "attractive": "adj. 有魅力的 | 매력적인",
+     "applicants": "n. 申请人（applicant 复数）| 지원자",
+     "help": "v. 帮助 | 돕다",
+     "understand": "v. 理解 | 이해하다",
+     "biases": "n. 偏见（bias 复数）| 편견"
+    },
+    "kg": {
+     "여성": "名词，“女性”",
+     "채용": "名词，“录用”",
+     "담당자들이": "담당자（负责人）+ 들（复数）+ 이（主格助词）",
+     "매력적인": "매력적（有魅力的）+ 이다 的定语形",
+     "지원자를": "지원자（申请人）+ 를（宾格助词）",
+     "탈락시키는": "탈락시키다（淘汰）的定语形",
+     "경향이": "경향（倾向）+ 이（主格助词）",
+     "더": "副词，“更”",
+     "크다는": "크다（大）+ -다는（引用定语）",
+     "것을": "것（事）+ 을（宾格助词）",
+     "알면": "알다（知道）+ -(으)면（如果）",
+     "우리는": "우리（我们）+ 는（主题助词）",
+     "그들이": "그（他）+ 들（复数）+ 이（主格助词）",
+     "자신의": "자신（自己）+ 의（所有格）",
+     "편견을": "편견（偏见）+ 을（宾格助词）",
+     "이해하도록": "이해하다（理解）+ -도록（以便、使）",
+     "도울": "돕다（帮助）的将来定语形",
+     "수": "依存名词，“能力、可能”",
+     "있다": "있다（有）的陈述形"
+    },
+    "gram": [
+     {
+      "t": "be likely to do",
+      "d": "be likely to do 表示“很可能做某事”，主语一般是人或事物。more likely to 是比较级，意思是“更有可能”。",
+      "ex": [
+       {
+        "en": "He is likely to win.",
+        "zh": "他很可能会赢。",
+        "ko": "그는 이길 가능성이 크다."
+       },
+       {
+        "en": "It is likely to rain tonight.",
+        "zh": "今晚很可能下雨。",
+        "ko": "오늘 밤 비가 올 가능성이 크다."
+       }
+      ]
+     },
+     {
+      "t": "help sb. (to) do",
+      "d": "help 后面可接 sb. + do 或 sb. + to do，to 可以省略。意思是“帮助某人做某事”。",
+      "ex": [
+       {
+        "en": "She helped me (to) finish the work.",
+        "zh": "她帮我完成了工作。",
+        "ko": "그녀는 내가 일을 끝내도록 도와주었다."
+       },
+       {
+        "en": "This book helps students learn English.",
+        "zh": "这本书帮助学生学英语。",
+        "ko": "이 책은 학생들이 영어를 배우도록 돕는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "neun_geot",
+     "gyeonghyang",
+     "myeon"
+    ]
+   },
+   {
+    "en": "Each applicant must submit two letters of recommendation.",
+    "src": "",
+    "zh": "每位申请人都必须提交两封推荐信。",
+    "ko": "지원자는 누구나 추천서 두 통을 제출해야 한다.",
+    "g": {
+     "each": "det. 每个 | 각",
+     "applicant": "n. 申请人 | 지원자",
+     "must": "modal. 必须 | ~해야 한다",
+     "submit": "v. 提交 | 제출하다",
+     "two": "num. 两 | 두",
+     "letters": "n. 信（letter 复数）| 편지",
+     "recommendation": "n. 推荐 | 추천"
+    },
+    "kg": {
+     "지원자는": "지원자（申请人）+ 는（主题助词）",
+     "누구나": "누구（谁）+ 나（无论）“任何人都”",
+     "추천서": "名词，“推荐信”",
+     "두": "数冠形词，“两”",
+     "통을": "통（封，信的量词）+ 을（宾格助词）",
+     "제출해야": "제출하다（提交）+ -아/어야（必须…才）",
+     "한다": "하다（做）的现在时，-아/어야 한다 = “必须”"
+    },
+    "gram": [
+     {
+      "t": "each + 单数名词",
+      "d": "each 后面接单数名词，谓语也用单数。each applicant must... 里 applicant 是单数。",
+      "ex": [
+       {
+        "en": "Each student has a book.",
+        "zh": "每个学生都有一本书。",
+        "ko": "학생마다 책이 한 권씩 있다."
+       },
+       {
+        "en": "Each country has its own culture.",
+        "zh": "每个国家都有自己的文化。",
+        "ko": "나라마다 고유한 문화가 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "job applicant",
+    "zh": "求职者",
+    "ko": "구직자"
+   },
+   {
+    "en": "successful applicant",
+    "zh": "被录用者",
+    "ko": "합격자"
+   }
+  ],
+  "mn": {
+   "r": "apply + -ant 人",
+   "d": "申请的人→申请人。job applicants 求职者；successful applicant 被录用者。",
+   "fam": [
+    "candidate 候选人",
+    "applier 申请者",
+    "employer 雇主"
+   ]
+  }
+ },
+ {
+  "w": "explicit",
+  "ipa": "/ɪkˈsplɪsɪt/",
+  "pos": "adj.",
+  "zh": "明确的，清楚的；直言的",
+  "ko": "명시적인；분명한",
+  "kor": "myeongsijeogin",
+  "ex": [
+   {
+    "en": "Although both Sapir and Whorf emphasized the diversity of languages, Sapir himself never explicitly supported the notion of linguistic determinism.",
+    "src": "2004 翻译",
+    "zh": "尽管萨丕尔和沃尔夫都强调语言的多样性，但萨丕尔本人从未明确支持语言决定论的观点。",
+    "ko": "사피어와 워프는 모두 언어의 다양성을 강조했지만, 사피어 자신은 언어결정론이라는 개념을 명시적으로 지지한 적이 없다.",
+    "g": {
+     "although": "conj. 虽然 | ~지만",
+     "both": "pron. 两者都 | 둘 다",
+     "Sapir": "n. 萨丕尔（人名）| 사피어",
+     "Whorf": "n. 沃尔夫（人名）| 워프",
+     "emphasized": "v. 强调（emphasize 的过去式）| 강조했다",
+     "diversity": "n. 多样性 | 다양성",
+     "languages": "n. 语言（language 复数）| 언어",
+     "himself": "pron. 他本人 | 자신",
+     "never": "adv. 从未 | 한 번도 ~않다",
+     "explicitly": "adv. 明确地 | 명시적으로",
+     "supported": "v. 支持（support 的过去式）| 지지했다",
+     "notion": "n. 观点，概念 | 개념",
+     "linguistic": "adj. 语言的 | 언어의",
+     "determinism": "n. 决定论 | 결정론"
+    },
+    "kg": {
+     "사피어와": "사피어（萨丕尔）+ 와（和）",
+     "워프는": "워프（沃尔夫）+ 는（主题助词）",
+     "모두": "副词，“都”",
+     "언어의": "언어（语言）+ 의（所有格）",
+     "다양성을": "다양성（多样性）+ 을（宾格助词）",
+     "강조했지만": "강조하다（强调）过去时 + -지만（但是）",
+     "사피어": "人名，萨丕尔",
+     "자신은": "자신（自己）+ 은（主题助词）",
+     "언어결정론이라는": "언어결정론（语言决定论）+ 이라는（叫做…的）",
+     "개념을": "개념（概念）+ 을（宾格助词）",
+     "명시적으로": "명시적（明示的）+ 으로（以…方式）",
+     "지지한": "지지하다（支持）的过去定语形",
+     "적이": "적（经历）+ 이（主格助词）",
+     "없다": "없다（没有）的陈述形，-ㄴ 적이 없다 = “从未…过”"
+    },
+    "gram": [
+     {
+      "t": "Although 让步状语从句",
+      "d": "Although 引导让步状语从句，意思是“虽然”，主句不能再加 but。himself 放在 Sapir 后面是强调“他本人”。",
+      "ex": [
+       {
+        "en": "Although it was raining, we went out.",
+        "zh": "虽然在下雨，我们还是出去了。",
+        "ko": "비가 왔지만 우리는 나갔다."
+       },
+       {
+        "en": "Although he is rich, he lives simply.",
+        "zh": "他虽然有钱，生活却很简朴。",
+        "ko": "그는 부자이지만 소박하게 산다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_jeok",
+     "jiman",
+     "daneun",
+     "rel_past"
+    ]
+   },
+   {
+    "en": "The teacher gave us explicit instructions on how to finish the test.",
+    "src": "",
+    "zh": "老师明确告诉了我们如何完成这次测试。",
+    "ko": "선생님은 시험을 끝내는 방법에 대해 분명한 지시를 주셨다.",
+    "g": {
+     "teacher": "n. 老师 | 선생님",
+     "gave": "v. 给（give 的过去式）| 주다",
+     "explicit": "adj. 明确的 | 분명한",
+     "instructions": "n. 指示（instruction 复数）| 지시",
+     "finish": "v. 完成 | 끝내다",
+     "test": "n. 测验 | 시험"
+    },
+    "kg": {
+     "선생님은": "선생님（老师）+ 은（主题助词）",
+     "시험을": "시험（考试）+ 을（宾格助词）",
+     "끝내는": "끝내다（结束）的定语形",
+     "방법에": "방법（方法）+ 에（助词，“关于”）",
+     "대해": "대하다（关于）的连接形，에 대해 = “关于”",
+     "분명한": "분명하다（明确）的定语形",
+     "지시를": "지시（指示）+ 를（宾格助词）",
+     "주셨다": "주다（给）的敬语过去时，-시- 表示敬意"
+    },
+    "gram": [
+     {
+      "t": "疑问词 + to do",
+      "d": "how to finish the test 是“疑问词 + 不定式”结构，作 instructions 的补充说明。类似的有 what to do, where to go, when to start。",
+      "ex": [
+       {
+        "en": "I don't know how to cook.",
+        "zh": "我不会做饭。",
+        "ko": "나는 요리하는 방법을 모른다."
+       },
+       {
+        "en": "Tell me where to go.",
+        "zh": "告诉我去哪儿。",
+        "ko": "어디로 가야 할지 말해 줘."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_daehan",
+     "si",
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "explicit instructions",
+    "zh": "明确的指示",
+    "ko": "명확한 지시"
+   },
+   {
+    "en": "sexually explicit",
+    "zh": "露骨的性描写",
+    "ko": "노골적인"
+   }
+  ],
+  "mn": {
+   "r": "ex 出 + plic 折叠 + -it",
+   "d": "把折起的展开→明确的。explicit instructions 明确指示；explicitly 明确地；implicit 含蓄的。",
+   "fam": [
+    "clear 清楚的",
+    "specific 具体的",
+    "implicit 含蓄的"
+   ]
+  }
+ },
+ {
+  "w": "comply",
+  "ipa": "/kəmˈplaɪ/",
+  "pos": "v.",
+  "zh": "遵从，服从，照做",
+  "ko": "따르다；준수하다",
+  "kor": "junsuhada",
+  "ex": [
+   {
+    "en": "All drivers must comply with the traffic rules at all times.",
+    "src": "",
+    "zh": "所有司机任何时候都必须遵守交通规则。",
+    "ko": "모든 운전자는 항상 교통 규칙을 준수해야 한다.",
+    "g": {
+     "drivers": "n. 司机（driver 复数）| 운전자",
+     "must": "modal. 必须 | ~해야 한다",
+     "comply": "v. 遵守 | 준수하다",
+     "traffic": "n. 交通 | 교통",
+     "rules": "n. 规则 | 규칙",
+     "times": "n. 时候 | 때"
+    },
+    "kg": {
+     "모든": "冠形词，“所有的”",
+     "운전자는": "운전자（驾驶员）+ 는（主题助词）",
+     "항상": "副词，“总是”",
+     "교통": "名词，“交通”",
+     "규칙을": "규칙（规则）+ 을（宾格助词）",
+     "준수해야": "준수하다（遵守）+ -아/어야（必须…才）",
+     "한다": "하다（做）的现在时，-아/어야 한다 = “必须”"
+    },
+    "gram": [
+     {
+      "t": "comply with",
+      "d": "comply 是不及物动词，后面必须加介词 with 才能接宾语：comply with rules/requests。同义词 obey 是及物动词，可以直接接宾语。",
+      "ex": [
+       {
+        "en": "You must comply with the law.",
+        "zh": "你必须遵守法律。",
+        "ko": "당신은 법을 준수해야 한다."
+       },
+       {
+        "en": "They obeyed the order.",
+        "zh": "他们服从了命令。",
+        "ko": "그들은 명령에 복종했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The factory refused to comply with the new safety standards.",
+    "src": "",
+    "zh": "这家工厂拒绝遵守新的安全标准。",
+    "ko": "그 공장은 새로운 안전 기준을 따르기를 거부했다.",
+    "g": {
+     "factory": "n. 工厂 | 공장",
+     "refused": "v. 拒绝（refuse 的过去式）| 거부했다",
+     "comply": "v. 遵守 | 따르다",
+     "safety": "n. 安全 | 안전",
+     "standards": "n. 标准 | 기준"
+    },
+    "kg": {
+     "그": "指示冠形词，“那个”",
+     "공장은": "공장（工厂）+ 은（主题助词）",
+     "새로운": "새롭다（新）的定语形",
+     "안전": "名词，“安全”",
+     "기준을": "기준（标准）+ 을（宾格助词）",
+     "따르기를": "따르다（遵循）+ -기（名词化）+ 를（宾格助词）",
+     "거부했다": "거부하다（拒绝）的过去时"
+    },
+    "gram": [
+     {
+      "t": "refuse to do",
+      "d": "refuse 后面接不定式 to do，表示“拒绝做某事”。类似的动词有 decline, fail, hesitate。",
+      "ex": [
+       {
+        "en": "She refused to answer.",
+        "zh": "她拒绝回答。",
+        "ko": "그녀는 대답하기를 거부했다."
+       },
+       {
+        "en": "He refused to sign the paper.",
+        "zh": "他拒绝在文件上签字。",
+        "ko": "그는 서류에 서명하기를 거부했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "comply with regulations",
+    "zh": "遵守规定",
+    "ko": "규정을 준수하다"
+   },
+   {
+    "en": "fail to comply",
+    "zh": "未能遵守",
+    "ko": "따르지 않다"
+   }
+  ],
+  "mn": {
+   "r": "com 加强 + ply 满（=plere 满足要求）",
+   "d": "满足要求→遵守。comply with the rules 遵守规则；compliance 遵守。",
+   "fam": [
+    "obey 遵守",
+    "conform 符合",
+    "violate 违反"
+   ]
+  }
+ },
+ {
+  "w": "policy",
+  "ipa": "/ˈpɒləsi/",
+  "pos": "n.",
+  "zh": "政策，方针；保险单",
+  "ko": "정책；방침",
+  "kor": "jeongchaek",
+  "ex": [
+   {
+    "en": "Meanwhile, this policy does nothing to ensure that the homework students receive is meaningful or appropriate to their age and the subject.",
+    "src": "英语二 2012 阅读 Text 1",
+    "zh": "与此同时，这项政策丝毫不能保证学生拿到的作业有意义，或适合其年龄和学科。",
+    "ko": "한편 이 정책은 학생들이 받는 숙제가 의미 있거나 나이와 과목에 적절하도록 보장하는 데에는 아무 도움이 되지 않는다.",
+    "g": {
+     "meanwhile": "adv. 与此同时 | 한편",
+     "policy": "n. 政策 | 정책",
+     "nothing": "pron. 什么都没有 | 아무것도 ~않다",
+     "ensure": "v. 确保 | 보장하다",
+     "homework": "n. 家庭作业 | 숙제",
+     "students": "n. 学生 | 학생",
+     "receive": "v. 收到 | 받다",
+     "meaningful": "adj. 有意义的 | 의미 있는",
+     "appropriate": "adj. 适当的 | 적절한",
+     "age": "n. 年龄 | 나이",
+     "subject": "n. 学科 | 과목"
+    },
+    "kg": {
+     "한편": "副词，“另一方面”",
+     "이": "指示冠形词，“这”",
+     "정책은": "정책（政策）+ 은（主题助词）",
+     "학생들이": "학생（学生）+ 들（复数）+ 이（主格助词）",
+     "받는": "받다（收到）的定语形",
+     "숙제가": "숙제（作业）+ 가（主格助词）",
+     "의미": "名词，“意义”",
+     "있거나": "있다（有）+ -거나（或者）",
+     "나이와": "나이（年龄）+ 와（和）",
+     "과목에": "과목（科目）+ 에（对于）",
+     "적절하도록": "적절하다（适当）+ -도록（以便、使）",
+     "보장하는": "보장하다（保证）的定语形",
+     "데에는": "데（场合、方面）+ 에（在…）+ 는（强调）",
+     "아무": "冠形词，“任何”",
+     "도움이": "도움（帮助）+ 이（主格助词）",
+     "되지": "되다（成为）+ -지",
+     "않는다": "않다（不）的现在时，아무 도움이 되지 않는다 = “毫无帮助”"
+    },
+    "gram": [
+     {
+      "t": "does nothing to do",
+      "d": "does nothing to ensure... 意思是“对确保…毫无作用”。do nothing to do sth. 表示“对做某事没有任何帮助”。",
+      "ex": [
+       {
+        "en": "This law does nothing to protect workers.",
+        "zh": "这项法律对保护工人毫无作用。",
+        "ko": "이 법은 노동자를 보호하는 데 아무 도움이 되지 않는다."
+       },
+       {
+        "en": "It does nothing to help me.",
+        "zh": "这对我毫无帮助。",
+        "ko": "그것은 나에게 아무 도움이 되지 않는다."
+       }
+      ]
+     },
+     {
+      "t": "ensure that 从句",
+      "d": "ensure that 后接从句，表示“确保…”。that 从句里 the homework students receive 是省略了关系代词的定语从句（students receive 修饰 homework）。",
+      "ex": [
+       {
+        "en": "Ensure that the door is locked.",
+        "zh": "确保门已锁好。",
+        "ko": "문이 잠겨 있는지 확인하세요."
+       },
+       {
+        "en": "This is the book I bought.",
+        "zh": "这是我买的书。",
+        "ko": "이것이 내가 산 책이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "geona",
+     "doro",
+     "handa"
+    ]
+   },
+   {
+    "en": "The company has a strict policy against smoking.",
+    "src": "",
+    "zh": "公司有严格的禁烟规定。",
+    "ko": "그 회사는 흡연을 금지하는 엄격한 방침이 있다.",
+    "g": {
+     "company": "n. 公司 | 회사",
+     "strict": "adj. 严格的 | 엄격한",
+     "policy": "n. 规定 | 방침",
+     "against": "prep. 反对 | ~에 반대하는",
+     "smoking": "n. 吸烟 | 흡연"
+    },
+    "kg": {
+     "그": "指示冠形词，“那个”",
+     "회사는": "회사（公司）+ 는（主题助词）",
+     "흡연을": "흡연（吸烟）+ 을（宾格助词）",
+     "금지하는": "금지하다（禁止）的定语形",
+     "엄격한": "엄격하다（严格）的定语形",
+     "방침이": "방침（方针）+ 이（主格助词）",
+     "있다": "있다（有）的陈述形"
+    },
+    "gram": [
+     {
+      "t": "against + 名词/动名词",
+      "d": "a policy against smoking 里 against 表示“反对、禁止”，后面接名词或动名词。",
+      "ex": [
+       {
+        "en": "There is a rule against talking in class.",
+        "zh": "课堂上禁止说话。",
+        "ko": "수업 중 잡담을 금지하는 규칙이 있다."
+       },
+       {
+        "en": "She voted against the plan.",
+        "zh": "她投票反对这个计划。",
+        "ko": "그녀는 그 계획에 반대표를 던졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "rel_pres",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "foreign policy",
+    "zh": "外交政策",
+    "ko": "외교 정책"
+   },
+   {
+    "en": "insurance policy",
+    "zh": "保险单",
+    "ko": "보험증권"
+   },
+   {
+    "en": "honesty is the best policy",
+    "zh": "诚实为上策",
+    "ko": "정직이 최선의 방책이다"
+   }
+  ],
+  "mn": {
+   "r": "希腊 polis“城邦”",
+   "d": "城邦管理→政策；保险单。government policy 政府政策；insurance policy 保险单。",
+   "fam": [
+    "strategy 策略",
+    "guideline 方针",
+    "practice 做法"
+   ]
+  }
+ },
+ {
+  "w": "popular",
+  "ipa": "/ˈpɒpjələ(r)/",
+  "pos": "adj.",
+  "zh": "受欢迎的；流行的；大众的",
+  "ko": "인기 있는；대중적인",
+  "kor": "ingi inneun",
+  "ex": [
+   {
+    "en": "Homework has never been terribly popular with students and even many parents, but in recent years it has been particularly scorned.",
+    "src": "英语二 2012 阅读 Text 1",
+    "zh": "作业从来都不怎么受学生、甚至许多家长欢迎，而近年来更是尤其遭到鄙视。",
+    "ko": "숙제는 학생들, 심지어 많은 학부모에게도 한 번도 인기가 많았던 적이 없지만, 최근 몇 년 사이에는 특히 멸시받아 왔다.",
+    "g": {
+     "homework": "n. 家庭作业 | 숙제",
+     "never": "adv. 从未 | 한 번도 ~않다",
+     "terribly": "adv. 非常，极其 | 몹시",
+     "popular": "adj. 受欢迎的 | 인기 있는",
+     "students": "n. 学生 | 학생",
+     "even": "adv. 甚至 | 심지어",
+     "parents": "n. 父母，家长 | 학부모",
+     "recent": "adj. 最近的 | 최근의",
+     "years": "n. 年 | 해",
+     "particularly": "adv. 特别地 | 특히",
+     "scorned": "v. 鄙视（scorn 的过去分词）| 멸시받다"
+    },
+    "kg": {
+     "숙제는": "숙제（作业）+ 는（主题助词）",
+     "학생들": "학생（学生）+ 들（复数）",
+     "심지어": "副词，“甚至”",
+     "많은": "많다（多）的定语形",
+     "학부모에게도": "학부모（家长）+ 에게（对…）+ 도（也）",
+     "한": "数冠形词，“一”",
+     "번도": "번（次）+ 도（也），한 번도 + 否定 = “一次也不”",
+     "인기가": "인기（人气）+ 가（主格助词）",
+     "많았던": "많다（多）+ -았던（过去的定语形）",
+     "적이": "적（经历）+ 이（主格助词）",
+     "없지만": "없다（没有）+ -지만（但是）",
+     "최근": "名词，“最近”",
+     "몇": "冠形词，“几”",
+     "년": "依存名词，“年”",
+     "사이에는": "사이（之间）+ 에（在…）+ 는（对比）",
+     "특히": "副词，“特别”",
+     "멸시받아": "멸시받다（被蔑视）的连接形",
+     "왔다": "오다（来）的过去时，-아/어 오다 = “一直…下来”"
+    },
+    "gram": [
+     {
+      "t": "现在完成时 + never",
+      "d": "has never been 是现在完成时的否定，表示“到现在为止从来没有”。terribly 在这里是程度副词，表示“非常”，never...terribly popular 常解读为“一直不怎么受欢迎”。",
+      "ex": [
+       {
+        "en": "I have never seen snow.",
+        "zh": "我从来没见过雪。",
+        "ko": "나는 눈을 본 적이 없다."
+       },
+       {
+        "en": "He has never been late.",
+        "zh": "他从未迟到过。",
+        "ko": "그는 한 번도 지각한 적이 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "n_jeok",
+     "jiman",
+     "deon",
+     "past"
+    ]
+   },
+   {
+    "en": "This song is very popular among teenagers.",
+    "src": "",
+    "zh": "这首歌在青少年中非常流行。",
+    "ko": "이 노래는 십 대들에게 매우 인기가 많다.",
+    "g": {
+     "song": "n. 歌曲 | 노래",
+     "very": "adv. 非常 | 매우",
+     "popular": "adj. 流行的 | 인기 있는",
+     "among": "prep. 在…之中 | ~사이에서",
+     "teenagers": "n. 青少年 | 십 대"
+    },
+    "kg": {
+     "이": "指示冠形词，“这”",
+     "노래는": "노래（歌）+ 는（主题助词）",
+     "십": "数词，“十”",
+     "대들에게": "대（十几岁的年龄段）+ 들（复数）+ 에게（对…）",
+     "매우": "副词，“很”",
+     "인기가": "인기（人气）+ 가（主格助词）",
+     "많다": "많다（多）的陈述形，인기가 많다 = “很受欢迎”"
+    },
+    "gram": [
+     {
+      "t": "popular with / among",
+      "d": "popular with sb. 或 popular among sb. 都表示“受某群体欢迎”。",
+      "ex": [
+       {
+        "en": "The park is popular with tourists.",
+        "zh": "这个公园很受游客欢迎。",
+        "ko": "그 공원은 관광객에게 인기가 있다."
+       },
+       {
+        "en": "Soccer is popular among boys.",
+        "zh": "足球在男孩中很流行。",
+        "ko": "축구는 남자아이들 사이에서 인기가 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "p_topic",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "popular with",
+    "zh": "受…欢迎",
+    "ko": "~에게 인기 있는"
+   },
+   {
+    "en": "popular belief",
+    "zh": "普遍看法",
+    "ko": "통념"
+   },
+   {
+    "en": "popular culture",
+    "zh": "大众文化",
+    "ko": "대중문화"
+   }
+  ],
+  "mn": {
+   "r": "popul 人民（=populus）+ -ar",
+   "d": "受人民喜爱的→流行的。be popular with 受……欢迎；popularity 受欢迎；population 人口。",
+   "fam": [
+    "well-liked 受欢迎的",
+    "common 普遍的",
+    "unpopular 不受欢迎的"
+   ]
+  }
+ },
+ {
+  "w": "report",
+  "ipa": "/rɪˈpɔːt/",
+  "pos": "v./n.",
+  "zh": "报告，报道；汇报；报告",
+  "ko": "보고하다；보도하다；보고서",
+  "kor": "bogohada",
+  "ex": [
+   {
+    "en": "One Gallup poll found that 20 percent of Americans who have been unemployed for at least a year report having depression, double the rate for working Americans.",
+    "src": "英语二 2017 完形",
+    "zh": "盖洛普的一项调查发现，失业至少一年的美国人中有 20% 表示患有抑郁症，是在职美国人比例的两倍。",
+    "ko": "한 갤럽 조사에 따르면 최소 1년 동안 실직 상태였던 미국인의 20퍼센트가 우울증이 있다고 보고했으며, 이는 일하는 미국인의 두 배이다.",
+    "g": {
+     "Gallup": "n. 盖洛普（调查机构）| 갤럽",
+     "poll": "n. 民意调查 | 조사",
+     "found": "v. 发现（find 的过去式）| 밝혀내다",
+     "percent": "n. 百分之 | 퍼센트",
+     "Americans": "n. 美国人 | 미국인",
+     "unemployed": "adj. 失业的 | 실직한",
+     "least": "adj. 最少的 | 최소",
+     "year": "n. 年 | 년",
+     "report": "v. 报告，表示 | 보고하다",
+     "having": "v. 患有（have 的动名词）| 갖고 있다",
+     "depression": "n. 抑郁症 | 우울증",
+     "double": "n. 两倍 | 두 배",
+     "rate": "n. 比率 | 비율",
+     "working": "adj. 有工作的 | 일하는"
+    },
+    "kg": {
+     "한": "数冠形词，“一”",
+     "갤럽": "外来词 Gallup",
+     "조사에": "조사（调查）+ 에（根据）",
+     "따르면": "따르다（依照）+ -(으)면，에 따르면 = “根据…”",
+     "최소": "名词，“最少”",
+     "1년": "1 + 년（年）",
+     "동안": "名词，“期间”",
+     "실직": "名词，“失业”",
+     "상태였던": "상태（状态）+ 이다 + -었던（过去定语形）",
+     "미국인의": "미국인（美国人）+ 의（所有格）",
+     "20퍼센트가": "20퍼센트（百分之二十）+ 가（主格助词）",
+     "우울증이": "우울증（抑郁症）+ 이（主格助词）",
+     "있다고": "있다（有）+ -다고（引用）",
+     "보고했으며": "보고하다（报告）+ -(으)며（并且）",
+     "이는": "이（这）+ 는，指代前面的内容",
+     "일하는": "일하다（工作）的定语形",
+     "두": "数冠形词，“两”",
+     "배이다": "배（倍）+ 이다（是）"
+    },
+    "gram": [
+     {
+      "t": "report doing",
+      "d": "report 后面可接动名词，表示“声称/报告自己做了…”。who have been unemployed... 是定语从句，修饰 Americans。double the rate 是同位语，补充说明比例。",
+      "ex": [
+       {
+        "en": "He reported seeing a strange light.",
+        "zh": "他称看到了奇怪的光。",
+        "ko": "그는 이상한 빛을 봤다고 보고했다."
+       },
+       {
+        "en": "She admitted making a mistake.",
+        "zh": "她承认犯了错误。",
+        "ko": "그녀는 실수했다고 인정했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "dongan",
+     "myeo",
+     "deon"
+    ]
+   },
+   {
+    "en": "The newspaper reported the accident on its front page.",
+    "src": "",
+    "zh": "报纸在头版报道了这起事故。",
+    "ko": "신문은 그 사고를 1면에 보도했다.",
+    "g": {
+     "newspaper": "n. 报纸 | 신문",
+     "reported": "v. 报道（report 的过去式）| 보도했다",
+     "accident": "n. 事故 | 사고",
+     "front": "adj. 前面的 | 앞의",
+     "page": "n. 页 | 면"
+    },
+    "kg": {
+     "신문은": "신문（报纸）+ 은（主题助词）",
+     "그": "指示冠形词，“那个”",
+     "사고를": "사고（事故）+ 를（宾格助词）",
+     "1면에": "1면（头版）+ 에（在…）",
+     "보도했다": "보도하다（报道）的过去时"
+    },
+    "gram": [
+     {
+      "t": "on the front page",
+      "d": "“在…页”用介词 on：on the front page, on page 5。",
+      "ex": [
+       {
+        "en": "It was on page ten.",
+        "zh": "它在第十页。",
+        "ko": "그것은 10쪽에 있었다."
+       },
+       {
+        "en": "The news is on the front page.",
+        "zh": "这条新闻在头版。",
+        "ko": "그 뉴스는 1면에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a news report",
+    "zh": "新闻报道",
+    "ko": "뉴스 보도"
+   },
+   {
+    "en": "report to",
+    "zh": "向…汇报",
+    "ko": "~에게 보고하다"
+   },
+   {
+    "en": "it is reported that",
+    "zh": "据报道",
+    "ko": "~라고 보도되었다"
+   }
+  ],
+  "mn": {
+   "r": "re 回 + port 拿（=portare）",
+   "d": "带回消息→报告；报道。according to a report 据报道；reporter 记者。",
+   "fam": [
+    "account 报道",
+    "announce 宣布",
+    "conceal 隐瞒"
+   ]
+  }
+ },
+ {
+  "w": "pose",
+  "ipa": "/pəʊz/",
+  "pos": "v./n.",
+  "zh": "造成，提出；摆姿势；姿势",
+  "ko": "제기하다；자세를 취하다；자세",
+  "kor": "jegihada",
+  "ex": [
+   {
+    "en": "The coming use of autonomous vehicles, for example, poses thorny ethical questions.",
+    "src": "英语一 2019 阅读 Text 3",
+    "zh": "例如，即将到来的自动驾驶车辆的使用，带来了棘手的伦理问题。",
+    "ko": "예를 들어 자율주행차의 도입은 까다로운 윤리적 문제를 제기한다.",
+    "g": {
+     "coming": "adj. 即将到来的 | 다가오는",
+     "use": "n. 使用 | 도입, 사용",
+     "autonomous": "adj. 自主的 | 자율의",
+     "vehicles": "n. 车辆（vehicle 复数）| 차량",
+     "example": "n. 例子 | 예",
+     "poses": "v. 提出，造成（pose 的三单）| 제기하다",
+     "thorny": "adj. 棘手的 | 까다로운",
+     "ethical": "adj. 伦理的 | 윤리적인",
+     "questions": "n. 问题 | 문제"
+    },
+    "kg": {
+     "예를": "예（例子）+ 를（宾格助词）",
+     "들어": "들다（举）的连接形，예를 들어 = “举例来说”",
+     "자율주행차의": "자율주행차（自动驾驶汽车）+ 의（所有格）",
+     "도입은": "도입（引进）+ 은（主题助词）",
+     "까다로운": "까다롭다（棘手）的定语形",
+     "윤리적": "名词，“伦理的”",
+     "문제를": "문제（问题）+ 를（宾格助词）",
+     "제기한다": "제기하다（提出）的现在时"
+    },
+    "gram": [
+     {
+      "t": "pose a question/problem",
+      "d": "pose 表示“造成/提出”，常见搭配有 pose a threat, pose a problem, pose a question。for example 在句中作插入语。",
+      "ex": [
+       {
+        "en": "The storm poses a threat to the town.",
+        "zh": "这场风暴对小镇构成威胁。",
+        "ko": "그 폭풍은 마을에 위협이 된다."
+       },
+       {
+        "en": "He posed a difficult question.",
+        "zh": "他提出了一个难题。",
+        "ko": "그는 어려운 질문을 던졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "handa",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The children posed for a photo in front of the school.",
+    "src": "",
+    "zh": "孩子们在学校前摆好姿势拍照。",
+    "ko": "아이들은 학교 앞에서 사진을 찍으려고 자세를 취했다.",
+    "g": {
+     "children": "n. 孩子们 | 아이들",
+     "posed": "v. 摆姿势（pose 的过去式）| 자세를 취했다",
+     "photo": "n. 照片 | 사진",
+     "front": "n. 前面 | 앞",
+     "school": "n. 学校 | 학교"
+    },
+    "kg": {
+     "아이들은": "아이（孩子）+ 들（复数）+ 은（主题助词）",
+     "학교": "名词，“学校”",
+     "앞에서": "앞（前面）+ 에서（在…）",
+     "사진을": "사진（照片）+ 을（宾格助词）",
+     "찍으려고": "찍다（拍）+ -(으)려고（为了）",
+     "자세를": "자세（姿势）+ 를（宾格助词）",
+     "취했다": "취하다（采取）的过去时"
+    },
+    "gram": [
+     {
+      "t": "in front of",
+      "d": "in front of 表示“在…前面（外部）”，in the front of 表示“在…内部的前部”。",
+      "ex": [
+       {
+        "en": "He stood in front of the door.",
+        "zh": "他站在门前。",
+        "ko": "그는 문 앞에 서 있었다."
+       },
+       {
+        "en": "I sat in the front of the bus.",
+        "zh": "我坐在公交车前部。",
+        "ko": "나는 버스 앞쪽에 앉았다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ryeogo",
+     "go",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pose a threat",
+    "zh": "构成威胁",
+    "ko": "위협이 되다"
+   },
+   {
+    "en": "pose a question",
+    "zh": "提出问题",
+    "ko": "질문을 던지다"
+   },
+   {
+    "en": "strike a pose",
+    "zh": "摆姿势",
+    "ko": "포즈를 취하다"
+   }
+  ],
+  "mn": {
+   "r": "拉丁 pausare“停下、放”",
+   "d": "放→提出；造成；姿势。pose a threat to 对……构成威胁；pose a question 提出问题。",
+   "fam": [
+    "present 提出",
+    "cause 造成",
+    "remove 消除"
+   ]
+  }
+ },
+ {
+  "w": "position",
+  "ipa": "/pəˈzɪʃn/",
+  "pos": "n./v.",
+  "zh": "位置；职位；处境；立场",
+  "ko": "위치；직위；입장",
+  "kor": "wichi",
+  "ex": [
+   {
+    "en": "His father was a clerk in the British Navy Pay office—a respectable position, but with little social status.",
+    "src": "英语一 2017 新题型",
+    "zh": "他的父亲是英国海军薪饷处的一名职员，这是份体面的职位，但社会地位不高。",
+    "ko": "그의 아버지는 영국 해군 급여국의 서기였는데, 존경받을 만한 직책이었지만 사회적 지위는 거의 없었다.",
+    "g": {
+     "father": "n. 父亲 | 아버지",
+     "clerk": "n. 职员 | 서기",
+     "British": "adj. 英国的 | 영국의",
+     "Navy": "n. 海军 | 해군",
+     "Pay": "n. 薪饷 | 급여",
+     "office": "n. 办公室，机构 | 국",
+     "respectable": "adj. 体面的 | 존경받을 만한",
+     "position": "n. 职位 | 직책",
+     "little": "adj. 很少的 | 거의 없는",
+     "social": "adj. 社会的 | 사회적",
+     "status": "n. 地位 | 지위"
+    },
+    "kg": {
+     "그의": "그（他）+ 의（所有格）",
+     "아버지는": "아버지（父亲）+ 는（主题助词）",
+     "영국": "名词，“英国”",
+     "해군": "名词，“海军”",
+     "급여국의": "급여국（薪饷局）+ 의（所有格）",
+     "서기였는데": "서기（书记员）+ 이었다（是的过去）+ -는데（背景说明）",
+     "존경받을": "존경받다（受尊敬）的将来定语形",
+     "만한": "-ㄹ 만하다（值得…）的定语形",
+     "직책이었지만": "직책（职位）+ 이었다 + -지만（但是）",
+     "사회적": "名词，“社会的”",
+     "지위는": "지위（地位）+ 는（主题助词）",
+     "거의": "副词，“几乎”",
+     "없었다": "없다（没有）的过去时"
+    },
+    "gram": [
+     {
+      "t": "破折号后的同位语",
+      "d": "—a respectable position... 是用破折号引出的同位语，补充说明前面一整句话的内容（father 当 clerk 这件事）。but with little social status 里 with 引出补充的特征。",
+      "ex": [
+       {
+        "en": "He lives in Paris—a city he loves.",
+        "zh": "他住在巴黎，那是他热爱的城市。",
+        "ko": "그는 파리에 산다. 그가 사랑하는 도시이다."
+       },
+       {
+        "en": "She has a big house, but with little furniture.",
+        "zh": "她有一栋大房子，但家具很少。",
+        "ko": "그녀는 큰 집이 있지만 가구는 거의 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "manhada",
+     "jiman",
+     "neunde",
+     "past"
+    ]
+   },
+   {
+    "en": "Please put the chair in the right position.",
+    "src": "",
+    "zh": "请把椅子放到正确的位置。",
+    "ko": "의자를 제자리에 놓아 주세요.",
+    "g": {
+     "please": "adv. 请 | 부디",
+     "put": "v. 放 | 놓다",
+     "chair": "n. 椅子 | 의자",
+     "right": "adj. 正确的 | 올바른",
+     "position": "n. 位置 | 위치"
+    },
+    "kg": {
+     "의자를": "의자（椅子）+ 를（宾格助词）",
+     "제자리에": "제자리（原位）+ 에（在…）",
+     "놓아": "놓다（放）的连接形",
+     "주세요": "주다（给）+ -세요，-아/어 주세요 = “请…”"
+    },
+    "gram": [
+     {
+      "t": "in the right position",
+      "d": "in + 位置 表示“处于某种位置/状态”，如 in a good position, in position。",
+      "ex": [
+       {
+        "en": "He is in a difficult position.",
+        "zh": "他处境艰难。",
+        "ko": "그는 어려운 처지에 있다."
+       },
+       {
+        "en": "Everyone is in position.",
+        "zh": "大家都就位了。",
+        "ko": "모두 제자리에 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_juda",
+     "p_obj",
+     "p_e"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in a position to do",
+    "zh": "有能力做",
+    "ko": "~할 수 있는 입장에 있다"
+   },
+   {
+    "en": "job position",
+    "zh": "工作职位",
+    "ko": "직위"
+   },
+   {
+    "en": "take a position on",
+    "zh": "对…表态",
+    "ko": "~에 대해 입장을 취하다"
+   }
+  ],
+  "mn": {
+   "r": "posit 放（=ponere）+ -ion",
+   "d": "放的地方→位置；职位；立场。be in a position to 能够；take a position on 对……表态。",
+   "fam": [
+    "location 位置",
+    "post 职位",
+    "attitude 立场"
+   ]
+  }
+ },
+ {
+  "w": "post",
+  "ipa": "/pəʊst/",
+  "pos": "n./v.",
+  "zh": "职位，岗位；邮件，邮政；张贴，公布；投寄",
+  "ko": "직위；우편；게시하다",
+  "kor": "jigwi",
+  "ex": [
+   {
+    "en": "In recent weeks the No. 2 executives at Avon and American Express quit with the explanation that they were looking for a CEO post.",
+    "src": "英语一 2011 阅读 Text 2",
+    "zh": "最近几周，雅芳和美国运通的二号高管相继离职，解释说他们是在寻找首席执行官的职位。",
+    "ko": "최근 몇 주 사이 에이본과 아메리칸 익스프레스의 2인자 임원들이 최고경영자 자리를 찾고 있다는 설명과 함께 사임했다.",
+    "g": {
+     "recent": "adj. 最近的 | 최근의",
+     "weeks": "n. 周（week 复数）| 주",
+     "no.": "n. 第…号（number 的缩写）| 제…번",
+     "executives": "n. 高管 | 임원",
+     "american": "adj. 美国的 | 미국의",
+     "express": "n. 快递（此处为公司名“运通”）| 익스프레스",
+     "quit": "v. 辞职，离开（过去式与原形同形）| 그만두다",
+     "explanation": "n. 解释，说明 | 설명",
+     "looking": "v. 寻找（look for 的进行形式）| 찾다",
+     "ceo": "n. 首席执行官 | 최고경영자",
+     "post": "n. 职位，岗位 | 직위, 자리"
+    },
+    "kg": {
+     "최근": "名词，“最近”",
+     "몇": "数词“几”",
+     "주": "“周”，这里指“几周”",
+     "사이": "“之间，期间”，表示“这段时间里”",
+     "에이본과": "에이본（雅芳）+ 과（和，连接名词的助词）",
+     "아메리칸": "“American（美国的）”外来词",
+     "익스프레스의": "익스프레스（Express）+ 의（……的，所属助词）",
+     "2인자": "“第二号人物”，2인 + 자（者）",
+     "임원들이": "임원（高管）+ 들（复数）+ 이（主格助词）",
+     "최고경영자": "“CEO，最高经营者”",
+     "자리를": "자리（位置，职位）+ 를（宾格助词）",
+     "찾고": "찾다（寻找）的连接形 -고，表示“正在……”",
+     "있다는": "있다（有/在）+ -다는（引用定语形，“……这样的”）",
+     "설명과": "설명（说明）+ 과（和，……一起）",
+     "함께": "副词“一起，随同”",
+     "사임했다": "사임하다（辞职）的过去时陈述形 -했다"
+    },
+    "gram": [
+     {
+      "t": "explanation that…（同位语从句）",
+      "d": "that 引导的从句说明前面抽象名词 explanation 的具体内容，that 在从句中不作成分，只起连接作用。常放在 fact, idea, news, belief, evidence 等名词后面。翻译时可处理成“……的解释/消息/想法”。",
+      "ex": [
+       {
+        "en": "We heard the news that our team had won the match.",
+        "zh": "我们听到了我们队赢得比赛的消息。",
+        "ko": "우리는 우리 팀이 경기에서 이겼다는 소식을 들었다."
+       },
+       {
+        "en": "She gave the explanation that she had missed the bus.",
+        "zh": "她解释说自己错过了公交车。",
+        "ko": "그녀는 버스를 놓쳤다는 설명을 했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "ja",
+     "daneun",
+     "past"
+    ]
+   },
+   {
+    "en": "He applied for a teaching post at a school in the city.",
+    "src": "",
+    "zh": "他申请了这座城市一所学校的教职。",
+    "ko": "그는 도시에 있는 한 학교의 교직 자리에 지원했다.",
+    "g": {
+     "applied": "v. 申请（apply 的过去式）| 지원하다",
+     "teaching": "n./adj. 教学的 | 교육의",
+     "post": "n. 职位 | 자리",
+     "school": "n. 学校 | 학교",
+     "city": "n. 城市 | 도시"
+    },
+    "kg": {
+     "그는": "그（他）+ 는（主题助词）",
+     "도시에": "도시（城市）+ 에（在……，处所助词）",
+     "있는": "있다（有，在）的定语形 -는",
+     "한": "数冠词“一个”",
+     "학교의": "학교（学校）+ 의（……的）",
+     "교직": "“教职”",
+     "자리에": "자리（职位）+ 에（对、向，表示目标）",
+     "지원했다": "지원하다（申请）的过去时陈述形"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a teaching post",
+    "zh": "教职",
+    "ko": "교직 자리"
+   },
+   {
+    "en": "post a message",
+    "zh": "发布消息",
+    "ko": "메시지를 게시하다"
+   },
+   {
+    "en": "by post",
+    "zh": "通过邮寄",
+    "ko": "우편으로"
+   }
+  ],
+  "mn": {
+   "r": "拉丁 positum“放置的”",
+   "d": "职位；邮寄；张贴；（前缀）在……之后。post a letter 寄信；post-war 战后的；postpone 推迟。",
+   "fam": [
+    "job 职位",
+    "mail 邮寄",
+    "pre- 前"
+   ]
+  }
+ },
+ {
+  "w": "postwar",
+  "ipa": "/ˌpəʊstˈwɔː(r)/",
+  "pos": "adj.",
+  "zh": "战后的",
+  "ko": "전후의",
+  "kor": "jeonhuui",
+  "ex": [
+   {
+    "en": "Aimlessness has hardly been typical of the postwar Japan whose productivity and social harmony are the envy of the United States and Europe.",
+    "src": "2000 阅读 Passage 4",
+    "zh": "对于生产力与社会和谐令美国和欧洲羡慕的战后日本来说，漫无目标几乎从来不是其典型特征。",
+    "ko": "생산성과 사회적 조화가 미국과 유럽의 부러움을 사는 전후 일본에서 목적 없이 표류하는 모습은 거의 전형적이지 않았다.",
+    "g": {
+     "aimlessness": "n. 无目的，漫无目标 | 목적 없음",
+     "hardly": "adv. 几乎不 | 거의 ~않다",
+     "typical": "adj. 典型的 | 전형적인",
+     "postwar": "adj. 战后的 | 전후의",
+     "japan": "n. 日本 | 일본",
+     "whose": "pron. 其（引导定语从句）| ~의",
+     "productivity": "n. 生产力，生产率 | 생산성",
+     "social": "adj. 社会的 | 사회적인",
+     "harmony": "n. 和谐 | 조화",
+     "envy": "n. 羡慕（的对象）| 부러움",
+     "united": "adj. 联合的 | 연합된",
+     "states": "n. 州，国家（state 复数）| 주, 국가",
+     "europe": "n. 欧洲 | 유럽"
+    },
+    "kg": {
+     "생산성과": "생산성（生产率）+ 과（和）",
+     "사회적": "사회（社会）+ 적（……的）",
+     "조화가": "조화（和谐）+ 가（主格助词）",
+     "미국과": "미국（美国）+ 과（和）",
+     "유럽의": "유럽（欧洲）+ 의（……的）",
+     "부러움을": "부러움（羡慕）+ 을（宾格助词）",
+     "사는": "사다（买；招致）的定语形 -는，“부러움을 사다”意为“招来羡慕”",
+     "전후": "“战后”",
+     "일본에서": "일본（日本）+ 에서（在……，处所助词）",
+     "목적": "“目的”",
+     "없이": "없다（没有）+ -이（副词化），“没有地”",
+     "표류하는": "표류하다（漂流）的定语形 -는",
+     "모습은": "모습（样子）+ 은（主题助词）",
+     "거의": "副词“几乎”，常与否定连用",
+     "전형적이지": "전형적（典型的）+ -이지（否定句型 -지 않다 的前半）",
+     "않았다": "않다（不）的过去时陈述形"
+    },
+    "gram": [
+     {
+      "t": "whose 引导的定语从句",
+      "d": "whose 是关系代词所有格，表示“……的”，后面接名词，在从句中作定语，指代先行词所有的东西。这里 whose productivity and social harmony 修饰 Japan，意思是“其生产力和社会和谐……的日本”。",
+      "ex": [
+       {
+        "en": "I have a friend whose father is a pilot.",
+        "zh": "我有一个朋友，他的父亲是飞行员。",
+        "ko": "나에게는 아버지가 조종사인 친구가 있다."
+       },
+       {
+        "en": "This is a city whose history goes back 2,000 years.",
+        "zh": "这是一座有两千年历史的城市。",
+        "ko": "이곳은 역사가 2천 년이나 거슬러 올라가는 도시이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Many cities were rebuilt quickly in the postwar years.",
+    "src": "",
+    "zh": "战后那些年里，许多城市被迅速重建。",
+    "ko": "전후 몇 년 동안 많은 도시가 빠르게 재건되었다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "cities": "n. 城市（city 复数）| 도시",
+     "rebuilt": "v. 重建（rebuild 的过去分词）| 재건하다",
+     "quickly": "adv. 迅速地 | 빠르게",
+     "postwar": "adj. 战后的 | 전후의",
+     "years": "n. 年（year 复数）| 해, 년"
+    },
+    "kg": {
+     "전후": "“战后”",
+     "몇": "数词“几”",
+     "년": "“年”",
+     "동안": "“期间”",
+     "많은": "많다（多）的定语形 -ㄴ",
+     "도시가": "도시（城市）+ 가（主格助词）",
+     "빠르게": "빠르다（快）+ -게（副词化）",
+     "재건되었다": "재건되다（被重建）的过去时陈述形"
+    },
+    "gram": [],
+    "kgr": [
+     "dongan",
+     "ge",
+     "past",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "postwar reconstruction",
+    "zh": "战后重建",
+    "ko": "전후 복구"
+   },
+   {
+    "en": "postwar generation",
+    "zh": "战后一代",
+    "ko": "전후 세대"
+   }
+  ],
+  "mn": {
+   "r": "post 后 + war 战争",
+   "d": "战后的。the postwar period 战后时期；postwar reconstruction 战后重建。",
+   "fam": [
+    "post-war 战后的",
+    "prewar 战前的",
+    "wartime 战时的"
+   ]
+  }
+ },
+ {
+  "w": "precious",
+  "ipa": "/ˈpreʃəs/",
+  "pos": "adj.",
+  "zh": "珍贵的，宝贵的",
+  "ko": "귀중한；소중한",
+  "kor": "gwijunghan",
+  "ex": [
+   {
+    "en": "To pressure zoos to spend less on their animals would lead to inhumane outcomes for the precious creatures in their care.",
+    "src": "英语一 2022 新题型",
+    "zh": "迫使动物园减少在动物身上的开支，会给它们所照料的珍贵动物带来不人道的后果。",
+    "ko": "동물원이 동물에 쓰는 비용을 줄이도록 압박하면 그곳에서 돌보는 귀한 생명들에게 비인도적인 결과를 낳을 것이다.",
+    "g": {
+     "pressure": "v. 向……施压 | 압박하다",
+     "zoos": "n. 动物园（zoo 复数）| 동물원",
+     "spend": "v. 花费 | 쓰다",
+     "less": "adv. 更少 | 덜",
+     "animals": "n. 动物（animal 复数）| 동물",
+     "lead": "v. 导致（lead to）| 이어지다",
+     "inhumane": "adj. 不人道的 | 비인도적인",
+     "outcomes": "n. 结果（outcome 复数）| 결과",
+     "precious": "adj. 珍贵的 | 귀중한",
+     "creatures": "n. 生物（creature 复数）| 생명체",
+     "care": "n. 照料 | 돌봄"
+    },
+    "kg": {
+     "동물원이": "동물원（动物园）+ 이（主格助词）",
+     "동물에": "동물（动物）+ 에（对于，在）",
+     "쓰는": "쓰다（花费）的定语形 -는",
+     "비용을": "비용（费用）+ 을（宾格助词）",
+     "줄이도록": "줄이다（减少）+ -도록（以便，使……）",
+     "압박하면": "압박하다（施压）+ -면（如果）",
+     "그곳에서": "그곳（那里）+ 에서（在……）",
+     "돌보는": "돌보다（照料）的定语形 -는",
+     "귀한": "귀하다（珍贵）的定语形 -ㄴ",
+     "생명들에게": "생명（生命）+ 들（复数）+ 에게（给，对）",
+     "비인도적인": "비인도적（不人道的）+ -인（定语形）",
+     "결과를": "결과（结果）+ 를（宾格助词）",
+     "낳을": "낳다（产生，导致）的将来定语形 -ㄹ",
+     "것이다": "것（的）+ 이다，“将会……”表推测"
+    },
+    "gram": [
+     {
+      "t": "不定式短语作主语",
+      "d": "to do 短语可以放在句首作主语，表示“做……这件事”，谓语用单数。这里 To pressure zoos to spend less… 整体作主语，谓语是 would lead to。注意 lead to 的 to 是介词，后面接名词。",
+      "ex": [
+       {
+        "en": "To learn a language takes patience.",
+        "zh": "学一门语言需要耐心。",
+        "ko": "언어를 배우는 것은 인내심이 필요하다."
+       },
+       {
+        "en": "To see is to believe.",
+        "zh": "眼见为实。",
+        "ko": "백문이 불여일견이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "geot_ida",
+     "myeon",
+     "doro",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Time is precious, so please don't waste it on small things.",
+    "src": "",
+    "zh": "时间宝贵，所以请不要把它浪费在小事上。",
+    "ko": "시간은 소중하니까 사소한 일에 낭비하지 마세요.",
+    "g": {
+     "time": "n. 时间 | 시간",
+     "precious": "adj. 宝贵的 | 소중한",
+     "please": "adv. 请 | 제발, 부디",
+     "waste": "v. 浪费 | 낭비하다",
+     "small": "adj. 小的 | 작은",
+     "things": "n. 事情（thing 复数）| 일"
+    },
+    "kg": {
+     "시간은": "시간（时间）+ 은（主题助词）",
+     "소중하니까": "소중하다（宝贵）+ -니까（因为……所以）",
+     "사소한": "사소하다（琐碎的）的定语形 -ㄴ",
+     "일에": "일（事情）+ 에（在……上）",
+     "낭비하지": "낭비하다（浪费）+ -지（否定前缀）",
+     "마세요": "말다（不要）的敬语命令形，-지 마세요 = 请不要……"
+    },
+    "gram": [],
+    "kgr": [
+     "ji_mara",
+     "nikka",
+     "rel_pres",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "precious metal",
+    "zh": "贵金属",
+    "ko": "귀금속"
+   },
+   {
+    "en": "precious time",
+    "zh": "宝贵的时间",
+    "ko": "귀중한 시간"
+   },
+   {
+    "en": "precious memories",
+    "zh": "珍贵的回忆",
+    "ko": "소중한 추억"
+   }
+  ],
+  "mn": {
+   "r": "preci 价值（=pretium）+ -ous",
+   "d": "有价值的→珍贵的。precious time 宝贵的时间；precious metals 贵金属。",
+   "fam": [
+    "valuable 宝贵的",
+    "priceless 无价的",
+    "worthless 无价值的"
+   ]
+  }
+ },
+ {
+  "w": "suppress",
+  "ipa": "/səˈpres/",
+  "pos": "v.",
+  "zh": "镇压，压制；抑制，忍住（熟词僻义）；禁止发表",
+  "ko": "억압하다；억제하다",
+  "kor": "eogapada",
+  "ex": [
+   {
+    "en": "But too often we take this process too far and end up suppressing emotions, especially negative ones.",
+    "src": "英语二 2016 新题型",
+    "zh": "但我们常常把这个过程做得过了头，最终压抑了情绪，尤其是负面情绪。",
+    "ko": "하지만 우리는 너무 자주 이 과정을 지나치게 밀어붙여 결국 감정, 특히 부정적인 감정을 억누르고 만다.",
+    "g": {
+     "too": "adv. 太，过于 | 너무",
+     "often": "adv. 经常 | 자주",
+     "take": "v. 采取，进行 | 하다",
+     "process": "n. 过程 | 과정",
+     "far": "adv. 远 | 멀리",
+     "end": "v. 结束（end up 最终落得）| 끝나다",
+     "suppressing": "v. 压抑（suppress 的 -ing 形式）| 억누르다",
+     "emotions": "n. 情绪（emotion 复数）| 감정",
+     "especially": "adv. 尤其 | 특히",
+     "negative": "adj. 消极的，负面的 | 부정적인",
+     "ones": "pron. 那些（代替 emotions）| 것"
+    },
+    "kg": {
+     "하지만": "连词“但是”",
+     "우리는": "우리（我们）+ 는（主题助词）",
+     "너무": "副词“太”",
+     "자주": "副词“经常”",
+     "이": "指示冠词“这”",
+     "과정을": "과정（过程）+ 을（宾格助词）",
+     "지나치게": "지나치다（过分）+ -게（副词化）",
+     "밀어붙여": "밀어붙이다（硬推，强行推进）的连接形 -아/어",
+     "결국": "副词“最终”",
+     "감정": "“感情，情绪”",
+     "특히": "副词“尤其”",
+     "부정적인": "부정적（否定的，负面的）+ -인（定语形）",
+     "감정을": "감정（情绪）+ 을（宾格助词）",
+     "억누르고": "억누르다（压抑）+ -고（并且）",
+     "만다": "-고 말다 的 말다，表示“终究……了（不情愿的结果）”，现在时 만다"
+    },
+    "gram": [
+     {
+      "t": "end up doing sth. 与 take sth. too far",
+      "d": "end up doing sth. 表示“最终落得……，到头来……”，强调不太理想的结果；end up 后的动词要用 -ing 形式。take sth. too far 意为“把某事做过头”。",
+      "ex": [
+       {
+        "en": "If you skip breakfast, you may end up eating too much at lunch.",
+        "zh": "如果不吃早饭，你可能到午饭时吃得太多。",
+        "ko": "아침을 거르면 점심에 결국 너무 많이 먹게 될 수 있다."
+       },
+       {
+        "en": "The joke was funny, but he took it too far.",
+        "zh": "笑话本来挺好笑，但他开得太过火了。",
+        "ko": "그 농담은 재미있었지만 그는 도가 지나쳤다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "jiman",
+     "go",
+     "ge",
+     "handa"
+    ]
+   },
+   {
+    "en": "She tried hard to suppress a smile when the teacher walked in.",
+    "src": "",
+    "zh": "老师走进来时，她拼命忍住笑。",
+    "ko": "선생님이 들어오자 그녀는 웃음을 참으려고 애썼다.",
+    "g": {
+     "tried": "v. 尝试（try 的过去式）| 노력하다",
+     "hard": "adv. 努力地 | 열심히",
+     "suppress": "v. 忍住，抑制 | 참다",
+     "smile": "n. 微笑 | 웃음",
+     "teacher": "n. 老师 | 선생님",
+     "walked": "v. 走（walk 的过去式，walk in 走进来）| 걷다"
+    },
+    "kg": {
+     "선생님이": "선생님（老师）+ 이（主格助词）",
+     "들어오자": "들어오다（进来）+ -자（一……就）",
+     "그녀는": "그녀（她）+ 는（主题助词）",
+     "웃음을": "웃음（笑）+ 을（宾格助词）",
+     "참으려고": "참다（忍）+ -으려고（为了、想要）",
+     "애썼다": "애쓰다（费力）的过去时陈述形"
+    },
+    "gram": [],
+    "kgr": [
+     "ryeogo",
+     "go",
+     "ja",
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "suppress emotions",
+    "zh": "压抑情绪",
+    "ko": "감정을 억누르다"
+   },
+   {
+    "en": "suppress a rebellion",
+    "zh": "镇压叛乱",
+    "ko": "반란을 진압하다"
+   },
+   {
+    "en": "suppress the truth",
+    "zh": "掩盖真相",
+    "ko": "진실을 은폐하다"
+   }
+  ],
+  "mn": {
+   "r": "sup 下 + press 压",
+   "d": "往下压→镇压；抑制。suppress anger 压抑怒火；suppression 镇压。",
+   "fam": [
+    "repress 压制",
+    "restrain 抑制",
+    "release 释放"
+   ]
+  }
+ },
+ {
+  "w": "depress",
+  "ipa": "/dɪˈpres/",
+  "pos": "v.",
+  "zh": "使沮丧，使抑郁；使萧条，使不景气；压下，按下",
+  "ko": "우울하게 하다；침체시키다",
+  "kor": "uulhage hada",
+  "ex": [
+   {
+    "en": "One Gallup poll found that 20 percent of Americans who have been unemployed for at least a year report having depression, double the rate for working Americans.",
+    "src": "英语二 2017 完形",
+    "zh": "盖洛普的一项民调发现，失业至少一年的美国人中有20%称自己患有抑郁症，这一比例是在职美国人的两倍。",
+    "ko": "갤럽의 한 여론조사에 따르면 최소 1년 이상 실직 상태인 미국인의 20퍼센트가 우울증이 있다고 답했으며, 이는 일하는 미국인 비율의 두 배다.",
+    "g": {
+     "gallup": "n. 盖洛普（民调机构）| 갤럽",
+     "poll": "n. 民意调查 | 여론조사",
+     "found": "v. 发现（find 的过去式）| 발견하다",
+     "percent": "n. 百分之…… | 퍼센트",
+     "americans": "n. 美国人 | 미국인",
+     "unemployed": "adj. 失业的 | 실직한",
+     "least": "adj. 最少（at least 至少）| 최소",
+     "year": "n. 年 | 해, 년",
+     "report": "v. 报告，声称 | 보고하다",
+     "having": "v. 患有（have 的 -ing 形式）| 가지다",
+     "depression": "n. 抑郁（症）；萧条（depress 的名词）| 우울증",
+     "double": "v./n. 两倍（于）| 두 배",
+     "rate": "n. 比率 | 비율",
+     "working": "adj. 在职的，有工作的 | 일하는"
+    },
+    "kg": {
+     "갤럽의": "갤럽（盖洛普）+ 의（……的）",
+     "한": "数冠词“一个”",
+     "여론조사에": "여론조사（民意调查）+ 에（根据）",
+     "따르면": "따르다（按照）+ -(으)면（如果），“에 따르면”＝根据……",
+     "최소": "名词“最少”",
+     "1년": "“一年”",
+     "이상": "“以上”",
+     "실직": "“失业”",
+     "상태인": "상태（状态）+ 인（是……的）",
+     "미국인의": "미국인（美国人）+ 의（……的）",
+     "20퍼센트가": "20퍼센트（百分之二十）+ 가（主格助词）",
+     "우울증이": "우울증（抑郁症）+ 이（主格助词）",
+     "있다고": "있다（有）+ -다고（引用）",
+     "답했으며": "답하다（回答）的过去式 + -(으)며（并且）",
+     "이는": "이것은 的缩略，“这（比例）是”",
+     "일하는": "일하다（工作）的定语形 -는",
+     "미국인": "“美国人”",
+     "비율의": "비율（比率）+ 의（……的）",
+     "두": "数冠词“两”",
+     "배다": "배（倍）+ 이다（是），“是……倍”"
+    },
+    "gram": [
+     {
+      "t": "倍数表达：double / twice / three times",
+      "d": "表示“是……的两倍”可以用 double the + 名词、twice the + 名词、twice as … as。这里 double the rate for working Americans 是前面内容的补充说明，相当于 which is double the rate…，比例是在职美国人的两倍。",
+      "ex": [
+       {
+        "en": "This room is twice the size of mine.",
+        "zh": "这个房间是我的房间的两倍大。",
+        "ko": "이 방은 내 방의 두 배 크기다."
+       },
+       {
+        "en": "The price is double what it was last year.",
+        "zh": "价格是去年的两倍。",
+        "ko": "가격이 작년의 두 배다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "e_ttareumyeon",
+     "myeo",
+     "dago",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Rainy weather always depresses me; I just want to stay in bed.",
+    "src": "",
+    "zh": "阴雨天总让我情绪低落，我只想待在床上。",
+    "ko": "비 오는 날씨는 늘 나를 우울하게 해서 침대에 누워 있고만 싶다.",
+    "g": {
+     "rainy": "adj. 下雨的 | 비 오는",
+     "weather": "n. 天气 | 날씨",
+     "always": "adv. 总是 | 항상",
+     "depresses": "v. 使沮丧（depress 三单）| 우울하게 하다",
+     "just": "adv. 只是 | 그저",
+     "want": "v. 想要 | 원하다",
+     "stay": "v. 停留 | 머물다",
+     "bed": "n. 床 | 침대"
+    },
+    "kg": {
+     "비": "名词“雨”",
+     "오는": "오다（来）的定语形 -는，“비 오는”＝下雨的",
+     "날씨는": "날씨（天气）+ 는（主题助词）",
+     "늘": "副词“总是”",
+     "나를": "나（我）+ 를（宾格助词）",
+     "우울하게": "우울하다（忧郁）+ -게（使……）",
+     "해서": "하다（做）+ -아/어서（所以），“-게 하다”＝使……",
+     "침대에": "침대（床）+ 에（在……上）",
+     "누워": "눕다（躺）的连接形 -어",
+     "있고만": "있다（在）+ -고（并且）+ 만（只，仅）",
+     "싶다": "-고 싶다 的 싶다，表示“想……”"
+    },
+    "gram": [],
+    "kgr": [
+     "eo_itda",
+     "ge_hada",
+     "eoseo",
+     "rel_pres"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "depress sb.",
+    "zh": "使某人沮丧",
+    "ko": "~를 우울하게 하다"
+   },
+   {
+    "en": "economic depression",
+    "zh": "经济萧条",
+    "ko": "경제 불황"
+   },
+   {
+    "en": "feel depressed",
+    "zh": "感到沮丧",
+    "ko": "우울함을 느끼다"
+   }
+  ],
+  "mn": {
+   "r": "de 向下 + press 压",
+   "d": "压下去→使沮丧；使萧条。depression 抑郁、萧条；depressing 令人沮丧的。",
+   "fam": [
+    "sadden 使悲伤",
+    "dishearten 使沮丧",
+    "cheer 使振奋"
+   ]
+  }
+ },
+ {
+  "w": "previous",
+  "ipa": "/ˈpriːviəs/",
+  "pos": "adj.",
+  "zh": "先前的，以前的",
+  "ko": "이전의；앞의",
+  "kor": "ijeonui",
+  "ex": [
+   {
+    "en": "In previous eras of drastic technological change, entrepreneurs smoothed the transition by dreaming up ways to combine labor and machines.",
+    "src": "英语一 2018 阅读 Text 1",
+    "zh": "在以往技术剧变的时代，企业家们通过想出把劳动力与机器结合起来的办法，使过渡变得平稳。",
+    "ko": "이전의 급격한 기술 변화 시대에는 기업가들이 노동과 기계를 결합할 방법을 고안해 냄으로써 전환을 원활하게 했다.",
+    "g": {
+     "previous": "adj. 以前的 | 이전의",
+     "eras": "n. 时代（era 复数）| 시대",
+     "drastic": "adj. 剧烈的 | 급격한",
+     "technological": "adj. 技术的 | 기술적인",
+     "change": "n. 变化 | 변화",
+     "entrepreneurs": "n. 企业家 | 기업가",
+     "smoothed": "v. 使平稳（smooth 的过去式）| 원활하게 하다",
+     "transition": "n. 过渡，转变 | 전환",
+     "dreaming": "v. 想出，设想（dream up 的 -ing 形式）| 고안하다",
+     "ways": "n. 方法（way 复数）| 방법",
+     "combine": "v. 结合 | 결합하다",
+     "labor": "n. 劳动力 | 노동",
+     "machines": "n. 机器（machine 复数）| 기계"
+    },
+    "kg": {
+     "이전의": "이전（以前）+ 의（……的）",
+     "급격한": "급격하다（急剧）的定语形 -ㄴ",
+     "기술": "“技术”",
+     "변화": "“变化”",
+     "시대에는": "시대（时代）+ 에（在）+ 는（对比强调）",
+     "기업가들이": "기업가（企业家）+ 들（复数）+ 이（主格助词）",
+     "노동과": "노동（劳动）+ 과（和）",
+     "기계를": "기계（机器）+ 를（宾格助词）",
+     "결합할": "결합하다（结合）的将来定语形 -ㄹ",
+     "방법을": "방법（方法）+ 을（宾格助词）",
+     "고안해": "고안하다（想出）的连接形 -아/어",
+     "냄으로써": "내다（做出）+ -ㅁ으로써（通过……方式），“고안해 내다”＝想出来",
+     "전환을": "전환（转换）+ 을（宾格助词）",
+     "원활하게": "원활하다（顺畅）+ -게（副词化）",
+     "했다": "하다（做）的过去时陈述形，“-게 하다”＝使……"
+    },
+    "gram": [
+     {
+      "t": "by + doing 表示方式",
+      "d": "by 后面接动名词，说明“通过什么方式”完成前面的动作，常译为“通过……”。这里 smoothed the transition by dreaming up ways… 就是“通过想出办法使过渡平稳”。dream up 是短语动词，意思是“想出，构想出”。",
+      "ex": [
+       {
+        "en": "You can improve your English by reading every day.",
+        "zh": "你可以通过每天阅读来提高英语。",
+        "ko": "매일 읽음으로써 영어를 향상시킬 수 있다."
+       },
+       {
+        "en": "He made money by selling old books online.",
+        "zh": "他靠在网上卖旧书挣钱。",
+        "ko": "그는 온라인으로 헌책을 팔아 돈을 벌었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ge_hada",
+     "eumeurosseo",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "I forgot my previous password, so I had to reset it.",
+    "src": "",
+    "zh": "我忘了之前的密码，所以只好重设。",
+    "ko": "이전 비밀번호를 잊어버려서 재설정해야 했다.",
+    "g": {
+     "forgot": "v. 忘记（forget 的过去式）| 잊다",
+     "previous": "adj. 之前的 | 이전의",
+     "password": "n. 密码 | 비밀번호",
+     "reset": "v. 重新设置 | 재설정하다"
+    },
+    "kg": {
+     "이전": "“以前”",
+     "비밀번호를": "비밀번호（密码）+ 를（宾格助词）",
+     "잊어버려서": "잊어버리다（忘光）+ -아/어서（因为）",
+     "재설정해야": "재설정하다（重新设置）+ -아/어야（必须）",
+     "했다": "하다（做）的过去时，“-아/어야 하다”＝必须……"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "eo_beorida",
+     "eoseo",
+     "past"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "previous experience",
+    "zh": "以往的经验",
+    "ko": "이전 경험"
+   },
+   {
+    "en": "previous to",
+    "zh": "在……之前",
+    "ko": "~ 이전에"
+   },
+   {
+    "en": "the previous year",
+    "zh": "前一年",
+    "ko": "전년도"
+   }
+  ],
+  "mn": {
+   "r": "pre 前 + vi 路（=via）+ -ous",
+   "d": "走在前面的→以前的。previous experience 以往经验；previously 以前。",
+   "fam": [
+    "former 以前的",
+    "prior 先前的",
+    "subsequent 随后的"
+   ]
+  }
+ },
+ {
+  "w": "prone",
+  "ipa": "/prəʊn/",
+  "pos": "adj.",
+  "zh": "易于……的，有……倾向的；俯卧的",
+  "ko": "~하기 쉬운；~하는 경향이 있는",
+  "kor": "hagi swiun",
+  "ex": [
+   {
+    "en": "Another nationwide concern is whether public funds from other agencies are going into construction in fire-prone districts.",
+    "src": "英语二 2017 阅读 Text 4",
+    "zh": "另一个全国性的担忧是，其他机构的公共资金是否正投入到火灾易发地区的建设中。",
+    "ko": "또 다른 전국적인 우려는 다른 기관의 공적 자금이 화재 위험이 높은 지역의 건설에 투입되고 있는지 여부이다.",
+    "g": {
+     "another": "adj. 另一个 | 또 다른",
+     "nationwide": "adj. 全国性的 | 전국적인",
+     "concern": "n. 担忧，关切 | 우려",
+     "whether": "conj. 是否 | ~인지",
+     "public": "adj. 公共的 | 공적인",
+     "funds": "n. 资金（fund 复数）| 자금",
+     "agencies": "n. 机构（agency 复数）| 기관",
+     "going": "v. 流入（go into）| 들어가다",
+     "construction": "n. 建设，建筑 | 건설",
+     "fire-prone": "adj. 易发生火灾的 | 화재 위험이 높은",
+     "districts": "n. 地区（district 复数）| 지역"
+    },
+    "kg": {
+     "또": "副词“又，再”",
+     "다른": "다르다（不同）的定语形，“또 다른”＝另一个",
+     "전국적인": "전국적（全国性的）+ -인（定语形）",
+     "우려는": "우려（担忧）+ 는（主题助词）",
+     "기관의": "기관（机构）+ 의（……的）",
+     "공적": "“公共的”",
+     "자금이": "자금（资金）+ 이（主格助词）",
+     "화재": "“火灾”",
+     "위험이": "위험（危险）+ 이（主格助词）",
+     "높은": "높다（高）的定语形 -ㄴ",
+     "지역의": "지역（地区）+ 의（……的）",
+     "건설에": "건설（建设）+ 에（向，到）",
+     "투입되고": "투입되다（被投入）+ -고（连接）",
+     "있는지": "있다（在）+ -는지（是否），“-고 있다”＝正在……",
+     "여부이다": "여부（与否）+ 이다（是）"
+    },
+    "gram": [
+     {
+      "t": "whether 引导的表语从句",
+      "d": "whether 意为“是否”，可以引导主语从句、宾语从句、表语从句。这里 is whether … 中，whether 从句作表语，说明“担忧的内容是什么”。注意 whether 从句里要用陈述语序，不用倒装。",
+      "ex": [
+       {
+        "en": "The question is whether we can finish on time.",
+        "zh": "问题是我们能否按时完成。",
+        "ko": "문제는 우리가 제시간에 끝낼 수 있는지 여부이다."
+       },
+       {
+        "en": "My worry is whether she will agree.",
+        "zh": "我担心的是她是否会同意。",
+        "ko": "내 걱정은 그녀가 동의할지 여부이다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "go_itda",
+     "ryeogo",
+     "ji_whether",
+     "doeda"
+    ]
+   },
+   {
+    "en": "Children are prone to catching colds when the weather changes.",
+    "src": "",
+    "zh": "天气变化时，孩子们容易感冒。",
+    "ko": "날씨가 바뀔 때 아이들은 감기에 걸리기 쉽다.",
+    "g": {
+     "children": "n. 孩子（child 复数）| 아이들",
+     "prone": "adj. 易于……的 | ~하기 쉬운",
+     "catching": "v. 患上（catch 的 -ing 形式）| 걸리다",
+     "colds": "n. 感冒（cold 复数）| 감기",
+     "weather": "n. 天气 | 날씨",
+     "changes": "v. 变化（change 三单）| 바뀌다"
+    },
+    "kg": {
+     "날씨가": "날씨（天气）+ 가（主格助词）",
+     "바뀔": "바뀌다（改变）的将来定语形 -ㄹ",
+     "때": "依存名词“时候”",
+     "아이들은": "아이（孩子）+ 들（复数）+ 은（主题助词）",
+     "감기에": "감기（感冒）+ 에（对于）",
+     "걸리기": "걸리다（患上）+ -기（名词化）",
+     "쉽다": "쉽다（容易），“-기 쉽다”＝容易……"
+    },
+    "gram": [
+     {
+      "t": "be prone to + 名词/doing",
+      "d": "be prone to 表示“易于……，有……的倾向”，多用于不好的事情，如疾病、错误、事故。to 是介词，后面接名词或动名词。类似说法：be liable to, be apt to, be likely to。",
+      "ex": [
+       {
+        "en": "He is prone to making careless mistakes.",
+        "zh": "他容易犯粗心的错误。",
+        "ko": "그는 부주의한 실수를 하기 쉽다."
+       },
+       {
+        "en": "This area is prone to flooding in summer.",
+        "zh": "这个地区夏季容易发洪水。",
+        "ko": "이 지역은 여름에 홍수가 나기 쉽다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "gi_swipda",
+     "rel_fut",
+     "nominal"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "be prone to",
+    "zh": "易于……",
+    "ko": "~하기 쉽다"
+   },
+   {
+    "en": "accident-prone",
+    "zh": "易出事故的",
+    "ko": "사고가 잦은"
+   },
+   {
+    "en": "prone to error",
+    "zh": "容易出错",
+    "ko": "오류가 나기 쉬운"
+   }
+  ],
+  "mn": {
+   "r": "拉丁 pronus“向前倾的”",
+   "d": "倾向于的；易于……的。be prone to 易于（常指坏事）；accident-prone 容易出事故的。",
+   "fam": [
+    "liable 易于",
+    "inclined 倾向于",
+    "resistant 抵抗的"
+   ]
+  }
+ },
+ {
+  "w": "premium",
+  "ipa": "/ˈpriːmiəm/",
+  "pos": "n./adj.",
+  "zh": "保险费；溢价，额外费用；奖金；优质的；重视（put a premium on）",
+  "ko": "보험료；할증금；프리미엄",
+  "kor": "boheomnyo",
+  "ex": [
+   {
+    "en": "Modern workplaces often put a premium on being constantly busy, even when little is achieved.",
+    "src": "",
+    "zh": "现代职场常常格外看重时刻忙碌，哪怕没取得多少成果。",
+    "ko": "현대의 직장은 거의 성과가 없을 때조차 끊임없이 바쁜 것에 높은 가치를 두는 경우가 많다.",
+    "g": {
+     "modern": "adj. 现代的 | 현대의",
+     "workplaces": "n. 工作场所（workplace 复数）| 직장",
+     "often": "adv. 经常 | 자주",
+     "put": "v. 放（put a premium on 重视）| 두다",
+     "premium": "n. 额外的价值，溢价 | 프리미엄, 높은 가치",
+     "constantly": "adv. 不断地 | 끊임없이",
+     "busy": "adj. 忙碌的 | 바쁜",
+     "even": "adv. 甚至，即使 | 심지어",
+     "little": "pron. 很少 | 거의 없는 것",
+     "achieved": "v. 取得（achieve 的过去分词）| 달성하다"
+    },
+    "kg": {
+     "현대의": "현대（现代）+ 의（……的）",
+     "직장은": "직장（职场）+ 은（主题助词）",
+     "거의": "副词“几乎”",
+     "성과가": "성과（成果）+ 가（主格助词）",
+     "없을": "없다（没有）的将来定语形 -ㄹ",
+     "때조차": "때（时候）+ 조차（甚至）",
+     "끊임없이": "끊임없다（不间断）+ -이（副词化）",
+     "바쁜": "바쁘다（忙）的定语形 -ㄴ",
+     "것에": "것（事情）+ 에（对于）",
+     "높은": "높다（高）的定语形 -ㄴ",
+     "가치를": "가치（价值）+ 를（宾格助词）",
+     "두는": "두다（放，置）的定语形 -는，“가치를 두다”＝重视",
+     "경우가": "경우（情况）+ 가（主格助词）",
+     "많다": "많다（多）的现在时陈述形"
+    },
+    "gram": [
+     {
+      "t": "put a premium on sth.（重视，看重）",
+      "d": "premium 本意是“额外的奖金/溢价”，put a premium on sth. 比喻“给某事物额外的价值”，也就是“特别重视、看重”。后面可接名词或动名词，如 put a premium on being busy。考研阅读中常出现这个熟词僻义用法。",
+      "ex": [
+       {
+        "en": "Many employers put a premium on teamwork.",
+        "zh": "许多雇主非常看重团队合作。",
+        "ko": "많은 고용주는 팀워크에 높은 가치를 둔다."
+       },
+       {
+        "en": "Our society puts a high premium on youth.",
+        "zh": "我们的社会极其看重年轻。",
+        "ko": "우리 사회는 젊음에 매우 높은 가치를 둔다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "rel_pres",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "We pay a monthly premium for our car insurance.",
+    "src": "",
+    "zh": "我们每月为汽车保险支付一笔保险费。",
+    "ko": "우리는 자동차 보험료를 매달 낸다.",
+    "g": {
+     "pay": "v. 支付 | 내다",
+     "monthly": "adj. 每月的 | 매달의",
+     "premium": "n. 保险费 | 보험료",
+     "car": "n. 汽车 | 자동차",
+     "insurance": "n. 保险 | 보험"
+    },
+    "kg": {
+     "우리는": "우리（我们）+ 는（主题助词）",
+     "자동차": "“汽车”",
+     "보험료를": "보험료（保险费）+ 를（宾格助词）",
+     "매달": "副词“每月”",
+     "낸다": "내다（交，付）的现在时陈述形"
+    },
+    "gram": [],
+    "kgr": [
+     "handa",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "put a premium on",
+    "zh": "重视，看重",
+    "ko": "~을 중시하다"
+   },
+   {
+    "en": "insurance premium",
+    "zh": "保险费",
+    "ko": "보험료"
+   },
+   {
+    "en": "at a premium",
+    "zh": "溢价；紧缺",
+    "ko": "웃돈을 주고；귀한"
+   }
+  ],
+  "mn": {
+   "r": "pre 前 + em 拿（=emere）+ -ium",
+   "d": "先拿到的→保险费；溢价；优质的。insurance premium 保险费；at a premium 稀缺、溢价。",
+   "fam": [
+    "fee 费用",
+    "bonus 奖金",
+    "discount 折扣"
+   ]
+  }
+ },
+ {
+  "w": "prime",
+  "ipa": "/praɪm/",
+  "pos": "adj./n./v.",
+  "zh": "首要的；最好的；青春，全盛期；使做好准备",
+  "ko": "주요한；최고의；전성기",
+  "kor": "juyohan",
+  "ex": [
+   {
+    "en": "Feasibility should be a prime concern in policymaking.",
+    "src": "英语一 2020 阅读 Text 3",
+    "zh": "可行性应当是政策制定中的首要考虑。",
+    "ko": "정책을 수립할 때는 실현 가능성이 최우선 고려 사항이어야 한다.",
+    "g": {
+     "feasibility": "n. 可行性 | 실현 가능성",
+     "should": "aux. 应该 | ~해야 한다",
+     "prime": "adj. 首要的 | 최우선의",
+     "concern": "n. 关注，考虑的事项 | 고려 사항",
+     "policymaking": "n. 政策制定 | 정책 수립"
+    },
+    "kg": {
+     "정책을": "정책（政策）+ 을（宾格助词）",
+     "수립할": "수립하다（制定）的将来定语形 -ㄹ",
+     "때는": "때（时候）+ 는（强调）",
+     "실현": "“实现”",
+     "가능성이": "가능성（可能性）+ 이（主格助词）",
+     "최우선": "“最优先”",
+     "고려": "“考虑”",
+     "사항이어야": "사항（事项）+ 이어야（必须是）",
+     "한다": "하다（做）的现在时，“-어야 하다”＝应该……"
+    },
+    "gram": [
+     {
+      "t": "should 表示义务、应当",
+      "d": "should + 动词原形，表示“应该”，语气比 must 温和，常用于提出建议、观点。这句话里作者借 should 表达“可行性理应被看作首要因素”的看法，是阅读理解题常考的观点句。",
+      "ex": [
+       {
+        "en": "Students should review their notes every day.",
+        "zh": "学生应该每天复习笔记。",
+        "ko": "학생들은 매일 노트를 복습해야 한다."
+       },
+       {
+        "en": "You should see a doctor about that cough.",
+        "zh": "你该为那个咳嗽去看医生。",
+        "ko": "그 기침은 병원에 가 보는 게 좋겠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eoya_hada",
+     "ttae",
+     "handa",
+     "rel_fut"
+    ]
+   },
+   {
+    "en": "He was in his prime when he won the championship.",
+    "src": "",
+    "zh": "他夺得冠军时正处于巅峰期。",
+    "ko": "그는 챔피언십에서 우승했을 때 전성기였다.",
+    "g": {
+     "prime": "n. 全盛期 | 전성기",
+     "won": "v. 赢得（win 的过去式）| 이기다",
+     "championship": "n. 锦标赛，冠军 | 챔피언십"
+    },
+    "kg": {
+     "그는": "그（他）+ 는（主题助词）",
+     "챔피언십에서": "챔피언십（锦标赛）+ 에서（在……）",
+     "우승했을": "우승하다（夺冠）的过去将来定语形 -ㄹ，“-았을 때”＝……的时候",
+     "때": "依存名词“时候”",
+     "전성기였다": "전성기（全盛期）+ 이었다（是，过去式）"
+    },
+    "gram": [],
+    "kgr": [
+     "ttae",
+     "past",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "prime minister",
+    "zh": "首相，总理",
+    "ko": "총리"
+   },
+   {
+    "en": "prime time",
+    "zh": "黄金时段",
+    "ko": "황금 시간대"
+   },
+   {
+    "en": "in one's prime",
+    "zh": "正值盛年",
+    "ko": "전성기에"
+   }
+  ],
+  "mn": {
+   "r": "拉丁 primus“第一的”",
+   "d": "首要的；最佳的。prime minister 首相；prime time 黄金时段；primary 主要的。",
+   "fam": [
+    "main 主要的",
+    "chief 首要的",
+    "secondary 次要的"
+   ]
+  }
+ },
+ {
+  "w": "primitive",
+  "ipa": "/ˈprɪmətɪv/",
+  "pos": "adj./n.",
+  "zh": "原始的；早期的；简陋的",
+  "ko": "원시의；원시적인",
+  "kor": "wonsiui",
+  "ex": [
+   {
+    "en": "Archaeologists found primitive tools that suggest humans lived in the region far earlier than believed.",
+    "src": "",
+    "zh": "考古学家发现了一些原始工具，表明人类在该地区生活的时间远早于人们的认知。",
+    "ko": "고고학자들은 인류가 그 지역에서 알려진 것보다 훨씬 일찍 살았음을 시사하는 원시적인 도구들을 발견했다.",
+    "g": {
+     "archaeologists": "n. 考古学家 | 고고학자",
+     "found": "v. 发现（find 的过去式）| 발견하다",
+     "primitive": "adj. 原始的 | 원시적인",
+     "tools": "n. 工具（tool 复数）| 도구",
+     "suggest": "v. 表明，暗示 | 시사하다",
+     "humans": "n. 人类（human 复数）| 인류",
+     "lived": "v. 居住（live 的过去式）| 살다",
+     "region": "n. 地区 | 지역",
+     "far": "adv. 远远（修饰比较级）| 훨씬",
+     "earlier": "adv. 更早（early 比较级）| 더 일찍",
+     "believed": "v. 相信（believe 的过去分词）| 믿다"
+    },
+    "kg": {
+     "고고학자들은": "고고학자（考古学家）+ 들（复数）+ 은（主题助词）",
+     "인류가": "인류（人类）+ 가（主格助词）",
+     "그": "指示冠词“那”",
+     "지역에서": "지역（地区）+ 에서（在……）",
+     "알려진": "알려지다（被知道）的过去定语形 -ㄴ",
+     "것보다": "것（东西，情况）+ 보다（比）",
+     "훨씬": "副词“远远”",
+     "일찍": "副词“早”",
+     "살았음을": "살다（居住）的过去式 + -음（名词化）+ 을（宾格助词）",
+     "시사하는": "시사하다（暗示）的定语形 -는",
+     "원시적인": "원시적（原始的）+ -인（定语形）",
+     "도구들을": "도구（工具）+ 들（复数）+ 을（宾格助词）",
+     "발견했다": "발견하다（发现）的过去时陈述形"
+    },
+    "gram": [
+     {
+      "t": "that 定语从句；far earlier than believed",
+      "d": "tools that suggest… 中 that 引导定语从句修饰 tools，在从句中作主语。far earlier than believed 是比较结构，far 用来加强比较级（“远远更早”），than believed 是 than (it was) believed 的省略，意思是“比人们以为的”。",
+      "ex": [
+       {
+        "en": "This is a pen that writes in four colors.",
+        "zh": "这是一支能写四种颜色的笔。",
+        "ko": "이것은 네 가지 색으로 써지는 펜이다."
+       },
+       {
+        "en": "The test was far easier than expected.",
+        "zh": "考试比预想的容易得多。",
+        "ko": "시험은 예상보다 훨씬 쉬웠다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "The village had no electricity, and living conditions were quite primitive.",
+    "src": "",
+    "zh": "这个村子没有电，生活条件相当简陋。",
+    "ko": "그 마을에는 전기가 없었고 생활 환경이 꽤 열악했다.",
+    "g": {
+     "village": "n. 村庄 | 마을",
+     "electricity": "n. 电 | 전기",
+     "living": "n./adj. 生活的 | 생활의",
+     "conditions": "n. 条件（condition 复数）| 환경, 조건",
+     "quite": "adv. 相当 | 꽤",
+     "primitive": "adj. 简陋的 | 열악한"
+    },
+    "kg": {
+     "그": "指示冠词“那”",
+     "마을에는": "마을（村子）+ 에（在）+ 는（对比强调）",
+     "전기가": "전기（电）+ 가（主格助词）",
+     "없었고": "없다（没有）的过去式 + -고（并且）",
+     "생활": "“生活”",
+     "환경이": "환경（环境）+ 이（主格助词）",
+     "꽤": "副词“相当”",
+     "열악했다": "열악하다（恶劣，简陋）的过去时陈述形"
+    },
+    "gram": [],
+    "kgr": [
+     "go",
+     "past",
+     "p_topic"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "primitive society",
+    "zh": "原始社会",
+    "ko": "원시 사회"
+   },
+   {
+    "en": "primitive instinct",
+    "zh": "原始本能",
+    "ko": "원초적 본능"
+   },
+   {
+    "en": "primitive tools",
+    "zh": "原始工具",
+    "ko": "원시적인 도구"
+   }
+  ],
+  "mn": {
+   "r": "prim 第一 + -itive",
+   "d": "最初的→原始的。primitive societies 原始社会；primitive tools 原始工具。",
+   "fam": [
+    "ancient 古老的",
+    "basic 简陋的",
+    "advanced 先进的"
+   ]
+  }
+ },
+ {
+  "w": "approve",
+  "ipa": "/əˈpruːv/",
+  "pos": "v.",
+  "zh": "批准，通过；赞成，同意",
+  "ko": "승인하다；찬성하다",
+  "kor": "seunginhada",
+  "ex": [
+   {
+    "en": "Its lawmakers gave preliminary approval last week to a law that would make it a crime to employ ultra-thin models on runways.",
+    "src": "英语一 2016 阅读 Text 1",
+    "zh": "该国立法者上周初步通过了一项法律，规定在T台上雇用超瘦模特属于犯罪。",
+    "ko": "그 나라 의원들은 지난주 런웨이에 지나치게 마른 모델을 고용하는 것을 범죄로 규정하는 법을 예비 승인했다.",
+    "g": {
+     "its": "pron. 它的 | 그",
+     "lawmakers": "n. 立法者，议员 | 의원",
+     "gave": "v. 给予（give 的过去式）| 주다",
+     "preliminary": "adj. 初步的 | 예비의",
+     "approval": "n. 批准（approve 的名词）| 승인",
+     "last": "adj. 上一个 | 지난",
+     "week": "n. 周 | 주",
+     "law": "n. 法律 | 법",
+     "crime": "n. 犯罪 | 범죄",
+     "employ": "v. 雇用 | 고용하다",
+     "ultra-thin": "adj. 超瘦的 | 지나치게 마른",
+     "models": "n. 模特（model 复数）| 모델",
+     "runways": "n. T台（runway 复数）| 런웨이"
+    },
+    "kg": {
+     "그": "指示冠词“那”，这里指“那个国家的”",
+     "나라": "“国家”",
+     "의원들은": "의원（议员）+ 들（复数）+ 은（主题助词）",
+     "지난주": "“上周”",
+     "런웨이에": "런웨이（T台）+ 에（在）",
+     "지나치게": "지나치다（过分）+ -게（副词化）",
+     "마른": "마르다（瘦）的定语形 -ㄴ",
+     "모델을": "모델（模特）+ 을（宾格助词）",
+     "고용하는": "고용하다（雇用）的定语形 -는",
+     "것을": "것（事情）+ 을（宾格助词）",
+     "범죄로": "범죄（犯罪）+ 로（作为）",
+     "규정하는": "규정하다（规定）的定语形 -는",
+     "법을": "법（法律）+ 을（宾格助词）",
+     "예비": "“预备，初步”",
+     "승인했다": "승인하다（批准）的过去时陈述形"
+    },
+    "gram": [
+     {
+      "t": "make it a crime to do（形式宾语）",
+      "d": "make it + 名词/形容词 + to do sth. 中，it 是形式宾语，真正的宾语是后面的 to do。这句 make it a crime to employ… 的意思是“使雇用……成为犯罪”。同类句型：make it possible/easy/clear to do。",
+      "ex": [
+       {
+        "en": "The new road makes it easy to reach the village.",
+        "zh": "新修的路使到达那个村子变得容易。",
+        "ko": "새 도로 덕분에 그 마을에 가기가 쉬워졌다."
+       },
+       {
+        "en": "The law makes it illegal to drive without a license.",
+        "zh": "法律规定无证驾驶是违法的。",
+        "ko": "법은 면허 없이 운전하는 것을 불법으로 규정한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "neun_geot",
+     "ge",
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "My parents didn't approve of my decision to quit the team.",
+    "src": "",
+    "zh": "父母不赞成我退出球队的决定。",
+    "ko": "부모님은 내가 팀을 그만두겠다는 결정에 찬성하지 않으셨다.",
+    "g": {
+     "parents": "n. 父母（parent 复数）| 부모님",
+     "approve": "v. 赞成（approve of）| 찬성하다",
+     "decision": "n. 决定 | 결정",
+     "quit": "v. 退出 | 그만두다",
+     "team": "n. 球队，团队 | 팀"
+    },
+    "kg": {
+     "부모님은": "부모님（父母）+ 은（主题助词）",
+     "내가": "나（我）+ 가（主格助词）",
+     "팀을": "팀（队）+ 을（宾格助词）",
+     "그만두겠다는": "그만두다（放弃）+ -겠다는（打算……这样的）",
+     "결정에": "결정（决定）+ 에（对于）",
+     "찬성하지": "찬성하다（赞成）+ -지（否定前缀）",
+     "않으셨다": "않다（不）+ -으시-（敬语）+ -었다（过去式）"
+    },
+    "gram": [
+     {
+      "t": "approve 与 approve of",
+      "d": "approve 作及物动词时，意思是“批准、通过”（approve a plan）；approve of 是不及物短语，意思是“赞成、认可”（approve of sb.'s decision）。前者的主语往往有权力决定，后者只是表达看法。",
+      "ex": [
+       {
+        "en": "The board approved the budget.",
+        "zh": "董事会批准了预算。",
+        "ko": "이사회는 예산을 승인했다."
+       },
+       {
+        "en": "I don't approve of smoking in public places.",
+        "zh": "我不赞成在公共场所吸烟。",
+        "ko": "나는 공공장소에서의 흡연에 찬성하지 않는다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "daneun",
+     "si",
+     "gess"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "approve of",
+    "zh": "赞成，认可",
+    "ko": "~에 찬성하다"
+   },
+   {
+    "en": "approve a plan",
+    "zh": "批准计划",
+    "ko": "계획을 승인하다"
+   },
+   {
+    "en": "approved by",
+    "zh": "经……批准",
+    "ko": "~의 승인을 받은"
+   }
+  ],
+  "mn": {
+   "r": "ap 向 + prove 证明",
+   "d": "证明是好的→批准；赞成。approve of 赞成；approval 批准。",
+   "fam": [
+    "accept 接受",
+    "endorse 支持",
+    "reject 拒绝"
+   ]
+  }
+ },
+ {
+  "w": "public",
+  "ipa": "/ˈpʌblɪk/",
+  "pos": "adj./n.",
+  "zh": "公共的，公开的；公众",
+  "ko": "공공의；공개적인；대중",
+  "kor": "gonggongui",
+  "ex": [
+   {
+    "en": "Americans no longer expect public figures, whether in speech or in writing, to command the English language with skill and gift.",
+    "src": "2005 阅读 Text 4",
+    "zh": "美国人不再指望公众人物无论是说还是写，都能凭技巧和天赋驾驭英语。",
+    "ko": "미국인들은 더 이상 공인들이 말이든 글이든 기량과 재능으로 영어를 구사하리라고 기대하지 않는다.",
+    "g": {
+     "americans": "n. 美国人 | 미국인",
+     "longer": "adv. 更长（no longer 不再）| 더 이상",
+     "expect": "v. 期待 | 기대하다",
+     "public": "adj. 公众的 | 공적인",
+     "figures": "n. 人物（figure 复数）| 인물",
+     "whether": "conj. 无论是……还是…… | ~이든",
+     "speech": "n. 演讲，说话 | 말",
+     "writing": "n. 写作 | 글",
+     "command": "v. 熟练掌握 | 구사하다",
+     "english": "n. 英语 | 영어",
+     "language": "n. 语言 | 언어",
+     "skill": "n. 技巧 | 기량",
+     "gift": "n. 天赋 | 재능"
+    },
+    "kg": {
+     "미국인들은": "미국인（美国人）+ 들（复数）+ 은（主题助词）",
+     "더": "副词“更”",
+     "이상": "“以上”，“더 이상”＝再也（不）",
+     "공인들이": "공인（公众人物）+ 들（复数）+ 이（主格助词）",
+     "말이든": "말（话）+ 이든（无论是）",
+     "글이든": "글（文章）+ 이든（无论是）",
+     "기량과": "기량（技能）+ 과（和）",
+     "재능으로": "재능（才能）+ 으로（凭借）",
+     "영어를": "영어（英语）+ 를（宾格助词）",
+     "구사하리라고": "구사하다（运用）+ -리라고（认为将会，书面引用）",
+     "기대하지": "기대하다（期待）+ -지（否定前缀）",
+     "않는다": "않다（不）的现在时陈述形，“-지 않다”＝不……"
+    },
+    "gram": [
+     {
+      "t": "expect sb. to do；whether … or … 插入语",
+      "d": "expect sb. to do sth. 表示“期望某人做某事”。句中 whether in speech or in writing 是插在中间的让步插入语，意思是“无论是口头还是书面”，读句子时可以先把它拿掉：Americans no longer expect public figures to command the English language…。",
+      "ex": [
+       {
+        "en": "I expect you to finish the work by Friday.",
+        "zh": "我希望你周五之前完成工作。",
+        "ko": "나는 네가 금요일까지 일을 끝내기를 기대한다."
+       },
+       {
+        "en": "Whether by train or by bus, you will get there in an hour.",
+        "zh": "无论坐火车还是公共汽车，你一小时内都能到那里。",
+        "ko": "기차로 가든 버스로 가든 한 시간이면 도착한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ji_anta",
+     "dago",
+     "handa",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "The library is a public place where everyone can read for free.",
+    "src": "",
+    "zh": "图书馆是人人都可以免费阅读的公共场所。",
+    "ko": "도서관은 누구나 무료로 책을 읽을 수 있는 공공장소이다.",
+    "g": {
+     "library": "n. 图书馆 | 도서관",
+     "public": "adj. 公共的 | 공공의",
+     "place": "n. 地方 | 장소",
+     "everyone": "pron. 每个人 | 누구나",
+     "read": "v. 阅读 | 읽다",
+     "free": "n. 免费（for free）| 무료"
+    },
+    "kg": {
+     "도서관은": "도서관（图书馆）+ 은（主题助词）",
+     "누구나": "대명사“谁都，任何人”",
+     "무료로": "무료（免费）+ 로（以……方式）",
+     "책을": "책（书）+ 을（宾格助词）",
+     "읽을": "읽다（读）的将来定语形 -ㄹ",
+     "수": "依存名词“可能性”",
+     "있는": "있다（有）的定语形 -는，“-ㄹ 수 있는”＝能够……的",
+     "공공장소이다": "공공장소（公共场所）+ 이다（是）"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "rel_pres",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "in public",
+    "zh": "公开地，当众",
+    "ko": "공개적으로"
+   },
+   {
+    "en": "public opinion",
+    "zh": "舆论",
+    "ko": "여론"
+   },
+   {
+    "en": "public figure",
+    "zh": "公众人物",
+    "ko": "공인"
+   }
+  ],
+  "mn": {
+   "r": "publ 人民（=populus）+ -ic",
+   "d": "人民的→公共的；公众。public transport 公共交通；in public 公开地；publicity 宣传。",
+   "fam": [
+    "communal 公共的",
+    "open 公开的",
+    "private 私人的"
+   ]
+  }
+ },
+ {
+  "w": "publication",
+  "ipa": "/ˌpʌblɪˈkeɪʃn/",
+  "pos": "n.",
+  "zh": "出版，发表；出版物，刊物",
+  "ko": "출판；간행물",
+  "kor": "chulpan",
+  "ex": [
+   {
+    "en": "That's one reason why we have launched Arc, a new publication dedicated to the near future.",
+    "src": "英语一 2013 阅读 Text 3",
+    "zh": "这就是我们创办《Arc》的原因之一，这是一份专注于近未来的新刊物。",
+    "ko": "이것이 우리가 가까운 미래를 다루는 새 간행물 Arc를 창간한 이유 중 하나이다.",
+    "g": {
+     "reason": "n. 原因 | 이유",
+     "launched": "v. 发起，创办（launch 的过去分词）| 창간하다",
+     "arc": "n. Arc（刊物名）| Arc",
+     "publication": "n. 出版物，刊物 | 간행물",
+     "dedicated": "adj. 专注于……的 | 전념하는",
+     "near": "adj. 近的 | 가까운",
+     "future": "n. 未来 | 미래"
+    },
+    "kg": {
+     "이것이": "이것（这个）+ 이（主格助词）",
+     "우리가": "우리（我们）+ 가（主格助词）",
+     "가까운": "가깝다（近）的定语形 -ㄴ",
+     "미래를": "미래（未来）+ 를（宾格助词）",
+     "다루는": "다루다（处理，涉及）的定语形 -는",
+     "새": "冠形词“新的”",
+     "간행물": "“刊物”",
+     "Arc를": "Arc（刊物名）+ 를（宾格助词）",
+     "창간한": "창간하다（创刊）的过去定语形 -ㄴ",
+     "이유": "“理由”",
+     "중": "依存名词“……之中”",
+     "하나이다": "하나（一个）+ 이다（是）"
+    },
+    "gram": [
+     {
+      "t": "the reason why…；过去分词短语作后置定语",
+      "d": "That's one reason why… 里，why 引导定语从句修饰 reason，意思是“……的原因”。a new publication dedicated to the near future 中，dedicated to… 是过去分词短语，放在名词后面作定语，相当于 which is dedicated to…，意思是“专门致力于……的”。",
+      "ex": [
+       {
+        "en": "This is the reason why I called you.",
+        "zh": "这就是我给你打电话的原因。",
+        "ko": "이것이 내가 너에게 전화한 이유이다."
+       },
+       {
+        "en": "She runs a museum dedicated to local history.",
+        "zh": "她经营着一家专门介绍本地历史的博物馆。",
+        "ko": "그녀는 지역 역사에 전념하는 박물관을 운영한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "rel_pres",
+     "rel_past"
+    ]
+   },
+   {
+    "en": "The book's publication date has been moved to next spring.",
+    "src": "",
+    "zh": "这本书的出版日期推迟到了明年春天。",
+    "ko": "이 책의 출간일이 내년 봄으로 미뤄졌다.",
+    "g": {
+     "book's": "n. 书的（book 所有格）| 책의",
+     "publication": "n. 出版 | 출판",
+     "date": "n. 日期 | 날짜",
+     "moved": "v. 移动，改期（move 的过去分词）| 옮기다",
+     "next": "adj. 下一个 | 다음",
+     "spring": "n. 春天 | 봄"
+    },
+    "kg": {
+     "이": "指示冠词“这”",
+     "책의": "책（书）+ 의（……的）",
+     "출간일이": "출간일（出版日）+ 이（主格助词）",
+     "내년": "“明年”",
+     "봄으로": "봄（春天）+ 으로（到，向）",
+     "미뤄졌다": "미뤄지다（被推迟）的过去时陈述形"
+    },
+    "gram": [],
+    "kgr": [
+     "past",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "publication date",
+    "zh": "出版日期",
+    "ko": "출간일"
+   },
+   {
+    "en": "scientific publication",
+    "zh": "学术出版物",
+    "ko": "학술 간행물"
+   },
+   {
+    "en": "since publication",
+    "zh": "自出版以来",
+    "ko": "출간 이후"
+   }
+  ],
+  "mn": {
+   "r": "publish 出版 + -ation",
+   "d": "公开→出版；出版物。date of publication 出版日期；academic publications 学术出版物。",
+   "fam": [
+    "issue 发行",
+    "release 发布",
+    "manuscript 手稿"
+   ]
+  }
+ },
+ {
+  "w": "peculiar",
+  "ipa": "/pɪˈkjuːliə(r)/",
+  "pos": "adj.",
+  "zh": "奇怪的，古怪的；特有的，特殊的",
+  "ko": "이상한；특유의",
+  "kor": "isanghan",
+  "ex": [
+   {
+    "en": "Slavery was regarded as a peculiar institution.",
+    "src": "2008 阅读 Text 4",
+    "zh": "奴隶制被视为一种特殊的制度。",
+    "ko": "노예제는 하나의 특수한 제도로 여겨졌다.",
+    "g": {
+     "slavery": "n. 奴隶制 | 노예제",
+     "regarded": "v. 把……看作（regard 的过去分词）| 여기다",
+     "peculiar": "adj. 特殊的，独特的 | 특수한",
+     "institution": "n. 制度 | 제도"
+    },
+    "kg": {
+     "노예제는": "노예제（奴隶制）+ 는（主题助词）",
+     "하나의": "하나（一个）+ 의（……的）",
+     "특수한": "특수하다（特殊）的定语形 -ㄴ",
+     "제도로": "제도（制度）+ 로（作为）",
+     "여겨졌다": "여겨지다（被看作）的过去时陈述形"
+    },
+    "gram": [
+     {
+      "t": "regard A as B（把 A 看作 B）",
+      "d": "regard A as B 意思是“把 A 看作 B”，被动形式是 A is regarded as B。as 后面可以是名词或形容词。类似的搭配有 see A as B, think of A as B, treat A as B。peculiar institution 在美国历史中常特指奴隶制。",
+      "ex": [
+       {
+        "en": "Many people regard him as a hero.",
+        "zh": "许多人把他看作英雄。",
+        "ko": "많은 사람이 그를 영웅으로 여긴다."
+       },
+       {
+        "en": "The idea was regarded as impossible.",
+        "zh": "这个想法被认为是不可能的。",
+        "ko": "그 생각은 불가능한 것으로 여겨졌다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "This kind of bird is peculiar to the island and is found nowhere else.",
+    "src": "",
+    "zh": "这种鸟是该岛特有的，在别处找不到。",
+    "ko": "이 새는 그 섬에만 있는 고유종으로 다른 곳에서는 찾아볼 수 없다.",
+    "g": {
+     "kind": "n. 种类 | 종류",
+     "bird": "n. 鸟 | 새",
+     "peculiar": "adj. 特有的 | 고유한",
+     "island": "n. 岛 | 섬",
+     "found": "v. 发现（find 的过去分词）| 발견되다",
+     "nowhere": "adv. 无处 | 어디에도 ~없다",
+     "else": "adv. 其他 | 다른"
+    },
+    "kg": {
+     "이": "指示冠词“这”",
+     "새는": "새（鸟）+ 는（主题助词）",
+     "그": "指示冠词“那”",
+     "섬에만": "섬（岛）+ 에（在）+ 만（只）",
+     "있는": "있다（有）的定语形 -는",
+     "고유종으로": "고유종（特有物种）+ 으로（作为）",
+     "다른": "冠形词“别的”",
+     "곳에서는": "곳（地方）+ 에서（在）+ 는（对比强调）",
+     "찾아볼": "찾아보다（找到看到）的将来定语形 -ㄹ",
+     "수": "依存名词“可能性”",
+     "없다": "없다（没有），“-ㄹ 수 없다”＝不能"
+    },
+    "gram": [
+     {
+      "t": "be peculiar to；nowhere else",
+      "d": "be peculiar to sth. 意思是“为……所特有”，to 是介词。nowhere else 的意思是“别的地方都没有”，nowhere 本身带有否定意义，所以 is found nowhere else 就相当于 is not found anywhere else。",
+      "ex": [
+       {
+        "en": "This custom is peculiar to the north of the country.",
+        "zh": "这一习俗是该国北部所特有的。",
+        "ko": "이 풍습은 그 나라 북부에만 있는 것이다."
+       },
+       {
+        "en": "You can find this flower nowhere else in the world.",
+        "zh": "这种花在世界上别处都找不到。",
+        "ko": "이 꽃은 세상 어디에서도 찾을 수 없다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "su_itda",
+     "rel_pres",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "peculiar to",
+    "zh": "为……所特有",
+    "ko": "~에 고유한"
+   },
+   {
+    "en": "a peculiar smell",
+    "zh": "古怪的气味",
+    "ko": "이상한 냄새"
+   },
+   {
+    "en": "peculiar institution",
+    "zh": "特殊制度（指奴隶制）",
+    "ko": "특수한 제도"
+   }
+  ],
+  "mn": {
+   "r": "拉丁 peculium“私有财产”",
+   "d": "自己独有的→奇怪的；特有的。be peculiar to 为……所特有；peculiarity 特点。",
+   "fam": [
+    "strange 奇怪的",
+    "unique 独特的",
+    "ordinary 普通的"
+   ]
+  }
+ },
+ {
+  "w": "plumber",
+  "ipa": "/ˈplʌmə(r)/",
+  "pos": "n.",
+  "zh": "水管工，管道工",
+  "ko": "배관공",
+  "kor": "baegwangong",
+  "ex": [
+   {
+    "en": "We called a plumber because the pipe under the kitchen sink was leaking.",
+    "src": "",
+    "zh": "厨房水槽下的管子在漏水，所以我们叫了水管工。",
+    "ko": "주방 싱크대 아래 배관이 새서 우리는 배관공을 불렀다.",
+    "g": {
+     "called": "v. 叫来（call 的过去式）| 부르다",
+     "plumber": "n. 水管工 | 배관공",
+     "because": "conj. 因为 | ~때문에",
+     "pipe": "n. 管子 | 배관",
+     "under": "prep. 在……下面 | ~아래",
+     "kitchen": "n. 厨房 | 주방",
+     "sink": "n. 水槽 | 싱크대",
+     "leaking": "v. 漏（leak 的 -ing 形式）| 새다"
+    },
+    "kg": {
+     "주방": "“厨房”",
+     "싱크대": "“水槽”",
+     "아래": "“下面”",
+     "배관이": "배관（管道）+ 이（主格助词）",
+     "새서": "새다（漏）+ -아/어서（因为）",
+     "우리는": "우리（我们）+ 는（主题助词）",
+     "배관공을": "배관공（水管工）+ 을（宾格助词）",
+     "불렀다": "부르다（叫来）的过去时陈述形"
+    },
+    "gram": [
+     {
+      "t": "because 从句 + 过去进行时",
+      "d": "because 引导原因状语从句，直接说出“为什么”。was leaking 是过去进行时，表示在过去那个时刻管子正在漏水，动作正在持续，用来描述当时的背景或状态。",
+      "ex": [
+       {
+        "en": "I stayed home because it was raining.",
+        "zh": "因为在下雨，我待在家里。",
+        "ko": "비가 와서 나는 집에 있었다."
+       },
+       {
+        "en": "The baby was crying when I came in.",
+        "zh": "我进来的时候，婴儿正在哭。",
+        "ko": "내가 들어왔을 때 아기는 울고 있었다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "past",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "A good plumber can fix almost any water problem in your house.",
+    "src": "",
+    "zh": "好水管工几乎能修好你家的任何水管问题。",
+    "ko": "실력 좋은 배관공은 집의 거의 모든 물 문제를 고칠 수 있다.",
+    "g": {
+     "good": "adj. 好的 | 좋은",
+     "plumber": "n. 水管工 | 배관공",
+     "fix": "v. 修理 | 고치다",
+     "almost": "adv. 几乎 | 거의",
+     "water": "n. 水 | 물",
+     "problem": "n. 问题 | 문제",
+     "house": "n. 房子 | 집"
+    },
+    "kg": {
+     "실력": "“实力，本领”",
+     "좋은": "좋다（好）的定语形 -은",
+     "배관공은": "배관공（水管工）+ 은（主题助词）",
+     "집의": "집（家）+ 의（……的）",
+     "거의": "副词“几乎”",
+     "모든": "冠形词“所有的”",
+     "물": "“水”",
+     "문제를": "문제（问题）+ 를（宾格助词）",
+     "고칠": "고치다（修理）的将来定语形 -ㄹ",
+     "수": "依存名词“可能性”",
+     "있다": "있다（有），“-ㄹ 수 있다”＝能够"
+    },
+    "gram": [],
+    "kgr": [
+     "su_itda",
+     "rel_pres",
+     "rel_fut"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "call a plumber",
+    "zh": "叫水管工",
+    "ko": "배관공을 부르다"
+   },
+   {
+    "en": "plumbing",
+    "zh": "管道系统",
+    "ko": "배관 설비"
+   },
+   {
+    "en": "a plumber's bill",
+    "zh": "水管工的账单",
+    "ko": "배관공 청구서"
+   }
+  ],
+  "mn": {
+   "r": "plumb 铅（=plumbum，古代水管用铅）+ -er",
+   "d": "做铅管的人→水管工。call a plumber 叫水管工；plumbing 管道系统。",
+   "fam": [
+    "technician 技术员",
+    "electrician 电工",
+    "builder 建筑工人"
+   ]
+  }
+ },
+ {
+  "w": "pollute",
+  "ipa": "/pəˈluːt/",
+  "pos": "v.",
+  "zh": "污染，弄脏",
+  "ko": "오염시키다",
+  "kor": "oyeomsikida",
+  "ex": [
+   {
+    "en": "We need progressive policies that shape collective action (and rein in polluting business).",
+    "src": "英语二 2019 阅读 Text 4",
+    "zh": "我们需要能够引导集体行动（并约束污染型企业）的进步政策。",
+    "ko": "우리에게는 집단행동을 이끌어 내고 오염을 일으키는 기업을 억제하는 진보적인 정책이 필요하다.",
+    "g": {
+     "need": "v. 需要 | 필요하다",
+     "progressive": "adj. 进步的 | 진보적인",
+     "policies": "n. 政策（policy 复数）| 정책",
+     "shape": "v. 塑造，引导 | 이끌다",
+     "collective": "adj. 集体的 | 집단적인",
+     "action": "n. 行动 | 행동",
+     "rein": "v. 约束（rein in）| 억제하다",
+     "polluting": "adj. 污染的（pollute 的现在分词）| 오염을 일으키는",
+     "business": "n. 企业，商业 | 기업"
+    },
+    "kg": {
+     "우리에게는": "우리（我们）+ 에게（对……）+ 는（强调）",
+     "집단행동을": "집단행동（集体行动）+ 을（宾格助词）",
+     "이끌어": "이끌다（引领）的连接形 -어",
+     "내고": "내다（做出）+ -고（并且），“이끌어 내다”＝引出",
+     "오염을": "오염（污染）+ 을（宾格助词）",
+     "일으키는": "일으키다（引起）的定语形 -는",
+     "기업을": "기업（企业）+ 을（宾格助词）",
+     "억제하는": "억제하다（抑制）的定语形 -는",
+     "진보적인": "진보적（进步的）+ -인（定语形）",
+     "정책이": "정책（政策）+ 이（主格助词）",
+     "필요하다": "필요하다（需要）的现在时陈述形，“에게 …이 필요하다”＝某人需要……"
+    },
+    "gram": [
+     {
+      "t": "that 定语从句；rein in（约束）",
+      "d": "policies that shape collective action 中，that 引导定语从句修饰 policies，在从句里作主语。括号里的 rein in polluting business 与 shape 并列，rein in 意为“约束、控制”（原义是“勒住缰绳”）。polluting 是现在分词作定语，表示“造成污染的”。",
+      "ex": [
+       {
+        "en": "We need a leader who listens to people.",
+        "zh": "我们需要一个倾听人民的领导人。",
+        "ko": "우리에게는 사람들의 말을 듣는 지도자가 필요하다."
+       },
+       {
+        "en": "The government wants to rein in rising prices.",
+        "zh": "政府想要控制不断上涨的物价。",
+        "ko": "정부는 오르는 물가를 억제하고 싶어 한다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_naeda",
+     "go",
+     "rel_pres",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "Factories that pollute the river should be forced to pay for the clean-up.",
+    "src": "",
+    "zh": "污染河流的工厂应当被迫支付清理费用。",
+    "ko": "강을 오염시키는 공장은 정화 비용을 내도록 해야 한다.",
+    "g": {
+     "factories": "n. 工厂（factory 复数）| 공장",
+     "pollute": "v. 污染 | 오염시키다",
+     "river": "n. 河流 | 강",
+     "forced": "v. 迫使（force 的过去分词）| 강제하다",
+     "pay": "v. 支付 | 내다",
+     "clean-up": "n. 清理 | 정화"
+    },
+    "kg": {
+     "강을": "강（河）+ 을（宾格助词）",
+     "오염시키는": "오염시키다（使污染）的定语形 -는",
+     "공장은": "공장（工厂）+ 은（主题助词）",
+     "정화": "“净化”",
+     "비용을": "비용（费用）+ 을（宾格助词）",
+     "내도록": "내다（缴纳）+ -도록（以便，使……）",
+     "해야": "하다（做）+ -아/어야（必须）",
+     "한다": "하다（做），“-도록 해야 한다”＝应使……"
+    },
+    "gram": [],
+    "kgr": [
+     "eoya_hada",
+     "doro",
+     "sikida",
+     "handa"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "pollute the air",
+    "zh": "污染空气",
+    "ko": "대기를 오염시키다"
+   },
+   {
+    "en": "polluted water",
+    "zh": "被污染的水",
+    "ko": "오염된 물"
+   },
+   {
+    "en": "environmental pollution",
+    "zh": "环境污染",
+    "ko": "환경 오염"
+   }
+  ],
+  "mn": {
+   "r": "拉丁 polluere“弄脏”",
+   "d": "弄脏→污染。pollute the air 污染空气；pollution 污染；pollutant 污染物。",
+   "fam": [
+    "contaminate 污染",
+    "poison 毒害",
+    "purify 净化"
+   ]
+  }
+ },
+ {
+  "w": "poverty",
+  "ipa": "/ˈpɒvəti/",
+  "pos": "n.",
+  "zh": "贫穷，贫困",
+  "ko": "가난；빈곤",
+  "kor": "ganan",
+  "ex": [
+   {
+    "en": "Thus poor countries might not be able to escape their poverty traps without political changes.",
+    "src": "2009 阅读 Text 3",
+    "zh": "因此，没有政治上的变革，穷国可能无法摆脱贫困陷阱。",
+    "ko": "따라서 가난한 나라들은 정치적 변화 없이는 빈곤의 함정에서 벗어나지 못할 수도 있다.",
+    "g": {
+     "thus": "adv. 因此 | 따라서",
+     "poor": "adj. 贫穷的 | 가난한",
+     "countries": "n. 国家（country 复数）| 나라",
+     "might": "aux. 可能 | ~일 수도 있다",
+     "able": "adj. 能够的 | ~할 수 있는",
+     "escape": "v. 逃脱，摆脱 | 벗어나다",
+     "poverty": "n. 贫穷 | 빈곤",
+     "traps": "n. 陷阱（trap 复数）| 함정",
+     "without": "prep. 没有 | ~없이",
+     "political": "adj. 政治的 | 정치적인",
+     "changes": "n. 变革（change 复数）| 변화"
+    },
+    "kg": {
+     "따라서": "连词“因此”",
+     "가난한": "가난하다（贫穷）的定语形 -ㄴ",
+     "나라들은": "나라（国家）+ 들（复数）+ 은（主题助词）",
+     "정치적": "“政治的”",
+     "변화": "“变化”",
+     "없이는": "없이（没有）+ 는（强调），“没有……的话”",
+     "빈곤의": "빈곤（贫困）+ 의（……的）",
+     "함정에서": "함정（陷阱）+ 에서（从……）",
+     "벗어나지": "벗어나다（摆脱）+ -지（否定前缀）",
+     "못할": "못하다（不能）的将来定语形 -ㄹ",
+     "수도": "依存名词“可能性” + 도（也）",
+     "있다": "있다（有），“-ㄹ 수도 있다”＝也可能……"
+    },
+    "gram": [
+     {
+      "t": "might not be able to；without 表示条件",
+      "d": "might 是 may 的过去式，但这里表示现在的推测，语气比 may 更不确定。be able to 在情态动词后面代替 can，表示“能够”。without political changes 用 without 表达“如果没有……”的条件含义，相当于 if there are no political changes。",
+      "ex": [
+       {
+        "en": "Without water, we couldn't survive for long.",
+        "zh": "没有水，我们活不了多久。",
+        "ko": "물이 없으면 우리는 오래 살 수 없다."
+       },
+       {
+        "en": "She might not be able to come tonight.",
+        "zh": "她今晚可能来不了。",
+        "ko": "그녀는 오늘 밤 못 올 수도 있다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "sudo_itda",
+     "ji_motada",
+     "eoseo",
+     "rel_pres"
+    ]
+   },
+   {
+    "en": "Many families in the region still live in poverty.",
+    "src": "",
+    "zh": "该地区的许多家庭仍生活在贫困之中。",
+    "ko": "그 지역의 많은 가정이 여전히 빈곤 속에 살고 있다.",
+    "g": {
+     "many": "adj. 许多 | 많은",
+     "families": "n. 家庭（family 复数）| 가정",
+     "region": "n. 地区 | 지역",
+     "still": "adv. 仍然 | 여전히",
+     "live": "v. 生活 | 살다",
+     "poverty": "n. 贫穷 | 빈곤"
+    },
+    "kg": {
+     "그": "指示冠词“那”",
+     "지역의": "지역（地区）+ 의（……的）",
+     "많은": "많다（多）的定语形 -ㄴ",
+     "가정이": "가정（家庭）+ 이（主格助词）",
+     "여전히": "副词“依然”",
+     "빈곤": "“贫困”",
+     "속에": "속（里面）+ 에（在），“……之中”",
+     "살고": "살다（生活）+ -고（连接）",
+     "있다": "있다（在），“-고 있다”＝正在……"
+    },
+    "gram": [],
+    "kgr": [
+     "go_itda",
+     "rel_pres",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "live in poverty",
+    "zh": "生活在贫困中",
+    "ko": "가난하게 살다"
+   },
+   {
+    "en": "poverty line",
+    "zh": "贫困线",
+    "ko": "빈곤선"
+   },
+   {
+    "en": "poverty trap",
+    "zh": "贫困陷阱",
+    "ko": "빈곤의 함정"
+   }
+  ],
+  "mn": {
+   "r": "pover(=poor) 穷 + -ty",
+   "d": "穷的状态→贫困。live in poverty 生活贫困；poverty line 贫困线；eradicate poverty 消除贫困。",
+   "fam": [
+    "deprivation 贫困",
+    "hardship 困难",
+    "wealth 财富"
+   ]
+  }
+ },
+ {
+  "w": "prudent",
+  "ipa": "/ˈpruːdnt/",
+  "pos": "adj.",
+  "zh": "谨慎的，慎重的；精明的",
+  "ko": "신중한；현명한",
+  "kor": "sinjunghan",
+  "ex": [
+   {
+    "en": "Public-sector unions are prudent in taking actions.",
+    "src": "英语一 2012 阅读 Text 4",
+    "zh": "公共部门的工会在采取行动时很谨慎。",
+    "ko": "공공 부문 노조는 행동에 나설 때 신중하다.",
+    "g": {
+     "public-sector": "adj. 公共部门的 | 공공 부문의",
+     "unions": "n. 工会（union 复数）| 노조",
+     "prudent": "adj. 谨慎的 | 신중한",
+     "taking": "v. 采取（take 的 -ing 形式）| 취하다",
+     "actions": "n. 行动（action 复数）| 행동"
+    },
+    "kg": {
+     "공공": "“公共”",
+     "부문": "“部门”",
+     "노조는": "노조（工会，노동조합的缩略）+ 는（主题助词）",
+     "행동에": "행동（行动）+ 에（对于）",
+     "나설": "나서다（站出来）的将来定语形 -ㄹ",
+     "때": "依存名词“时候”",
+     "신중하다": "신중하다（慎重）的现在时陈述形"
+    },
+    "gram": [
+     {
+      "t": "be prudent in doing sth.",
+      "d": "be prudent in doing sth. 的意思是“在做某事时很谨慎”，in 后面接动名词。形容词后接 in doing 的常见搭配还有 be careful in, be successful in, be slow in。注意 prudent 是褒义词，指“慎重而明智”，与 timid（胆怯）不同。",
+      "ex": [
+       {
+        "en": "He is careful in choosing his words.",
+        "zh": "他措辞很谨慎。",
+        "ko": "그는 말을 신중하게 고른다."
+       },
+       {
+        "en": "She was successful in passing the exam.",
+        "zh": "她成功通过了考试。",
+        "ko": "그녀는 시험에 합격하는 데 성공했다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "ttae",
+     "rel_fut",
+     "p_topic"
+    ]
+   },
+   {
+    "en": "It is prudent to save some money for unexpected expenses.",
+    "src": "",
+    "zh": "为意外开支存一些钱是明智的。",
+    "ko": "예상치 못한 지출에 대비해 돈을 조금 저축해 두는 것이 현명하다.",
+    "g": {
+     "prudent": "adj. 明智的 | 현명한",
+     "save": "v. 储蓄 | 저축하다",
+     "money": "n. 钱 | 돈",
+     "unexpected": "adj. 意外的 | 예상치 못한",
+     "expenses": "n. 开支（expense 复数）| 지출"
+    },
+    "kg": {
+     "예상치": "예상（预料）+ 치（值，量）",
+     "못한": "못하다（不能）的定语形 -ㄴ，“예상치 못한”＝意想不到的",
+     "지출에": "지출（支出）+ 에（对于）",
+     "대비해": "대비하다（防备）的连接形 -아/어，“에 대비해”＝为……做准备",
+     "돈을": "돈（钱）+ 을（宾格助词）",
+     "조금": "副词“一点”",
+     "저축해": "저축하다（储蓄）的连接形 -아/어",
+     "두는": "두다（放着）的定语形 -는，“-아/어 두다”＝先做好……",
+     "것이": "것（事情）+ 이（主格助词）",
+     "현명하다": "현명하다（明智）的现在时陈述形"
+    },
+    "gram": [
+     {
+      "t": "It is + 形容词 + to do（形式主语）",
+      "d": "不定式作主语时，常用 it 作形式主语放在句首，把真正的主语 to do 放到后面：It is + adj. + to do sth.，意思是“做某事是……的”。prudent, wise, necessary, important 等词都常用在这个句型里。",
+      "ex": [
+       {
+        "en": "It is important to drink enough water every day.",
+        "zh": "每天喝足够的水很重要。",
+        "ko": "매일 충분한 물을 마시는 것이 중요하다."
+       },
+       {
+        "en": "It is wise to check the weather before you go out.",
+        "zh": "出门前看看天气是明智的。",
+        "ko": "나가기 전에 날씨를 확인하는 것이 현명하다."
+       }
+      ]
+     }
+    ],
+    "kgr": [
+     "eo_nota",
+     "neun_geot",
+     "rel_pres",
+     "p_subj"
+    ]
+   }
+  ],
+  "phr": [
+   {
+    "en": "a prudent decision",
+    "zh": "明智的决定",
+    "ko": "신중한 결정"
+   },
+   {
+    "en": "prudent investment",
+    "zh": "稳健的投资",
+    "ko": "신중한 투자"
+   },
+   {
+    "en": "be prudent about",
+    "zh": "对……谨慎",
+    "ko": "~에 대해 신중하다"
+   }
+  ],
+  "mn": {
+   "r": "pru(=pro 向前) + dent 看（=videre）",
+   "d": "往前看的→谨慎的。a prudent decision 明智的决定；prudence 谨慎。",
+   "fam": [
+    "cautious 谨慎的",
+    "wise 明智的",
+    "reckless 鲁莽的"
+   ]
+  }
+ }
+]
