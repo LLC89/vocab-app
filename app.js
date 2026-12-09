@@ -167,7 +167,7 @@ async function home() {
     <button class="btn" id="goLearn" ${nw + due ? '' : 'disabled'}>开始背单词 · 新词 ${nw} · 到期复习 ${due}</button>
     <button class="btn rev" id="goRev" ${rv ? '' : 'disabled'}>复习生词 · ${rv} 张卡片<small>不认识的词和收藏：先过英语，再过韩语</small></button>
     <div class="row"><button class="btn ghost" id="goList">单词本</button><button class="btn ghost" id="goFav">★ 收藏 ${favs().length}</button><button class="btn ghost" id="goSearch">查词</button></div></div>
-    <h2>选择要学的${IDX.days[0] && IDX.days[0].label ? '单元' : ' Day'}（可多选）</h2><div class="days">`;
+    <h2>单元（点开看哪些学了、哪些没学）</h2><p class="muted" style="margin-top:-6px">绿色边框 = 已加入每日学习（首页“开始背单词”会从这些单元出新词）</p><div class="days">`;
   let lastCh = null;
   for (const d of IDX.days) {
     const n = d.words.length, l = d.words.filter(w => S.prog[w]).length;
@@ -184,8 +184,8 @@ async function home() {
   document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { S.set.daily = Math.min(200, Math.max(5, S.set.daily + +b.dataset.step)); save(); home(); });
   document.querySelectorAll('.day').forEach(b => b.onclick = () => {
     const d = +b.dataset.day, it = IDX.days.find(x => x.d === d);
-    if (!it.ok) { toast('这一天的内容还在生成中'); return; }
-    const sd = selDays(), i = sd.indexOf(d); i >= 0 ? sd.splice(i, 1) : sd.push(d); save(); home();
+    if (!it.ok) { toast('这个单元的内容还在生成中'); return; }
+    go('#/unit/' + d);
   });
   document.querySelectorAll('[data-book]').forEach(b => b.onclick = async () => { await switchBook(b.dataset.book); home(); });
 }
@@ -286,17 +286,24 @@ function onTokenKo(el) {
 }
 
 /* ========== 视图：学习 ========== */
-let Q = [], qi = 0, sessionDone = 0;
+let Q = [], qi = 0, sessionDone = 0, pendingQ = null, LV = { m: 'front' }; // LV：当前停在哪个画面，返回时恢复
 async function learn() {
   setTitle('背单词', true);
-  const due = dueList(), nw = newList();
-  Q = [...due.slice(0, 200), ...nw]; qi = 0; sessionDone = 0; gradedAt = -1;
+  if (!pendingQ && Q.length && qi < Q.length) { // 中途去看词卡/搜索，回来接着原来的词
+    if (LV.m === 'reveal') return showReveal(Q[qi], LV.g);
+    if (LV.m === 'peek') return peek(LV.i);
+    return showCard();
+  }
+  if (pendingQ) { Q = pendingQ; pendingQ = null; }
+  else { const due = dueList(), nw = newList(); Q = [...due.slice(0, 200), ...nw]; }
+  qi = 0; sessionDone = 0; gradedAt = -1; LV = { m: 'front' };
   if (!Q.length) { $('#view').innerHTML = `<div class="card"><p>今天的任务完成啦 🎉</p><button class="btn" onclick="go('#/')">回首页</button></div>`; return; }
   showCard();
 }
 async function showCard() {
   hidePop();
-  if (qi >= Q.length) { $('#view').innerHTML = `<div class="card"><p style="font-size:18px">本轮完成 🎉 共 ${sessionDone} 个</p><button class="btn" onclick="go('#/learn')">再来一轮</button><button class="btn ghost" onclick="go('#/')">回首页</button></div>`; removeAnswer(); return; }
+  LV = { m: 'front' };
+  if (qi >= Q.length) { Q = []; $('#view').innerHTML = `<div class="card"><p style="font-size:18px">本轮完成 🎉 共 ${sessionDone} 个</p><button class="btn" onclick="route()">再来一轮</button><button class="btn ghost" onclick="go('#/')">回首页</button></div>`; removeAnswer(); return; }
   const w = Q[qi], x = await getWord(w); curWord = x;
   const info = IDX.dict[w];
   const isNew = !S.prog[w];
@@ -310,7 +317,11 @@ let gradedAt = -1; // 当前这张（Q[qi]）是否已经答过
 function reveal(w, g) {
   grade(w, g); sessionDone++; gradedAt = qi;
   if (g === 0) Q.splice(Math.min(qi + 6, Q.length), 0, w); // 稍后再考一次
-  const x = curWord;
+  showReveal(w, g);
+}
+async function showReveal(w, g) {
+  LV = { m: 'reveal', g }; hidePop();
+  const x = await getWord(w); curWord = x;
   $('#view').innerHTML = `<div class="prog">${qi + 1} / ${Q.length}</div>` + wordHead(x, IDX.dict[w], false) + wordBody(x, false);
   setAnswer(`${qi > 0 ? PREV_BTN : ''}${g === 2 ? `<button class="btn ghost" data-g="wrong" style="flex:.6">记错了</button>` : ''}<button class="btn" data-g="next">下一个 ›</button>`, a => {
     if (a === 'prev') return peek(qi - 1);
@@ -320,7 +331,7 @@ function reveal(w, g) {
 }
 // 回看前面背过的词（只看，不重新打分）
 async function peek(i) {
-  hidePop(); window.scrollTo(0, 0);
+  hidePop(); window.scrollTo(0, 0); LV = { m: 'peek', i };
   const w = Q[i], x = await getWord(w); curWord = x;
   $('#view').innerHTML = `<div class="prog">回看 ${i + 1} / ${Q.length}</div>` + wordHead(x, IDX.dict[w], false) + wordBody(x, false);
   setAnswer(`${i > 0 ? PREV_BTN : ''}<button class="btn" data-g="next">下一个 ›</button>`, a => {
@@ -338,12 +349,17 @@ function setAnswer(html, fn) {
 function removeAnswer() { const a = $('#answer'); if (a) a.remove(); }
 
 /* ========== 视图：复习生词 ========== */
-let RQ = [], ri = 0, rvOk = 0;
-function review() { setTitle('复习生词', true); RQ = reviewDeck(); ri = 0; rvOk = 0; showRev(); }
-async function showRev() {
-  hidePop(); window.scrollTo(0, 0);
+let RQ = [], ri = 0, rvOk = 0, rvBack = false;
+function review() {
+  setTitle('复习生词', true);
+  if (RQ.length && ri < RQ.length) return showRev(rvBack); // 回来接着复习
+  RQ = reviewDeck(); ri = 0; rvOk = 0; showRev();
+}
+async function showRev(showBack) {
+  hidePop(); if (!showBack) window.scrollTo(0, 0); rvBack = false;
   if (ri >= RQ.length) {
-    $('#view').innerHTML = `<div class="card"><p style="font-size:18px">${RQ.length ? `复习完成 🎉 记住了 ${rvOk} 张` : '现在没有要复习的生词'}</p><p class="muted">背单词时点“不认识”，或者点 ☆ 收藏的词，都会出现在这里。今天记住的卡片明天会再出现，直到这个词掌握为止；收藏的词取消 ★ 后就不再出现。</p><button class="btn" onclick="go('#/')">回首页</button></div>`;
+    const had = RQ.length; RQ = [];
+    $('#view').innerHTML = `<div class="card"><p style="font-size:18px">${had ? `复习完成 🎉 记住了 ${rvOk} 张` : '现在没有要复习的生词'}</p><p class="muted">背单词时点“不认识”，或者点 ☆ 收藏的词，都会出现在这里。今天记住的卡片明天会再出现，直到这个词掌握为止；收藏的词取消 ★ 后就不再出现。</p><button class="btn" onclick="go('#/')">回首页</button></div>`;
     removeAnswer(); return;
   }
   const c = RQ[ri], ko = c.t === 'ko2en' || (c.t === 'fav' && c.f.t === 'ko');
@@ -367,16 +383,19 @@ async function showRev() {
       back = wordHead(x, IDX.dict[c.w], false) + `<div class="card">${exBlock(x.ex[0], 0, stemOf(x.w), false)}</div>`;
     }
   }
-  $('#view').innerHTML = tag + front;
-  if (S.set.auto) setTimeout(() => speak(c.t === 'fav' ? c.f.w : c.t === 'en' ? c.w : kmain(curWord.ko), ko ? 'ko' : 'en'), 150);
-  setAnswer(`<button class="btn" data-g="show">显示答案</button>`, () => {
+  const flip = () => {
+    rvBack = true;
     $('#view').innerHTML = tag + (c.t === 'fav' ? front : '') + back;
     setAnswer(`<button class="btn b-no" data-g="0">还不会</button><button class="btn b-yes" data-g="2">记住了</button>`, g => {
       if (g === '2') { S.rv.done[bookId() + '|' + c.key] = 1; rvOk++; if (c.t === 'en' && S.prog[c.w]) grade(c.w, 2); else save(); }
       else { RQ.splice(Math.min(ri + 5, RQ.length), 0, c); if (c.t === 'en' && S.prog[c.w]) grade(c.w, 0); }
       ri++; showRev();
     });
-  });
+  };
+  if (showBack) return flip();
+  $('#view').innerHTML = tag + front;
+  if (S.set.auto) setTimeout(() => speak(c.t === 'fav' ? c.f.w : c.t === 'en' ? c.w : kmain(curWord.ko), ko ? 'ko' : 'en'), 150);
+  setAnswer(`<button class="btn" data-g="show">显示答案</button>`, flip);
 }
 
 /* ========== 视图：单词本 / 查词 ========== */
@@ -411,6 +430,36 @@ async function wordPage(w) {
   const x = await getWord(w); if (!x) { $('#view').innerHTML = '<p>找不到这个词</p>'; return; }
   curWord = x;
   $('#view').innerHTML = wordHead(x, IDX.dict[w], false) + wordBody(x, false);
+}
+
+/* ========== 视图：单元详情 ========== */
+let unitTab = 'all';
+function statusOf(w) {
+  const p = S.prog[w]; if (!p) return ['new', '未学', ''];
+  if (p.s >= MASTER) return ['mast', '已掌握', 's3'];
+  if (p.lapse > 0) return ['bad', '不认识', 's1'];
+  return ['learn', '学习中', 's2'];
+}
+function unitPage(d) {
+  const u = IDX.days.find(x => x.d === d); if (!u) return home();
+  setTitle(`单元 ${unitLabel(u)}`, true);
+  const st = u.words.filter(w => IDX.dict[w]).map(w => [w, statusOf(w)]);
+  const cnt = k => st.filter(x => x[1][0] === k).length;
+  const nNew = cnt('new'), learned = st.length - nNew, on = selDays().includes(d);
+  const tabs = [['all', `全部 ${st.length}`], ['new', `未学 ${nNew}`], ['learned', `已学 ${learned}`], ['bad', `不认识 ${cnt('bad')}`]];
+  const shown = st.filter(([, s]) => unitTab === 'all' || (unitTab === 'learned' ? s[0] !== 'new' : s[0] === unitTab));
+  $('#view').innerHTML = `<div class="card"><div class="muted">${esc(u.ch || '')}</div>
+    <div class="stats" style="margin:8px 0"><div><b>${learned}</b><span>已学 / ${st.length}</span></div><div><b>${cnt('mast')}</b><span>已掌握</span></div><div><b>${cnt('bad')}</b><span>不认识</span></div></div>
+    <div class="bar" style="margin-bottom:10px"><i style="width:${st.length ? learned / st.length * 100 : 0}%"></i></div>
+    <button class="btn" id="uLearn" ${nNew ? '' : 'disabled'}>${learned ? '继续学习' : '开始学习'}这个单元 · 未学 ${nNew} 个</button>
+    <button class="btn ghost" id="uRev" ${learned ? '' : 'disabled'}>复习这个单元学过的 ${learned} 个</button>
+    <button class="btn ghost" id="uSel">${on ? '✓ 已加入每日学习（点击移除）' : '＋ 加入每日学习'}</button></div>
+    <div class="tabs">${tabs.map(([k, n]) => `<button data-ut="${k}" class="${unitTab === k ? 'on' : ''}">${n}</button>`).join('')}</div>
+    <div class="card list">${shown.length ? shown.map(([w, s]) => `<div class="it" data-open="${esc(w)}"><b><i class="dot ${s[2]}"></i>${esc(w)} <small class="ust ${s[0]}">${s[1]}</small></b><span>${esc(IDX.dict[w][2])}</span></div>`).join('') : '<p class="muted">没有单词</p>'}</div>`;
+  $('#uLearn').onclick = () => { pendingQ = st.filter(x => x[1][0] === 'new').map(x => x[0]); Q = []; go('#/learn'); };
+  $('#uRev').onclick = () => { pendingQ = st.filter(x => x[1][0] !== 'new').map(x => x[0]); Q = []; go('#/learn'); };
+  $('#uSel').onclick = () => { const sd = selDays(), i = sd.indexOf(d); i >= 0 ? sd.splice(i, 1) : sd.push(d); save(); unitPage(d); };
+  document.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { unitTab = b.dataset.ut; unitPage(d); });
 }
 
 /* ========== 视图：搜索（这个词在哪儿出现过） ========== */
@@ -498,7 +547,8 @@ function settings() {
 }
 
 /* ========== 路由与全局事件 ========== */
-function go(h) { location.hash = h; }
+const NAV = []; // 自己的返回栈：从哪儿来回哪儿去
+function go(h) { if (h === (location.hash || '#/')) return route(); NAV.push(location.hash || '#/'); location.hash = h; }
 window.go = go;
 async function route() {
   hidePop(); window.scrollTo(0, 0);
@@ -509,6 +559,7 @@ async function route() {
   if (h.startsWith('#/list')) return list(h.includes('q=1'));
   if (h.startsWith('#/w/')) return wordPage(decodeURIComponent(h.slice(4)));
   if (h.startsWith('#/set')) return settings();
+  if (h.startsWith('#/unit/')) return unitPage(+h.slice(7));
   if (h.startsWith('#/find')) { const fm = h.match(/q=([^&]*)/); return find(fm ? decodeURIComponent(fm[1]) : null); }
   // 书里的二维码：?book=ielts&u=24（放在 # 前面，微信等扫码器会丢掉 # 后的内容）；旧版 #/?book=… 仍兼容
   const qs = location.search + '&' + h;
@@ -531,9 +582,9 @@ document.addEventListener('click', e => {
   const bl = e.target.closest('.blur'); if (bl) { bl.classList.remove('blur'); return; }
   if (!e.target.closest('#pop')) hidePop();
 });
-$('#backBtn').onclick = () => { if (location.hash.startsWith('#/w/') && history.length > 1) history.back(); else go('#/'); };
+$('#backBtn').onclick = () => { if (NAV.length) history.back(); else { location.hash = '#/'; } };
 $('#setBtn').onclick = () => go('#/set');
 $('#findBtn').onclick = () => go('#/find');
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => { if (NAV.length && NAV[NAV.length - 1] === (location.hash || '#/')) NAV.pop(); route(); });
 loadIndex().then(route).catch(e => { $('#view').innerHTML = `<div class="card">加载失败：${esc(e.message)}</div>`; });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

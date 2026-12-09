@@ -123,3 +123,6 @@ label{display:block;margin:12px 0 4px;font-size:14px;color:var(--sub)}
 mark{background:#ffe58a;color:inherit;border-radius:3px;padding:0 1px}
 .btn.prev{flex:.7}
 .pop .lk{margin-left:10px}
+.ust{font-size:11px;font-weight:400;padding:1px 6px;border-radius:8px;margin-left:4px;background:#eee;color:#666}
+.ust.learn{background:#e3efe9;color:#2f6f5e}.ust.mast{background:#2f6f5e;color:#fff}.ust.bad{background:#fbe3dc;color:#b5452b}
+.card > .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.card > .bar i{display:block;height:100%;background:var(--pri)}
