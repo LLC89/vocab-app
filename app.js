@@ -22,7 +22,7 @@ const BOOKS = {
   ielts: { name: '雅思词汇真经', short: '雅思真经', base: 'data/ielts/' },
   ky: { name: '考研 · 单词之间', short: '单词之间', base: 'data/' },
 };
-const bookId = () => BOOKS[S.set.book] ? S.set.book : 'ielts';
+const bookId = () => 'ielts'; // 考研那本已隐藏，只用雅思真经
 const BOOK = () => BOOKS[bookId()];
 function selDays() { const b = bookId(); return S.set.daysBy[b] = S.set.daysBy[b] || []; }
 function unitLabel(d) { return d.label || `Day ${String(d.d).padStart(2, '0')}`; }
@@ -161,7 +161,7 @@ async function home() {
   const learned = Object.keys(S.prog).length, mast = Object.values(S.prog).filter(p => p.s >= MASTER).length;
   const lg = S.log[today()] || { n: 0, r: 0 };
   const total = IDX.order.length, ready = Object.keys(IDX.dict).length;
-  let html = `<div class="books">${Object.entries(BOOKS).map(([k, b]) => `<button data-book="${k}" class="${k === bookId() ? 'on' : ''}">${esc(b.name)}</button>`).join('')}</div><div class="card"><div class="stats">
+  let html = `<div class="card"><div class="stats">
     <div><b>${lg.n}</b><span>今日新学</span></div><div><b>${lg.r}</b><span>今日复习</span></div><div><b>${mast}</b><span>已掌握 / ${learned}</span></div></div>
     <div class="daily">每天新学 <button class="step" data-step="-5" aria-label="减少">−</button><b>${S.set.daily}</b><button class="step" data-step="5" aria-label="增加">+</button> 个词</div>
     <button class="btn" id="goLearn" ${nw + due ? '' : 'disabled'}>开始背单词 · 新词 ${nw} · 到期复习 ${due}</button>
