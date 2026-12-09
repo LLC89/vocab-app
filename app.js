@@ -11,6 +11,8 @@ function load() {
   s = s || {};
   s.prog = s.prog || {};
   s.log = s.log || {};
+  s.fav = s.fav || {}; // 收藏：key = 书|en或ko|词
+  if (!s.rv || s.rv.date !== new Date().toLocaleDateString('sv')) s.rv = { date: new Date().toLocaleDateString('sv'), done: {} }; // 今天复习过的卡片
   s.set = Object.assign({ daily: 20, rate: 0.9, enLang: 'en-US', enVoice: '', koVoice: '', auto: true, days: [], book: 'ielts', daysBy: {} }, s.set || {});
   if (s.set.days.length && !s.set.daysBy.ky) s.set.daysBy.ky = s.set.days; // 兼容旧版本
   return s;
@@ -118,17 +120,53 @@ function grade(w, g) { // g: 2认识 1模糊 0不认识
   S.prog[w] = p; logInc(wasNew ? 'n' : 'r'); save();
 }
 
+/* ========== 收藏 ========== */
+const favKey = (t, w) => `${bookId()}|${t}|${w}`;
+function favs() { const b = bookId() + '|'; return Object.entries(S.fav).filter(([k]) => k.startsWith(b)).map(([k, v]) => Object.assign({ k }, v)).sort((a, c) => c.at - a.at); }
+function starBtn(t, w, data) {
+  const on = !!S.fav[favKey(t, w)];
+  return `<button class="star${on ? ' on' : ''}" data-fav="${esc(JSON.stringify(Object.assign({ t, w }, data)))}" aria-label="收藏">${on ? '★' : '☆'}</button>`;
+}
+function toggleFav(btn) {
+  const d = JSON.parse(btn.dataset.fav), k = favKey(d.t, d.w);
+  if (S.fav[k]) { delete S.fav[k]; toast('已取消收藏'); } else { S.fav[k] = Object.assign({}, d, { at: Date.now() }); toast('已收藏 ★ 可在「单词本 → 收藏」查看'); }
+  save();
+  const on = !!S.fav[k];
+  document.querySelectorAll('.star[data-fav]').forEach(b => { try { const x = JSON.parse(b.dataset.fav); if (favKey(x.t, x.w) === k) { b.classList.toggle('on', on); b.textContent = on ? '★' : '☆'; } } catch (e) {} });
+}
+
+/* ========== 复习生词：不认识的词 + 收藏，先过英语，再过韩语 ========== */
+const kmain = s => String(s || '').split(/[；;]/)[0].trim();
+function reviewDeck() {
+  const en = [], ko = [], seen = new Set(), done = S.rv.done, b = bookId() + '|';
+  const add = (arr, c) => { if (!done[b + c.key]) arr.push(c); };
+  const addWord = (w, why) => {
+    if (seen.has(w) || !IDX.dict[w]) return; seen.add(w);
+    add(en, { key: 'en|' + w, t: 'en', w, why });
+    if (IDX.dict[w][3]) add(ko, { key: 'ko2en|' + w, t: 'ko2en', w, why });
+  };
+  Object.entries(S.prog).filter(([w, p]) => p.lapse > 0 && p.s < MASTER).sort((a, c) => (c[1].last || 0) - (a[1].last || 0)).forEach(([w]) => addWord(w, '不认识'));
+  for (const f of favs()) {
+    if (f.t === 'en' && IDX.dict[f.w]) addWord(f.w, '收藏');
+    else if (f.t === 'en') add(en, { key: f.k.slice(b.length), t: 'fav', f, why: '收藏' });
+    else add(ko, { key: f.k.slice(b.length), t: 'fav', f, why: '收藏' });
+  }
+  return [...en, ...ko];
+}
+
 /* ========== 视图：首页 ========== */
 async function home() {
   setTitle(BOOK().short, false);
-  const due = dueList().length, nw = newList().length;
+  const due = dueList().length, nw = newList().length, rv = reviewDeck().length;
   const learned = Object.keys(S.prog).length, mast = Object.values(S.prog).filter(p => p.s >= MASTER).length;
   const lg = S.log[today()] || { n: 0, r: 0 };
   const total = IDX.order.length, ready = Object.keys(IDX.dict).length;
   let html = `<div class="books">${Object.entries(BOOKS).map(([k, b]) => `<button data-book="${k}" class="${k === bookId() ? 'on' : ''}">${esc(b.name)}</button>`).join('')}</div><div class="card"><div class="stats">
     <div><b>${lg.n}</b><span>今日新学</span></div><div><b>${lg.r}</b><span>今日复习</span></div><div><b>${mast}</b><span>已掌握 / ${learned}</span></div></div>
-    <button class="btn" id="goLearn" ${nw + due ? '' : 'disabled'}>开始背单词 · 新词 ${nw} · 复习 ${due}</button>
-    <div class="row"><button class="btn ghost" id="goList">单词本</button><button class="btn ghost" id="goSearch">查词</button></div></div>
+    <div class="daily">每天新学 <button class="step" data-step="-5" aria-label="减少">−</button><b>${S.set.daily}</b><button class="step" data-step="5" aria-label="增加">+</button> 个词</div>
+    <button class="btn" id="goLearn" ${nw + due ? '' : 'disabled'}>开始背单词 · 新词 ${nw} · 到期复习 ${due}</button>
+    <button class="btn rev" id="goRev" ${rv ? '' : 'disabled'}>复习生词 · ${rv} 张卡片<small>不认识的词和收藏：先过英语，再过韩语</small></button>
+    <div class="row"><button class="btn ghost" id="goList">单词本</button><button class="btn ghost" id="goFav">★ 收藏 ${favs().length}</button><button class="btn ghost" id="goSearch">查词</button></div></div>
     <h2>选择要学的${IDX.days[0] && IDX.days[0].label ? '单元' : ' Day'}（可多选）</h2><div class="days">`;
   let lastCh = null;
   for (const d of IDX.days) {
@@ -139,8 +177,11 @@ async function home() {
   html += `</div><p class="muted">《${esc(BOOK().name)}》共 ${total} 个词，已生成详细内容 ${ready} 个。进度保存在本设备上。</p>`;
   $('#view').innerHTML = html;
   $('#goLearn').onclick = () => go('#/learn');
-  $('#goList').onclick = () => go('#/list');
+  $('#goList').onclick = () => { listTab = 'all'; go('#/list'); };
+  $('#goFav').onclick = () => { listTab = 'fav'; go('#/list'); };
+  $('#goRev').onclick = () => go('#/review');
   $('#goSearch').onclick = () => go('#/list?q=1');
+  document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { S.set.daily = Math.min(200, Math.max(5, S.set.daily + +b.dataset.step)); save(); home(); });
   document.querySelectorAll('.day').forEach(b => b.onclick = () => {
     const d = +b.dataset.day, it = IDX.days.find(x => x.d === d);
     if (!it.ok) { toast('这一天的内容还在生成中'); return; }
@@ -165,7 +206,7 @@ function wordHead(x, info, hide) {
   const st = stageOf(x.w);
   const tag = info && info[6] ? info[6] : `真题 ${info ? info[5] : ''} 次`;
   return `<div class="card"><span class="freq">${esc(tag)}${st >= 0 ? ' · ' + ['', '生词', '生词', '学习中', '学习中', '熟悉', '熟悉', '掌握', '掌握'][st + 1] : ''}</span>
-    <div class="word">${esc(x.w)}</div>
+    <div class="word">${esc(x.w)} ${starBtn('en', x.w, { zh: x.zh, ko: x.ko })}</div>
     <div class="ipa">${esc(x.ipa)} ${sayBtn(x.w, 'en')} ${sayBtn(x.w, 'en', '🐢')}</div>
     <div class="${hide ? 'blur' : ''}" id="meanBox">
       <div class="mean"><span class="pos">${esc(x.pos)}</span>${esc(x.zh)}</div>
@@ -224,7 +265,11 @@ function showPop(html) { const p = $('#pop'); p.innerHTML = `<button class="x" a
 function hidePop() { $('#pop').hidden = true; document.querySelectorAll('.t.act').forEach(x => x.classList.remove('act')); }
 function onTokenEn(el) {
   const tok = el.dataset.en, { gloss, head } = lookupEn(tok, +el.dataset.ei);
-  let h = `<div class="pw">${esc(tok)} ${sayBtn(tok, 'en')} ${sayBtn(tok, 'en', '🐢')}</div>`;
+  const ex = curWord && curWord.ex[+el.dataset.ei];
+  const [gz, gk] = gloss ? gloss.split('|').map(s => s.trim()) : [];
+  const hi = head && IDX.dict[head];
+  const fd = { zh: gz || (hi ? hi[2] : ''), ko: gk || (hi ? hi[3] : ''), sen: ex ? ex.en : '', sen2: ex ? ex.zh : '', src: curWord ? curWord.w : '' };
+  let h = `<div class="pw">${esc(tok)} ${sayBtn(tok, 'en')} ${sayBtn(tok, 'en', '🐢')} ${starBtn('en', head || tok.toLowerCase(), fd)}</div>`;
   if (gloss) { const [zh, ko] = gloss.split('|'); h += `<div class="mean" style="font-size:16px">${esc(zh)}</div>${ko ? `<div class="ko-line" style="font-size:16px">${esc(ko.trim())} ${sayBtn(ko.trim().split(/[；;,，]/)[0], 'ko')}</div>` : ''}`; }
   if (head) { const i = IDX.dict[head]; h += `<div class="muted" style="margin-top:6px">核心词 <b>${esc(head)}</b> ${esc(i[0])}：${esc(i[1])} ${esc(i[2])} · ${esc(i[3])}</div>`; if (!curWord || head !== curWord.w) h += `<span class="lk" data-open="${esc(head)}">查看词卡 ›</span>`; }
   if (!gloss && !head) h += `<div class="muted">这是一个常见基础词，点 🔊 听发音。</div>`;
@@ -235,7 +280,8 @@ function onTokenKo(el) {
   const e = curWord && curWord.ex[+el.dataset.ei];
   let gloss = e && e.kg ? (e.kg[t] || e.kg[raw]) : null;
   if (!gloss && curWord) for (const x of curWord.ex) if (x.kg && x.kg[t]) { gloss = x.kg[t]; break; }
-  showPop(`<div class="pw" style="color:var(--ko)">${esc(t)} ${sayBtn(t, 'ko')} ${sayBtn(t, 'ko', '🐢')}</div><div class="mean" style="font-size:16px">${esc(gloss || '暂无该词块的解析')}</div>`);
+  const fd = { zh: gloss || '', sen: e ? e.ko : '', sen2: e ? e.zh : '', src: curWord ? curWord.w : '' };
+  showPop(`<div class="pw" style="color:var(--ko)">${esc(t)} ${sayBtn(t, 'ko')} ${sayBtn(t, 'ko', '🐢')} ${starBtn('ko', t, fd)}</div><div class="mean" style="font-size:16px">${esc(gloss || '暂无该词块的解析')}</div>`);
 }
 
 /* ========== 视图：学习 ========== */
@@ -275,15 +321,64 @@ function setAnswer(html, fn) {
 }
 function removeAnswer() { const a = $('#answer'); if (a) a.remove(); }
 
+/* ========== 视图：复习生词 ========== */
+let RQ = [], ri = 0, rvOk = 0;
+function review() { setTitle('复习生词', true); RQ = reviewDeck(); ri = 0; rvOk = 0; showRev(); }
+async function showRev() {
+  hidePop(); window.scrollTo(0, 0);
+  if (ri >= RQ.length) {
+    $('#view').innerHTML = `<div class="card"><p style="font-size:18px">${RQ.length ? `复习完成 🎉 记住了 ${rvOk} 张` : '现在没有要复习的生词'}</p><p class="muted">背单词时点“不认识”，或者点 ☆ 收藏的词，都会出现在这里。今天记住的卡片明天会再出现，直到这个词掌握为止；收藏的词取消 ★ 后就不再出现。</p><button class="btn" onclick="go('#/')">回首页</button></div>`;
+    removeAnswer(); return;
+  }
+  const c = RQ[ri], ko = c.t === 'ko2en' || (c.t === 'fav' && c.f.t === 'ko');
+  const tag = `<div class="prog">${ri + 1} / ${RQ.length} · ${ko ? '韩语' : '英语'} · ${esc(c.why)}</div>`;
+  let front, back;
+  if (c.t === 'fav') {
+    const f = c.f; curWord = null;
+    front = `<div class="card"><span class="freq">${f.src ? '来自 ' + esc(f.src) : '收藏'}</span><div class="word${ko ? ' kw' : ''}">${esc(f.w)} ${starBtn(f.t, f.w, { zh: f.zh, ko: f.ko, sen: f.sen, sen2: f.sen2, src: f.src })}</div>
+      <div class="ipa">${sayBtn(f.w, f.t)} ${sayBtn(f.w, f.t, '🐢')}</div><div class="muted">${ko ? '这个韩语是什么意思？' : '这个词是什么意思？'}</div></div>`;
+    back = `<div class="card"><div class="mean">${esc(f.zh || '（收藏时没有解析）')}</div>${f.ko ? `<div class="ko-line">${esc(f.ko)} ${sayBtn(kmain(f.ko), 'ko')}</div>` : ''}
+      ${f.sen ? `<div class="ex"><div class="sent${ko ? ' ko' : ''}">${esc(f.sen)} ${sayBtn(f.sen, f.t)}</div><div class="zh">${esc(f.sen2 || '')}</div></div>` : ''}
+      ${f.src && IDX.dict[f.src] ? `<span class="lk" data-open="${esc(f.src)}">查看词卡 ${esc(f.src)} ›</span>` : ''}</div>`;
+  } else {
+    const x = await getWord(c.w); curWord = x;
+    if (c.t === 'en') {
+      front = `<div class="card"><div class="word">${esc(x.w)} ${starBtn('en', x.w, { zh: x.zh, ko: x.ko })}</div><div class="ipa">${esc(x.ipa)} ${sayBtn(x.w, 'en')} ${sayBtn(x.w, 'en', '🐢')}</div><div class="muted">还记得这个词的意思吗？</div></div>`;
+      back = wordHead(x, IDX.dict[c.w], false) + `<div class="card">${exBlock(x.ex[0], 0, stemOf(x.w), false)}</div>`;
+    } else {
+      const k = kmain(x.ko);
+      front = `<div class="card"><div class="word kw">${esc(k)}</div><div class="ipa">${sayBtn(k, 'ko')} ${sayBtn(k, 'ko', '🐢')} <small class="muted">${esc(x.kor || '')}</small></div><div class="muted">这个韩语是哪个英语单词？什么意思？</div></div>`;
+      back = wordHead(x, IDX.dict[c.w], false) + `<div class="card">${exBlock(x.ex[0], 0, stemOf(x.w), false)}</div>`;
+    }
+  }
+  $('#view').innerHTML = tag + front;
+  if (S.set.auto) setTimeout(() => speak(c.t === 'fav' ? c.f.w : c.t === 'en' ? c.w : kmain(curWord.ko), ko ? 'ko' : 'en'), 150);
+  setAnswer(`<button class="btn" data-g="show">显示答案</button>`, () => {
+    $('#view').innerHTML = tag + (c.t === 'fav' ? front : '') + back;
+    setAnswer(`<button class="btn b-no" data-g="0">还不会</button><button class="btn b-yes" data-g="2">记住了</button>`, g => {
+      if (g === '2') { S.rv.done[bookId() + '|' + c.key] = 1; rvOk++; if (c.t === 'en' && S.prog[c.w]) grade(c.w, 2); else save(); }
+      else { RQ.splice(Math.min(ri + 5, RQ.length), 0, c); if (c.t === 'en' && S.prog[c.w]) grade(c.w, 0); }
+      ri++; showRev();
+    });
+  });
+}
+
 /* ========== 视图：单词本 / 查词 ========== */
 let listTab = 'all', listQ = '';
 function list(focus) {
   setTitle('单词本', true);
-  const tabs = [['all', '全部'], ['new', '生词'], ['learn', '学习中'], ['mast', '已掌握']];
+  const tabs = [['all', '全部'], ['new', '不认识'], ['fav', '★ 收藏'], ['learn', '学习中'], ['mast', '已掌握']];
   $('#view').innerHTML = `<div class="tabs">${tabs.map(([k, n]) => `<button data-tab="${k}" class="${listTab === k ? 'on' : ''}">${n}</button>`).join('')}</div>
     <input type="search" id="q" placeholder="搜索英文或中文…" value="${esc(listQ)}"><div class="card list" id="lst" style="margin-top:10px"></div>`;
   const draw = () => {
     const q = listQ.trim().toLowerCase();
+    if (listTab === 'fav') {
+      let fs = favs();
+      if (q) fs = fs.filter(f => (f.w + ' ' + (f.zh || '') + ' ' + (f.ko || '')).toLowerCase().includes(q));
+      $('#lst').innerHTML = fs.length ? fs.map(f => `<div class="it"${f.t === 'en' && IDX.dict[f.w] ? ` data-open="${esc(f.w)}"` : f.src && IDX.dict[f.src] ? ` data-open="${esc(f.src)}"` : ''}><b>${starBtn(f.t, f.w, { zh: f.zh, ko: f.ko, sen: f.sen, sen2: f.sen2, src: f.src })} <span class="${f.t === 'ko' ? 'kotag' : ''}">${esc(f.w)}</span></b><span>${esc(f.zh || '')}${f.t === 'en' && f.ko ? ' · ' + esc(kmain(f.ko)) : ''}</span></div>`).join('')
+        : '<p class="muted">还没有收藏。背单词时点单词旁的 ☆，或者点例句里的英语/韩语词再点 ☆，就能收藏。</p>';
+      return;
+    }
     let ws = Object.keys(IDX.dict);
     ws = ws.filter(w => { const s = stageOf(w); return listTab === 'all' || (listTab === 'new' && (S.prog[w] || {}).lapse > 0 && s < MASTER) || (listTab === 'learn' && s >= 0 && s < MASTER) || (listTab === 'mast' && s >= MASTER); });
     if (q) ws = ws.filter(w => w.toLowerCase().includes(q) || IDX.dict[w][2].includes(q) || IDX.dict[w][3].includes(q));
@@ -345,8 +440,9 @@ window.go = go;
 async function route() {
   hidePop(); window.scrollTo(0, 0);
   const h = location.hash || '#/';
-  if (!h.startsWith('#/learn')) removeAnswer();
+  if (!h.startsWith('#/learn') && !h.startsWith('#/review')) removeAnswer();
   if (h.startsWith('#/learn')) return learn();
+  if (h.startsWith('#/review')) return review();
   if (h.startsWith('#/list')) return list(h.includes('q=1'));
   if (h.startsWith('#/w/')) return wordPage(decodeURIComponent(h.slice(4)));
   if (h.startsWith('#/set')) return settings();
@@ -362,6 +458,7 @@ async function route() {
   curWord = null; return home();
 }
 document.addEventListener('click', e => {
+  const fv = e.target.closest('[data-fav]'); if (fv) { e.stopPropagation(); toggleFav(fv); return; }
   const sb = e.target.closest('[data-say]'); if (sb) { e.stopPropagation(); speak(sb.dataset.say, sb.dataset.lang, sb.dataset.rate ? +sb.dataset.rate : undefined); return; }
   const op = e.target.closest('[data-open]'); if (op) { hidePop(); go('#/w/' + encodeURIComponent(op.dataset.open)); return; }
   const te = e.target.closest('.t[data-en]'); if (te && !te.closest('.blur')) { hidePop(); te.classList.add('act'); onTokenEn(te); speak(te.dataset.en, 'en'); return; }

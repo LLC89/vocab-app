@@ -104,3 +104,16 @@ label{display:block;margin:12px 0 4px;font-size:14px;color:var(--sub)}
 .mn-r{display:inline-block;margin-left:8px;font-family:ui-monospace,Consolas,monospace;color:var(--pri);font-size:15px}
 .mn-f{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .mn-f .t2{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:2px 8px;cursor:pointer}
+/* 收藏 / 复习 / 每日数量 */
+.star{border:0;background:none;color:#c9a227;font-size:.62em;line-height:1;padding:2px 4px;cursor:pointer;vertical-align:middle}
+.pop .star{font-size:24px}.list .star{font-size:20px;padding:0 4px 0 0}
+.star.on{color:#e0a800}
+.word.kw{color:var(--ko)}
+.kotag{color:var(--ko)}
+.daily{display:flex;align-items:center;justify-content:center;gap:10px;margin:4px 0 10px;color:var(--sub)}
+.daily b{font-size:22px;color:var(--ink);min-width:36px;text-align:center}
+.step{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.btn.rev{background:#5a4fb0;border-color:#5a4fb0;color:#fff;display:flex;flex-direction:column;align-items:center}
+.btn.rev small{font-size:12px;opacity:.85;font-weight:400}
+.btn.rev:disabled{opacity:.5}
+.tabs button{padding:8px 2px;font-size:14px}
