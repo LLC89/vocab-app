@@ -63,7 +63,32 @@ function pickVoice(lang) {
   const cand = voices.filter(v => v.lang.replace('_', '-').toLowerCase().startsWith(pref.toLowerCase()));
   return cand.find(v => /natural|enhanced|premium|neural|google/i.test(v.name)) || cand[0] || null;
 }
-function speak(text, lang, rate) { speakSystem(text, lang, rate || S.set.rate); }
+// 单词/短语：优先用在线词典发音（有道，iPhone 静音键开着也能响）；失败或句子再用系统语音
+function speak(text, lang, rate) {
+  const t = String(text || '').trim(); if (!t) return;
+  const short = t.length <= 40 && !/[.!?。！？,，;；:：]/.test(t) && t.split(/\s+/).length <= 4;
+  if (S.set.src !== 'sys' && short && navigator.onLine !== false) { playOnline(t, lang, rate).catch(() => { ttsLog('在线发音不可用，改用系统语音'); speakSystem(t, lang, rate || S.set.rate); }); return; }
+  speakSystem(t, lang, rate || S.set.rate);
+}
+const AU = new Audio(); AU.preload = 'auto';
+function playOnline(t, lang, rate) {
+  return new Promise((res, rej) => {
+    try { if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel(); } catch (e) {}
+    let done = false; const fail = () => { if (!done) { done = true; rej(); } };
+    AU.onerror = fail; AU.onended = () => { done = true; res(); };
+    AU.src = 'https://dict.youdao.com/dictvoice?' + (lang === 'ko' ? 'le=ko' : 'type=' + (S.set.enLang === 'en-GB' ? 1 : 2)) + '&audio=' + encodeURIComponent(t);
+    AU.playbackRate = rate && rate < 0.8 ? 0.7 : 1;
+    ttsLog(`在线发音：${t.slice(0, 20)}`);
+    const p = AU.play(); if (p) p.then(() => ttsLog('在线发音开始 ✓')).catch(fail);
+    setTimeout(() => { if (!done && AU.paused) fail(); }, 4000);
+  });
+}
+/* iPhone：第一次触摸时“解锁”音频播放，之后自动读单词才能出声 */
+let auWarm = false;
+function silentWav() { const n = 800, b = new Uint8Array(44 + n), v = new DataView(b.buffer), w = (o, s) => [...s].forEach((c, i) => b[o + i] = c.charCodeAt(0));
+  w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, 'data'); v.setUint32(40, n, true); b.fill(128, 44);
+  let s = ''; b.forEach(x => s += String.fromCharCode(x)); return 'data:audio/wav;base64,' + btoa(s); }
+['touchend', 'click'].forEach(ev => document.addEventListener(ev, () => { if (auWarm) return; auWarm = true; try { AU.src = silentWav(); AU.play().catch(() => {}); } catch (e) {} }, { passive: true, capture: true }));
 function speakSystem(text, lang, rate) {
   if (!('speechSynthesis' in window)) { toast('这个浏览器不支持发音，请换用 Safari / Chrome / Edge'); return; }
   if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
@@ -515,6 +540,7 @@ function settings() {
   const vopt = (pref, cur) => `<option value="">自动选择</option>` + voices.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(pref)).map(v => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === cur ? 'selected' : ''}>${esc(v.name)} (${v.lang})</option>`).join('');
   $('#view').innerHTML = `<div class="card">
     <label>每天新学单词数</label><input type="number" id="daily" min="5" max="200" value="${S.set.daily}">
+    <label>发音方式</label><select id="src"><option value="auto" ${S.set.src !== 'sys' ? 'selected' : ''}>自动：单词用在线发音，句子用手机自带语音（推荐）</option><option value="sys" ${S.set.src === 'sys' ? 'selected' : ''}>只用手机自带语音（不联网）</option></select>
     <label>英语口音</label><select id="enLang"><option value="en-US" ${S.set.enLang === 'en-US' ? 'selected' : ''}>美式</option><option value="en-GB" ${S.set.enLang === 'en-GB' ? 'selected' : ''}>英式</option></select>
     <label>英语语音</label><select id="enVoice">${vopt(S.set.enLang.toLowerCase(), S.set.enVoice)}</select>
     <label>韩语语音</label><select id="koVoice">${vopt('ko', S.set.koVoice)}</select>
@@ -523,15 +549,16 @@ function settings() {
     <div class="row"><button class="btn ghost" id="tEn">试听英语</button><button class="btn ghost" id="tKo">试听韩语</button></div>
   </div>
   <div class="card"><b>发音检测</b><div class="muted" id="ttsInfo" style="white-space:pre-line;margin-top:6px"></div>
-    <button class="btn ghost" id="tDiag">测试发音（会读 hello 和 안녕하세요）</button>
+    <button class="btn ghost" id="tOnline">测试在线发音（会读 climate 和 학생）</button><button class="btn ghost" id="tDiag">测试手机自带语音（会读 hello 和 안녕하세요）</button>
     <pre id="ttsLog" class="muted" style="white-space:pre-wrap;font-size:13px;margin:8px 0 0"></pre></div>
   <div class="card"><b>备份 / 换设备</b><p class="muted">进度只保存在当前设备。换设备时：在旧设备点“导出”，把文字发到新设备，粘贴后点“导入”。</p>
     <textarea id="bk" rows="3" placeholder="导出的进度文字会显示在这里"></textarea>
     <div class="row"><button class="btn ghost" id="exp">导出</button><button class="btn ghost" id="imp">导入</button></div>
     <button class="btn ghost" id="reset" style="color:var(--warn)">清空所有进度</button></div>
-  <p class="muted">${voices.filter(v => v.lang.toLowerCase().startsWith('ko')).length ? '' : '⚠ 当前设备没有检测到韩语语音。iPhone：设置 → 辅助功能 → 朗读内容 → 声音 → 韩语 下载；小米平板：设置 → 更多设置 → 语言与输入法 → 文字转语音 → 安装韩语语音数据。'}</p>`;
-  const upd = () => { S.set.daily = Math.max(1, +$('#daily').value || 20); S.set.enLang = $('#enLang').value; S.set.enVoice = $('#enVoice').value; S.set.koVoice = $('#koVoice').value; S.set.rate = +$('#rate').value; S.set.auto = $('#auto').checked; $('#rv').textContent = S.set.rate; save(); };
-  ['daily', 'enVoice', 'koVoice', 'rate', 'auto'].forEach(id => $('#' + id).oninput = upd);
+  <p class="muted">iPhone 读句子没声音时：检查侧边的静音键（手机自带语音在静音模式下不出声），并把音量调大。单词用在线发音，静音也能响。</p><p class="muted">${voices.filter(v => v.lang.toLowerCase().startsWith('ko')).length ? '' : '⚠ 当前设备没有检测到韩语语音。iPhone：设置 → 辅助功能 → 朗读内容 → 声音 → 韩语 下载；小米平板：设置 → 更多设置 → 语言与输入法 → 文字转语音 → 安装韩语语音数据。'}</p>`;
+  const upd = () => { S.set.daily = Math.max(1, +$('#daily').value || 20); S.set.enLang = $('#enLang').value; S.set.enVoice = $('#enVoice').value; S.set.koVoice = $('#koVoice').value; S.set.rate = +$('#rate').value; S.set.auto = $('#auto').checked; S.set.src = $('#src').value; $('#rv').textContent = S.set.rate; save(); };
+  ['daily', 'enVoice', 'koVoice', 'rate', 'auto', 'src'].forEach(id => $('#' + id).oninput = upd);
+  $('#src').onchange = upd;
   $('#enLang').onchange = () => { upd(); S.set.enVoice = ''; save(); settings(); };
   $('#tEn').onclick = () => speak('Practice makes perfect.', 'en');
   const info = () => { refreshVoices(); const en = voices.filter(v => /^en/i.test(v.lang)).length, ko = voices.filter(v => /^ko/i.test(v.lang)).length;
@@ -539,7 +566,8 @@ function settings() {
 语音总数：${voices.length}（英语 ${en} 个，韩语 ${ko} 个）
 打开方式：${navigator.standalone || matchMedia('(display-mode: standalone)').matches ? '主屏幕图标' : '浏览器'}`; };
   info(); setTimeout(info, 800); $('#ttsLog').textContent = ttsLines.join('\n');
-  $('#tDiag').onclick = () => { ttsLines = []; speak('hello', 'en'); const n = new SpeechSynthesisUtterance('안녕하세요'); n.lang = 'ko-KR'; const kv = pickVoice('ko'); if (kv) n.voice = kv; n.onstart = () => ttsLog('韩语开始 ✓'); n.onerror = e => ttsLog('韩语出错：' + e.error); window._u2 = n; speechSynthesis.speak(n); setTimeout(() => { if (!ttsLines.some(l => l.includes('✓'))) ttsLog('⚠ 没有开始发音：请检查静音键和音量'); info(); }, 2500); };
+  $('#tDiag').onclick = () => { ttsLines = []; speakSystem('hello', 'en'); const n = new SpeechSynthesisUtterance('안녕하세요'); n.lang = 'ko-KR'; const kv = pickVoice('ko'); if (kv) n.voice = kv; n.onstart = () => ttsLog('韩语开始 ✓'); n.onerror = e => ttsLog('韩语出错：' + e.error); window._u2 = n; speechSynthesis.speak(n); setTimeout(() => { if (!ttsLines.some(l => l.includes('✓'))) ttsLog('⚠ 没有开始发音：请检查静音键和音量'); info(); }, 2500); };
+  $('#tOnline').onclick = () => { ttsLines = []; playOnline('climate', 'en').then(() => playOnline('학생', 'ko')).catch(() => ttsLog('⚠ 在线发音失败：请检查网络')); };
   $('#tKo').onclick = () => speak('연습이 완벽을 만든다.', 'ko');
   $('#exp').onclick = () => { $('#bk').value = btoa(unescape(encodeURIComponent(JSON.stringify(S)))); $('#bk').select(); toast('已导出，复制这段文字即可'); };
   $('#imp').onclick = () => { try { const s = JSON.parse(decodeURIComponent(escape(atob($('#bk').value.trim())))); if (!s.prog) throw 0; localStorage.setItem(KEY, JSON.stringify(s)); S = load(); toast('导入成功'); } catch (e) { toast('导入失败：文字不完整'); } };
