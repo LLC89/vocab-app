@@ -12,6 +12,7 @@ function load() {
   s.prog = s.prog || {};
   s.log = s.log || {};
   s.fav = s.fav || {}; // 收藏：key = 书|en或ko|词
+  s.favDel = s.favDel || {}; // 取消收藏的时间（多设备同步用）
   if (!s.rv || s.rv.date !== new Date().toLocaleDateString('sv')) s.rv = { date: new Date().toLocaleDateString('sv'), done: {} }; // 今天复习过的卡片
   s.set = Object.assign({ daily: 20, rate: 0.9, enLang: 'en-US', enVoice: '', koVoice: '', auto: true, days: [], book: 'ielts', daysBy: {} }, s.set || {});
   if (s.set.days.length && !s.set.daysBy.ky) s.set.daysBy.ky = s.set.days; // 兼容旧版本
@@ -26,7 +27,8 @@ const bookId = () => 'ielts'; // 考研那本已隐藏，只用雅思真经
 const BOOK = () => BOOKS[bookId()];
 function selDays() { const b = bookId(); return S.set.daysBy[b] = S.set.daysBy[b] || []; }
 function unitLabel(d) { return d.label || `Day ${String(d.d).padStart(2, '0')}`; }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('无法保存进度（浏览器存储不可用）'); } }
+function saveLocal() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { toast('无法保存进度（浏览器存储不可用）'); } }
+function save() { saveLocal(); if (typeof syncSoon === 'function') syncSoon(); }
 const today = () => new Date().toLocaleDateString('sv');
 function logInc(k) { const t = today(); S.log[t] = S.log[t] || { n: 0, r: 0 }; S.log[t][k]++; }
 
@@ -154,7 +156,7 @@ function starBtn(t, w, data) {
 }
 function toggleFav(btn) {
   const d = JSON.parse(btn.dataset.fav), k = favKey(d.t, d.w);
-  if (S.fav[k]) { delete S.fav[k]; toast('已取消收藏'); } else { S.fav[k] = Object.assign({}, d, { at: Date.now() }); toast('已收藏 ★ 可在「单词本 → 收藏」查看'); }
+  if (S.fav[k]) { delete S.fav[k]; S.favDel[k] = Date.now(); toast('已取消收藏'); } else { S.fav[k] = Object.assign({}, d, { at: Date.now() }); toast('已收藏 ★ 可在「单词本 → 收藏」查看'); }
   save();
   const on = !!S.fav[k];
   document.querySelectorAll('.star[data-fav]').forEach(b => { try { const x = JSON.parse(b.dataset.fav); if (favKey(x.t, x.w) === k) { b.classList.toggle('on', on); b.textContent = on ? '★' : '☆'; } } catch (e) {} });
@@ -206,7 +208,7 @@ async function home() {
   $('#goFav').onclick = () => { listTab = 'fav'; go('#/list'); };
   $('#goRev').onclick = () => go('#/review');
   $('#goSearch').onclick = () => go('#/find');
-  document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { S.set.daily = Math.min(200, Math.max(5, S.set.daily + +b.dataset.step)); save(); home(); });
+  document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { S.set.daily = Math.min(200, Math.max(5, S.set.daily + +b.dataset.step)); S.set.at = Date.now(); save(); home(); });
   document.querySelectorAll('.day').forEach(b => b.onclick = () => {
     const d = +b.dataset.day, it = IDX.days.find(x => x.d === d);
     if (!it.ok) { toast('这个单元的内容还在生成中'); return; }
@@ -350,7 +352,7 @@ async function showReveal(w, g) {
   $('#view').innerHTML = `<div class="prog">${qi + 1} / ${Q.length}</div>` + wordHead(x, IDX.dict[w], false) + wordBody(x, false);
   setAnswer(`${qi > 0 ? PREV_BTN : ''}${g === 2 ? `<button class="btn ghost" data-g="wrong" style="flex:.6">记错了</button>` : ''}<button class="btn" data-g="next">下一个 ›</button>`, a => {
     if (a === 'prev') return peek(qi - 1);
-    if (a === 'wrong') { const p = S.prog[w]; p.s = 1; p.lapse++; p.due = Date.now() + 10 * 60000; save(); Q.splice(Math.min(qi + 6, Q.length), 0, w); toast('已标为不认识，稍后再复习'); }
+    if (a === 'wrong') { const p = S.prog[w]; p.s = 1; p.lapse++; p.due = Date.now() + 10 * 60000; p.last = Date.now(); save(); Q.splice(Math.min(qi + 6, Q.length), 0, w); toast('已标为不认识，稍后再复习'); }
     qi++; showCard(); window.scrollTo(0, 0);
   });
 }
@@ -483,7 +485,7 @@ function unitPage(d) {
     <div class="card list">${shown.length ? shown.map(([w, s]) => `<div class="it" data-open="${esc(w)}"><b><i class="dot ${s[2]}"></i>${esc(w)} <small class="ust ${s[0]}">${s[1]}</small></b><span>${esc(IDX.dict[w][2])}</span></div>`).join('') : '<p class="muted">没有单词</p>'}</div>`;
   $('#uLearn').onclick = () => { pendingQ = st.filter(x => x[1][0] === 'new').map(x => x[0]); Q = []; go('#/learn'); };
   $('#uRev').onclick = () => { pendingQ = st.filter(x => x[1][0] !== 'new').map(x => x[0]); Q = []; go('#/learn'); };
-  $('#uSel').onclick = () => { const sd = selDays(), i = sd.indexOf(d); i >= 0 ? sd.splice(i, 1) : sd.push(d); save(); unitPage(d); };
+  $('#uSel').onclick = () => { const sd = selDays(), i = sd.indexOf(d); i >= 0 ? sd.splice(i, 1) : sd.push(d); S.set.at = Date.now(); save(); unitPage(d); };
   document.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { unitTab = b.dataset.ut; unitPage(d); });
 }
 
@@ -551,12 +553,17 @@ function settings() {
   <div class="card"><b>发音检测</b><div class="muted" id="ttsInfo" style="white-space:pre-line;margin-top:6px"></div>
     <button class="btn ghost" id="tOnline">测试在线发音（会读 climate 和 학생）</button><button class="btn ghost" id="tDiag">测试手机自带语音（会读 hello 和 안녕하세요）</button>
     <pre id="ttsLog" class="muted" style="white-space:pre-wrap;font-size:13px;margin:8px 0 0"></pre></div>
-  <div class="card"><b>备份 / 换设备</b><p class="muted">进度只保存在当前设备。换设备时：在旧设备点“导出”，把文字发到新设备，粘贴后点“导入”。</p>
+  <div class="card" id="syCard"><b>多设备同步（GitHub）</b>${SY.gist ? `<p class="muted">已连接 ✓ 进度会自动同步。上次同步：${SY.at ? new Date(SY.at).toLocaleString() : '还没有'}${SY.err ? `<br><span style="color:var(--warn)">⚠ ${esc(SY.err)}</span>` : ''}</p>
+    <div class="row"><button class="btn ghost" id="syNow">立即同步</button><button class="btn ghost" id="syOff">断开这台设备</button></div>`
+    : `<p class="muted">每台设备都填同一个 GitHub 令牌，背单词进度、收藏、每天数量就会自动同步。</p>
+    <ol class="muted sy-steps"><li><a href="https://github.com/settings/tokens/new?scopes=gist&description=vocab-app" target="_blank" rel="noopener">点这里打开 GitHub 生成令牌</a>（先登录你的 GitHub）</li><li>Note 已自动填好；Expiration 选 <b>No expiration</b>；下面只勾 <b>gist</b>（已自动勾上）</li><li>拉到最底点 <b>Generate token</b>，复制 ghp_ 开头的那串字符</li><li>粘贴到下面，点“连接”。另外两台设备也用同一个令牌（可以把令牌存到备忘录里）</li></ol>
+    <input type="password" id="syTok" placeholder="粘贴 ghp_ 开头的令牌" autocomplete="off" autocapitalize="off"><button class="btn" id="syGo">连接</button>`}</div>
+  <div class="card"><b>手动备份</b><p class="muted">不用同步的话也可以手动：在旧设备点“导出”，把文字发到新设备，粘贴后点“导入”。</p>
     <textarea id="bk" rows="3" placeholder="导出的进度文字会显示在这里"></textarea>
     <div class="row"><button class="btn ghost" id="exp">导出</button><button class="btn ghost" id="imp">导入</button></div>
     <button class="btn ghost" id="reset" style="color:var(--warn)">清空所有进度</button></div>
   <p class="muted">iPhone 读句子没声音时：检查侧边的静音键（手机自带语音在静音模式下不出声），并把音量调大。单词用在线发音，静音也能响。</p><p class="muted">${voices.filter(v => v.lang.toLowerCase().startsWith('ko')).length ? '' : '⚠ 当前设备没有检测到韩语语音。iPhone：设置 → 辅助功能 → 朗读内容 → 声音 → 韩语 下载；小米平板：设置 → 更多设置 → 语言与输入法 → 文字转语音 → 安装韩语语音数据。'}</p>`;
-  const upd = () => { S.set.daily = Math.max(1, +$('#daily').value || 20); S.set.enLang = $('#enLang').value; S.set.enVoice = $('#enVoice').value; S.set.koVoice = $('#koVoice').value; S.set.rate = +$('#rate').value; S.set.auto = $('#auto').checked; S.set.src = $('#src').value; $('#rv').textContent = S.set.rate; save(); };
+  const upd = () => { S.set.daily = Math.max(1, +$('#daily').value || 20); S.set.enLang = $('#enLang').value; S.set.enVoice = $('#enVoice').value; S.set.koVoice = $('#koVoice').value; S.set.rate = +$('#rate').value; S.set.auto = $('#auto').checked; S.set.src = $('#src').value; S.set.at = Date.now(); $('#rv').textContent = S.set.rate; save(); };
   ['daily', 'enVoice', 'koVoice', 'rate', 'auto', 'src'].forEach(id => $('#' + id).oninput = upd);
   $('#src').onchange = upd;
   $('#enLang').onchange = () => { upd(); S.set.enVoice = ''; save(); settings(); };
@@ -571,8 +578,63 @@ function settings() {
   $('#tKo').onclick = () => speak('연습이 완벽을 만든다.', 'ko');
   $('#exp').onclick = () => { $('#bk').value = btoa(unescape(encodeURIComponent(JSON.stringify(S)))); $('#bk').select(); toast('已导出，复制这段文字即可'); };
   $('#imp').onclick = () => { try { const s = JSON.parse(decodeURIComponent(escape(atob($('#bk').value.trim())))); if (!s.prog) throw 0; localStorage.setItem(KEY, JSON.stringify(s)); S = load(); toast('导入成功'); } catch (e) { toast('导入失败：文字不完整'); } };
+  if ($('#syGo')) $('#syGo').onclick = async () => { const t = $('#syTok').value.trim(); if (!t) { toast('请先粘贴令牌'); return; } $('#syGo').disabled = true; $('#syGo').textContent = '正在连接…'; try { await syncConnect(t); toast('同步已开启 ✓'); } catch (e) { SY = {}; saveSY(); toast('连接失败：' + e.message); } settings(); };
+  if ($('#syNow')) $('#syNow').onclick = async () => { $('#syNow').textContent = '同步中…'; await syncNow(false); settings(); };
+  if ($('#syOff')) $('#syOff').onclick = () => { if (confirm('断开后这台设备不再同步（进度还在本机，GitHub 上的也不会删）。确定吗？')) { SY = {}; saveSY(); settings(); } };
   $('#reset').onclick = () => { if (confirm('确定清空所有学习进度吗？此操作不能撤销。')) { S.prog = {}; S.log = {}; save(); toast('已清空'); } };
 }
+
+/* ========== 多设备同步：进度存到用户自己 GitHub 的私密 Gist ========== */
+const SK = 'vb1sync', GH = 'https://api.github.com', SFILE = 'vocab-progress.json';
+let SY = (() => { try { return JSON.parse(localStorage.getItem(SK)) || {}; } catch (e) { return {}; } })(); // 令牌单独存，不进“导出”
+function saveSY() { try { localStorage.setItem(SK, JSON.stringify(SY)); } catch (e) {} }
+async function gh(path, opt) {
+  const r = await fetch(GH + path, Object.assign({ cache: 'no-store' }, opt, { headers: { Authorization: 'Bearer ' + SY.token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' } }));
+  if (!r.ok) throw new Error(r.status === 401 ? '令牌无效或已过期，请重新生成' : r.status === 404 ? '找不到同步文件，或令牌没有勾选 gist 权限' : r.status === 403 ? 'GitHub 拒绝访问（令牌权限不够或请求太频繁）' : 'GitHub 返回错误 ' + r.status);
+  return r.json();
+}
+function packS() { return { v: 1, prog: S.prog, log: S.log, fav: S.fav, favDel: S.favDel, rv: S.rv, pref: { daily: S.set.daily, daysBy: S.set.daysBy, at: S.set.at || 0 } }; }
+function mergeIn(R) { // 合并另一台设备的进度：每个词取最近一次学习的记录
+  let ch = false;
+  for (const [w, p] of Object.entries(R.prog || {})) { const l = S.prog[w]; if (!l || (p.last || 0) > (l.last || 0)) { S.prog[w] = p; ch = true; } }
+  for (const [d, v] of Object.entries(R.log || {})) { const l = S.log[d] || { n: 0, r: 0 }, m = { n: Math.max(l.n || 0, v.n || 0), r: Math.max(l.r || 0, v.r || 0) }; if (!S.log[d] || m.n !== l.n || m.r !== l.r) { S.log[d] = m; ch = true; } }
+  for (const [k, t] of Object.entries(R.favDel || {})) if ((S.favDel[k] || 0) < t) { S.favDel[k] = t; ch = true; }
+  for (const [k, f] of Object.entries(R.fav || {})) if (!S.fav[k] && (f.at || 0) > (S.favDel[k] || 0)) { S.fav[k] = f; ch = true; }
+  for (const k of Object.keys(S.fav)) if ((S.favDel[k] || 0) > (S.fav[k].at || 0)) { delete S.fav[k]; ch = true; }
+  if (R.rv && R.rv.date === S.rv.date) for (const k in R.rv.done || {}) if (!S.rv.done[k]) { S.rv.done[k] = 1; ch = true; }
+  if (R.pref && (R.pref.at || 0) > (S.set.at || 0)) { S.set.daily = R.pref.daily || S.set.daily; S.set.daysBy = R.pref.daysBy || S.set.daysBy; S.set.at = R.pref.at; ch = true; }
+  return ch;
+}
+let syTimer = 0, syBusy = false, syAgain = false;
+function syncSoon() { if (!SY.gist) return; clearTimeout(syTimer); syTimer = setTimeout(() => syncNow(), 4000); }
+async function syncNow(loud) {
+  if (!SY.token || !SY.gist) return;
+  if (syBusy) { syAgain = true; return; }
+  syBusy = true; clearTimeout(syTimer);
+  try {
+    const g = await gh('/gists/' + SY.gist), f = g.files && g.files[SFILE]; let R = {}, raw = '';
+    if (f) { raw = f.truncated ? await (await fetch(f.raw_url, { cache: 'no-store' })).text() : f.content; try { R = JSON.parse(raw || '{}'); } catch (e) {} }
+    const changed = mergeIn(R); if (changed) saveLocal();
+    const out = JSON.stringify(packS());
+    if (out !== raw) await gh('/gists/' + SY.gist, { method: 'PATCH', body: JSON.stringify({ files: { [SFILE]: { content: out } } }) });
+    SY.at = Date.now(); SY.err = ''; saveSY();
+    if (loud) toast(changed ? '已同步，载入了其他设备的进度' : '已同步');
+    const h = location.hash || '#/';
+    if (changed && IDX && (h === '#/' || h.startsWith('#/unit') || h.startsWith('#/list'))) route();
+  } catch (e) { SY.err = e.message + '（' + new Date().toLocaleTimeString() + '）'; saveSY(); if (loud) toast('同步失败：' + e.message); }
+  syBusy = false;
+  if (syAgain) { syAgain = false; syncSoon(); }
+}
+async function syncConnect(token) {
+  SY = { token }; // 先找已有的同步文件（另一台设备建的），没有就新建一个私密 Gist
+  let g = null;
+  for (let page = 1; page <= 5 && !g; page++) { const list = await gh(`/gists?per_page=100&page=${page}`); g = list.find(x => x.files && x.files[SFILE]); if (list.length < 100) break; }
+  if (!g) g = await gh('/gists', { method: 'POST', body: JSON.stringify({ description: '单词之间 · 背单词进度（自动同步，请勿删除）', public: false, files: { [SFILE]: { content: JSON.stringify(packS()) } } }) });
+  SY.gist = g.id; saveSY();
+  await syncNow(false);
+  if (SY.err) throw new Error(SY.err);
+}
+document.addEventListener('visibilitychange', () => { if (!SY.gist) return; if (document.visibilityState === 'visible') syncNow(); else if (syTimer) syncNow(); });
 
 /* ========== 路由与全局事件 ========== */
 const NAV = []; // 自己的返回栈：从哪儿来回哪儿去
@@ -614,5 +676,5 @@ $('#backBtn').onclick = () => { if (NAV.length) history.back(); else { location.
 $('#setBtn').onclick = () => go('#/set');
 $('#findBtn').onclick = () => go('#/find');
 window.addEventListener('hashchange', () => { if (NAV.length && NAV[NAV.length - 1] === (location.hash || '#/')) NAV.pop(); route(); });
-loadIndex().then(route).catch(e => { $('#view').innerHTML = `<div class="card">加载失败：${esc(e.message)}</div>`; });
+loadIndex().then(() => { route(); syncNow(); }).catch(e => { $('#view').innerHTML = `<div class="card">加载失败：${esc(e.message)}</div>`; });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
